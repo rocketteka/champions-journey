@@ -78,6 +78,9 @@ const SVG = {
   logout:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9"/></svg>',
   flag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></svg>',
   star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .9-5 4.8 1.3 7L12 18l-6.3 3.2L7 14.2l-5-4.8 7-.9z"/></svg>',
+  image:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="1.8"/><path d="M21 16l-5-5-4 4-2-2-5 5"/></svg>',
+  pen:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4 12.5-12.5z"/></svg>',
+  trash:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6"/></svg>',
 };
 function logoSVG(size){ size=size||40; return `
 <svg class="cj-logo" width="${size}" height="${size}" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -108,7 +111,7 @@ const I18N = {
     journey_edit_in_crm:"Редактировать программу",
     track_done:"завершено", lesson_done:"Урок пройден", lesson_complete:"Отметить пройденным",
     chapter:"Глава", lessons_n:"уроков", sections_n:"разделов",
-    feed_title:"Новости", composer_ph:"Поделитесь успехом команды...", post_btn:"Опубликовать",
+    feed_title:"Новости", composer_ph:"Поделитесь успехом команды...", post_btn:"Опубликовать", post_photo:"Фото", post_photo_remove:"Убрать фото", post_photo_big:"Фото слишком большое (макс. 8 МБ)", post_need:"Напишите текст или добавьте фото",
     like:"Нравится", comment:"Комментировать", add_comment:"Добавить комментарий...",
     cal_lessons:"Занятия", cal_comp:"Соревнования", add_event:"Добавить",
     crm:"CRM", crm_total:"Всего", crm_paid:"Оплачено", crm_due:"Долг",
@@ -145,7 +148,7 @@ const I18N = {
     journey_edit_in_crm:"Бағдарламаны өзгерту",
     track_done:"аяқталды", lesson_done:"Сабақ өтілді", lesson_complete:"Өтілді деп белгілеу",
     chapter:"Бөлім", lessons_n:"сабақ", sections_n:"бөлім",
-    feed_title:"Жаңалықтар", composer_ph:"Команда жетістігімен бөлісіңіз...", post_btn:"Жариялау",
+    feed_title:"Жаңалықтар", composer_ph:"Команда жетістігімен бөлісіңіз...", post_btn:"Жариялау", post_photo:"Фото", post_photo_remove:"Фотоны алып тастау", post_photo_big:"Фото тым үлкен (макс. 8 МБ)", post_need:"Мәтін жазыңыз немесе фото қосыңыз",
     like:"Ұнайды", comment:"Пікір", add_comment:"Пікір қосу...",
     cal_lessons:"Сабақтар", cal_comp:"Жарыстар", add_event:"Қосу",
     crm:"CRM", crm_total:"Барлығы", crm_paid:"Төленді", crm_due:"Қарыз",
@@ -182,7 +185,7 @@ const I18N = {
     journey_edit_in_crm:"Edit program",
     track_done:"complete", lesson_done:"Lesson done", lesson_complete:"Mark as done",
     chapter:"Chapter", lessons_n:"lessons", sections_n:"sections",
-    feed_title:"Feed", composer_ph:"Share your team's win...", post_btn:"Post",
+    feed_title:"Feed", composer_ph:"Share your team's win...", post_btn:"Post", post_photo:"Photo", post_photo_remove:"Remove photo", post_photo_big:"Photo is too large (max 8 MB)", post_need:"Write text or add a photo",
     like:"Like", comment:"Comment", add_comment:"Add a comment...",
     cal_lessons:"Lessons", cal_comp:"Competitions", add_event:"Add",
     crm:"CRM", crm_total:"Total", crm_paid:"Paid", crm_due:"Due",
@@ -310,7 +313,7 @@ function seed(){
     ],
     achievements:[
       { id:'a1', em:'👟', title:{ru:'Первые шаги',kk:'Алғашқы қадам',en:'First steps'}, pts:10, on:false, cond:'lesson1' },
-      { id:'a2', em:'📚', title:{ru:'Мастер главы',kk:'Бөлім шебері',en:'Chapter master'}, pts:50, on:false, cond:'chapter' },
+      { id:'a2', em:'📚', title:{ru:'Мастер главы',kk:'Бөлім шебері',en:'Chapter master'}, pts:0, on:false, cond:'chapter' },
       { id:'a3', em:'⭐', title:{ru:'100 баллов',kk:'100 ұпай',en:'100 points'}, pts:25, on:false, cond:'pts100' },
       { id:'a4', em:'🏆', title:{ru:'500 баллов',kk:'500 ұпай',en:'500 points'}, pts:75, on:false, cond:'pts500' },
       { id:'a5', em:'📝', title:{ru:'Социальный',kk:'Әлеуметтік',en:'Social'}, pts:15, on:false, cond:'post' },
@@ -400,6 +403,8 @@ let PROFILE_TAB='profile';
 let EDIT_ID=null;
 let LESSON_REF=null;
 let JOURNEY_REF=null;
+let COMPOSE_IMG=null; // pending feed photo (data URL)
+let COMMENT_REF=null; // { postId, commentId }
 let NAVSTACK=[];
 const app=()=>document.getElementById('app');
 
@@ -485,7 +490,8 @@ function skillData(){
 
 function render(){
   if(!S.user){ location.href='/pages/login.html'; return; }
-  mountAppPage({ route: ROUTE, sub: SUB, coach: ROUTE==='home' && !SUB });
+  // Re-paint current screen only — never re-run mountAppPage/onAuth (that broke theme toggles)
+  finishMountApp({ route: ROUTE, sub: SUB });
 }
 
 function topbar(){
@@ -504,7 +510,7 @@ function topbar(){
     <button class="icon-btn" onclick="toast(t('upcoming'))">${SVG.bell}</button>
   </div>`;
 }
-function subTitle(){ return {crm:t('crm'),cal:t('nav_cal'),materials:t('materials'),achievements:t('achievements'),subs:t('subs'),settings:t('settings'),coach:t('coach_title'),assess:t('assessment')}[SUB]||''; }
+function subTitle(){ return {crm:t('crm'),cal:t('nav_cal'),materials:t('materials'),achievements:t('achievements'),subs:t('subs'),settings:t('settings'),assess:t('assessment')}[SUB]||''; }
 function goBack(){
   if(SUB==='crm'&&window.CJ_CRM?.handleBack?.()){ save(); return; }
   if(SUB){ location.href=routeUrl(ROUTE); return; }
@@ -529,14 +535,10 @@ function bottomnav(){
   }).join('')+`</div>`;
 }
 function nav(r){ goTo(r); }
-function openSub(s){ goTo(s); }
-
-function coachbar(){
-  return `<div class="coachbar" onclick="openSub('coach')">
-    <div class="av">${SVG.robot}</div>
-    <input placeholder="${t('coach_ph')}" readonly>
-    <div class="send">${SVG.send}</div>
-  </div>`;
+function openSub(s){
+  if(s==='coach'){ goTo('home'); return; }
+  if(s==='subs' && !canSeeSubs()){ goTo('home'); return; }
+  goTo(s);
 }
 
 /* ---------------- LOGIN ---------------- */
@@ -632,7 +634,6 @@ function buildAuthUser(){
   if(!n) return false;
   S.user={ name:n, role:LOGIN_ROLE };
   if(LOGIN_ROLE==='student') applyStudentSurvey();
-  if(!S.coach||!S.coach.length) S.coach=[{from:'ai',text:t('coach_greet')}];
   return true;
 }
 function enterApp(){ location.href='/pages/apply.html'; }
@@ -695,6 +696,8 @@ function doLogin(){
   enterExistingAccount();
 }
 function isStaff(){ return S.user && (S.user.role==='teacher'||S.user.role==='admin'); }
+/** School subscription plans are staff-only — hide from students/parents. */
+function canSeeSubs(){ return isStaff(); }
 function crmStudentForUser(){
   const code=S.user&&S.user.studentId;
   if(!code||!S.crm||!S.crm.students) return null;
@@ -738,7 +741,6 @@ function viewHome(){
   <div class="card">
     ${upcoming.map(ev=>lessonRow(ev)).join('')}
   </div>
-  <div style="font-size:12px;color:var(--muted);font-weight:600;margin-top:6px;text-align:center">${t('sched_flex')}</div>
 
   ${ S.friendsOn ? '' : `
   <div class="soft" style="margin-top:16px">
@@ -755,13 +757,14 @@ function viewHome(){
     </div>
   </div>`}
 
+  ${ canSeeSubs() ? `
   <div class="section-title"><h2>${t('subs')}</h2><span class="link" onclick="openSub('subs')">${t('view_all')} ${SVG.chev}</span></div>
   <div class="card" onclick="openSub('subs')" style="display:flex;align-items:center;gap:14px">
     <div style="width:46px;height:46px;border-radius:13px;background:var(--purple-soft);display:grid;place-items:center;color:var(--purple)">${SVG.crown}</div>
     <div style="flex:1"><div style="font-weight:800">${t('current')}: ${planName(S.plan)}</div>
     <div style="font-size:13px;color:var(--muted);font-weight:600">${t('choose')} →</div></div>
     ${SVG.chev}
-  </div>
+  </div>` : '' }
   `;
 }
 function qitem(color,ic,label,onclick){
@@ -799,7 +802,7 @@ function viewJourney(){
       ${track.programs?`<div class="lock-progs">${track.programs.map(pr=>`<span>${pr}</span>`).join('')}</div>`:''}
       <div class="lockh">${t('track_locked')}</div>
       <div class="lockh2">${t('track_locked_hint')}</div>
-      <button class="btn" style="margin-top:14px" onclick="openSub('subs')">${t('upgrade')}</button>
+      ${ canSeeSubs() ? `<button class="btn" style="margin-top:14px" onclick="openSub('subs')">${t('upgrade')}</button>` : '' }
     </div>`;
   }
   let totalL=0, doneL=0;
@@ -835,8 +838,10 @@ function viewJourney(){
     const cDone=ch.lessons.filter(journeyLessonDone).length;
     const unitDone=ch.lessons.length>0&&cDone===ch.lessons.length;
     const locked=!unitUnlocked;
+    const secPts=sectionPoints(ch);
     unitsHTML+=`<div class="unit-banner ${locked?'lk':''}" style="${locked?'':`background:linear-gradient(135deg,${ch.tint||'var(--purple)'},var(--purple-l))`}">
-      <div><div class="lbl">${t('unit_label')} ${ci+1}</div><div class="ttl">${L(ch.title)}</div></div>
+      <div><div class="lbl">${t('unit_label')} ${ci+1}</div><div class="ttl">${L(ch.title)}</div>
+      <div class="unit-pts">${ch.lessons.length}×${LESSON_PTS} = ${secPts} ${t('points')}</div></div>
       <div class="ub-right">${locked?'🔒':cDone+'/'+ch.lessons.length}${isStaff()&&!track.locked?`<button type="button" class="ub-add-lesson" onclick="event.stopPropagation();openEditJourneyChapter('${track.id}','${ch.id}')" title="${t('edit_section')}">✎</button><button type="button" class="ub-add-lesson" onclick="event.stopPropagation();openAddJourneyLesson('${track.id}','${ch.id}')" title="${t('add_lesson')}">+</button>`:''}</div>
     </div>`;
     if(locked){ unitsHTML+=`<div class="unit-locked">${t('unit_locked')}</div>`; }
@@ -886,6 +891,11 @@ function viewJourney(){
 }
 function setTrack(id){ TRACK=id; render(); }
 function openTrackFromHome(){ TRACK=(S.user&&S.user.track)||'fund'; nav('journey'); }
+
+/** Points per lesson/topic in Journey. Section total = lessons × LESSON_PTS. */
+const LESSON_PTS=10;
+function sectionPoints(ch){ return ((ch&&ch.lessons)||[]).length * LESSON_PTS; }
+
 function completeLesson(trackId,chId,lId){
   const tr=S.tracks.find(x=>x.id===trackId); const ch=tr.chapters.find(c=>c.id===chId); const l=ch.lessons.find(x=>x.id===lId);
   if(journeyLessonDone(l)) return;
@@ -895,19 +905,24 @@ function completeLesson(trackId,chId,lId){
     st.journeyProgress=st.journeyProgress||{};
     st.journeyProgress[l.id]={ done:true, at:new Date().toISOString().slice(0,10), sessionId:null };
   }
-  addPoints(10);
+  // Only +10 per topic — section total is lessons×10 (no flat +50 chapter bonus)
+  addPoints(LESSON_PTS);
   unlock('lesson1');
   let unitJustDone=false;
-  if(ch.lessons.every(journeyLessonDone)){ addPoints(50); unlock('chapter'); unitJustDone=true; }
+  if(ch.lessons.every(journeyLessonDone)){
+    unitJustDone=true;
+    unlock('chapter');
+  }
   if(S.tracks.every(tt=>tt.chapters.every(cc=>cc.lessons.every(journeyLessonDone)))) unlock('allChapters');
   checkPointBadges();
   save(); render();
-  toast(SVG.coin+' +10 '+t('pts_earned'));
+  const secPts=sectionPoints(ch);
+  toast(SVG.coin+` +${LESSON_PTS} ${t('pts_earned')}`+(unitJustDone?` · ${ch.lessons.length}×${LESSON_PTS}=${secPts}`:''));
   if(unitJustDone) setTimeout(()=>showCertificate(trackId,chId,true), 450);
 }
-function certSVG(name, unitTitle){
+function certSVG(name, unitTitle, sectionPts){
   const date=new Date().toLocaleDateString(LANG==='en'?'en-GB':LANG==='kk'?'kk-KZ':'ru-RU',{day:'numeric',month:'long',year:'numeric'});
-  const pts=S.points;
+  const pts=sectionPts||0;
   return `<svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" font-family="Manrope,Arial,sans-serif">
    <defs><linearGradient id="cg" x1="0" y1="0" x2="600" y2="420">
      <stop offset="0" stop-color="#89E219"/><stop offset="1" stop-color="#46A302"/></linearGradient></defs>
@@ -929,9 +944,7 @@ function certSVG(name, unitTitle){
 function showCertificate(trackId,chId,celebrate){
   const tr=S.tracks.find(x=>x.id===trackId); const ch=tr.chapters.find(c=>c.id===chId);
   const name=(S.user&&S.user.name)||'Champion';
-  const svg=certSVG(name, L(ch.title));
-  const dataUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
-  const fname=('certificate_'+L(ch.title)).replace(/[^a-z0-9]+/gi,'_')+'.svg';
+  const svg=certSVG(name, L(ch.title), sectionPoints(ch));
   document.getElementById('overlay').innerHTML=`<div class="sheet-bg" onclick="if(event.target===this)closeSheet()">
     <div class="sheet cert-sheet"><div class="grab"></div>
       <button class="cert-close" onclick="closeSheet()" aria-label="close">✕</button>
@@ -940,7 +953,7 @@ function showCertificate(trackId,chId,celebrate){
       <button class="btn" style="margin-top:14px" onclick="closeSheet()">${t('cancel')}</button>
     </div></div>`;
 }
-function addPoints(n){ S.points+=n; }
+function addPoints(n){ S.points=(S.points||0)+(+n||0); }
 function openLessonSheet(trackId,chId,lId){ LESSON_REF={t:trackId,c:chId,l:lId}; openSheet('lessonview'); }
 function openAddJourneyLesson(trackId,chId){ JOURNEY_REF={t:trackId,c:chId}; openSheet('jlesson'); }
 function openEditJourneyChapter(trackId,chId){ JOURNEY_REF={t:trackId,c:chId}; openSheet('jchapter_edit'); }
@@ -1039,39 +1052,220 @@ function viewFeed(){
   const initials=(S.user.name||'?').slice(0,2).toUpperCase();
   const posts=[...S.posts].sort((a,b)=>b.time-a.time);
   return `
-  <div class="card composer">
-    <div class="av">${initials}</div>
-    <input id="composerInput" placeholder="${t('composer_ph')}" onkeydown="if(event.key==='Enter')publishPost()">
-    <button class="btn sm" onclick="publishPost()">${t('post_btn')}</button>
+  <div class="card composer-wrap">
+    <div class="composer">
+      <div class="av">${initials}</div>
+      <input id="composerInput" placeholder="${t('composer_ph')}" onkeydown="if(event.key==='Enter')publishPost()">
+      <label class="composer-photo-btn" title="${t('post_photo')}" aria-label="${t('post_photo')}">
+        ${SVG.image}
+        <input id="composerPhoto" type="file" accept="image/*" hidden onchange="onComposePhoto(this)">
+      </label>
+      <button class="btn sm" onclick="publishPost()">${t('post_btn')}</button>
+    </div>
+    ${COMPOSE_IMG?`<div class="composer-preview">
+      <img src="${COMPOSE_IMG}" alt="">
+      <button type="button" class="composer-preview-x" onclick="clearComposePhoto()">${t('post_photo_remove')}</button>
+    </div>`:''}
   </div>
   ${posts.length?posts.map(postCard).join(''):`<div class="empty"><div class="em">📰</div><p>${t('no_posts')}</p></div>`}
   `;
 }
+function readImageAsDataUrl(file, maxSide=1280, quality=0.82){
+  return new Promise((resolve, reject)=>{
+    if(!file||!file.type.startsWith('image/')){ reject(new Error('not_image')); return; }
+    if(file.size > 8*1024*1024){ reject(new Error('too_big')); return; }
+    const reader=new FileReader();
+    reader.onerror=()=>reject(new Error('read_fail'));
+    reader.onload=()=>{
+      const img=new Image();
+      img.onload=()=>{
+        let w=img.width, h=img.height;
+        const scale=Math.min(1, maxSide/Math.max(w,h));
+        w=Math.max(1, Math.round(w*scale));
+        h=Math.max(1, Math.round(h*scale));
+        const canvas=document.createElement('canvas');
+        canvas.width=w; canvas.height=h;
+        const ctx=canvas.getContext('2d');
+        ctx.drawImage(img,0,0,w,h);
+        try{ resolve(canvas.toDataURL('image/jpeg', quality)); }
+        catch(e){ resolve(String(reader.result||'')); }
+      };
+      img.onerror=()=>reject(new Error('img_fail'));
+      img.src=String(reader.result||'');
+    };
+    reader.readAsDataURL(file);
+  });
+}
+async function onComposePhoto(input){
+  const file=input?.files?.[0];
+  if(!file) return;
+  try{
+    COMPOSE_IMG=await readImageAsDataUrl(file);
+    render();
+  }catch(e){
+    const msg=String(e&&e.message||e);
+    toast(msg==='too_big'?t('post_photo_big'):t('post_photo'));
+    if(input) input.value='';
+  }
+}
+function clearComposePhoto(){ COMPOSE_IMG=null; render(); }
+function isMyPost(p){
+  if(!p||!S.user) return false;
+  const uid=CJ_UID||window.CJ_UID||null;
+  if(p.authorUid && uid) return p.authorUid===uid;
+  return p.author===S.user.name;
+}
+function isMyComment(c){
+  if(!c||!S.user) return false;
+  const uid=CJ_UID||window.CJ_UID||null;
+  if(c.uid && uid) return c.uid===uid;
+  return c.a===S.user.name;
+}
+function ensureCommentIds(p){
+  if(!p||!Array.isArray(p.comments)) return;
+  p.comments.forEach((c)=>{ if(c && !c.id) c.id=uid(); });
+}
 function postCard(p){
-  return `<div class="post">
+  const mine=isMyPost(p);
+  const text=typeof p.text==='string'?p.text:L(p.text);
+  ensureCommentIds(p);
+  const commentsHtml=(p.comments||[]).map((c)=>{
+    const cText=typeof c.t==='string'?c.t:L(c.t);
+    const own=isMyComment(c);
+    return `<div class="comment" data-cid="${c.id}">
+      <div class="comment-main"><b>${esc(c.a)}</b> <span class="comment-text">${esc(cText)}</span></div>
+      ${own?`<div class="comment-acts">
+        <button type="button" class="icon-act" title="${t('edit')}" aria-label="${t('edit')}" onclick="editComment('${p.id}','${c.id}')">${SVG.pen}</button>
+        <button type="button" class="icon-act danger" title="${t('delete')}" aria-label="${t('delete')}" onclick="deleteComment('${p.id}','${c.id}')">${SVG.trash}</button>
+      </div>`:''}
+    </div>`;
+  }).join('');
+  return `<div class="post" data-post-id="${p.id}">
     <div class="ph">
-      <div class="av">${p.initials||(p.author||'?').slice(0,2).toUpperCase()}</div>
+      <div class="av">${esc(p.initials||(p.author||'?').slice(0,2).toUpperCase())}</div>
       <div class="meta"><div class="n">${esc(p.author)}</div><div class="tm">${timeAgo(p.time)}</div></div>
+      ${mine?`<div class="post-own-acts">
+        <button type="button" class="icon-act" title="${t('edit')}" aria-label="${t('edit')}" onclick="editPost('${p.id}')">${SVG.pen}</button>
+        <button type="button" class="icon-act danger" title="${t('delete')}" aria-label="${t('delete')}" onclick="deletePost('${p.id}')">${SVG.trash}</button>
+      </div>`:''}
     </div>
-    <div class="body">${esc(L(p.text))}</div>
-    ${p.img?`<img class="media" src="${p.img}">`:''}
+    ${text?`<div class="body" id="post_body_${p.id}">${esc(text)}</div>`:''}
+    ${p.img?`<img class="media" src="${esc(p.img)}" alt="">`:''}
     <div class="acts">
       <button class="${p.liked?'liked':''}" onclick="likePost('${p.id}')">${p.liked?SVG.heartF:SVG.heart}${p.likes}</button>
-      <button onclick="focusComment('${p.id}')">${SVG.chat}${p.comments.length}</button>
+      <button onclick="focusComment('${p.id}')">${SVG.chat}${(p.comments||[]).length}</button>
     </div>
-    ${p.comments.length?`<div class="comments">${p.comments.map(c=>`<div class="comment"><b>${esc(c.a)}</b> ${esc(L(c.t))}</div>`).join('')}</div>`:''}
+    ${(p.comments||[]).length?`<div class="comments">${commentsHtml}</div>`:''}
     <div class="cbox"><input id="c_${p.id}" placeholder="${t('add_comment')}" onkeydown="if(event.key==='Enter')addComment('${p.id}')"></div>
   </div>`;
 }
 function publishPost(){
-  const el=document.getElementById('composerInput'); const v=(el.value||'').trim(); if(!v)return;
-  S.posts.unshift({id:uid(),author:S.user.name,initials:(S.user.name||'?').slice(0,2).toUpperCase(),text:v,img:null,likes:0,liked:false,time:Date.now(),comments:[]});
+  const el=document.getElementById('composerInput');
+  const v=(el?.value||'').trim();
+  const img=COMPOSE_IMG||null;
+  if(!v && !img){ toast(t('post_need')); return; }
+  S.posts.unshift({
+    id:uid(),
+    author:S.user.name,
+    authorUid:CJ_UID||window.CJ_UID||null,
+    initials:(S.user.name||'?').slice(0,2).toUpperCase(),
+    text:v||'',
+    img,
+    likes:0,liked:false,time:Date.now(),comments:[]
+  });
+  COMPOSE_IMG=null;
   unlock('post'); save(); render(); toast('✓ '+t('post_btn'));
 }
-function likePost(id){ const p=S.posts.find(x=>x.id===id); p.liked=!p.liked; p.likes+=p.liked?1:-1; save(); render(); }
+function editPost(id){
+  const p=S.posts.find(x=>x.id===id);
+  if(!p||!isMyPost(p)) return;
+  EDIT_ID=id;
+  openSheet('editpost');
+}
+async function onEditPostPhoto(input){
+  const p=S.posts.find(x=>x.id===EDIT_ID);
+  if(!p||!isMyPost(p)) return;
+  const file=input?.files?.[0];
+  if(!file) return;
+  try{
+    p.img=await readImageAsDataUrl(file);
+    p.editedAt=Date.now();
+    openSheet('editpost');
+  }catch(e){
+    const msg=String(e&&e.message||e);
+    toast(msg==='too_big'?t('post_photo_big'):t('post_photo'));
+    if(input) input.value='';
+  }
+}
+function removeEditPostPhoto(){
+  const p=S.posts.find(x=>x.id===EDIT_ID);
+  if(!p||!isMyPost(p)) return;
+  p.img=null;
+  openSheet('editpost');
+}
+function saveEditPost(){
+  const p=S.posts.find(x=>x.id===EDIT_ID);
+  if(!p||!isMyPost(p)) return;
+  const v=(document.getElementById('f_post_text')?.value||'').trim();
+  if(!v && !p.img){ toast(t('post_need')); return; }
+  p.text=v;
+  p.editedAt=Date.now();
+  save(); closeSheet(); render(); toast('✓ '+t('save_changes'));
+}
+function deletePost(id){
+  const p=S.posts.find(x=>x.id===id);
+  if(!p||!isMyPost(p)) return;
+  if(!confirm(t('del_confirm'))) return;
+  S.posts=S.posts.filter(x=>x.id!==id);
+  save(); closeSheet(); render(); toast('✓ '+t('delete'));
+}
+function likePost(id){ const p=S.posts.find(x=>x.id===id); if(!p)return; p.liked=!p.liked; p.likes+=p.liked?1:-1; save(); render(); }
 function focusComment(id){ render(); setTimeout(()=>{const e=document.getElementById('c_'+id); if(e)e.focus();},50); }
-function addComment(id){ const e=document.getElementById('c_'+id); const v=(e.value||'').trim(); if(!v)return;
-  S.posts.find(x=>x.id===id).comments.push({a:S.user.name,t:v}); save(); render(); }
+function addComment(id){
+  const e=document.getElementById('c_'+id); const v=(e.value||'').trim(); if(!v)return;
+  const p=S.posts.find(x=>x.id===id); if(!p)return;
+  if(!p.comments) p.comments=[];
+  p.comments.push({
+    id:uid(),
+    a:S.user.name,
+    uid:CJ_UID||window.CJ_UID||null,
+    t:v,
+    time:Date.now(),
+  });
+  save(); render();
+}
+function findComment(postId, commentId){
+  const p=S.posts.find(x=>x.id===postId);
+  if(!p) return { p:null, c:null };
+  ensureCommentIds(p);
+  const c=(p.comments||[]).find(x=>x.id===commentId)||null;
+  return { p, c };
+}
+function editComment(postId, commentId){
+  const { p, c }=findComment(postId, commentId);
+  if(!p||!c||!isMyComment(c)) return;
+  COMMENT_REF={ postId, commentId };
+  openSheet('editcomment');
+}
+function saveEditComment(){
+  if(!COMMENT_REF) return;
+  const { p, c }=findComment(COMMENT_REF.postId, COMMENT_REF.commentId);
+  if(!p||!c||!isMyComment(c)) return;
+  const v=(document.getElementById('f_comment_text')?.value||'').trim();
+  if(!v){ toast(t('add_comment')); return; }
+  c.t=v;
+  c.editedAt=Date.now();
+  COMMENT_REF=null;
+  save(); closeSheet(); render(); toast('✓ '+t('save_changes'));
+}
+function deleteComment(postId, commentId){
+  const { p, c }=findComment(postId, commentId);
+  if(!p||!c||!isMyComment(c)) return;
+  if(!confirm(t('del_confirm'))) return;
+  p.comments=p.comments.filter(x=>x.id!==commentId);
+  if(COMMENT_REF&&COMMENT_REF.commentId===commentId) COMMENT_REF=null;
+  save(); closeSheet(); render(); toast('✓ '+t('delete'));
+}
 
 /* ---------------- CALENDAR ---------------- */
 function viewCal(){
@@ -1109,8 +1303,7 @@ function viewCal(){
   ${ CALMODE==='comp' ? `<div class="section-title"><h2>${t('competitions_year')}</h2><span class="link">${t('season')}</span></div>
     <div class="card">${yearComps.map(lessonRow).join('')}</div>`
    : `<div class="section-title"><h2>${fullMonth(m)} ${y}</h2></div>
-    <div class="card">${monthEvents.length?monthEvents.map(lessonRow).join(''):`<div class="empty"><div class="em">🗓️</div><p>${t('no_events')}</p></div>`}</div>
-    <div style="font-size:12px;color:var(--muted);font-weight:600;margin-top:6px;text-align:center">${t('sched_flex')}</div>` }
+    <div class="card">${monthEvents.length?monthEvents.map(lessonRow).join(''):`<div class="empty"><div class="em">🗓️</div><p>${t('no_events')}</p></div>`}</div>` }
   <button class="fab" onclick="openSheet('${CALMODE==='lessons'?'lesson':'comp'}')">${SVG.plus}</button>
   `;
 }
@@ -1180,6 +1373,7 @@ const PLANS=[
 ];
 function planName(id){ const p=PLANS.find(x=>x.id===id); return p?L(p.name):id; }
 function viewSubs(){
+  if(!canSeeSubs()) return `<div class="empty"><div class="em">🔒</div><p>${t('track_locked')}</p></div>`;
   return PLANS.map(p=>`<div class="plan ${p.feat?'feat':''}">
     ${p.feat?`<div class="ribbon">${t('recommended')}</div>`:''}
     <h3>${L(p.name)}</h3>
@@ -1189,7 +1383,10 @@ function viewSubs(){
     <button class="btn ${p.feat?'':'ghost'}" onclick="choosePlan('${p.id}')">${S.plan===p.id?('✓ '+t('current')):t('choose')}</button>
   </div>`).join('');
 }
-function choosePlan(id){ S.plan=id; save(); render(); toast('✓ '+planName(id)); }
+function choosePlan(id){
+  if(!canSeeSubs()) return;
+  S.plan=id; save(); render(); toast('✓ '+planName(id));
+}
 
 /* ---------------- PROFILE ---------------- */
 function pmRow(sub,icon,color,label){ return `<div class="prow" style="padding:14px 16px;cursor:pointer" onclick="openSub('${sub}')">
@@ -1205,8 +1402,7 @@ function viewProfile(){
   }
   menu+=pmRow('assess', SVG.steps, 'linear-gradient(135deg,#27c08a,#179E6E)', t('assessment'));
   menu+=pmRow('achievements', SVG.trophy, 'linear-gradient(135deg,#f0b44a,#E0A52A)', t('achievements'));
-  menu+=pmRow('subs', SVG.crown, 'linear-gradient(135deg,#89E219,#46A302)', t('subs'));
-  menu+=pmRow('coach', SVG.chat, 'linear-gradient(135deg,#89E219,#46A302)', t('coach_title'));
+  if(canSeeSubs()) menu+=pmRow('subs', SVG.crown, 'linear-gradient(135deg,#89E219,#46A302)', t('subs'));
   const tabBtns=`<div class="ptabs">
     <button class="${PROFILE_TAB==='profile'?'on':''}" onclick="setPTab('profile')">${t('tab_profile')}</button>
     <button class="${PROFILE_TAB==='posts'?'on':''}" onclick="setPTab('posts')">${t('tab_posts')}</button>
@@ -1217,12 +1413,12 @@ function viewProfile(){
     tabBody = mine.length ? mine.map(p=>postCard(p)).join('')
       : `<div class="empty"><div class="em">📝</div><p>${t('no_posts')}</p></div>`;
   } else {
-    tabBody = `<div class="card" style="padding:6px 0">
+    tabBody = `${ canSeeSubs() ? `<div class="card" style="padding:6px 0">
       <div class="prow" style="padding:15px 16px;cursor:pointer" onclick="openSub('subs')">
         <div style="width:40px;height:40px;border-radius:12px;background:var(--purple-soft);color:var(--purple);display:grid;place-items:center;flex:none">${SVG.crown}</div>
         <div class="info"><div class="n">${subName}</div><div class="s">${S.plan?t('current'):''}</div></div>${SVG.chev}</div>
-    </div>
-    <div class="card" style="padding:6px 0;margin-top:14px">${menu}
+    </div>` : '' }
+    <div class="card" style="padding:6px 0;${canSeeSubs()?'margin-top:14px':''}">${menu}
       <div class="prow" style="padding:14px 16px;cursor:pointer" onclick="openSub('settings')">
         <div style="width:40px;height:40px;border-radius:12px;background:#EDEEF4;color:var(--muted);display:grid;place-items:center;flex:none">${SVG.grid}</div>
         <div class="info"><div class="n">${t('settings')}</div></div>${SVG.chev}</div>
@@ -1243,7 +1439,7 @@ function viewProfile(){
   <div class="card" style="margin-top:14px">
     <div style="display:flex;align-items:center;justify-content:space-between">
       <div style="font-weight:800;font-size:16px">${r.name}</div>
-      <div style="font-weight:800;color:var(--muted)">${r.into}/${r.need} ${SVG.coin}</div>
+      <div class="pts-inline"><span>${r.into}/${r.need}</span>${SVG.coin}</div>
     </div>
     <div class="ptbar"><i style="width:${r.pct}%"></i></div>
     <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
@@ -1288,55 +1484,26 @@ function viewSettings(){
       ${[['ru','Русский'],['kk','Қазақша'],['en','English']].map(([l,n])=>`<div class="chip ${LANG===l?'on':''}" onclick="setLang('${l}')">${n}</div>`).join('')}
     </div>
   </div>
-  <div class="card">
+  ${ isStaff() ? `<div class="card">
     <div style="font-weight:800;margin-bottom:6px">${t('role')}</div>
     <div class="chips">
       ${['teacher','admin','parent','student'].map(r=>`<div class="chip ${S.user.role===r?'on':''}" onclick="setRole('${r}')">${t('role_'+r)}</div>`).join('')}
     </div>
-  </div>
+  </div>` : '' }
   <button class="btn outline" style="color:var(--red);border-color:var(--red-soft)" onclick="logout()">${SVG.logout} ${t('logout')}</button>
   <div class="app-build-foot">${t('build_version')}: ${appVersionLabel()}</div>
   `;
 }
-function setRole(r){ S.user.role=r; NAVSTACK=[]; if(SUB==='crm'||SUB==='materials') SUB=null; save(); render(); }
+function setRole(r){
+  // Students/parents cannot change role — account type is fixed at login
+  if(!isStaff()) return;
+  S.user.role=r; NAVSTACK=[]; if(SUB==='crm'||SUB==='materials') SUB=null; save(); render();
+}
 function logout(){
   if(window.CJ_CLOUD && CJ_UID){ S.user=null; save(); CJ_UID=null; cloudLogout(); location.href='/'; return; }
   S.user=null; SUB=null; ROUTE='home'; save(); location.href='/';
 }
 
-/* ---------------- COACH AI ---------------- */
-function viewCoach(){
-  const msgs=S.coach||[];
-  return `
-  <div style="display:flex;flex-direction:column;gap:10px;padding-bottom:80px">
-    ${msgs.map(m=>`<div style="max-width:82%;align-self:${m.from==='ai'?'flex-start':'flex-end'};
-      background:${m.from==='ai'?'#fff':'var(--purple)'};color:${m.from==='ai'?'var(--ink)':'#fff'};
-      padding:12px 15px;border-radius:18px;${m.from==='ai'?'border-bottom-left-radius:5px':'border-bottom-right-radius:5px'};
-      box-shadow:var(--shadow-s);font-size:15px;line-height:1.45">${esc(m.text)}</div>`).join('')}
-  </div>
-  <div class="coachbar" style="bottom:14px">
-    <div class="av">${SVG.chat}</div>
-    <input id="coachInput" placeholder="${t('coach_ph')}" onkeydown="if(event.key==='Enter')sendCoach()">
-    <div class="send" onclick="sendCoach()">${SVG.send}</div>
-  </div>`;
-}
-function sendCoach(){
-  const el=document.getElementById('coachInput'); const v=(el.value||'').trim(); if(!v)return;
-  S.coach.push({from:'me',text:v});
-  S.coach.push({from:'ai',text:coachReply(v)});
-  save(); render();
-  setTimeout(()=>{const sc=document.querySelector('.screen');if(sc)sc.scrollTop=sc.scrollHeight;},60);
-}
-function coachReply(q){
-  const x=q.toLowerCase();
-  const has=arr=>arr.some(w=>x.includes(w));
-  if(has(['fll','эксплор','challenge'])) return {ru:'FLL Challenge — для 9–16 лет. Сфокусируйтесь на трёх частях: робот-игра, проект и основные ценности. В разделе «Путь» есть готовая программа по миссиям сезона.',kk:'FLL Challenge — 9–16 жасқа. Үш бөлікке назар аударыңыз: робот-ойын, жоба және негізгі құндылықтар. «Жол» бөлімінде дайын бағдарлама бар.',en:'FLL Challenge is for ages 9–16. Focus on three parts: robot game, project and core values. The Journey tab has a ready season-mission program.'}[LANG];
-  if(has(['ftc','java','decode'])) return {ru:'FTC DECODE: начните с надёжного mecanum-шасси и стабильного автономного режима. Используйте AprilTag для навигации. Уроки есть в треке FTC.',kk:'FTC DECODE: сенімді mecanum шассиінен және тұрақты автономды режимнен бастаңыз. Навигация үшін AprilTag қолданыңыз.',en:'FTC DECODE: start with a reliable mecanum chassis and stable autonomous. Use AprilTag for navigation. Lessons are in the FTC track.'}[LANG];
-  if(has(['wro','робомишн','robomission'])) return {ru:'WRO RoboMission — точность и скорость. Разберите регламент сезона, оптимизируйте маршрут по очкам. Национальный финал в мае.',kk:'WRO RoboMission — дәлдік пен жылдамдық. Маусым регламентін талдап, маршрутты ұпай бойынша оңтайландырыңыз.',en:'WRO RoboMission rewards precision and speed. Study the season rules and optimise your route for points. National final in May.'}[LANG];
-  if(has(['оплат','payment','төлем','crm'])) return {ru:'Раздел «Оплаты и ученики» в профиле показывает кто заплатил и кто должен. Нажмите «Отметить оплату», чтобы обновить статус.',kk:'Профильдегі «Төлемдер» бөлімі кім төлегенін көрсетеді. Статусты жаңарту үшін «Төлемді белгілеу» басыңыз.',en:'The Payments section in your profile shows who paid and who is due. Tap "Mark paid" to update status.'}[LANG];
-  if(has(['балл','point','ұпай','очки'])) return {ru:'Баллы начисляются за пройденные уроки (+10), завершённые главы (+50) и достижения. Открывайте новые бейджи в разделе «Достижения»!',kk:'Ұпайлар өтілген сабақ (+10), аяқталған бөлім (+50) және жетістіктер үшін беріледі.',en:'You earn points for completed lessons (+10), finished chapters (+50) and achievements. Unlock badges in Achievements!'}[LANG];
-  return {ru:'Отличный вопрос! Я помогаю с программами FLL, FTC и WRO, расписанием, материалами и прогрессом команды. Спросите, например: «С чего начать FTC?»',kk:'Тамаша сұрақ! Мен FLL, FTC және WRO бағдарламаларымен, кестемен, материалдармен көмектесемін. Мысалы: «FTC қайдан бастаймын?»',en:'Great question! I help with FLL, FTC and WRO programs, scheduling, materials and team progress. Try: "How do I start FTC?"'}[LANG];
-}
 /* ---------------- SHEETS (add forms) ---------------- */
 function openSheet(kind){
   let html='';
@@ -1442,6 +1609,40 @@ function openSheet(kind){
     <div style="text-align:center;font-weight:800;font-size:19px">${esc(S.user.name)}</div>
     <div style="text-align:center;color:var(--muted);font-weight:700;font-size:13px;margin-top:4px">${rankInfo(S.points).name} · ${S.points} ${t('points')}</div>
     <button class="btn" style="margin-top:16px" onclick="closeSheet()">OK</button>`;
+  else if(kind==='editpost'){
+    const p=S.posts.find(x=>x.id===EDIT_ID)||{};
+    const text=typeof p.text==='string'?p.text:L(p.text||'');
+    html=`
+    <h3>${t('edit')}</h3>
+    <div class="field"><label>${t('feed_title')}</label>
+      <textarea id="f_post_text" rows="4" style="width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px;font:inherit;font-weight:700;resize:vertical">${esc(text)}</textarea>
+    </div>
+    <div class="field"><label>${t('post_photo')}</label>
+      ${p.img?`<div class="composer-preview sheet-preview"><img src="${p.img}" alt=""><button type="button" class="composer-preview-x" onclick="removeEditPostPhoto()">${t('post_photo_remove')}</button></div>`:''}
+      <label class="btn outline" style="display:inline-flex;align-items:center;gap:8px;margin-top:8px;cursor:pointer">
+        ${SVG.image} ${t('post_photo')}
+        <input type="file" accept="image/*" hidden onchange="onEditPostPhoto(this)">
+      </label>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <button class="btn outline" style="color:var(--red);border-color:var(--red-soft)" onclick="deletePost('${EDIT_ID}')">${t('delete')}</button>
+      <button class="btn" onclick="saveEditPost()">${t('save_changes')}</button>
+    </div>`;
+  }
+  else if(kind==='editcomment'){
+    const ref=COMMENT_REF||{};
+    const { c }=findComment(ref.postId, ref.commentId);
+    const text=c?(typeof c.t==='string'?c.t:L(c.t||'')):'';
+    html=`
+    <h3>${t('edit')}</h3>
+    <div class="field"><label>${t('comment')}</label>
+      <textarea id="f_comment_text" rows="3" style="width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px;font:inherit;font-weight:700;resize:vertical">${esc(text)}</textarea>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <button class="btn outline" style="color:var(--red);border-color:var(--red-soft)" onclick="deleteComment('${ref.postId}','${ref.commentId}')">${t('delete')}</button>
+      <button class="btn" onclick="saveEditComment()">${t('save_changes')}</button>
+    </div>`;
+  }
   else if(kind==='material') html=`
     <h3>${t('add_material')}</h3>
     <div class="field"><label>${t('title')}</label><input id="f_title" placeholder="${t('add_material')}"></div>
@@ -1508,7 +1709,11 @@ function toast(msg){
 }
 function unlock(cond){
   const a=S.achievements.find(x=>x.cond===cond);
-  if(a && !a.on){ a.on=true; S.points+=a.pts; setTimeout(()=>toast('🏆 '+L(a.title)+' · '+t('ach_unlocked')),700); }
+  if(a && !a.on){
+    a.on=true;
+    if(a.pts) S.points=(S.points||0)+a.pts;
+    setTimeout(()=>toast('🏆 '+L(a.title)+' · '+t('ach_unlocked')),700);
+  }
 }
 function checkPointBadges(){ if(S.points>=100)unlock('pts100'); if(S.points>=500)unlock('pts500'); }
 
@@ -1529,31 +1734,26 @@ function loadTheme(){
   applyThemeColor();
 }
 function toggleTheme(){
-  if(isDark()){ delete document.documentElement.dataset.theme; try{ localStorage.setItem(THEME_KEY,'light'); }catch(e){} }
-  else { document.documentElement.dataset.theme='dark'; try{ localStorage.setItem(THEME_KEY,'dark'); }catch(e){} }
-  applyThemeColor();
-  rerenderAfterTheme();
+  setTheme(isDark() ? 'light' : 'dark');
 }
 function setTheme(mode){
   if(mode==='dark') document.documentElement.dataset.theme='dark';
   else delete document.documentElement.dataset.theme;
-  try{ localStorage.setItem(THEME_KEY,mode); }catch(e){}
+  try{ localStorage.setItem(THEME_KEY, mode==='dark'?'dark':'light'); }catch(e){}
   applyThemeColor();
-  render();
+  rerenderAfterTheme();
 }
 function rerenderAfterTheme(){
   if(S&&S.user) render();
   else if(LANDING) renderLanding();
-  else if(document.getElementById('authEmail')) renderAuth();
-  else renderLogin();
+  else if(document.getElementById('authEmail')||document.getElementById('authStudentId')||document.getElementById('authPhone')) renderAuth();
+  else if(document.querySelector('.login')) renderAuth();
 }
 loadTheme();
 
 /* ---------------- BIND / INIT ---------------- */
 function bindScreen(){
-  document.querySelectorAll('[data-theme-toggle]').forEach(el=>{
-    el.addEventListener('click',e=>{ e.preventDefault(); toggleTheme(); });
-  });
+  // Theme button uses onclick="toggleTheme()" — do not bind a second listener (double-toggle = no change)
 }
 
 window.addEventListener('keydown',e=>{ if(e.key==='Escape')closeSheet(); });
@@ -1904,7 +2104,11 @@ function finishMountApp(opts){
   if(!S.user){ location.href='/pages/login.html'; return; }
   ROUTE = opts.route;
   SUB = opts.sub ?? null;
-  if ((SUB === 'crm' || SUB === 'materials') && !isStaff()) {
+  if (SUB === 'coach') {
+    location.href = '/app/home.html';
+    return;
+  }
+  if ((SUB === 'crm' || SUB === 'materials' || SUB === 'subs') && !isStaff()) {
     location.href = '/app/home.html';
     return;
   }
@@ -1919,9 +2123,7 @@ function finishMountApp(opts){
   else body = viewHome();
 
   const screen = opts.screenClass || SUB || (opts.route === 'home' && isStaff() ? 'crm' : opts.route);
-  const showCoach = opts.coach ?? (opts.route === 'home' && !SUB && !isStaff());
-  app().innerHTML = topbar() + `<div class="screen screen-${screen}">${body}</div>` +
-    (showCoach ? coachbar() : '') + bottomnav();
+  app().innerHTML = topbar() + `<div class="screen screen-${screen}">${body}</div>` + bottomnav();
   bindScreen();
   exposeGlobals();
 }
@@ -1937,14 +2139,12 @@ const ROUTE_MAP: Record<string, () => string> = {
   achievements: viewAchievements,
   subs: viewSubs,
   settings: viewSettings,
-  coach: viewCoach,
   assess: viewAssess,
 };
 
 export interface MountOptions {
   route: string;
   sub?: string | null;
-  coach?: boolean;
   screenClass?: string;
 }
 
@@ -2050,10 +2250,11 @@ function exposeGlobals(): void {
     toggleAuth, doCloudAuth, authBack, enterApp, enterExistingAccount, backToLanding,
     submitApplicationForm, renderApply, onStudentIdInput,
     enableFriends, setTrack, openTrackFromHome, completeLesson, showCertificate,
-    openLessonSheet, completeFromSheet, markAttendance, publishPost, likePost,
-    focusComment, addComment, setCalMode, calMove, togglePaid, choosePlan,
+    openLessonSheet, completeFromSheet, markAttendance, publishPost, onComposePhoto, clearComposePhoto,
+    editPost, saveEditPost, onEditPostPhoto, removeEditPostPhoto, deletePost, likePost,
+    focusComment, addComment, editComment, saveEditComment, deleteComment, setCalMode, calMove, togglePaid, choosePlan,
     setPTab, setRole, setTheme, toggleTheme, logout, save, flushCloudSave, savePupil, saveEditPay,
-    deletePay, editPay, saveMaterial, saveLesson, saveComp, sendCoach,
+    deletePay, editPay, saveMaterial, saveLesson, saveComp,
     openAddJourneyLesson, saveJourneyChapter, saveJourneyLesson,
     openEditJourneyChapter, saveJourneyChapterEdit, deleteJourneyLesson,
     openEditJourneyLesson, saveJourneyLessonEdit,
