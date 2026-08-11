@@ -7,3 +7,10 @@ dist/
 .DS_Store
 *.local
 .firebase/
+lms/node_modules/
+lms/**/node_modules/
+lms/**/.next/
+lms/apps/api/.env
+test-results/
+playwright-report/
+

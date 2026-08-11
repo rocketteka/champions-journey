@@ -19,6 +19,9 @@ const pages = {
   settings: resolve(__dirname, 'app/settings.html'),
   coach: resolve(__dirname, 'app/coach.html'),
   assess: resolve(__dirname, 'app/assess.html'),
+  live: resolve(__dirname, 'app/live.html'),
+  workbook: resolve(__dirname, 'app/workbook.html'),
+  workbookEditor: resolve(__dirname, 'app/workbook-editor.html'),
 };
 
 const pkg = JSON.parse(readFileSync(resolve(__dirname, 'package.json'), 'utf8')) as { version?: string };

@@ -19,10 +19,14 @@ export function renderCurriculum(ctx) {
             <td class="crm-cur-topic">
               <b>${esc(lesson.topic || ct('crm_lesson_no_topic'))}</b>
               ${lesson.notes ? `<div class="crm-cur-notes">${esc(lesson.notes)}</div>` : ''}
+              ${CrmStore.hasWorkbook(lesson.id)
+                ? `<span class="crm-wb-badge on">${ct('crm_workbook_badge_on')}</span>`
+                : `<span class="crm-wb-badge">${ct('crm_workbook_badge_off')}</span>`}
             </td>
             <td class="crm-cur-date">${lesson.date ? esc(fmtDateShort(lesson.date, lang)) : '—'}</td>
             <td class="crm-cur-actions">
               <button type="button" class="crm-btn sm primary" onclick="CJ_CRM.openSessionPickGroup('${lesson.id}')">✓ ${ct('crm_mark_attendance')}</button>
+              <button type="button" class="crm-btn sm ${CrmStore.hasWorkbook(lesson.id) ? '' : 'ghost'}" onclick="CJ_CRM.openWorkbookEditor('${lesson.id}')">${CrmStore.hasWorkbook(lesson.id) ? '✎' : '+'} ${ct('crm_edit_workbook')}</button>
               <button type="button" class="crm-btn sm ghost" onclick="CJ_CRM.openCurriculumLessonForm('${lesson.id}','${sec.id}')">${ct('crm_edit')}</button>
               <button type="button" class="crm-btn sm ghost crm-danger-btn" onclick="CJ_CRM.deleteCurriculumLesson('${lesson.id}')">🗑</button>
             </td>
@@ -106,6 +110,13 @@ export function curriculumLessonFormHtml(lesson, sectionId) {
     <div class="crm-field"><label>${ct('crm_comment')}</label>
       <textarea id="crm_cur_notes" rows="2" placeholder="${ct('crm_cur_notes_ph')}">${esc(l.notes || '')}</textarea>
     </div>
+    ${l.id ? `<div class="crm-workbook-card">
+      <div class="crm-workbook-card-copy">
+        <b>${ct('crm_edit_workbook')}</b>
+        <span>${CrmStore.hasWorkbook(l.id) ? ct('crm_workbook_ready') : ct('crm_workbook_empty')}</span>
+      </div>
+      <button type="button" class="crm-btn sm primary" onclick="CJ_CRM.openWorkbookEditor('${l.id}')">${CrmStore.hasWorkbook(l.id) ? ct('crm_workbook_edit_btn') : ct('crm_workbook_create_btn')}</button>
+    </div>` : ''}
     <div class="crm-form-actions">
       <button type="button" class="btn ghost" onclick="closeSheet()">${ct('crm_cancel')}</button>
       <button type="button" class="btn primary" onclick="CJ_CRM.saveCurriculumLessonForm('${l.id || ''}')">${ct('crm_save')}</button>

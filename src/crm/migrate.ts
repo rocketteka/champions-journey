@@ -351,8 +351,8 @@ export function ensureCurriculumCatalog(S) {
 }
 
 export function ensureCrm(S) {
-  if (!S) return { students: [], groups: [], sessions: [], payments: [], curriculum: [], curriculumSections: [] };
-  if (!S.crm) S.crm = { students: [], groups: [], sessions: [], payments: [], curriculum: [], curriculumSections: [] };
+  if (!S) return { students: [], groups: [], sessions: [], payments: [], curriculum: [], curriculumSections: [], workbooks: {} };
+  if (!S.crm) S.crm = { students: [], groups: [], sessions: [], payments: [], curriculum: [], curriculumSections: [], workbooks: {} };
 
   const teacherName = S.user?.name || 'Учитель';
 
@@ -374,6 +374,7 @@ export function ensureCrm(S) {
     if (!S.crm.payments) S.crm.payments = [];
     if (!S.crm.curriculum) S.crm.curriculum = [];
     if (!S.crm.curriculumSections) S.crm.curriculumSections = [];
+    if (!S.crm.workbooks) S.crm.workbooks = {};
 
     S.crm._migrated = true;
   }
@@ -384,6 +385,7 @@ export function ensureCrm(S) {
   if (!S.crm.payments) S.crm.payments = [];
   if (!S.crm.curriculum) S.crm.curriculum = [];
   if (!S.crm.curriculumSections) S.crm.curriculumSections = [];
+  if (!S.crm.workbooks || typeof S.crm.workbooks !== 'object') S.crm.workbooks = {};
 
   ensureCurriculumCatalog(S);
   syncCurriculumTracks(S);
@@ -423,6 +425,8 @@ export function emptyStudent() {
     freeze: { active: false },
     level: 'beginner',
     source: 'other',
+    journeyProgress: {},
+    lmsProgress: {},
   };
 }
 

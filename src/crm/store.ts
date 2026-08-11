@@ -381,11 +381,43 @@ export const CrmStore = {
     const c = crm();
     const before = (c.curriculum || []).length;
     c.curriculum = (c.curriculum || []).filter((l) => l.id !== id);
+    if (c.workbooks && c.workbooks[id]) {
+      delete c.workbooks[id];
+    }
     if (c.curriculum.length !== before) {
       this.syncCurriculumToJourney();
       persist();
     }
     return before !== c.curriculum.length;
+  },
+
+  /** LMS workbook document for a curriculum lesson (teacher-edited). */
+  workbook(lessonId) {
+    const c = crm();
+    if (!c.workbooks) c.workbooks = {};
+    return c.workbooks[lessonId] || null;
+  },
+
+  hasWorkbook(lessonId) {
+    const doc = this.workbook(lessonId);
+    return !!(doc && Array.isArray(doc.blocks) && doc.blocks.length);
+  },
+
+  saveWorkbook(lessonId, data) {
+    const c = crm();
+    if (!c.workbooks) c.workbooks = {};
+    const lesson = this.curriculumLesson(lessonId);
+    const title = String(data?.title || lesson?.topic || 'Урок').trim() || 'Урок';
+    const blocks = Array.isArray(data?.blocks) ? data.blocks : [];
+    const doc = {
+      lessonId,
+      title,
+      blocks,
+      updatedAt: new Date().toISOString(),
+    };
+    c.workbooks[lessonId] = doc;
+    persist();
+    return doc;
   },
 
   /** Mirror CRM curriculum into Journey track so Путь shows the same sections/lessons. */
@@ -408,6 +440,103 @@ export const CrmStore = {
     const st = (crm().students || []).find((s) =>
       s.studentId === studentIdCode || s.id === studentIdCode);
     return st?.journeyProgress || {};
+  },
+
+  /**
+   * Record LMS workbook progress for a CRM student (block %).
+   * Also marks the lesson done when percent reaches 100 or forceDone.
+   */
+  recordStudentLmsProgress(student, lessonId, data = {}) {
+    if (!student || !lessonId) return null;
+    student.lmsProgress = student.lmsProgress || {};
+    const prev = student.lmsProgress[lessonId] || {};
+    const answered = Math.max(0, +(data.answered ?? prev.answered ?? 0));
+    const total = Math.max(0, +(data.total ?? prev.total ?? 0));
+    let percent = +(data.percent ?? prev.percent ?? 0);
+    if (!Number.isFinite(percent)) percent = 0;
+    if (total > 0 && data.percent == null) {
+      percent = Math.round((answered / total) * 100);
+    }
+    percent = Math.max(0, Math.min(100, Math.round(percent)));
+    const done = !!(data.done || prev.done || percent >= 100);
+    student.lmsProgress[lessonId] = {
+      percent,
+      answered,
+      total,
+      done,
+      at: data.at || todayISO(),
+      sessionId: data.sessionId || prev.sessionId || null,
+      title: data.title || prev.title || '',
+    };
+    if (done) {
+      this.markStudentJourneyLesson(student, lessonId, {
+        at: data.at || todayISO(),
+        sessionId: data.sessionId || null,
+      });
+    }
+    persist();
+    return student.lmsProgress[lessonId];
+  },
+
+  /**
+   * Curriculum / LMS learning progress for one student.
+   * Prefer journey done flags; enrich with in-progress workbook %.
+   */
+  studentLearningProgress(studentOrId) {
+    const student = typeof studentOrId === 'string'
+      ? this.student(studentOrId)
+      : studentOrId;
+    const lessons = this.curriculumLessons();
+    const total = lessons.length;
+    const jp = (student && student.journeyProgress) || {};
+    const lp = (student && student.lmsProgress) || {};
+
+    let doneCount = 0;
+    let weighted = 0;
+    let nextLesson = null;
+    const bySection = {};
+
+    lessons.forEach((lesson) => {
+      const id = lesson.id;
+      const journeyDone = !!(jp[id] && jp[id].done);
+      const lms = lp[id] || null;
+      const lmsPct = lms ? Math.max(0, Math.min(100, +(lms.percent || 0))) : 0;
+      const lessonDone = journeyDone || !!(lms && lms.done) || lmsPct >= 100;
+      const contrib = lessonDone ? 100 : lmsPct;
+      if (lessonDone) doneCount += 1;
+      weighted += contrib;
+
+      const secId = lesson.sectionId || '_';
+      if (!bySection[secId]) bySection[secId] = { done: 0, total: 0 };
+      bySection[secId].total += 1;
+      if (lessonDone) bySection[secId].done += 1;
+
+      if (!lessonDone && !nextLesson) nextLesson = lesson;
+    });
+
+    const pct = total > 0 ? Math.round(weighted / total) : 0;
+    const sections = this.curriculumSections().map((sec) => {
+      const st = bySection[sec.id] || { done: 0, total: 0 };
+      return {
+        id: sec.id,
+        title: sec.title,
+        done: st.done,
+        total: st.total,
+        pct: st.total ? Math.round((st.done / st.total) * 100) : 0,
+      };
+    }).filter((s) => s.total > 0);
+
+    return {
+      done: doneCount,
+      total,
+      pct,
+      nextLesson,
+      sections,
+      inProgress: Object.keys(lp).filter((id) => {
+        const p = lp[id];
+        return p && !p.done && (p.percent || 0) > 0 && !(jp[id] && jp[id].done);
+      }).length,
+    };
   },
 
   updateSessionMeta(sessionId, { topic, date }) {

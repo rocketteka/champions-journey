@@ -11,6 +11,9 @@ export const ROUTES: Record<string, string> = {
   settings: '/app/settings.html',
   coach: '/app/coach.html',
   assess: '/app/assess.html',
+  live: '/app/live.html',
+  workbook: '/app/workbook.html',
+  'workbook-editor': '/app/workbook-editor.html',
 };
 
 export function routeUrl(key: string): string {

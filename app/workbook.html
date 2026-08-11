@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#58CC02">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles/main.css">
+<link rel="stylesheet" href="/styles/responsive.css">
+<script>try{if(localStorage.getItem('cj_theme')==='dark')document.documentElement.dataset.theme='dark';}catch(e){}</script>
+<title>Тетрадь — Champion's Journey</title>
+<style>
+  .wb-wrap{padding:8px 4px 28px}
+  .wb-hero{
+    background:linear-gradient(145deg,#89E219,#46A302);color:#fff;border-radius:20px;
+    padding:18px 16px;margin-bottom:14px;box-shadow:0 10px 24px rgba(70,163,2,.22);
+  }
+  .wb-hero h1{margin:0 0 4px;font-size:22px;font-weight:900}
+  .wb-hero p{margin:0;opacity:.92;font-weight:700;font-size:13px}
+  .wb-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .wb-chip{background:rgba(255,255,255,.22);padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800}
+  .wb-block{
+    background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px;margin:10px 0;
+  }
+  .wb-block.focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(88,204,2,.18)}
+  .wb-block h3{margin:0;font-size:16px;font-weight:900}
+  .wb-block p{margin:8px 0 0;color:var(--muted);font-weight:700;font-size:13.5px;line-height:1.35}
+  .wb-block textarea,.wb-block select{
+    width:100%;margin-top:10px;border:2px solid var(--line);border-radius:12px;padding:12px;
+    font:inherit;font-weight:700;background:var(--bg);color:var(--text);box-sizing:border-box
+  }
+  .wb-actions{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+  .wb-err{color:var(--red);font-weight:800;font-size:13px;min-height:1.2em}
+  .wb-progress{
+    margin-top:12px;height:10px;border-radius:999px;background:rgba(255,255,255,.28);
+    overflow:hidden;border:1px solid rgba(255,255,255,.2)
+  }
+  .wb-progress-fill{
+    height:100%;background:#fff;border-radius:999px;transition:width .25s ease;
+    box-shadow:0 0 10px rgba(255,255,255,.45)
+  }
+  .wb-progress-meta{margin-top:7px;font-size:12px;font-weight:800;opacity:.95}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="overlay"></div>
+<script type="module" src="/src/pages/app/workbook.ts"></script>
+</body>
+</html>

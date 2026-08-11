@@ -132,6 +132,7 @@ export function renderSession(ctx, groupId) {
     ${rows || '<div class="crm-empty">Нет учеников в группе</div>'}
   </div>
   <div class="crm-session-footer">
+    <button type="button" class="btn outline crm-full-btn" onclick="CJ_CRM.openLiveLesson()">${ct('crm_live_lesson')}</button>
     <button class="btn primary crm-full-btn" onclick="CJ_CRM.saveSession('${groupId}')">${ct('crm_save_session')}</button>
   </div>`;
 }

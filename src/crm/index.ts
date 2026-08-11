@@ -248,6 +248,24 @@ window.CJ_CRM = {
     openOverlay(curriculumLessonFormHtml(lesson, sectionId));
   },
 
+  openWorkbookEditor(lessonId) {
+    const role = window.S?.user?.role;
+    if (role !== 'teacher' && role !== 'admin') {
+      window.toast?.(ct('crm_workbook_staff_only'));
+      return;
+    }
+    const lesson = CrmStore.curriculumLesson(lessonId);
+    if (!lesson) {
+      window.toast?.(ct('crm_workbook_missing_lesson'));
+      return;
+    }
+    try {
+      sessionStorage.setItem('cj_crm_tab', 'curriculum');
+    } catch (e) { /* ignore */ }
+    closeOverlay();
+    window.location.href = `/app/workbook-editor.html?lesson=${encodeURIComponent(lessonId)}`;
+  },
+
   saveCurriculumLessonForm(existingId) {
     const data = readCurriculumLessonForm(existingId || null);
     if (!data.sectionId) {
@@ -552,6 +570,13 @@ window.CJ_CRM = {
     this.go('group', groupId);
   },
 
+  openLiveLesson() {
+    const lang = window.LANG || localStorage.getItem('cj_lang') || 'ru';
+    const base = (import.meta.env.VITE_LMS_WEB_URL || 'http://localhost:3000').replace(/\/$/, '');
+    const loc = lang === 'kk' || lang === 'en' ? lang : 'ru';
+    window.location.href = `${base}/${loc}/teacher/lessons`;
+  },
+
   openSessionDetail(sessionId) {
     openOverlay(sessionDetailHtml(sessionId, ctx.lang || 'ru'));
   },
@@ -686,7 +711,15 @@ window.CJ_CRM = {
   },
 
   reset() {
-    ctx.tab = 'dashboard';
+    let tab = 'dashboard';
+    try {
+      const pendingTab = sessionStorage.getItem('cj_crm_tab');
+      if (pendingTab === 'curriculum') {
+        tab = 'curriculum';
+        sessionStorage.removeItem('cj_crm_tab');
+      }
+    } catch (e) { /* ignore */ }
+    ctx.tab = tab;
     ctx.detailId = null;
     ctx.filter = 'all';
     ctx.search = '';

@@ -222,6 +222,21 @@ match /users/{uid} {
 
 ---
 
+## Live LMS (workbook)
+
+Live lessons + session-code workbook live under [`lms/`](lms/) (adapted from [CRM-vibecoding](https://github.com/aza9908/CRM-vibecoding) for Champion's Journey UI).
+
+- Students: **Home → Live-урок** (`/app/live.html`)
+- Teachers: CRM session → **Запустить live-тетрадь**, or Profile → **Запустить live**
+
+Setup and env: [docs/LMS_INTEGRATION.md](docs/LMS_INTEGRATION.md).
+
+```bash
+npm run test:e2e          # Playwright smoke (CJ live page + LMS API when up)
+```
+
+---
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

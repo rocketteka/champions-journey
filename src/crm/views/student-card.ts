@@ -193,16 +193,28 @@ function renderOverviewBody(s, g, lang, sub, att) {
   const rate = attendanceRate(s);
   const present = (att.present || 0) + (att.late || 0) + (att.makeup || 0);
 
-  const total = Math.max(1, +(sub.lessonsTotal || 8));
-  const left = Math.max(0, +(sub.lessonsLeft ?? 0));
-  const done = Math.min(total, Math.max(0, total - left));
-  const pct = Math.round((done / total) * 100);
+  const learn = CrmStore.studentLearningProgress(s);
+  const packTotal = Math.max(1, +(sub.lessonsTotal || 8));
+  const packLeft = Math.max(0, +(sub.lessonsLeft ?? 0));
+  const packDone = Math.min(packTotal, Math.max(0, packTotal - packLeft));
+  const packPct = Math.round((packDone / packTotal) * 100);
   const levelLine = [s.track || g?.track || ct('crm_track'), g?.name || ct('crm_group_none')]
     .filter(Boolean)
     .join(' · ');
-  const nextLine = left > 0
-    ? ct('crm_progress_next_finish').replace('{n}', String(left))
+  const nextLearn = learn.nextLesson
+    ? ct('crm_progress_next_lesson').replace('{topic}', learn.nextLesson.topic || ct('crm_lesson_no_topic'))
+    : (learn.total > 0 ? ct('crm_progress_program_done') : ct('crm_progress_no_curriculum'));
+  const packLine = packLeft > 0
+    ? ct('crm_progress_next_finish').replace('{n}', String(packLeft))
     : ct('crm_progress_next_renew');
+  const sectionBars = (learn.sections || []).slice(0, 4).map((sec) => `
+    <div class="crm-learn-sec">
+      <div class="crm-learn-sec-top">
+        <span>${esc(sec.title)}</span>
+        <b>${sec.done}/${sec.total}</b>
+      </div>
+      <div class="crm-ov-bar crm-ov-bar-sm"><div class="crm-ov-bar-fill" style="width:${sec.pct}%"></div></div>
+    </div>`).join('');
 
   return `
   ${renderInfoGrid(s, g, lang)}
@@ -249,10 +261,16 @@ function renderOverviewBody(s, g, lang, sub, att) {
       <div class="crm-ov-label"><span class="crm-ov-ic">🚩</span>${ct('crm_ov_progress')}</div>
       <div class="crm-ov-level">${esc(levelLine)}</div>
       <div class="crm-ov-bar-wrap">
-        <div class="crm-ov-bar"><div class="crm-ov-bar-fill" style="width:${pct}%"></div></div>
-        <div class="crm-ov-bar-meta">${done} / ${total} · ${pct}%</div>
+        <div class="crm-ov-bar"><div class="crm-ov-bar-fill" style="width:${learn.pct}%"></div></div>
+        <div class="crm-ov-bar-meta">${learn.done} / ${learn.total || 0} ${ct('crm_progress_lessons')} · ${learn.pct}%</div>
       </div>
-      <div class="crm-ov-next">${esc(nextLine)}</div>
+      <div class="crm-ov-next">${esc(nextLearn)}</div>
+      ${sectionBars ? `<div class="crm-learn-secs">${sectionBars}</div>` : ''}
+      <div class="crm-pack-progress">
+        <div class="crm-pack-progress-label">${ct('crm_progress_pack')}</div>
+        <div class="crm-ov-bar crm-ov-bar-sm"><div class="crm-ov-bar-fill crm-ov-bar-fill-gold" style="width:${packPct}%"></div></div>
+        <div class="crm-ov-bar-meta">${packDone} / ${packTotal} · ${esc(packLine)}</div>
+      </div>
     </section>
   </div>`;
 }

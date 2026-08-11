@@ -44,6 +44,7 @@ export function studentRow(student, onclick) {
   const name = esc(studentName(student));
   const left = student.subscription?.lessonsLeft ?? '—';
   const att = attendanceRate(student);
+  const learn = CrmStore.studentLearningProgress(student);
   return `<div class="crm-row" onclick="${onclick}">
     <div class="crm-row-av">${studentAvatar(student, 44)}</div>
     <div class="crm-row-body">
@@ -53,8 +54,12 @@ export function studentRow(student, onclick) {
       </div>
       <div class="crm-row-sub">${student.studentId ? `<b>ID ${esc(student.studentId)}</b> · ` : ''}${esc(student.school || '')}${student.grade ? ' · ' + esc(student.grade) + ' кл.' : ''}</div>
       <div class="crm-row-meta">
+        <span>${ct('crm_learn_pct')}: <b>${learn.pct}%</b></span>
         <span>${ct('crm_lessons_left')}: <b>${left}</b></span>
         <span>${ct('crm_attendance_pct')}: <b>${att}%</b></span>
+      </div>
+      <div class="crm-row-learn">
+        <div class="crm-ov-bar crm-ov-bar-sm"><div class="crm-ov-bar-fill" style="width:${learn.pct}%"></div></div>
       </div>
     </div>
     <div class="crm-row-chev">›</div>

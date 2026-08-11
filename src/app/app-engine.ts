@@ -2,6 +2,7 @@
 /* Auto-generated from legacy monolith — typed incrementally */
 import { goTo, routeUrl } from '@/core/nav';
 import { initFirebase, getCloud } from '@/core/firebase';
+import { lmsTeacherLessonsUrl } from '@/core/lms';
 import {
   isValidPhone,
   isValidStudentId,
@@ -14,6 +15,8 @@ import {
 import { appVersionLabel } from '@/core/build-info';
 import '@/crm/register';
 import { ensureCrm } from '@/crm/migrate';
+import { CrmStore } from '@/crm/store';
+import { studentName as crmStudentName } from '@/crm/utils';
 
 declare global {
   interface Window {
@@ -23,6 +26,7 @@ declare global {
     S: AppState;
     LANG: Lang;
     ROUTE: string;
+    cjOpenTeacherLive?: () => void;
     SUB: string | null;
     TRACK: string;
     CALMODE: string;
@@ -99,6 +103,11 @@ function logoSVG(size){ size=size||40; return `
 const I18N = {
   ru:{
     appsub:"Путь чемпиона", points:"баллы", program_none:"У вас нет активной программы",
+    live_join:"Live-урок", live_title:"Войти на live-урок", live_sub:"Введите 6-значный код от тренера",
+    live_code:"Код сессии", live_name:"Ваше имя", live_go:"Войти в тетрадь", live_open_lms:"Открыть страницу LMS",
+    live_teacher:"Запустить live", live_err:"Сессия не найдена или уже завершена",
+    open_workbook:"Открыть тетрадь урока", workbook_hint:"Практика и ответы в live-тетради Пути",
+    open_materials:"Материалы (Canva)",
     program_hint:"Пройдите тест, чтобы подобрать трек обучения", pick_program:"Подобрать трек",
     qr:"Скан QR", schedule:"Расписание", progress:"Прогресс", more:"Прочее",
     my_lessons:"Мои занятия", view_all:"Все", sched_flex:"Расписание гибкое — при регистрации выберите удобные дату, время и направление (Intro, FLL, FTC)", upcoming:"Ближайшие события", attend:"Посещение", since_jun28:"с 28 июня", qr_title:"Отметка посещения", qr_teacher_hint:"Покажите ученикам — они отметят посещение", qr_student_hint:"Покажите учителю или отметьтесь сами", qr_mark:"Отметить посещение", qr_done:"Посещение отмечено",
@@ -109,6 +118,16 @@ const I18N = {
     journey:"Путь чемпиона", journey_hint:"Выполняйте уроки, получайте баллы и открывайте достижения",
     journey_from_curriculum:"Прогресс по программе школы — разделы и уроки из Curriculum",
     journey_edit_in_crm:"Редактировать программу",
+    journey_my_progress:"Мой прогресс",
+    journey_program_lessons:"уроков программы",
+    journey_next_up:"Дальше: {topic}",
+    journey_program_done:"Программа пройдена — ты чемпион!",
+    journey_race:"Гонка группы",
+    journey_race_place:"Ты #{rank} из {total}",
+    journey_race_hint:"Обгоняй одногруппников — проходи тетради на Пути",
+    journey_you:"ты",
+    journey_open_path:"Открыть путь",
+    profile_learn_progress:"Прогресс обучения",
     track_done:"завершено", lesson_done:"Урок пройден", lesson_complete:"Отметить пройденным",
     chapter:"Глава", lessons_n:"уроков", sections_n:"разделов",
     feed_title:"Новости", composer_ph:"Поделитесь успехом команды...", post_btn:"Опубликовать", post_photo:"Фото", post_photo_remove:"Убрать фото", post_photo_big:"Фото слишком большое (макс. 8 МБ)", post_need:"Напишите текст или добавьте фото",
@@ -136,6 +155,11 @@ const I18N = {
   },
   kk:{
     appsub:"Чемпион жолы", points:"ұпай", program_none:"Сізде белсенді бағдарлама жоқ",
+    live_join:"Live-сабақ", live_title:"Live-сабаққа кіру", live_sub:"Мұғалімнен алған 6 таңбалы кодты енгізіңіз",
+    live_code:"Сессия коды", live_name:"Атыңыз", live_go:"Дәптерге кіру", live_open_lms:"LMS бетін ашу",
+    live_teacher:"Live бастау", live_err:"Сессия табылмады немесе аяқталған",
+    open_workbook:"Сабақ дәптерін ашу", workbook_hint:"Жолдағы live-дәптерде практика мен жауаптар",
+    open_materials:"Материалдар (Canva)",
     program_hint:"Оқу тректі таңдау үшін тест тапсырыңыз", pick_program:"Трек таңдау",
     qr:"QR сканер", schedule:"Кесте", progress:"Прогресс", more:"Басқа",
     my_lessons:"Менің сабақтарым", view_all:"Барлығы", sched_flex:"Кесте икемді — тіркелу кезінде ыңғайлы күн, уақыт пен бағытты таңдаңыз (Intro, FLL, FTC)", upcoming:"Жақын оқиғалар", attend:"Қатысу", since_jun28:"28 маусымнан", qr_title:"Қатысуды белгілеу", qr_teacher_hint:"Оқушыларға көрсетіңіз — олар қатысуды белгілейді", qr_student_hint:"Мұғалімге көрсетіңіз немесе өзіңіз белгілеңіз", qr_mark:"Қатысуды белгілеу", qr_done:"Қатысу белгіленді",
@@ -146,6 +170,16 @@ const I18N = {
     journey:"Чемпион жолы", journey_hint:"Сабақтарды орындап, ұпай жинап, жетістіктер ашыңыз",
     journey_from_curriculum:"Мектеп бағдарламасы бойынша прогресс — Curriculum бөлімдері мен сабақтары",
     journey_edit_in_crm:"Бағдарламаны өзгерту",
+    journey_my_progress:"Менің прогрессім",
+    journey_program_lessons:"бағдарлама сабағы",
+    journey_next_up:"Келесі: {topic}",
+    journey_program_done:"Бағдарлама аяқталды — сен чемпионсың!",
+    journey_race:"Топ жарысы",
+    journey_race_place:"Сен #{rank} / {total}",
+    journey_race_hint:"Топтастарыңды басып оз — жолдағы дәптерлерді аяқта",
+    journey_you:"сен",
+    journey_open_path:"Жолды ашу",
+    profile_learn_progress:"Оқу прогрессі",
     track_done:"аяқталды", lesson_done:"Сабақ өтілді", lesson_complete:"Өтілді деп белгілеу",
     chapter:"Бөлім", lessons_n:"сабақ", sections_n:"бөлім",
     feed_title:"Жаңалықтар", composer_ph:"Команда жетістігімен бөлісіңіз...", post_btn:"Жариялау", post_photo:"Фото", post_photo_remove:"Фотоны алып тастау", post_photo_big:"Фото тым үлкен (макс. 8 МБ)", post_need:"Мәтін жазыңыз немесе фото қосыңыз",
@@ -173,6 +207,11 @@ const I18N = {
   },
   en:{
     appsub:"Champion's Journey", points:"points", program_none:"You have no active program",
+    live_join:"Live lesson", live_title:"Join live lesson", live_sub:"Enter the 6-character code from your coach",
+    live_code:"Session code", live_name:"Your name", live_go:"Join workbook", live_open_lms:"Open LMS join page",
+    live_teacher:"Start live", live_err:"Session not found or already ended",
+    open_workbook:"Open lesson workbook", workbook_hint:"Practice and answers in the Path live workbook",
+    open_materials:"Materials (Canva)",
     program_hint:"Take the test to find your learning track", pick_program:"Find a track",
     qr:"Scan QR", schedule:"Schedule", progress:"Progress", more:"More",
     my_lessons:"My lessons", view_all:"All", sched_flex:"Flexible schedule — at registration choose your date, time and track (Intro, FLL, FTC)", upcoming:"Upcoming events", attend:"Attendance", since_jun28:"since Jun 28", qr_title:"Attendance check-in", qr_teacher_hint:"Show to students to check them in", qr_student_hint:"Show to your teacher or check in yourself", qr_mark:"Mark attendance", qr_done:"Attendance recorded",
@@ -183,6 +222,16 @@ const I18N = {
     journey:"Champion's Journey", journey_hint:"Complete lessons, earn points and unlock achievements",
     journey_from_curriculum:"Progress on the school program — sections and lessons from Curriculum",
     journey_edit_in_crm:"Edit program",
+    journey_my_progress:"My progress",
+    journey_program_lessons:"program lessons",
+    journey_next_up:"Next: {topic}",
+    journey_program_done:"Program complete — you're a champion!",
+    journey_race:"Group race",
+    journey_race_place:"You're #{rank} of {total}",
+    journey_race_hint:"Beat your classmates — finish Path workbooks",
+    journey_you:"you",
+    journey_open_path:"Open Path",
+    profile_learn_progress:"Learning progress",
     track_done:"complete", lesson_done:"Lesson done", lesson_complete:"Mark as done",
     chapter:"Chapter", lessons_n:"lessons", sections_n:"sections",
     feed_title:"Feed", composer_ph:"Share your team's win...", post_btn:"Post", post_photo:"Photo", post_photo_remove:"Remove photo", post_photo_big:"Photo is too large (max 8 MB)", post_need:"Write text or add a photo",
@@ -353,12 +402,30 @@ function load(){ try{ const r=localStorage.getItem(KEY); if(r){S=JSON.parse(r); 
 function crmWeight(state){
   const c=state&&state.crm;
   if(!c) return 0;
+  const wbCount=c.workbooks&&typeof c.workbooks==='object'?Object.keys(c.workbooks).length:0;
   return (c.students?.length||0)*10
     +(c.groups?.length||0)*5
     +(c.sessions?.length||0)*3
     +(c.curriculum?.length||0)*2
     +(c.curriculumSections?.length||0)
-    +(c.payments?.length||0);
+    +(c.payments?.length||0)
+    +wbCount;
+}
+
+/** Prefer newer lesson workbooks when syncing CRM blobs. */
+function mergeCrmWorkbooks(into, from){
+  if(!from||typeof from!=='object') return into||{};
+  const out=Object.assign({}, into&&typeof into==='object'?into:{});
+  Object.keys(from).forEach((id)=>{
+    const a=out[id];
+    const b=from[id];
+    if(!b||!Array.isArray(b.blocks)||!b.blocks.length) return;
+    if(!a||!Array.isArray(a.blocks)||!a.blocks.length){ out[id]=b; return; }
+    const at=Date.parse(a.updatedAt||'')||0;
+    const bt=Date.parse(b.updatedAt||'')||0;
+    if(bt>=at) out[id]=b;
+  });
+  return out;
 }
 function activeState(){
   // CRM mutates window.S — always persist that object when present
@@ -502,18 +569,19 @@ function topbar(){
     ${back}
     <div class="brand">
       ${SUB?'':logoSVG(38)}
-      <div><div class="name">${SUB?subTitle():"Champion's Journey"}</div>
-      <div class="sub">${SUB?'':t('appsub')}</div></div>
+      <div><div class="name">${SUB?subTitle():(ROUTE==='live'?t('live_join'):ROUTE==='workbook'?t('open_workbook'):ROUTE==='workbook-editor'?'Редактор тетради':"Champion's Journey")}</div>
+      <div class="sub">${SUB||ROUTE==='live'||ROUTE==='workbook'||ROUTE==='workbook-editor'?'':t('appsub')}</div></div>
     </div>
     <div class="pill">${SVG.coin}<span>${S.points}</span></div>
     ${themeToggleBtn()}
     <button class="icon-btn" onclick="toast(t('upcoming'))">${SVG.bell}</button>
   </div>`;
 }
-function subTitle(){ return {crm:t('crm'),cal:t('nav_cal'),materials:t('materials'),achievements:t('achievements'),subs:t('subs'),settings:t('settings'),assess:t('assessment')}[SUB]||''; }
+function subTitle(){ return {crm:t('crm'),cal:t('nav_cal'),materials:t('materials'),achievements:t('achievements'),subs:t('subs'),settings:t('settings'),assess:t('assessment'),live:t('live_join'),workbook:t('open_workbook')}[SUB]||''; }
 function goBack(){
   if(SUB==='crm'&&window.CJ_CRM?.handleBack?.()){ save(); return; }
   if(SUB){ location.href=routeUrl(ROUTE); return; }
+  if(ROUTE==='workbook'||ROUTE==='live'||ROUTE==='workbook-editor'){ location.href=ROUTE==='workbook-editor'?'/app/crm.html':'/app/journey.html'; return; }
   location.href='/app/home.html';
 }
 
@@ -711,6 +779,116 @@ function journeyLessonDone(lesson){
   return !!lesson.done;
 }
 
+/** Curriculum/LMS learning progress for the signed-in student (same source as CRM). */
+function personalLearningSnapshot(fallbackDone, fallbackTotal){
+  try{ ensureCrm(S); }catch(e){ /* */ }
+  const st=crmStudentForUser();
+  if(st){
+    try{
+      const learn=CrmStore.studentLearningProgress(st);
+      return {
+        pct: learn.pct,
+        done: learn.done,
+        total: learn.total,
+        nextTopic: learn.nextLesson ? (learn.nextLesson.topic || '') : '',
+        student: st,
+      };
+    }catch(e){ /* fall through */ }
+  }
+  const total=fallbackTotal||0;
+  const done=fallbackDone||0;
+  return {
+    pct: total ? Math.round(done/total*100) : 0,
+    done,
+    total,
+    nextTopic: '',
+    student: st || null,
+  };
+}
+
+/** Lightweight group race so students can compete on learning %. */
+function groupLearningRace(student){
+  if(!student||!student.groupId) return null;
+  let mates=[];
+  try{ mates=CrmStore.groupStudents(student.groupId)||[]; }catch(e){ return null; }
+  if(mates.length < 2) return null;
+  const ranked=mates.map((s)=>({
+    id: s.id,
+    name: crmStudentName(s) || s.firstName || '—',
+    pct: CrmStore.studentLearningProgress(s).pct,
+    me: s.id===student.id,
+  })).sort((a,b)=> b.pct-a.pct || String(a.name).localeCompare(String(b.name)));
+  const myRank=ranked.findIndex((x)=>x.me)+1;
+  return { ranked: ranked.slice(0,5), myRank: Math.max(1,myRank), total: ranked.length };
+}
+
+function journeyRaceHtml(race){
+  if(!race) return '';
+  const rows=race.ranked.map((p,i)=>`
+    <div class="j-race-row ${p.me?'me':''}">
+      <span class="j-race-pos">${i+1}</span>
+      <span class="j-race-name">${esc(p.name)}${p.me?` <em>${t('journey_you')}</em>`:''}</span>
+      <span class="j-race-pct">${p.pct}%</span>
+      <div class="j-race-bar"><i style="width:${p.pct}%"></i></div>
+    </div>`).join('');
+  return `<div class="j-race card">
+    <div class="j-race-head">
+      <div>
+        <div class="j-race-title">${t('journey_race')}</div>
+        <div class="j-race-sub">${t('journey_race_place').replace('{rank}', String(race.myRank)).replace('{total}', String(race.total))}</div>
+      </div>
+    </div>
+    <div class="j-race-hint">${t('journey_race_hint')}</div>
+    ${rows}
+  </div>`;
+}
+
+function personalProgressHeroHtml(snap, trackLabel){
+  const nextLine=snap.nextTopic
+    ? t('journey_next_up').replace('{topic}', snap.nextTopic)
+    : (snap.total>0 && snap.pct>=100 ? t('journey_program_done') : t('journey_hint'));
+  const race=snap.student ? groupLearningRace(snap.student) : null;
+  return `
+  <div class="j-progress card">
+    <div class="j-progress-top">
+      <div>
+        <div class="j-progress-label">${t('journey_my_progress')}</div>
+        <div class="j-progress-title">${esc(trackLabel||t('journey'))}</div>
+      </div>
+      <div class="j-progress-pct">${snap.pct}%</div>
+    </div>
+    <div class="j-progress-bar"><i style="width:${snap.pct}%"></i></div>
+    <div class="j-progress-meta">${snap.done} / ${snap.total} ${t('journey_program_lessons')}</div>
+    <div class="j-progress-next">${esc(nextLine)}</div>
+  </div>
+  ${journeyRaceHtml(race)}`;
+}
+
+function profileLearningCardHtml(){
+  if(isStaff()) return '';
+  const snap=personalLearningSnapshot(0,0);
+  if(!snap.total && !snap.student) return '';
+  const nextLine=snap.nextTopic
+    ? t('journey_next_up').replace('{topic}', snap.nextTopic)
+    : (snap.pct>=100 ? t('journey_program_done') : t('journey_race_hint'));
+  const race=snap.student ? groupLearningRace(snap.student) : null;
+  return `
+  <div class="j-progress card" style="margin-top:14px">
+    <div class="j-progress-top">
+      <div>
+        <div class="j-progress-label">${t('profile_learn_progress')}</div>
+        <div class="j-progress-title">${t('journey_my_progress')}</div>
+      </div>
+      <div class="j-progress-pct">${snap.pct}%</div>
+    </div>
+    <div class="j-progress-bar"><i style="width:${snap.pct}%"></i></div>
+    <div class="j-progress-meta">${snap.done} / ${snap.total||0} ${t('journey_program_lessons')}</div>
+    <div class="j-progress-next">${esc(nextLine)}</div>
+    <button type="button" class="btn sm" style="margin-top:12px" onclick="nav('journey')">${t('journey_open_path')} →</button>
+  </div>
+  ${race ? journeyRaceHtml(race) : ''}`;
+}
+
 /* ---------------- HOME ---------------- */
 function viewHome(){
   if(isStaff()) return viewCRM();
@@ -733,8 +911,8 @@ function viewHome(){
   <div class="qgrid" style="margin-top:18px">
     ${qitem('linear-gradient(135deg,#89E219,#46A302)', SVG.qr, t('attend'), "openSheet('qr')")}
     ${qitem('linear-gradient(135deg,#27c08a,#179E6E)', SVG.steps, t('progress'), "nav('journey')")}
+    ${qitem('linear-gradient(135deg,#46a0ff,#2D7FF9)', SVG.video, t('live_join'), "nav('live')")}
     ${ isStaff() ? qitem('linear-gradient(135deg,#f0b44a,#E0A52A)', SVG.money, t('crm'), "openSub('crm')") : qitem('linear-gradient(135deg,#f0b44a,#E0A52A)', SVG.steps, t('assessment'), "openSub('assess')") }
-    ${qitem('linear-gradient(135deg,#46a0ff,#2D7FF9)', SVG.grid, t('more'), "nav('profile')") }
   </div>
 
   <div class="section-title"><h2>${t('my_lessons')}</h2><span class="link" onclick="openSub('cal')">${t('view_all')} ${SVG.chev}</span></div>
@@ -770,6 +948,33 @@ function viewHome(){
 function qitem(color,ic,label,onclick){
   return `<div class="qitem" onclick="${onclick}">
     <div class="ic" style="background:${color};color:#fff">${ic}</div><span>${label}</span></div>`;
+}
+
+/* ---------------- LIVE JOIN (LMS bridge) ---------------- */
+function viewLive(){
+  const prefill = (S.user && S.user.name) ? esc(S.user.name) : '';
+  return `
+  <div class="cj-live-wrap">
+    <div class="cj-live-hero">
+      <h1>${t('live_title')}</h1>
+      <p>${t('live_sub')}</p>
+    </div>
+    <form class="cj-live-card" id="cj_live_form" onsubmit="event.preventDefault();window.cjLiveSubmit&&window.cjLiveSubmit()">
+      <div>
+        <label for="cj_live_code">${t('live_code')}</label>
+        <input id="cj_live_code" name="code" maxlength="6" autocomplete="off" inputmode="text" placeholder="AB12CD" required />
+      </div>
+      <div>
+        <label for="cj_live_name">${t('live_name')}</label>
+        <input id="cj_live_name" name="name" autocomplete="name" value="${prefill}" required />
+      </div>
+      <div class="cj-live-err" id="cj_live_err" role="alert"></div>
+      <div class="cj-live-actions">
+        <button type="submit" class="btn primary" id="cj_live_btn">${t('live_go')}</button>
+        <button type="button" class="btn outline" onclick="window.cjLiveOpenLms&&window.cjLiveOpenLms()">${t('live_open_lms')}</button>
+      </div>
+    </form>
+  </div>`;
 }
 function lessonRow(ev){
   const [y,m,d]=ev.date.split('-').map(Number);
@@ -831,6 +1036,10 @@ function viewJourney(){
   track.chapters.forEach(c=>c.lessons.forEach(l=>{totalL++; if(journeyLessonDone(l))doneL++;}));
   const pct=totalL?Math.round(doneL/totalL*100):0;
   const sectionsDone=track.chapters.filter(ch=>ch.lessons.length&&ch.lessons.every(journeyLessonDone)).length;
+  const learnSnap=personalLearningSnapshot(doneL, totalL);
+  const studentProgressHtml=!isStaff()
+    ? personalProgressHeroHtml(learnSnap, L(track.name))
+    : '';
   const wave=[0,40,62,40,0,-40,-62,-40];
   let unitsHTML='';
   let unitUnlocked=true;
@@ -877,6 +1086,7 @@ function viewJourney(){
   return `
   ${trackTabs}
   ${isStaff()&&!track.locked?journeyStaffBar():''}
+  ${studentProgressHtml}
   <div class="card" style="background:linear-gradient(135deg,var(--purple),var(--purple-l));color:#fff">
     <div style="font-weight:800;font-size:18px">${t('journey')}</div>
     <div style="font-size:13px;opacity:.9;font-weight:600;margin:4px 0 2px">${progressHint}</div>
@@ -904,6 +1114,16 @@ function completeLesson(trackId,chId,lId){
   if(st){
     st.journeyProgress=st.journeyProgress||{};
     st.journeyProgress[l.id]={ done:true, at:new Date().toISOString().slice(0,10), sessionId:null };
+    st.lmsProgress=st.lmsProgress||{};
+    st.lmsProgress[l.id]={
+      percent:100,
+      answered:1,
+      total:1,
+      done:true,
+      at:new Date().toISOString().slice(0,10),
+      sessionId:null,
+      title: (typeof l.title==='string'?l.title:(l.title&&(l.title.ru||l.title.en))||'') || '',
+    };
   }
   // Only +10 per topic — section total is lessons×10 (no flat +50 chapter bonus)
   addPoints(LESSON_PTS);
@@ -955,6 +1175,21 @@ function showCertificate(trackId,chId,celebrate){
 }
 function addPoints(n){ S.points=(S.points||0)+(+n||0); }
 function openLessonSheet(trackId,chId,lId){ LESSON_REF={t:trackId,c:chId,l:lId}; openSheet('lessonview'); }
+function startJourneyWorkbook(trackId,chId,lId){
+  const tr=S.tracks.find(x=>x.id===trackId)||{chapters:[]};
+  const ch=(tr.chapters||[]).find(c=>c.id===chId)||{lessons:[]};
+  const l=(ch.lessons||[]).find(x=>x.id===lId);
+  if(!l){ toast(t('title')); return; }
+  try{
+    sessionStorage.setItem('cj-workbook-ref', JSON.stringify({
+      trackId, chapterId:chId, lessonId:lId,
+      title: L(l.title),
+      link: l.link||'',
+    }));
+  }catch(e){}
+  closeSheet();
+  location.href=`/app/workbook.html?lesson=${encodeURIComponent(lId)}&track=${encodeURIComponent(trackId)}&ch=${encodeURIComponent(chId)}`;
+}
 function openAddJourneyLesson(trackId,chId){ JOURNEY_REF={t:trackId,c:chId}; openSheet('jlesson'); }
 function openEditJourneyChapter(trackId,chId){ JOURNEY_REF={t:trackId,c:chId}; openSheet('jchapter_edit'); }
 function openEditJourneyLesson(trackId,chId,lId){ JOURNEY_REF={t:trackId,c:chId,l:lId}; openSheet('jlesson_edit'); }
@@ -1400,6 +1635,14 @@ function viewProfile(){
     menu+=pmRow('crm', SVG.money, 'linear-gradient(135deg,#f0b44a,#E0A52A)', t('crm'));
     menu+=pmRow('materials', SVG.doc, 'linear-gradient(135deg,#46a0ff,#2D7FF9)', t('materials'));
   }
+  menu+=`<div class="prow" style="padding:14px 16px;cursor:pointer" onclick="nav('live')">
+  <div style="width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#89E219,#46A302);color:#fff;display:grid;place-items:center;flex:none">${SVG.video}</div>
+  <div class="info"><div class="n">${t('live_join')}</div></div>${SVG.chev}</div>`;
+  if(isStaff()){
+    menu+=`<div class="prow" style="padding:14px 16px;cursor:pointer" onclick="window.cjOpenTeacherLive&&window.cjOpenTeacherLive()">
+  <div style="width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#27c08a,#179E6E);color:#fff;display:grid;place-items:center;flex:none">${SVG.flag}</div>
+  <div class="info"><div class="n">${t('live_teacher')}</div></div>${SVG.chev}</div>`;
+  }
   menu+=pmRow('assess', SVG.steps, 'linear-gradient(135deg,#27c08a,#179E6E)', t('assessment'));
   menu+=pmRow('achievements', SVG.trophy, 'linear-gradient(135deg,#f0b44a,#E0A52A)', t('achievements'));
   if(canSeeSubs()) menu+=pmRow('subs', SVG.crown, 'linear-gradient(135deg,#89E219,#46A302)', t('subs'));
@@ -1447,6 +1690,7 @@ function viewProfile(){
       <div style="color:var(--purple);font-weight:800;font-size:13px;cursor:pointer" onclick="toast(S.points+' '+t('points'))">${t('pts_history')} ${SVG.chev}</div>
     </div>
   </div>
+  ${profileLearningCardHtml()}
   ${tabBtns}
   ${tabBody}`;
 }
@@ -1576,11 +1820,14 @@ function openSheet(kind){
     const tr=S.tracks.find(x=>x.id===LESSON_REF.t)||{chapters:[]};
     const ch=(tr.chapters||[]).find(c=>c.id===LESSON_REF.c)||{lessons:[]};
     const l=(ch.lessons||[]).find(x=>x.id===LESSON_REF.l)||{};
+    const done=journeyLessonDone(l);
     html=`<h3>${esc(L(l.title))}</h3>`;
-    html+=`<div style="color:var(--muted);font-weight:700;font-size:13px;margin:-8px 0 14px">${L(ch.title)}${l.min?` · ⏱ ${fmtDur(l.min)}`:''}</div>`;
-    if(l.link) html+=`<a class="btn" href="${esc(l.link)}" target="_blank" rel="noopener" style="text-decoration:none;margin-bottom:12px">${SVG.video} ${t('open_lesson')}</a>`;
-    if(l.done) html+=`<div style="text-align:center;color:var(--green);font-weight:800;padding:6px 0 12px">✅ ${t('lesson_done')}</div><button class="btn outline" onclick="closeSheet()">${t('cancel')}</button>`;
-    else html+=`<button class="btn ${l.link?'ghost':''}" onclick="completeFromSheet()">${SVG.coin} ${t('lesson_complete')} · +10</button>`;
+    html+=`<div style="color:var(--muted);font-weight:700;font-size:13px;margin:-8px 0 8px">${L(ch.title)}${l.min?` · ⏱ ${fmtDur(l.min)}`:''}</div>`;
+    html+=`<p style="color:var(--muted);font-weight:700;font-size:13px;margin:0 0 14px">${t('workbook_hint')}</p>`;
+    html+=`<button class="btn" style="margin-bottom:10px" onclick="startJourneyWorkbook('${LESSON_REF.t}','${LESSON_REF.c}','${LESSON_REF.l}')">${SVG.book} ${t('open_workbook')}</button>`;
+    if(l.link) html+=`<a class="btn outline" href="${esc(l.link)}" target="_blank" rel="noopener" style="text-decoration:none;margin-bottom:10px">${SVG.video} ${t('open_materials')}</a>`;
+    if(done) html+=`<div style="text-align:center;color:var(--green);font-weight:800;padding:6px 0 12px">✅ ${t('lesson_done')}</div><button class="btn outline" onclick="closeSheet()">${t('cancel')}</button>`;
+    else html+=`<button class="btn ghost" onclick="completeFromSheet()">${SVG.coin} ${t('lesson_complete')} · +10</button>`;
   }
   else if(kind==='editpay'){ const p=S.pupils.find(x=>x.id===EDIT_ID)||{};
     const pm = (p.plan&&p.plan.en==='Quarterly')?'q':(p.plan&&p.plan.en==='6 months')?'h':'m';
@@ -2063,10 +2310,14 @@ async function syncCloudUser(uid){
 
   if(takeRemote){
     const localCrm=S&&S.crm;
+    const localWorkbooks=localCrm&&localCrm.workbooks;
     S=remote;
     // Keep local CRM only if cloud has none yet (legacy empty blob)
     if((!S.crm || crmWeight(S)===0) && localCrm && crmWeight({crm:localCrm})>0){
       S.crm=localCrm;
+    } else if(S.crm){
+      // Preserve teacher workbook edits that may not have flushed to cloud yet
+      S.crm.workbooks=mergeCrmWorkbooks(S.crm.workbooks, localWorkbooks);
     }
   } else {
     // Local is newer — push up so other devices see CRM edits
@@ -2140,6 +2391,9 @@ const ROUTE_MAP: Record<string, () => string> = {
   subs: viewSubs,
   settings: viewSettings,
   assess: viewAssess,
+  live: viewLive,
+  workbook: () => `<div class="wb-wrap"><div class="wb-hero"><h1>${t('open_workbook')}</h1><p>${t('workbook_hint')}</p></div></div>`,
+  'workbook-editor': () => `<div class="wbe"><div class="wbe-head"><h1>Редактор тетради</h1><p>Загрузка…</p></div></div>`,
 };
 
 export interface MountOptions {
@@ -2250,7 +2504,7 @@ function exposeGlobals(): void {
     toggleAuth, doCloudAuth, authBack, enterApp, enterExistingAccount, backToLanding,
     submitApplicationForm, renderApply, onStudentIdInput,
     enableFriends, setTrack, openTrackFromHome, completeLesson, showCertificate,
-    openLessonSheet, completeFromSheet, markAttendance, publishPost, onComposePhoto, clearComposePhoto,
+    openLessonSheet, startJourneyWorkbook, completeFromSheet, markAttendance, publishPost, onComposePhoto, clearComposePhoto,
     editPost, saveEditPost, onEditPostPhoto, removeEditPostPhoto, deletePost, likePost,
     focusComment, addComment, editComment, saveEditComment, deleteComment, setCalMode, calMove, togglePaid, choosePlan,
     setPTab, setRole, setTheme, toggleTheme, logout, save, flushCloudSave, savePupil, saveEditPay,
@@ -2265,6 +2519,9 @@ function exposeGlobals(): void {
   }
   g.S = S;
   g.LANG = LANG;
+  g.cjOpenTeacherLive = () => {
+    window.location.href = lmsTeacherLessonsUrl(LANG);
+  };
 }
 
 export function initPwa(): void {
