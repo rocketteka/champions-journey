@@ -1,5 +1,5 @@
 /* Champion's Journey - service worker (offline + installable) */
-const CACHE = 'cj-v32';
+const CACHE = 'cj-v33';
 const ASSETS = ['./', './index.html'];
 
 self.addEventListener('install', (e) => {
@@ -33,6 +33,9 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  // The API must never be cached: a cached /api/ai answer froze the assistant's
+  // daily counter, so a child kept seeing yesterday's number of asks left.
+  if (url.pathname.startsWith('/api/')) return;
 
   const isDoc = req.mode === 'navigate' || url.pathname === '/' || url.pathname.endsWith('.html');
 

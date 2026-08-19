@@ -6,6 +6,7 @@ import http from 'node:http';
 import { createReadStream, existsSync, statSync } from 'node:fs';
 import { extname, join, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createAiHandler } from './server/ai-proxy.mjs';
 
 const root = join(fileURLToPath(new URL('.', import.meta.url)), 'dist');
 const port = Number(process.env.PORT || 8080);
@@ -56,8 +57,17 @@ if (!existsSync(root)) {
   process.exit(1);
 }
 
+const handleAi = createAiHandler();
+
 const server = http.createServer((req, res) => {
   const urlPath = req.url || '/';
+
+  // Assistant proxy shares this service, so no extra hosting is needed.
+  if (urlPath.split('?')[0] === '/api/ai') {
+    handleAi(req, res);
+    return;
+  }
+
   let file = safeJoin(root, urlPath);
 
   let resolved = tryFile(file);

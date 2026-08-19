@@ -13,4 +13,5 @@ lms/**/.next/
 lms/apps/api/.env
 test-results/
 playwright-report/
+.data/
 

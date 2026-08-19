@@ -107,7 +107,10 @@ const I18N = {
     live_code:"Код сессии", live_name:"Ваше имя", live_go:"Войти в тетрадь", live_open_lms:"Открыть страницу LMS",
     live_teacher:"Запустить live", live_err:"Сессия не найдена или уже завершена",
     open_workbook:"Открыть тетрадь урока", workbook_hint:"Практика и ответы в live-тетради Пути",
-    open_materials:"Материалы (Canva)",
+    open_materials:"1. Материалы (теория)",
+    open_practice:"2. Практика: симулятор SPIKE",
+    practice_hint:"После теории — запрограммируй робота в 2D-симуляторе (как Virtual SPIKE Prime)",
+    lesson_flow_hint:"Сначала теория, затем практика на симуляторе, потом тетрадь",
     program_hint:"Пройдите тест, чтобы подобрать трек обучения", pick_program:"Подобрать трек",
     qr:"Скан QR", schedule:"Расписание", progress:"Прогресс", more:"Прочее",
     my_lessons:"Мои занятия", view_all:"Все", sched_flex:"Расписание гибкое — при регистрации выберите удобные дату, время и направление (Intro, FLL, FTC)", upcoming:"Ближайшие события", attend:"Посещение", since_jun28:"с 28 июня", qr_title:"Отметка посещения", qr_teacher_hint:"Покажите ученикам — они отметят посещение", qr_student_hint:"Покажите учителю или отметьтесь сами", qr_mark:"Отметить посещение", qr_done:"Посещение отмечено",
@@ -159,7 +162,10 @@ const I18N = {
     live_code:"Сессия коды", live_name:"Атыңыз", live_go:"Дәптерге кіру", live_open_lms:"LMS бетін ашу",
     live_teacher:"Live бастау", live_err:"Сессия табылмады немесе аяқталған",
     open_workbook:"Сабақ дәптерін ашу", workbook_hint:"Жолдағы live-дәптерде практика мен жауаптар",
-    open_materials:"Материалдар (Canva)",
+    open_materials:"1. Материалдар (теория)",
+    open_practice:"2. Тәжірибе: SPIKE симуляторы",
+    practice_hint:"Теориядан кейін — 2D симуляторда роботты бағдарламала (Virtual SPIKE Prime сияқты)",
+    lesson_flow_hint:"Алдымен теория, содан симулятор практикасы, кейін дәптер",
     program_hint:"Оқу тректі таңдау үшін тест тапсырыңыз", pick_program:"Трек таңдау",
     qr:"QR сканер", schedule:"Кесте", progress:"Прогресс", more:"Басқа",
     my_lessons:"Менің сабақтарым", view_all:"Барлығы", sched_flex:"Кесте икемді — тіркелу кезінде ыңғайлы күн, уақыт пен бағытты таңдаңыз (Intro, FLL, FTC)", upcoming:"Жақын оқиғалар", attend:"Қатысу", since_jun28:"28 маусымнан", qr_title:"Қатысуды белгілеу", qr_teacher_hint:"Оқушыларға көрсетіңіз — олар қатысуды белгілейді", qr_student_hint:"Мұғалімге көрсетіңіз немесе өзіңіз белгілеңіз", qr_mark:"Қатысуды белгілеу", qr_done:"Қатысу белгіленді",
@@ -211,7 +217,10 @@ const I18N = {
     live_code:"Session code", live_name:"Your name", live_go:"Join workbook", live_open_lms:"Open LMS join page",
     live_teacher:"Start live", live_err:"Session not found or already ended",
     open_workbook:"Open lesson workbook", workbook_hint:"Practice and answers in the Path live workbook",
-    open_materials:"Materials (Canva)",
+    open_materials:"1. Materials (theory)",
+    open_practice:"2. Practice: SPIKE simulator",
+    practice_hint:"After theory — program the robot in a 2D sim (like Virtual SPIKE Prime)",
+    lesson_flow_hint:"Theory first, then simulator practice, then workbook",
     program_hint:"Take the test to find your learning track", pick_program:"Find a track",
     qr:"Scan QR", schedule:"Schedule", progress:"Progress", more:"More",
     my_lessons:"My lessons", view_all:"All", sched_flex:"Flexible schedule — at registration choose your date, time and track (Intro, FLL, FTC)", upcoming:"Upcoming events", attend:"Attendance", since_jun28:"since Jun 28", qr_title:"Attendance check-in", qr_teacher_hint:"Show to students to check them in", qr_student_hint:"Show to your teacher or check in yourself", qr_mark:"Mark attendance", qr_done:"Attendance recorded",
@@ -569,8 +578,8 @@ function topbar(){
     ${back}
     <div class="brand">
       ${SUB?'':logoSVG(38)}
-      <div><div class="name">${SUB?subTitle():(ROUTE==='live'?t('live_join'):ROUTE==='workbook'?t('open_workbook'):ROUTE==='workbook-editor'?'Редактор тетради':"Champion's Journey")}</div>
-      <div class="sub">${SUB||ROUTE==='live'||ROUTE==='workbook'||ROUTE==='workbook-editor'?'':t('appsub')}</div></div>
+      <div><div class="name">${SUB?subTitle():(ROUTE==='live'?t('live_join'):ROUTE==='workbook'?t('open_workbook'):ROUTE==='workbook-editor'?'Редактор тетради':ROUTE==='practice'?t('open_practice'):"Champion's Journey")}</div>
+      <div class="sub">${SUB||ROUTE==='live'||ROUTE==='workbook'||ROUTE==='workbook-editor'||ROUTE==='practice'?'':t('appsub')}</div></div>
     </div>
     <div class="pill">${SVG.coin}<span>${S.points}</span></div>
     ${themeToggleBtn()}
@@ -581,7 +590,7 @@ function subTitle(){ return {crm:t('crm'),cal:t('nav_cal'),materials:t('material
 function goBack(){
   if(SUB==='crm'&&window.CJ_CRM?.handleBack?.()){ save(); return; }
   if(SUB){ location.href=routeUrl(ROUTE); return; }
-  if(ROUTE==='workbook'||ROUTE==='live'||ROUTE==='workbook-editor'){ location.href=ROUTE==='workbook-editor'?'/app/crm.html':'/app/journey.html'; return; }
+  if(ROUTE==='workbook'||ROUTE==='live'||ROUTE==='workbook-editor'||ROUTE==='practice'){ location.href=ROUTE==='workbook-editor'?'/app/crm.html':'/app/journey.html'; return; }
   location.href='/app/home.html';
 }
 
@@ -1176,19 +1185,39 @@ function showCertificate(trackId,chId,celebrate){
 function addPoints(n){ S.points=(S.points||0)+(+n||0); }
 function openLessonSheet(trackId,chId,lId){ LESSON_REF={t:trackId,c:chId,l:lId}; openSheet('lessonview'); }
 function startJourneyWorkbook(trackId,chId,lId){
-  const tr=S.tracks.find(x=>x.id===trackId)||{chapters:[]};
-  const ch=(tr.chapters||[]).find(c=>c.id===chId)||{lessons:[]};
-  const l=(ch.lessons||[]).find(x=>x.id===lId);
-  if(!l){ toast(t('title')); return; }
   try{
+    const tr=S.tracks.find(x=>x.id===trackId);
+    const ch=tr&&tr.chapters.find(c=>c.id===chId);
+    const l=ch&&ch.lessons.find(x=>x.id===lId);
+    const title=l?L(l.title):'Урок';
+    const link=l&&l.link?String(l.link):'';
     sessionStorage.setItem('cj-workbook-ref', JSON.stringify({
-      trackId, chapterId:chId, lessonId:lId,
-      title: L(l.title),
-      link: l.link||'',
+      trackId, chapterId: chId, lessonId: lId, title, link,
     }));
-  }catch(e){}
+  }catch(e){ /* ignore */ }
   closeSheet();
   location.href=`/app/workbook.html?lesson=${encodeURIComponent(lId)}&track=${encodeURIComponent(trackId)}&ch=${encodeURIComponent(chId)}`;
+}
+function startJourneyPractice(trackId,chId,lId){
+  try{
+    const tr=S.tracks.find(x=>x.id===trackId);
+    const ch=tr&&tr.chapters.find(c=>c.id===chId);
+    const l=ch&&ch.lessons.find(x=>x.id===lId);
+    const title=l?L(l.title):'SPIKE Prime';
+    const link=l&&l.link?String(l.link):'';
+    sessionStorage.setItem('cj-workbook-ref', JSON.stringify({
+      trackId, chapterId: chId, lessonId: lId, title, link,
+    }));
+    const q=new URLSearchParams({
+      lesson:lId, track:trackId, ch:chId, title, challenge:'drive_forward',
+    });
+    if(link) q.set('link', link);
+    closeSheet();
+    location.href=`/app/practice.html?${q.toString()}`;
+  }catch(e){
+    closeSheet();
+    location.href=`/app/practice.html?lesson=${encodeURIComponent(lId)}&track=${encodeURIComponent(trackId)}&ch=${encodeURIComponent(chId)}`;
+  }
 }
 function openAddJourneyLesson(trackId,chId){ JOURNEY_REF={t:trackId,c:chId}; openSheet('jlesson'); }
 function openEditJourneyChapter(trackId,chId){ JOURNEY_REF={t:trackId,c:chId}; openSheet('jchapter_edit'); }
@@ -1823,9 +1852,11 @@ function openSheet(kind){
     const done=journeyLessonDone(l);
     html=`<h3>${esc(L(l.title))}</h3>`;
     html+=`<div style="color:var(--muted);font-weight:700;font-size:13px;margin:-8px 0 8px">${L(ch.title)}${l.min?` · ⏱ ${fmtDur(l.min)}`:''}</div>`;
-    html+=`<p style="color:var(--muted);font-weight:700;font-size:13px;margin:0 0 14px">${t('workbook_hint')}</p>`;
-    html+=`<button class="btn" style="margin-bottom:10px" onclick="startJourneyWorkbook('${LESSON_REF.t}','${LESSON_REF.c}','${LESSON_REF.l}')">${SVG.book} ${t('open_workbook')}</button>`;
+    html+=`<p style="color:var(--muted);font-weight:700;font-size:13px;margin:0 0 14px">${t('lesson_flow_hint')}</p>`;
     if(l.link) html+=`<a class="btn outline" href="${esc(l.link)}" target="_blank" rel="noopener" style="text-decoration:none;margin-bottom:10px">${SVG.video} ${t('open_materials')}</a>`;
+    html+=`<button class="btn" style="margin-bottom:10px" onclick="startJourneyPractice('${LESSON_REF.t}','${LESSON_REF.c}','${LESSON_REF.l}')">${SVG.flag} ${t('open_practice')}</button>`;
+    html+=`<p style="color:var(--muted);font-weight:700;font-size:12px;margin:-2px 0 12px">${t('practice_hint')}</p>`;
+    html+=`<button class="btn outline" style="margin-bottom:10px" onclick="startJourneyWorkbook('${LESSON_REF.t}','${LESSON_REF.c}','${LESSON_REF.l}')">${SVG.book} 3. ${t('open_workbook')}</button>`;
     if(done) html+=`<div style="text-align:center;color:var(--green);font-weight:800;padding:6px 0 12px">✅ ${t('lesson_done')}</div><button class="btn outline" onclick="closeSheet()">${t('cancel')}</button>`;
     else html+=`<button class="btn ghost" onclick="completeFromSheet()">${SVG.coin} ${t('lesson_complete')} · +10</button>`;
   }
@@ -2394,6 +2425,7 @@ const ROUTE_MAP: Record<string, () => string> = {
   live: viewLive,
   workbook: () => `<div class="wb-wrap"><div class="wb-hero"><h1>${t('open_workbook')}</h1><p>${t('workbook_hint')}</p></div></div>`,
   'workbook-editor': () => `<div class="wbe"><div class="wbe-head"><h1>Редактор тетради</h1><p>Загрузка…</p></div></div>`,
+  practice: () => `<div class="prac"><div class="prac-hero"><h1>Практика SPIKE</h1><p>Загрузка…</p></div></div>`,
 };
 
 export interface MountOptions {
@@ -2504,7 +2536,7 @@ function exposeGlobals(): void {
     toggleAuth, doCloudAuth, authBack, enterApp, enterExistingAccount, backToLanding,
     submitApplicationForm, renderApply, onStudentIdInput,
     enableFriends, setTrack, openTrackFromHome, completeLesson, showCertificate,
-    openLessonSheet, startJourneyWorkbook, completeFromSheet, markAttendance, publishPost, onComposePhoto, clearComposePhoto,
+    openLessonSheet, startJourneyWorkbook, startJourneyPractice, completeFromSheet, markAttendance, publishPost, onComposePhoto, clearComposePhoto,
     editPost, saveEditPost, onEditPostPhoto, removeEditPostPhoto, deletePost, likePost,
     focusComment, addComment, editComment, saveEditComment, deleteComment, setCalMode, calMove, togglePaid, choosePlan,
     setPTab, setRole, setTheme, toggleTheme, logout, save, flushCloudSave, savePupil, saveEditPay,

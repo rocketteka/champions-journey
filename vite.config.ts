@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { defineConfig } from 'vite';
+import { defineConfig, loadEnv, type Plugin } from 'vite';
+import { createAiHandler, readAiConfig } from './server/ai-proxy.mjs';
 
 const pages = {
   main: resolve(__dirname, 'index.html'),
@@ -22,13 +23,35 @@ const pages = {
   live: resolve(__dirname, 'app/live.html'),
   workbook: resolve(__dirname, 'app/workbook.html'),
   workbookEditor: resolve(__dirname, 'app/workbook-editor.html'),
+  practice: resolve(__dirname, 'app/practice.html'),
 };
 
 const pkg = JSON.parse(readFileSync(resolve(__dirname, 'package.json'), 'utf8')) as { version?: string };
 const appVersion = pkg.version || '0.0.0';
 const buildTime = new Date().toISOString();
 
-export default defineConfig({
+/**
+ * Serves the assistant proxy in dev on the same origin as the pages, so the key
+ * stays in `.env.local` and the page only ever talks to `/api/ai`.
+ */
+function aiProxyPlugin(env: Record<string, string>): Plugin {
+  return {
+    name: 'cj-ai-proxy',
+    configureServer(server) {
+      const handler = createAiHandler({ ...process.env, ...env });
+      const { key, model } = readAiConfig({ ...process.env, ...env });
+      server.config.logger.info(
+        key
+          ? `  ➜  AI помощник: ${model} через /api/ai`
+          : '  ➜  AI помощник: ключ не найден (GROQ_API_KEY в .env.local) — панель скажет об этом',
+      );
+      server.middlewares.use('/api/ai', handler);
+    },
+  };
+}
+
+export default defineConfig(({ mode }) => ({
+  plugins: [aiProxyPlugin(loadEnv(mode, __dirname, ''))],
   resolve: {
     alias: { '@': resolve(__dirname, 'src') },
   },
@@ -39,4 +62,4 @@ export default defineConfig({
   build: {
     rollupOptions: { input: pages },
   },
-});
+}));

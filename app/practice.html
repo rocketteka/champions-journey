@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#FFBF00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles/main.css">
+<link rel="stylesheet" href="/styles/responsive.css">
+<script>try{if(localStorage.getItem('cj_theme')==='dark')document.documentElement.dataset.theme='dark';}catch(e){}</script>
+<title>Практика SPIKE — Champion's Journey</title>
+<style>
+  :root{ --spike-play:#FFBF00; --spike-ws:#E9EEF8; }
+  .screen-practice{max-width:none!important;background:#F4F6FB!important}
+  /* Practice must be wide — CJ shell defaults to 480px and breaks Blockly */
+  html.prac-wide #app,
+  body.prac-wide #app,
+  body:has(.screen-practice) #app{
+    max-width:min(1400px, 100%)!important;
+    width:100%!important;
+    border-left:none!important;
+    border-right:none!important;
+  }
+  html.prac-wide .bnav,
+  html.prac-wide .topbar,
+  body:has(.screen-practice) .topbar,
+  body:has(.screen-practice) .bnav{
+    max-width:min(1400px, 100%)!important;
+  }
+  .prac{padding:4px 2px 32px}
+  .prac-meta{margin:0 0 6px;font-size:12px;font-weight:800;color:var(--muted)}
+  .prac-challenges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+  .prac-chip{
+    border:1.5px solid var(--line);background:#fff;border-radius:999px;
+    padding:6px 11px;font-weight:800;font-size:12px;cursor:pointer;color:var(--text)
+  }
+  .prac-chip.on{border-color:#CF63CF;background:rgba(207,99,207,.12);color:#9B2A9B}
+  .prac-hint{font-size:13px;font-weight:700;color:var(--muted);margin:0 0 8px;line-height:1.35}
+
+  .prac-spike{
+    display:grid;
+    /* Code column must be allowed to shrink: a 420px minimum overflowed the card
+       on narrow windows, and overflow:hidden cut the robot panel off. */
+    grid-template-columns:78px minmax(0,1.45fr) minmax(260px,.75fr);
+    grid-template-areas:
+      "cats code robot"
+      "assistant assistant assistant"
+      "toolbar toolbar toolbar";
+    /* Assistant row is 0 tall while the panel is display:none */
+    grid-template-rows:minmax(0,1fr) auto auto;
+    position:relative;
+    /* Card must end above the fixed bottom nav, otherwise Play is unclickable */
+    height:clamp(420px, calc(100dvh - 310px), 760px);
+    border:1.5px solid var(--line);
+    border-radius:18px;overflow:hidden;background:#fff;
+    box-shadow:0 12px 32px rgba(40,60,100,.08);
+  }
+
+  /* SPIKE-style colored circles — always a vertical rail on desktop/tablet */
+  .prac-cats{
+    grid-area:cats;background:#fff;border-right:1px solid #D8DEEE;
+    padding:12px 6px;display:flex;flex-direction:column;gap:10px;align-items:center;
+    overflow-y:auto
+  }
+  .prac-cat{
+    width:64px;border:none;background:transparent;cursor:pointer;padding:0;
+    display:flex;flex-direction:column;align-items:center;gap:4px;
+    font-family:inherit;color:#575E75;opacity:.78
+  }
+  .prac-cat i{
+    width:30px;height:30px;border-radius:50%;background:var(--cat,#999);
+    box-shadow:inset 0 -2px 0 rgba(0,0,0,.15),0 2px 4px rgba(0,0,0,.08);
+    display:block;transition:transform .12s ease
+  }
+  .prac-cat span{font-size:10px;font-weight:800;line-height:1.1;text-align:center}
+  .prac-cat.on{opacity:1}
+  .prac-cat.on i{transform:scale(1.08);outline:2px solid #3373CC;outline-offset:3px}
+  .prac-cat.live:hover{opacity:1}
+  .prac-cat.soon{opacity:.55}
+  .prac-cat.soon:hover{opacity:.75}
+
+  .prac-code-col{
+    grid-area:code;min-width:0;min-height:0;background:var(--spike-ws);
+    border-right:1px solid #D8DEEE;position:relative
+  }
+  /* GUARD: see SPEC-spike-3d-sim §6.2 — Blockly needs a resolved, non-zero box */
+  #blocklyDiv{
+    position:absolute;inset:0;width:100%;height:100%
+  }
+  /* Always-open flyout toolbox (Scratch-like palette) */
+  .blocklyFlyout{z-index:30}
+  /* Curtain: clip the palette away (no transform — §6.6 forbids it near Blockly) */
+  .blocklyFlyout:not(.blocklyTrashcanFlyout){
+    clip-path:inset(0 0 0 0);transition:clip-path .28s ease
+  }
+  .prac-spike.palette-off .blocklyFlyout:not(.blocklyTrashcanFlyout){
+    clip-path:inset(0 100% 0 0)
+  }
+  .prac-spike.palette-off .blocklyFlyoutScrollbar{display:none}
+  .blocklyFlyoutBackground{fill:#F7F0F8!important;fill-opacity:1!important}
+  .blocklyMainBackground{stroke:none!important}
+  .blocklyToolboxDiv{background:#F7F0F8!important;border-right:1px solid #E0D0EE!important}
+  .blocklyEditableText > .blocklyText{cursor:text}
+
+  /* SPIKE steering dial editor (rendered into Blockly.DropDownDiv) */
+  .cjSteering{display:flex;flex-direction:column;align-items:center;gap:8px;padding:6px 4px}
+  .cjSteeringDial{touch-action:none;cursor:pointer}
+  .cjSteeringRow{display:flex;align-items:center;gap:10px}
+  .cjSteeringValue{
+    min-width:104px;text-align:center;color:#fff;font-weight:800;font-size:13px
+  }
+  .cjSteeringStep{
+    width:30px;height:30px;border-radius:50%;border:none;cursor:pointer;
+    background:rgba(255,255,255,.9);color:#333;font-size:17px;font-weight:900;line-height:1
+  }
+
+  .prac-robot{
+    grid-area:robot;min-width:0;min-height:0;
+    background:radial-gradient(circle at 45% 35%,#f7fff0,#dceee8 60%,#c5ddd2);
+    position:relative
+  }
+  #spikeCanvas{position:absolute;inset:0}
+  #spikeCanvas canvas{width:100%!important;height:100%!important;display:block}
+  .prac-orbit-hint{
+    position:absolute;left:10px;bottom:10px;z-index:2;pointer-events:none;
+    font-size:11px;font-weight:800;color:#2f4a3a;background:rgba(255,255,255,.75);
+    padding:5px 8px;border-radius:999px
+  }
+
+  /* Assistant: docked strip under the editor — never over the canvas or its scrollbar */
+  /* Height follows the content: a percentage cap here fights the auto grid row */
+  .prac-ai{
+    grid-area:assistant;display:none;flex-direction:column;min-height:0;
+    background:#fff;border-top:1.5px solid #D8DEEE
+  }
+  .prac-ai.on{display:flex}
+  .prac-ai-head{
+    display:flex;align-items:center;gap:8px;
+    padding:7px 14px;font-size:13px;color:var(--muted)
+  }
+  .prac-ai-head b{margin-right:auto}
+  .prac-ai-quota{font-size:12px;font-weight:800;color:#9B2A9B;white-space:nowrap}
+  .prac-ai-x{border:0;background:transparent;font-size:20px;line-height:1;color:var(--muted);cursor:pointer}
+  .prac-ai-row input:disabled,.prac-ai-mic:disabled,.prac-ai-send:disabled{opacity:.45;cursor:not-allowed}
+  .prac-ai-log{
+    max-height:min(154px,20vh);overflow-y:auto;padding:0 14px 8px;
+    display:flex;flex-direction:column;gap:6px
+  }
+  .prac-ai-empty{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+  .prac-ai-msg{margin:0;padding:8px 10px;border-radius:12px;font-size:13px;line-height:1.4;max-width:min(560px,92%)}
+  .prac-ai-msg.me{align-self:flex-end;background:#EAF0FF;color:#20375F}
+  .prac-ai-msg.bot{align-self:flex-start;background:#F7F0F8;color:#3A2B45}
+  .prac-ai-msg.busy{opacity:.6}
+  .prac-ai-steps{margin:0;padding-left:18px;font-size:12.5px;line-height:1.45;color:#3A2B45}
+  .prac-ai-apply{
+    align-self:flex-start;border:0;border-radius:999px;padding:7px 13px;
+    font-size:12.5px;font-weight:800;color:#fff;background:#CF63CF;cursor:pointer
+  }
+  .prac-ai-done{margin:0;font-size:12px;font-weight:800;color:#2A7D4F}
+  .prac-ai-levels{display:flex;gap:6px;padding:0 14px 6px}
+  .prac-ai-level{
+    border:1.5px solid #D8DEEE;background:#fff;border-radius:999px;
+    padding:4px 10px;font-size:12px;font-weight:800;color:var(--muted);cursor:pointer
+  }
+  .prac-ai-level.on{border-color:#9B2A9B;color:#9B2A9B;background:#F7F0F8}
+  .prac-ai-actions{display:flex;gap:8px;padding:0 14px 8px;flex-wrap:wrap}
+  .prac-ai-place,.prac-ai-next{
+    border:0;border-radius:999px;padding:7px 13px;cursor:pointer;
+    font-size:12.5px;font-weight:800;color:#fff;background:#CF63CF
+  }
+  .prac-ai-next{background:#fff;color:#9B2A9B;border:1.5px solid #E6D4EA}
+  .prac-ai-row{display:flex;gap:6px;padding:8px 14px 10px}
+  .prac-ai-row input{
+    flex:1;min-width:0;border:1.5px solid #D8DEEE;border-radius:10px;
+    padding:8px 10px;font:inherit;font-size:13px
+  }
+  .prac-ai-mic,.prac-ai-send{
+    flex:0 0 38px;border:1.5px solid #D8DEEE;background:#fff;border-radius:10px;
+    font-size:15px;cursor:pointer
+  }
+  .prac-ai-mic.on{border-color:#E4574C;background:#FDECEA}
+
+  /* Pointing at a palette block: only a glow, transforms break Blockly (§6.6) */
+  @keyframes cjAiPoint{
+    0%,100%{filter:drop-shadow(0 0 1px rgba(255,150,0,.35))}
+    50%{filter:drop-shadow(0 0 11px rgba(255,150,0,.95))}
+  }
+  .cj-ai-point{animation:cjAiPoint 1s ease-in-out infinite}
+
+  .prac-toolbar{
+    grid-area:toolbar;display:flex;align-items:center;gap:10px;
+    padding:10px 14px;border-top:1px solid #D8DEEE;background:#FBFCFF
+  }
+  /* Global .btn is full-width; inside this row buttons must stay inline */
+  .prac-toolbar .btn{
+    width:auto;flex:0 0 auto;min-height:0;padding:9px 14px;font-size:13px
+  }
+  .prac-play{
+    width:56px;height:56px;border-radius:50%;border:none;cursor:pointer;margin-left:auto;
+    background:var(--spike-play);color:#fff;font-size:22px;font-weight:900;
+    box-shadow:0 4px 0 #D4A000
+  }
+  .prac-play:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+  .prac-status{font-weight:800;font-size:13px;color:var(--muted);flex:1;min-width:160px}
+  .prac-status.ok{color:var(--green-d, var(--green))}
+  .prac-status.err{color:var(--red)}
+
+  /* Tablets and small laptops: robot moves under the program instead of squeezing it */
+  @media (max-width:1023px){
+    .prac-spike{
+      grid-template-columns:78px minmax(0,1fr);
+      grid-template-areas:
+        "cats code"
+        "robot robot"
+        "assistant assistant"
+        "toolbar toolbar";
+      grid-template-rows:minmax(200px,1fr) minmax(170px,.55fr) auto auto
+    }
+    /* Card height is fixed, so the open assistant borrows from the two rows above */
+    .prac-spike.ai-on{
+      grid-template-rows:minmax(150px,1fr) minmax(110px,.4fr) auto auto
+    }
+    .prac-ai-log{max-height:min(110px,14vh)}
+    .prac-code-col{border-right:none}
+    .prac-robot{border-top:1px solid #D8DEEE}
+  }
+
+  /* Phones: the category rail becomes a row above the program */
+  @media (max-width:700px){
+    .prac-spike{
+      grid-template-columns:minmax(0,1fr);
+      grid-template-areas:"cats" "code" "robot" "assistant" "toolbar";
+      grid-template-rows:auto minmax(220px,1fr) minmax(160px,.6fr) auto auto
+    }
+    .prac-spike.ai-on{
+      grid-template-rows:auto minmax(160px,1fr) minmax(110px,.45fr) auto auto
+    }
+    .prac-cats{
+      flex-direction:row;flex-wrap:wrap;justify-content:flex-start;
+      width:100%;border-right:none;border-bottom:1px solid #D8DEEE;padding:8px
+    }
+    .prac-ai-log{max-height:110px}
+  }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="overlay"></div>
+<script type="module" src="/src/pages/app/practice.ts"></script>
+</body>
+</html>

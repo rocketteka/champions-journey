@@ -104,6 +104,15 @@ input,textarea,select{font-family:inherit;font-size:15px;color:var(--ink)}
 img{display:block;max-width:100%}
 svg:not(.cj-logo){width:24px;height:24px}
 .btn svg{width:18px;height:18px;flex:none}
+/* GUARD: see SPEC-spike-3d-sim §6.5 — icon sizing above must never reach Blockly's
+   own SVG surfaces, otherwise the workspace and palette collapse to 24x24 px and
+   blocks become invisible and undraggable. */
+.injectionDiv svg,
+.blocklyWidgetDiv svg,
+.blocklyDropDownDiv svg,
+.blocklyTooltipDiv svg,
+svg[class^="blockly"],
+svg[class*=" blockly"]{width:auto;height:auto}
 a{color:var(--purple);text-decoration:none}
 ::-webkit-scrollbar{width:0;height:0}
 

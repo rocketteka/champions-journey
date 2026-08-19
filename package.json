@@ -19,15 +19,20 @@
     "firebase:bootstrap": "node scripts/bootstrap-firestore.mjs",
     "lms:dev": "npm run dev:web --prefix lms & npm run dev:api --prefix lms",
     "test:e2e": "playwright test",
-    "test:e2e:install": "playwright install chromium"
+    "test:e2e:install": "playwright install chromium",
+    "test:ai-proxy": "node tests/ai-proxy.check.mjs"
   },
   "dependencies": {
+    "blockly": "^13.2.1",
     "firebase": "^11.6.0",
+    "js-interpreter": "^6.0.2",
     "serve": "^14.2.6",
+    "three": "^0.185.1",
     "typescript": "^5.8.3",
     "vite": "^6.3.5"
   },
   "devDependencies": {
-    "@playwright/test": "^1.62.1"
+    "@playwright/test": "^1.62.1",
+    "@types/three": "^0.185.4"
   }
 }
