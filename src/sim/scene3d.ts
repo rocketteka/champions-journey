@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import type { ChallengeDef } from './challenges';
 import { createSpikePrimeRobot } from './spike-model';
+import { GRID_SQUARES } from './units';
 import { freshWorldState, type WorldState } from './world';
 
 /** Three.js arena + SPIKE Prime driving base. */
@@ -29,7 +30,8 @@ export class SpikeScene3D {
     this.scene.fog = new THREE.Fog(0xdceee8, 220, 420);
 
     this.camera = new THREE.PerspectiveCamera(38, w / h, 0.5, 800);
-    this.camera.position.set(55, 55, 70);
+    // High enough to count floor squares: one square is one wheel rotation.
+    this.camera.position.set(28, 140, 110);
 
     this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
     this.renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
@@ -108,13 +110,18 @@ export class SpikeScene3D {
       this.wallGroup.remove(c);
       (c as THREE.Mesh).geometry?.dispose?.();
     }
-    const wallMat = new THREE.MeshStandardMaterial({ color: 0x6b7c82, roughness: 0.7 });
+    const wallMat = new THREE.MeshStandardMaterial({ color: 0xc4a35a, roughness: 0.75 });
+    const edgeMat = new THREE.LineBasicMaterial({ color: 0x6b4f24 });
     for (const w of challenge.walls || []) {
-      const mesh = new THREE.Mesh(new THREE.BoxGeometry(w.w, 8, w.h), wallMat);
-      mesh.position.set(w.x + w.w / 2, 4, -(w.y + w.h / 2));
+      const geom = new THREE.BoxGeometry(w.w, 12, w.h);
+      const mesh = new THREE.Mesh(geom, wallMat);
+      mesh.position.set(w.x + w.w / 2, 6, -(w.y + w.h / 2));
       mesh.castShadow = true;
       mesh.receiveShadow = true;
       this.wallGroup.add(mesh);
+      const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geom), edgeMat);
+      edges.position.copy(mesh.position);
+      this.wallGroup.add(edges);
     }
   }
 
@@ -187,26 +194,60 @@ export class SpikeScene3D {
   private addTable(arena: number): void {
     const size = arena * 2 + 40;
     const floorMat = new THREE.MeshStandardMaterial({
-      color: 0xe7f6dc,
+      color: 0xdceee8,
       roughness: 0.92,
-      polygonOffset: true,
-      polygonOffsetFactor: 1,
-      polygonOffsetUnits: 1,
     });
     const floor = new THREE.Mesh(new THREE.PlaneGeometry(size, size), floorMat);
     floor.rotation.x = -Math.PI / 2;
     floor.receiveShadow = true;
     this.scene.add(floor);
 
-    const grid = new THREE.GridHelper(arena * 2, Math.floor(arena / 10), 0x8fcf5a, 0xc5e6a8);
-    grid.position.y = 0.05;
+    const field = arena * 2;
+    const squares = GRID_SQUARES * 2;
+    const mat = new THREE.MeshStandardMaterial({
+      map: checkerboardTexture(squares),
+      roughness: 0.95,
+      polygonOffset: true,
+      polygonOffsetFactor: 1,
+      polygonOffsetUnits: 1,
+    });
+    const fieldMesh = new THREE.Mesh(new THREE.PlaneGeometry(field, field), mat);
+    fieldMesh.rotation.x = -Math.PI / 2;
+    fieldMesh.position.y = 0.02;
+    fieldMesh.receiveShadow = true;
+    this.scene.add(fieldMesh);
+
+    const grid = new THREE.GridHelper(field, squares, 0x4a8c2a, 0x7bb84a);
+    grid.position.y = 0.06;
     this.scene.add(grid);
 
     this.scene.add(
       new THREE.LineSegments(
-        new THREE.EdgesGeometry(new THREE.BoxGeometry(arena * 2, 0.2, arena * 2)),
+        new THREE.EdgesGeometry(new THREE.BoxGeometry(field, 0.2, field)),
         new THREE.LineBasicMaterial({ color: 0x2f6b00 }),
       ),
     );
   }
+}
+
+/** Light/dark squares so a child can count: one square equals GRID_CM. */
+function checkerboardTexture(squares: number): THREE.CanvasTexture {
+  const cell = 32;
+  const canvas = document.createElement('canvas');
+  canvas.width = squares * cell;
+  canvas.height = squares * cell;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) throw new Error('2d context unavailable');
+  for (let y = 0; y < squares; y++) {
+    for (let x = 0; x < squares; x++) {
+      ctx.fillStyle = (x + y) % 2 === 0 ? '#d8efc4' : '#b7d98f';
+      ctx.fillRect(x * cell, y * cell, cell, cell);
+    }
+  }
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.magFilter = THREE.NearestFilter;
+  tex.minFilter = THREE.NearestFilter;
+  tex.needsUpdate = true;
+  return tex;
 }

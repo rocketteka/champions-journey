@@ -65,7 +65,7 @@ test('Put blocks drops the challenge program without calling the model', async (
   await page.locator('#prac-ai-open').click();
   await page.locator('#prac-ai-place').click();
   await expect(page.locator('.prac-ai-done')).toBeVisible();
-  await expect(page.locator('.prac-ai-steps li').last()).toHaveText(/130 см/);
+  await expect(page.locator('.prac-ai-steps li').last()).toHaveText(/6 оборот/);
   await expect(page.locator('.blocklySvg .blocklyBlockCanvas .spike_move')).toHaveCount(1);
 });
 

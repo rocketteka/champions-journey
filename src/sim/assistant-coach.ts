@@ -33,18 +33,31 @@ const steer = (value: number, amount: number): Step => ({
 });
 
 /**
- * Programs that reach the green zone on the matching challenge. Amounts follow
- * the field: 130 cm of travel, a 90° spin is half a rotation at full steering.
+ * Programs that reach the green zone. Distances are in wheel rotations because
+ * one floor square is one rotation. A 90° spin is half a rotation at full steering.
  */
 export function challengeProgram(id: ChallengeId): Step[] {
   if (id === 'turn_and_go') {
-    return [motors, speed, steer(-100, 0.5), fwd(80, 'cm'), steer(100, 0.5), fwd(80, 'cm')];
+    return [
+      motors,
+      speed,
+      steer(-100, 0.5),
+      fwd(3, 'rot'),
+      steer(100, 0.5),
+      fwd(5, 'rot'),
+      steer(100, 0.5),
+      fwd(6, 'rot'),
+      steer(100, 0.5),
+      fwd(5, 'rot'),
+      steer(100, 0.5),
+      fwd(3, 'rot'),
+    ];
   }
   if (id === 'square_path') {
-    const side = [fwd(80, 'cm'), steer(-100, 0.5)];
+    const side = [fwd(3, 'rot'), steer(-100, 0.5)];
     return [motors, speed, ...side, ...side, ...side, ...side];
   }
-  return [motors, speed, fwd(130, 'cm')];
+  return [motors, speed, fwd(6, 'rot')];
 }
 
 const ZERO: Record<ChallengeId, LessonBeat[]> = {
@@ -54,7 +67,7 @@ const ZERO: Record<ChallengeId, LessonBeat[]> = {
       highlight: 'spike_set_motors',
     },
     {
-      say: 'Моторы стоят. Теперь тот же ящик: подсветил «переместить вперёд». Повесь его под моторы и поставь около 130 см — до зелёной зоны.',
+      say: 'Моторы стоят. Теперь тот же ящик: подсветил «переместить вперёд». Повесь его под моторы и поставь 6 оборотов — посчитай квадратики до зелёной зоны: один квадратик = один оборот.',
       highlight: 'spike_move',
     },
     {
@@ -64,15 +77,15 @@ const ZERO: Record<ChallengeId, LessonBeat[]> = {
   ],
   turn_and_go: [
     {
-      say: 'Впереди стенка, прямо ехать нельзя. Сначала моторы: фиолетовый кружок «Движение», подсветил «установить моторы» — под жёлтый.',
+      say: 'Впереди ящик — прямо ехать нельзя, надо объехать. Сначала моторы: фиолетовый кружок «Движение», подсветил «установить моторы» — под жёлтый.',
       highlight: 'spike_set_motors',
     },
     {
-      say: 'Теперь поворот. Подсветил блок с рулём: крути диск влево и поставь пол-оборота. Робот развернётся боком.',
+      say: 'Посчитай квадратики вокруг ящика: один квадратик = один оборот колеса. Сначала поворот: подсветил блок с рулём, крути диск влево, пол-оборота.',
       highlight: 'spike_move_steer',
     },
     {
-      say: 'После поворота добавь «переместить вперёд». Дальше ещё один поворот и ещё кусок вперёд — или нажми «Поставить блоки».',
+      say: 'Объедь ящик кругом и вернись на старт. Посчитай квадратики: 3, потом 5, потом 6, потом 5, потом 3. Или нажми «Поставить блоки».',
       highlight: 'spike_move',
     },
   ],
@@ -82,7 +95,7 @@ const ZERO: Record<ChallengeId, LessonBeat[]> = {
       highlight: 'spike_set_motors',
     },
     {
-      say: 'Дальше пара: «переместить вперёд» на 80 см и руль влево на пол-оборота. Эту пару повтори четыре раза. Циклов пока нет — копируй руками.',
+      say: 'Дальше пара: «переместить вперёд» на 3 оборота (три квадратика) и руль влево на пол-оборота. Эту пару повтори четыре раза. Циклов пока нет — копируй руками.',
       highlight: 'spike_move',
     },
     {
@@ -95,19 +108,19 @@ const ZERO: Record<ChallengeId, LessonBeat[]> = {
 const HINT: Record<ChallengeId, LessonBeat[]> = {
   drive_forward: [
     {
-      say: 'Один блок моторов и один «вперёд» до зелёной зоны. Я подсветил моторы.',
+      say: 'Посчитай квадратики до зелёной зоны и поставь столько оборотов. Я подсветил моторы.',
       highlight: 'spike_set_motors',
     },
   ],
   turn_and_go: [
     {
-      say: 'Стенка прямо: сначала руль, потом ехать. Подсветил поворот.',
+      say: 'Ящик прямо: объедь кругом и вернись на зелёную зону. Сначала руль, потом ехать. Подсветил поворот.',
       highlight: 'spike_move_steer',
     },
   ],
   square_path: [
     {
-      say: 'Четыре стороны: вперёд и поворот, без цикла. Подсветил «вперёд».',
+      say: 'Четыре стороны по три квадратика: вперёд и поворот, без цикла. Подсветил «вперёд».',
       highlight: 'spike_move',
     },
   ],

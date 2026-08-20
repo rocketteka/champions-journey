@@ -1,5 +1,7 @@
 /** Spike Prime movement challenges for practice. */
 
+import { ARENA_CM, GRID_CM, sq } from './units';
+
 export type ChallengeId = 'drive_forward' | 'turn_and_go' | 'square_path';
 
 export type ChallengeDef = {
@@ -13,6 +15,8 @@ export type ChallengeDef = {
   timeLimitMs: number;
 };
 
+const GOAL_R = 0.7 * GRID_CM;
+
 export const CHALLENGES: ChallengeDef[] = [
   {
     id: 'drive_forward',
@@ -22,32 +26,34 @@ export const CHALLENGES: ChallengeDef[] = [
       kk: 'Алға қозғалу',
     },
     hint: {
-      ru: 'Установи моторы, затем «переместить ↑ на … обороты» до зелёной зоны.',
-      en: 'Set motors, then move forward by rotations to the green zone.',
-      kk: 'Моторларды орнатып, ↑ бойынша айналыммен жасыл аймаққа жет.',
+      ru: 'Один квадратик поля — один оборот колеса. Посчитай квадратики до зелёной зоны.',
+      en: 'One floor square is one wheel rotation. Count the squares to the green zone.',
+      kk: 'Бір шаршы — бір дөңгелек айналымы. Жасыл аймаққа дейін шаршыларды сана.',
     },
-    start: { x: -60, y: 0, heading: 0 },
-    goal: { x: 70, y: 0, r: 22 },
-    arena: 120,
+    // Centres of squares: six squares east from −3.5 to +2.5.
+    start: { x: sq(-3.5), y: sq(0.5), heading: 0 },
+    goal: { x: sq(2.5), y: sq(0.5), r: GOAL_R },
+    arena: ARENA_CM,
     timeLimitMs: 30000,
   },
   {
     id: 'turn_and_go',
     title: {
-      ru: 'Поворот и путь',
-      en: 'Turn and go',
-      kk: 'Бұрылу және жол',
+      ru: 'Вокруг прямоугольника',
+      en: 'Around the rectangle',
+      kk: 'Тіктөртбұрышты айналу',
     },
     hint: {
-      ru: 'Сначала поверни (влево/вправо в блоке переместить), потом едь вперёд.',
-      en: 'Steer left/right in the move block, then go forward.',
-      kk: 'Алдымен бұрыл, содан кейін алға жүр.',
+      ru: 'Зелёная зона там же, где старт. Один квадратик = один оборот. Объедь ящик кругом и вернись.',
+      en: 'The green zone is the start. One square = one rotation. Drive all the way around the box and come back.',
+      kk: 'Жасыл аймақ стартпен бір жерде. Бір шаршы = бір айналым. Жәшікті айналып, қайтып кел.',
     },
-    start: { x: 0, y: -70, heading: 90 },
-    goal: { x: -70, y: 0, r: 22 },
-    walls: [{ x: -20, y: -40, w: 40, h: 16 }],
-    arena: 120,
-    timeLimitMs: 40000,
+    // South of a 3×2 box. Start = finish: full loop 3 west, 5 north, 6 east, 5 south, 3 west.
+    start: { x: sq(0.5), y: sq(-2.5), heading: 90 },
+    goal: { x: sq(0.5), y: sq(-2.5), r: GRID_CM },
+    walls: [{ x: sq(-1), y: sq(-1), w: sq(3), h: sq(2) }],
+    arena: ARENA_CM,
+    timeLimitMs: 60000,
   },
   {
     id: 'square_path',
@@ -57,13 +63,13 @@ export const CHALLENGES: ChallengeDef[] = [
       kk: 'Шаршы маршрут',
     },
     hint: {
-      ru: 'Чередуй вперёд и поворот (без циклов — повтори блоки вручную).',
-      en: 'Alternate forward and turn (no loops — repeat blocks by hand).',
-      kk: 'Алға және бұрылысты кезектестір (циклсіз).',
+      ru: 'Один квадратик = один оборот. Четыре стороны по 3 квадратика, после каждой — поворот. Циклов нет.',
+      en: 'One square = one rotation. Four sides of 3 squares, turn after each. No loops.',
+      kk: 'Бір шаршы = бір айналым. Әр қабырға 3 шаршы, әр жолы бұрылыс. Цикл жоқ.',
     },
-    start: { x: -40, y: -40, heading: 0 },
-    goal: { x: -40, y: -40, r: 28 },
-    arena: 120,
+    start: { x: sq(-1.5), y: sq(-1.5), heading: 0 },
+    goal: { x: sq(-1.5), y: sq(-1.5), r: 1.2 * GRID_CM },
+    arena: ARENA_CM,
     timeLimitMs: 60000,
   },
 ];

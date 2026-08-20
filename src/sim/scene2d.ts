@@ -1,4 +1,5 @@
 import type { ChallengeDef } from './challenges';
+import { GRID_CM } from './units';
 import type { WorldState } from './world';
 
 /**
@@ -46,20 +47,29 @@ export class SpikeScene2D {
     const oy = h / 2;
 
     ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = '#E7F6DC';
+    ctx.fillStyle = '#dceee8';
     ctx.fillRect(0, 0, w, h);
 
-    // Grid
-    ctx.strokeStyle = '#C5E6A8';
+    const g = GRID_CM;
+    const n = Math.round(arena / g);
+    for (let ix = -n; ix < n; ix++) {
+      for (let iy = -n; iy < n; iy++) {
+        ctx.fillStyle = (ix + iy) % 2 === 0 ? '#d8efc4' : '#b7d98f';
+        ctx.fillRect(ox + ix * g * scale, oy - (iy + 1) * g * scale, g * scale, g * scale);
+      }
+    }
+
+    ctx.strokeStyle = '#7bb84a';
     ctx.lineWidth = 1;
-    for (let i = -arena; i <= arena; i += 20) {
+    for (let i = -n; i <= n; i++) {
+      const p = i * g * scale;
       ctx.beginPath();
-      ctx.moveTo(ox + i * scale, oy - arena * scale);
-      ctx.lineTo(ox + i * scale, oy + arena * scale);
+      ctx.moveTo(ox + p, oy - arena * scale);
+      ctx.lineTo(ox + p, oy + arena * scale);
       ctx.stroke();
       ctx.beginPath();
-      ctx.moveTo(ox - arena * scale, oy - i * scale);
-      ctx.lineTo(ox + arena * scale, oy - i * scale);
+      ctx.moveTo(ox - arena * scale, oy - p);
+      ctx.lineTo(ox + arena * scale, oy - p);
       ctx.stroke();
     }
 
@@ -74,23 +84,23 @@ export class SpikeScene2D {
     );
 
     // Goal
-    const g = this.challenge.goal;
+    const goal = this.challenge.goal;
     ctx.beginPath();
     ctx.fillStyle = 'rgba(88,204,2,0.35)';
-    ctx.arc(ox + g.x * scale, oy - g.y * scale, g.r * scale, 0, Math.PI * 2);
+    ctx.arc(ox + goal.x * scale, oy - goal.y * scale, goal.r * scale, 0, Math.PI * 2);
     ctx.fill();
     ctx.strokeStyle = '#46a302';
     ctx.stroke();
 
     // Walls
-    ctx.fillStyle = '#6b7c82';
+    ctx.fillStyle = '#c4a35a';
+    ctx.strokeStyle = '#6b4f24';
+    ctx.lineWidth = 1.5;
     for (const wall of this.challenge.walls || []) {
-      ctx.fillRect(
-        ox + wall.x * scale,
-        oy - (wall.y + wall.h) * scale,
-        wall.w * scale,
-        wall.h * scale,
-      );
+      const wx = ox + wall.x * scale;
+      const wy = oy - (wall.y + wall.h) * scale;
+      ctx.fillRect(wx, wy, wall.w * scale, wall.h * scale);
+      ctx.strokeRect(wx, wy, wall.w * scale, wall.h * scale);
     }
 
     // Path

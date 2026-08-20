@@ -398,7 +398,7 @@ export function defaultStartBlocks(): string {
             <next>
               <block type="spike_move">
                 <field name="DIR">fwd</field>
-                <field name="AMOUNT">8</field>
+                <field name="AMOUNT">6</field>
                 <field name="UNIT">rot</field>
               </block>
             </next>

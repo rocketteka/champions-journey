@@ -377,3 +377,56 @@ for (const width of [1440, 1280, 1024, 900, 768]) {
     expect(play.y + play.height).toBeLessThanOrEqual(nav.y);
   });
 }
+
+test('one floor square is one wheel rotation, challenge 2 goes around the box', async ({
+  page,
+}) => {
+  test.setTimeout(60_000);
+  await page.goto(
+    '/app/practice.html?lesson=w1l1&track=fund&ch=w1&title=SPIKE&challenge=turn_and_go',
+  );
+  await page.waitForFunction(() => !!window.__sim);
+
+  const grid = await page.evaluate(() => window.__sim!.gridCm());
+  expect(grid).toBeCloseTo(17.6, 5);
+  await expect(page.locator('.prac-chip.on')).toHaveText('Вокруг прямоугольника');
+
+  const through = await page.evaluate(async () => {
+    window.__sim!.reset();
+    await window.__sim!.move('fwd', 4, 'rot');
+    return window.__sim!.getState();
+  });
+  expect(through.failed).toBe(true);
+  expect(through.won).toBe(false);
+
+  const halfway = await page.evaluate(async () => {
+    window.__sim!.reset();
+    await window.__sim!.moveSteer(-100, 0.5, 'rot');
+    await window.__sim!.move('fwd', 3, 'rot');
+    await window.__sim!.moveSteer(100, 0.5, 'rot');
+    await window.__sim!.move('fwd', 5, 'rot');
+    await window.__sim!.moveSteer(100, 0.5, 'rot');
+    await window.__sim!.move('fwd', 3, 'rot');
+    return window.__sim!.getState();
+  });
+  expect(halfway.failed).toBe(false);
+  expect(halfway.won).toBe(false);
+
+  const around = await page.evaluate(async () => {
+    window.__sim!.reset();
+    await window.__sim!.moveSteer(-100, 0.5, 'rot');
+    await window.__sim!.move('fwd', 3, 'rot');
+    await window.__sim!.moveSteer(100, 0.5, 'rot');
+    await window.__sim!.move('fwd', 5, 'rot');
+    await window.__sim!.moveSteer(100, 0.5, 'rot');
+    await window.__sim!.move('fwd', 6, 'rot');
+    await window.__sim!.moveSteer(100, 0.5, 'rot');
+    await window.__sim!.move('fwd', 5, 'rot');
+    await window.__sim!.moveSteer(100, 0.5, 'rot');
+    await window.__sim!.move('fwd', 3, 'rot');
+    return window.__sim!.getState();
+  });
+  expect(around.failed).toBe(false);
+  expect(around.won).toBe(true);
+});
+

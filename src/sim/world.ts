@@ -1,4 +1,5 @@
 import type { ChallengeDef } from './challenges';
+import { CM_PER_ROT } from './units';
 
 export type RobotPose = { x: number; y: number; heading: number };
 
@@ -36,8 +37,6 @@ type Anim =
   | { kind: 'wait'; remaining: number; resolve: () => void };
 
 const ROBOT_R = 14;
-/** Approximate cm per wheel rotation (SPIKE large wheel ~17.6 cm). */
-const CM_PER_ROT = 17.6;
 /** Distance between wheel contact points, cm (SPIKE driving base). */
 const TRACK_WIDTH_CM = 11.2;
 /** SPIKE medium/large motor top speed, deg/s at 100%. */
@@ -86,10 +85,12 @@ export class SpikeWorld {
   private keepAlive = false;
   private onChange: (() => void) | null = null;
   private onFrame: ((state: WorldState, dt: number) => void) | null = null;
+  private around = { west: false, east: false, north: false, south: false };
 
   constructor(challenge: ChallengeDef) {
     this.challenge = challenge;
     this.state = this.freshState();
+    this.noteAround(this.state.robot.x, this.state.robot.y);
   }
 
   onUpdate(fn: () => void): void {
@@ -108,6 +109,8 @@ export class SpikeWorld {
       r();
     }
     this.state = this.freshState();
+    this.around = { west: false, east: false, north: false, south: false };
+    this.noteAround(this.state.robot.x, this.state.robot.y);
     this.onFrame?.(this.state, 0);
     this.onChange?.();
   }
@@ -343,6 +346,7 @@ export class SpikeWorld {
         }
         this.state.robot.x = nx;
         this.state.robot.y = ny;
+        this.noteAround(nx, ny);
         this.state.path.push({ x: nx, y: ny });
         if (this.state.path.length > 500) this.state.path.shift();
       }
@@ -372,6 +376,7 @@ export class SpikeWorld {
     this.state.robot.x = nx;
     this.state.robot.y = ny;
     this.state.wheelAngle += (step / 5.6) * a.dir;
+    this.noteAround(nx, ny);
     this.state.path.push({ x: nx, y: ny });
     if (this.state.path.length > 500) this.state.path.shift();
     a.remaining -= step;
@@ -389,9 +394,26 @@ export class SpikeWorld {
     const dy = this.state.robot.y - g.y;
     if (Math.hypot(dx, dy) > g.r) return;
     if (this.challenge.id === 'square_path' && this.state.path.length < 40) return;
+    if (this.challenge.id === 'turn_and_go' && !this.wentAroundWalls()) return;
     this.state.won = true;
     this.state.message = 'win';
     this.onChange?.();
+  }
+
+  /** True once the robot has been on all four sides of the box (a full lap). */
+  private wentAroundWalls(): boolean {
+    if (!this.challenge.walls?.length) return this.state.path.length >= 40;
+    const a = this.around;
+    return a.west && a.east && a.north && a.south;
+  }
+
+  private noteAround(x: number, y: number): void {
+    for (const w of this.challenge.walls || []) {
+      if (x < w.x) this.around.west = true;
+      if (x > w.x + w.w) this.around.east = true;
+      if (y < w.y) this.around.south = true;
+      if (y > w.y + w.h) this.around.north = true;
+    }
   }
 
   private hitsWall(x: number, y: number): boolean {

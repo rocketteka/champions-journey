@@ -18,6 +18,7 @@ import { runSpikeProgram } from '@/sim/runner';
 import { SpikeScene3D } from '@/sim/scene3d';
 import { spikeScratchTheme } from '@/sim/scratch-theme';
 import { SpikeWorld } from '@/sim/world';
+import { GRID_CM } from '@/sim/units';
 import {
   AssistantError,
   askAssistant,
@@ -44,10 +45,12 @@ import { listenOnce, micSupported, speak, stopSpeaking } from '@/sim/assistant-v
 type SimDebugApi = {
   getPose: () => { x: number; y: number; heading: number };
   getState: () => { won: boolean; failed: boolean; speed: number; motorPair: string };
+  move: (dir: string, amount: number, unit: string) => Promise<void>;
   moveSteer: (steering: number, amount: number, unit: string) => Promise<void>;
   runMotor: (port: string, spin: number, amount: number, unit: string) => Promise<void>;
   setDrivePorts: (left: string, right: string) => void;
   reset: () => void;
+  gridCm: () => number;
 };
 
 /** DEV-only handle so tests can drive the assistant without a microphone. */
@@ -693,6 +696,7 @@ whenReady(() => {
         speed: world.state.speed,
         motorPair: world.state.motorPair,
       }),
+      move: (dir, amount, unit) => world.move(dir, amount, unit),
       moveSteer: (steering, amount, unit) => world.moveSteer(steering, amount, unit),
       runMotor: (port, spin, amount, unit) => world.runMotor(port, spin, amount, unit),
       setDrivePorts: (left, right) => world.setDrivePorts(left, right),
@@ -700,6 +704,7 @@ whenReady(() => {
         world.reset(challenge);
         scene?.sync(world.state, 0);
       },
+      gridCm: () => GRID_CM,
     };
     window.__ai = {
       ask: (question) => askAi(question),
