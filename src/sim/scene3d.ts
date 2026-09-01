@@ -3,6 +3,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import type { ChallengeDef } from './challenges';
 import { createSpikePrimeRobot } from './spike-model';
 import { GRID_SQUARES } from './units';
+import { makeChessboardCanvas } from './mat';
 import { freshWorldState, type WorldState } from './world';
 
 /** Three.js arena + SPIKE Prime driving base. */
@@ -16,6 +17,10 @@ export class SpikeScene3D {
   private pathPositions: Float32Array;
   private goalMesh: THREE.Mesh;
   private wallGroup = new THREE.Group();
+  private starGroup = new THREE.Group();
+  private starMeshes: THREE.Mesh[] = [];
+  private starGeom: THREE.BufferGeometry | null = null;
+  private starMat: THREE.Material | null = null;
   private host: HTMLElement;
   private disposed = false;
   private sizeWatch: ResizeObserver | null = null;
@@ -56,6 +61,7 @@ export class SpikeScene3D {
     this.addLights();
     this.addTable(challenge.arena);
     this.scene.add(this.wallGroup);
+    this.scene.add(this.starGroup);
 
     this.goalMesh = new THREE.Mesh(
       new THREE.CylinderGeometry(1, 1, 0.4, 48),
@@ -123,6 +129,23 @@ export class SpikeScene3D {
       edges.position.copy(mesh.position);
       this.wallGroup.add(edges);
     }
+
+    this.clearStars();
+    this.starGeom = makeStarGeometry();
+    this.starMat = new THREE.MeshStandardMaterial({
+      color: 0xffc800,
+      emissive: 0x5a3a00,
+      emissiveIntensity: 0.35,
+      metalness: 0.4,
+      roughness: 0.32,
+    });
+    for (const s of challenge.stars) {
+      const mesh = new THREE.Mesh(this.starGeom, this.starMat);
+      mesh.castShadow = true;
+      mesh.position.set(s.x, 5.2, -s.y);
+      this.starGroup.add(mesh);
+      this.starMeshes.push(mesh);
+    }
   }
 
   sync(state: WorldState, _dt: number): void {
@@ -147,6 +170,13 @@ export class SpikeScene3D {
     attr.needsUpdate = true;
     this.pathLine.geometry.setDrawRange(0, n);
 
+    for (let i = 0; i < this.starMeshes.length; i++) {
+      const mesh = this.starMeshes[i];
+      const taken = Boolean(state.starTaken[i]);
+      mesh.visible = !taken;
+      if (!taken) mesh.rotation.y += _dt * 1.4;
+    }
+
     const target = new THREE.Vector3(x, 0, -y);
     this.controls.target.lerp(target, 0.04);
     this.controls.update();
@@ -159,6 +189,7 @@ export class SpikeScene3D {
     this.sizeWatch?.disconnect();
     this.sizeWatch = null;
     this.controls.dispose();
+    this.clearStars();
     this.renderer.dispose();
     if (this.renderer.domElement.parentElement === this.host) {
       this.host.removeChild(this.renderer.domElement);
@@ -174,6 +205,17 @@ export class SpikeScene3D {
     this.renderer.setSize(w, h, false);
     this.renderer.render(this.scene, this.camera);
   };
+
+  private clearStars(): void {
+    while (this.starGroup.children.length) {
+      this.starGroup.remove(this.starGroup.children[0]);
+    }
+    this.starGeom?.dispose();
+    this.starMat?.dispose();
+    this.starGeom = null;
+    this.starMat = null;
+    this.starMeshes = [];
+  }
 
   private addLights(): void {
     this.scene.add(new THREE.AmbientLight(0xffffff, 0.55));
@@ -193,23 +235,27 @@ export class SpikeScene3D {
 
   private addTable(arena: number): void {
     const size = arena * 2 + 40;
-    const floorMat = new THREE.MeshStandardMaterial({
-      color: 0xdceee8,
-      roughness: 0.92,
-    });
-    const floor = new THREE.Mesh(new THREE.PlaneGeometry(size, size), floorMat);
+    const field = arena * 2;
+    const squares = GRID_SQUARES * 2;
+
+    // Rim only: sit well below the mat so a top-down camera never hits this instead.
+    const floor = new THREE.Mesh(
+      new THREE.PlaneGeometry(size, size),
+      new THREE.MeshStandardMaterial({ color: 0xc5d4c0, roughness: 0.95 }),
+    );
     floor.rotation.x = -Math.PI / 2;
+    floor.position.y = -0.4;
     floor.receiveShadow = true;
     this.scene.add(floor);
 
-    const field = arena * 2;
-    const squares = GRID_SQUARES * 2;
+    const tex = new THREE.CanvasTexture(makeChessboardCanvas(squares));
+    tex.colorSpace = THREE.SRGBColorSpace;
+    tex.anisotropy = Math.min(8, this.renderer.capabilities.getMaxAnisotropy());
+    tex.needsUpdate = true;
     const mat = new THREE.MeshStandardMaterial({
-      map: checkerboardTexture(squares),
-      roughness: 0.95,
-      polygonOffset: true,
-      polygonOffsetFactor: 1,
-      polygonOffsetUnits: 1,
+      map: tex,
+      roughness: 0.88,
+      side: THREE.DoubleSide,
     });
     const fieldMesh = new THREE.Mesh(new THREE.PlaneGeometry(field, field), mat);
     fieldMesh.rotation.x = -Math.PI / 2;
@@ -217,8 +263,8 @@ export class SpikeScene3D {
     fieldMesh.receiveShadow = true;
     this.scene.add(fieldMesh);
 
-    const grid = new THREE.GridHelper(field, squares, 0x4a8c2a, 0x7bb84a);
-    grid.position.y = 0.06;
+    const grid = new THREE.GridHelper(field, squares, 0x3d5c24, 0x6a8f40);
+    grid.position.y = 0.03;
     this.scene.add(grid);
 
     this.scene.add(
@@ -230,24 +276,26 @@ export class SpikeScene3D {
   }
 }
 
-/** Light/dark squares so a child can count: one square equals GRID_CM. */
-function checkerboardTexture(squares: number): THREE.CanvasTexture {
-  const cell = 32;
-  const canvas = document.createElement('canvas');
-  canvas.width = squares * cell;
-  canvas.height = squares * cell;
-  const ctx = canvas.getContext('2d');
-  if (!ctx) throw new Error('2d context unavailable');
-  for (let y = 0; y < squares; y++) {
-    for (let x = 0; x < squares; x++) {
-      ctx.fillStyle = (x + y) % 2 === 0 ? '#d8efc4' : '#b7d98f';
-      ctx.fillRect(x * cell, y * cell, cell, cell);
-    }
+function makeStarGeometry(): THREE.ExtrudeGeometry {
+  const outer = 4.6;
+  const inner = 1.9;
+  const shape = new THREE.Shape();
+  for (let i = 0; i < 10; i++) {
+    const r = i % 2 === 0 ? outer : inner;
+    const a = -Math.PI / 2 + (i * Math.PI) / 5;
+    const x = Math.cos(a) * r;
+    const y = Math.sin(a) * r;
+    if (i === 0) shape.moveTo(x, y);
+    else shape.lineTo(x, y);
   }
-  const tex = new THREE.CanvasTexture(canvas);
-  tex.colorSpace = THREE.SRGBColorSpace;
-  tex.magFilter = THREE.NearestFilter;
-  tex.minFilter = THREE.NearestFilter;
-  tex.needsUpdate = true;
-  return tex;
+  shape.closePath();
+  const geom = new THREE.ExtrudeGeometry(shape, {
+    depth: 1.7,
+    bevelEnabled: true,
+    bevelThickness: 0.22,
+    bevelSize: 0.18,
+    bevelSegments: 1,
+  });
+  geom.center();
+  return geom;
 }

@@ -11,6 +11,8 @@ export type ChallengeDef = {
   start: { x: number; y: number; heading: number };
   goal: { x: number; y: number; r: number };
   walls?: Array<{ x: number; y: number; w: number; h: number }>;
+  /** Pickup stars on the intended path, every other square. */
+  stars: Array<{ x: number; y: number }>;
   arena: number;
   timeLimitMs: number;
 };
@@ -33,6 +35,12 @@ export const CHALLENGES: ChallengeDef[] = [
     // Centres of squares: six squares east from −3.5 to +2.5.
     start: { x: sq(-3.5), y: sq(0.5), heading: 0 },
     goal: { x: sq(2.5), y: sq(0.5), r: GOAL_R },
+    // Every other cell on the 6-square run: 1st, 3rd, 5th.
+    stars: [
+      { x: sq(-2.5), y: sq(0.5) },
+      { x: sq(-0.5), y: sq(0.5) },
+      { x: sq(1.5), y: sq(0.5) },
+    ],
     arena: ARENA_CM,
     timeLimitMs: 30000,
   },
@@ -48,10 +56,16 @@ export const CHALLENGES: ChallengeDef[] = [
       en: 'The green zone is the start. One square = one rotation. Drive all the way around the box and come back.',
       kk: 'Жасыл аймақ стартпен бір жерде. Бір шаршы = бір айналым. Жәшікті айналып, қайтып кел.',
     },
-    // South of a 3×2 box. Start = finish: full loop 3 west, 5 north, 6 east, 5 south, 3 west.
-    start: { x: sq(0.5), y: sq(-2.5), heading: 90 },
+    // South of a 3×2 box, already facing west. Loop: 3 west, 5 north, 6 east, 5 south, 3 west.
+    start: { x: sq(0.5), y: sq(-2.5), heading: 180 },
     goal: { x: sq(0.5), y: sq(-2.5), r: GRID_CM },
     walls: [{ x: sq(-1), y: sq(-1), w: sq(3), h: sq(2) }],
+    // Every other cell around the box (south, west, north).
+    stars: [
+      { x: sq(-1.5), y: sq(-2.5) },
+      { x: sq(-2.5), y: sq(0.5) },
+      { x: sq(0.5), y: sq(2.5) },
+    ],
     arena: ARENA_CM,
     timeLimitMs: 60000,
   },
@@ -69,6 +83,11 @@ export const CHALLENGES: ChallengeDef[] = [
     },
     start: { x: sq(-1.5), y: sq(-1.5), heading: 0 },
     goal: { x: sq(-1.5), y: sq(-1.5), r: 1.2 * GRID_CM },
+    stars: [
+      { x: sq(-0.5), y: sq(-1.5) },
+      { x: sq(1.5), y: sq(-0.5) },
+      { x: sq(0.5), y: sq(1.5) },
+    ],
     arena: ARENA_CM,
     timeLimitMs: 60000,
   },

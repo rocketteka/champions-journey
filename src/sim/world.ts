@@ -20,6 +20,8 @@ export type WorldState = {
   message: string;
   path: Array<{ x: number; y: number }>;
   wheelAngle: number;
+  starTaken: boolean[];
+  starsGot: number;
 };
 
 type Anim =
@@ -37,6 +39,8 @@ type Anim =
   | { kind: 'wait'; remaining: number; resolve: () => void };
 
 const ROBOT_R = 14;
+/** Touch a pickup when the robot centre is this close, cm. */
+const STAR_TAKE_R = 12;
 /** Distance between wheel contact points, cm (SPIKE driving base). */
 const TRACK_WIDTH_CM = 11.2;
 /** SPIKE medium/large motor top speed, deg/s at 100%. */
@@ -73,6 +77,8 @@ export function freshWorldState(challenge: ChallengeDef): WorldState {
     message: '',
     path: [{ x: s.x, y: s.y }],
     wheelAngle: 0,
+    starTaken: (challenge.stars || []).map(() => false),
+    starsGot: 0,
   };
 }
 
@@ -347,6 +353,7 @@ export class SpikeWorld {
         this.state.robot.x = nx;
         this.state.robot.y = ny;
         this.noteAround(nx, ny);
+        this.collectStars(nx, ny);
         this.state.path.push({ x: nx, y: ny });
         if (this.state.path.length > 500) this.state.path.shift();
       }
@@ -377,6 +384,7 @@ export class SpikeWorld {
     this.state.robot.y = ny;
     this.state.wheelAngle += (step / 5.6) * a.dir;
     this.noteAround(nx, ny);
+    this.collectStars(nx, ny);
     this.state.path.push({ x: nx, y: ny });
     if (this.state.path.length > 500) this.state.path.shift();
     a.remaining -= step;
@@ -385,6 +393,20 @@ export class SpikeWorld {
       a.resolve();
       this.checkGoal();
     }
+  }
+
+  private collectStars(x: number, y: number): void {
+    const list = this.challenge.stars || [];
+    let got = false;
+    for (let i = 0; i < list.length; i++) {
+      if (this.state.starTaken[i]) continue;
+      const s = list[i];
+      if (Math.hypot(x - s.x, y - s.y) > STAR_TAKE_R) continue;
+      this.state.starTaken[i] = true;
+      this.state.starsGot += 1;
+      got = true;
+    }
+    if (got) this.onChange?.();
   }
 
   private checkGoal(): void {

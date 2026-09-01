@@ -285,7 +285,7 @@ test('curtain hides the palette and gives the room back', async ({ page }) => {
 
   const toggle = page.locator('#prac-palette');
   const palette = page.locator(PALETTE);
-  await expect(toggle).toHaveText('Скрыть блоки');
+  await expect(toggle).toHaveAttribute('aria-label', 'Скрыть блоки');
   await expect(palette).toBeVisible();
 
   const blocks = page.locator('.blocklySvg .blocklyBlockCanvas .blocklyDraggable');
@@ -293,7 +293,7 @@ test('curtain hides the palette and gives the room back', async ({ page }) => {
 
   await toggle.click();
   await expect(palette).toBeHidden();
-  await expect(toggle).toHaveText('Показать блоки');
+  await expect(toggle).toHaveAttribute('aria-label', 'Показать блоки');
   // The freed strip belongs to the canvas now, so nothing there deletes blocks.
   await expect(blocks).toHaveCount(before);
   await expect(page.locator('.prac-spike')).toHaveClass(/palette-off/);
@@ -301,7 +301,7 @@ test('curtain hides the palette and gives the room back', async ({ page }) => {
   // A category circle brings the blocks back, same as the toggle.
   await page.locator('.prac-cat', { hasText: 'Движение' }).click();
   await expect(palette).toBeVisible();
-  await expect(toggle).toHaveText('Скрыть блоки');
+  await expect(toggle).toHaveAttribute('aria-label', 'Скрыть блоки');
   await expect(page.locator(`${PALETTE} .blocklyDraggable`).first()).toBeVisible();
 
   await toggle.click();
@@ -393,6 +393,7 @@ test('one floor square is one wheel rotation, challenge 2 goes around the box', 
 
   const through = await page.evaluate(async () => {
     window.__sim!.reset();
+    await window.__sim!.moveSteer(100, 0.5, 'rot');
     await window.__sim!.move('fwd', 4, 'rot');
     return window.__sim!.getState();
   });
@@ -401,7 +402,6 @@ test('one floor square is one wheel rotation, challenge 2 goes around the box', 
 
   const halfway = await page.evaluate(async () => {
     window.__sim!.reset();
-    await window.__sim!.moveSteer(-100, 0.5, 'rot');
     await window.__sim!.move('fwd', 3, 'rot');
     await window.__sim!.moveSteer(100, 0.5, 'rot');
     await window.__sim!.move('fwd', 5, 'rot');
@@ -414,7 +414,6 @@ test('one floor square is one wheel rotation, challenge 2 goes around the box', 
 
   const around = await page.evaluate(async () => {
     window.__sim!.reset();
-    await window.__sim!.moveSteer(-100, 0.5, 'rot');
     await window.__sim!.move('fwd', 3, 'rot');
     await window.__sim!.moveSteer(100, 0.5, 'rot');
     await window.__sim!.move('fwd', 5, 'rot');
@@ -428,5 +427,63 @@ test('one floor square is one wheel rotation, challenge 2 goes around the box', 
   });
   expect(around.failed).toBe(false);
   expect(around.won).toBe(true);
+});
+
+test('stars on the path disappear and count as the practice grade', async ({ page }) => {
+  await openPractice(page);
+  await page.waitForFunction(() => !!window.__sim);
+  await expect(page.locator('#prac-star-hud')).toContainText('0/3');
+
+  const one = await page.evaluate(async () => {
+    window.__sim!.reset();
+    await window.__sim!.move('fwd', 2, 'rot');
+    return window.__sim!.getState();
+  });
+  expect(one.failed).toBe(false);
+  expect(one.starsGot).toBe(1);
+  await expect(page.locator('#prac-star-hud')).toContainText('1/3');
+
+  const done = await page.evaluate(async () => {
+    await window.__sim!.move('fwd', 4, 'rot');
+    return window.__sim!.getState();
+  });
+  expect(done.failed).toBe(false);
+  expect(done.won).toBe(true);
+  expect(done.starsGot).toBe(3);
+  await expect(page.locator('#prac-star-hud')).toContainText('3/3');
+});
+
+test('a finished run shows the result cover with retry and next', async ({ page }) => {
+  await openPractice(page);
+  await page.locator('#prac-run').click();
+  await expect(page.locator('#prac-result')).toBeVisible({ timeout: 25_000 });
+  await expect(page.locator('#prac-result-title')).toHaveText('Отлично!');
+  await expect(page.locator('.prac-star.on')).toHaveCount(3);
+  await expect(page.locator('#prac-result-sub')).toHaveText('Собрано 3 из 3');
+  await expect(page.locator('#prac-result-next')).toBeVisible();
+  await expect(page.locator('.prac-result-end .prac-candy')).toHaveCount(3);
+
+  await page.locator('.prac-candy[title="Повторить задание"]').click();
+  await expect(page.locator('#prac-result')).toBeHidden();
+});
+
+test('a finished miss on challenge 2 shows the fail cover without a next-level button', async ({ page }) => {
+  await page.goto(
+    '/app/practice.html?lesson=w1l1&track=fund&ch=w1&title=SPIKE&challenge=turn_and_go',
+  );
+  await page.waitForSelector(`${PALETTE} .blocklyDraggable`, { timeout: 20_000 });
+  await page.locator('#prac-run').click();
+  await expect(page.locator('#prac-result.fail')).toBeVisible({ timeout: 25_000 });
+  await expect(page.locator('#prac-result-title')).toHaveText('Ещё раз!');
+  await expect(page.locator('.prac-star.on')).toHaveCount(1);
+  await expect(page.locator('#prac-result-sub')).toHaveText('Собрано 1 из 3');
+
+  await expect(page.locator('#prac-result-next')).toBeHidden();
+
+  await page.locator('.prac-candy[title="Выбор задания"]').click();
+  await expect(page.locator('.prac-level')).toHaveCount(3);
+  await expect(page.locator('.prac-level[data-n="3"]')).toBeDisabled();
+  await page.locator('.prac-level[data-n="3"]').click({ force: true });
+  await expect(page.locator('.prac-chip.on')).toHaveText('Вокруг прямоугольника');
 });
 

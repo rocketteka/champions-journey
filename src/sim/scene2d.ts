@@ -1,4 +1,5 @@
 import type { ChallengeDef } from './challenges';
+import { paintChessCell } from './mat';
 import { GRID_CM } from './units';
 import type { WorldState } from './world';
 
@@ -54,23 +55,15 @@ export class SpikeScene2D {
     const n = Math.round(arena / g);
     for (let ix = -n; ix < n; ix++) {
       for (let iy = -n; iy < n; iy++) {
-        ctx.fillStyle = (ix + iy) % 2 === 0 ? '#d8efc4' : '#b7d98f';
-        ctx.fillRect(ox + ix * g * scale, oy - (iy + 1) * g * scale, g * scale, g * scale);
+        paintChessCell(
+          ctx,
+          ox + ix * g * scale,
+          oy - (iy + 1) * g * scale,
+          g * scale,
+          ix,
+          iy,
+        );
       }
-    }
-
-    ctx.strokeStyle = '#7bb84a';
-    ctx.lineWidth = 1;
-    for (let i = -n; i <= n; i++) {
-      const p = i * g * scale;
-      ctx.beginPath();
-      ctx.moveTo(ox + p, oy - arena * scale);
-      ctx.lineTo(ox + p, oy + arena * scale);
-      ctx.stroke();
-      ctx.beginPath();
-      ctx.moveTo(ox - arena * scale, oy - p);
-      ctx.lineTo(ox + arena * scale, oy - p);
-      ctx.stroke();
     }
 
     // Border
@@ -115,6 +108,12 @@ export class SpikeScene2D {
         else ctx.lineTo(px, py);
       });
       ctx.stroke();
+    }
+
+    for (let i = 0; i < (this.challenge.stars || []).length; i++) {
+      if (state.starTaken[i]) continue;
+      const s = this.challenge.stars[i];
+      paintPickupStar(ctx, ox + s.x * scale, oy - s.y * scale, 6.2 * scale);
     }
 
     // Robot (yellow base)
@@ -164,4 +163,31 @@ export class SpikeScene2D {
     this.canvas.width = Math.floor(w * dpr);
     this.canvas.height = Math.floor(h * dpr);
   }
+}
+
+function paintPickupStar(
+  ctx: CanvasRenderingContext2D,
+  cx: number,
+  cy: number,
+  r: number,
+): void {
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.beginPath();
+  for (let i = 0; i < 10; i++) {
+    const rad = i % 2 === 0 ? r : r * 0.42;
+    const a = -Math.PI / 2 + (i * Math.PI) / 5;
+    const x = Math.cos(a) * rad;
+    const y = Math.sin(a) * rad;
+    if (i === 0) ctx.moveTo(x, y);
+    else ctx.lineTo(x, y);
+  }
+  ctx.closePath();
+  ctx.fillStyle = '#FFC800';
+  ctx.strokeStyle = '#E5A800';
+  ctx.lineWidth = Math.max(1, r * 0.12);
+  ctx.lineJoin = 'round';
+  ctx.fill();
+  ctx.stroke();
+  ctx.restore();
 }

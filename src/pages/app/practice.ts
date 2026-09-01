@@ -44,7 +44,13 @@ import { listenOnce, micSupported, speak, stopSpeaking } from '@/sim/assistant-v
 /** DEV-only debug surface for tests (SPEC-spike-3d-sim §8). */
 type SimDebugApi = {
   getPose: () => { x: number; y: number; heading: number };
-  getState: () => { won: boolean; failed: boolean; speed: number; motorPair: string };
+  getState: () => {
+    won: boolean;
+    failed: boolean;
+    speed: number;
+    motorPair: string;
+    starsGot: number;
+  };
   move: (dir: string, amount: number, unit: string) => Promise<void>;
   moveSteer: (steering: number, amount: number, unit: string) => Promise<void>;
   runMotor: (port: string, spin: number, amount: number, unit: string) => Promise<void>;
@@ -79,6 +85,10 @@ declare global {
     pracAiPlace?: () => void;
     pracAiNext?: () => void;
     pracAiLevel?: (id: string) => void;
+    pracResultRetry?: () => void;
+    pracResultNext?: () => void;
+    pracResultList?: () => void;
+    pracResultChoose?: (id: string) => void;
   }
 }
 
@@ -296,6 +306,189 @@ function catsHtml(): string {
   ).join('');
 }
 
+const STAR_PATH =
+  'M32 4.5l7.4 15.1 16.7 2.4-12.1 11.8 2.9 16.6L32 42.6 16.9 50.4l2.9-16.6L7.7 22l16.7-2.4z';
+const CLEARED_KEY = 'cj-spike-cleared';
+
+function starHudHtml(): string {
+  const total = challenge.stars.length;
+  const got = world.state.starsGot;
+  return `<svg class="prac-hud-star" viewBox="0 0 64 64" aria-hidden="true"><path d="${STAR_PATH}"/></svg><span>${got}/${total}</span>`;
+}
+
+function paintStarsHud(): void {
+  const el = document.getElementById('prac-star-hud');
+  if (!el) return;
+  const key = `${world.state.starsGot}/${challenge.stars.length}`;
+  if (el.getAttribute('data-n') === key) return;
+  el.setAttribute('data-n', key);
+  el.innerHTML = starHudHtml();
+}
+
+function readCleared(): Set<string> {
+  try {
+    const raw = JSON.parse(localStorage.getItem(CLEARED_KEY) || '[]') as unknown;
+    return new Set(Array.isArray(raw) ? raw.filter((id) => typeof id === 'string') : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function markCleared(id: string): void {
+  const ids = readCleared();
+  ids.add(id);
+  localStorage.setItem(CLEARED_KEY, JSON.stringify([...ids]));
+}
+
+function miniStars(filled: boolean): string {
+  return [0, 1, 2]
+    .map(
+      () =>
+        `<svg class="prac-level-star ${filled ? 'on' : ''}" viewBox="0 0 64 64" aria-hidden="true"><path d="${STAR_PATH}"/></svg>`,
+    )
+    .join('');
+}
+
+function isChallengeUnlocked(id: string): boolean {
+  const i = CHALLENGES.findIndex((c) => c.id === id);
+  if (i <= 0) return true;
+  if (id === challenge.id) return true;
+  return readCleared().has(CHALLENGES[i - 1].id);
+}
+
+function lockSvg(): string {
+  return `<svg class="prac-level-lock" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 10V8a4 4 0 1 1 8 0v2h1.5A1.5 1.5 0 0 1 19 11.5v6A1.5 1.5 0 0 1 17.5 19h-11A1.5 1.5 0 0 1 5 17.5v-6A1.5 1.5 0 0 1 6.5 10H8zm2 0h4V8a2 2 0 1 0-4 0v2z"/></svg>`;
+}
+
+function levelTilesHtml(): string {
+  const cleared = readCleared();
+  return CHALLENGES.map((c, i) => {
+    const n = i + 1;
+    const won = cleared.has(c.id);
+    const here = c.id === challenge.id;
+    const open = isChallengeUnlocked(c.id);
+    const label = open
+      ? `Задание ${n}: ${localized(c.title, lang())}`
+      : `Задание ${n} закрыто — сначала пройди предыдущее`;
+    const inner = open
+      ? `<span class="prac-level-num">${n}</span><span class="prac-level-stars">${miniStars(won)}</span>`
+      : `${lockSvg()}<span class="prac-level-num">${n}</span>`;
+    return `<button type="button" class="prac-level ${won ? 'won' : ''} ${here ? 'here' : ''} ${open ? '' : 'locked'}" data-n="${n}" ${open ? '' : 'disabled'} onclick="window.pracResultChoose&&window.pracResultChoose('${c.id}')" aria-label="${esc(label)}" title="${esc(label)}">${inner}</button>`;
+  }).join('');
+}
+
+function starSvg(filled: boolean, i: number): string {
+  return `<svg class="prac-star ${filled ? 'on' : ''}" style="--i:${i}" viewBox="0 0 64 64" aria-hidden="true">
+    <path d="${STAR_PATH}"/>
+  </svg>`;
+}
+
+function resultHtml(): string {
+  return `<div class="prac-result" id="prac-result" hidden>
+    <div class="prac-result-board" role="dialog" aria-modal="true" aria-labelledby="prac-result-title">
+      <div class="prac-result-end" id="prac-result-end">
+        <h2 class="prac-result-title" id="prac-result-title">Отлично!</h2>
+        <div class="prac-result-stars" id="prac-result-stars">${starSvg(true, 0)}${starSvg(true, 1)}${starSvg(true, 2)}</div>
+        <p class="prac-result-sub" id="prac-result-sub"></p>
+        <div class="prac-result-btns">
+          <div class="prac-result-row">
+            <button type="button" class="prac-candy" onclick="window.pracResultList&&window.pracResultList()" aria-label="Выбор задания" title="Выбор задания">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5h14v2.4H5V6.5zm0 4.3h14v2.4H5v-2.4zm0 4.3h14v2.4H5v-2.4z"/></svg>
+            </button>
+            <button type="button" class="prac-candy" onclick="window.pracResultRetry&&window.pracResultRetry()" aria-label="Повторить задание" title="Повторить задание">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6V3L8 7l4 4V8a4 4 0 1 1-4 4H6a6 6 0 1 0 6-6z"/></svg>
+            </button>
+          </div>
+          <button type="button" class="prac-candy prac-candy-wide" id="prac-result-next" onclick="window.pracResultNext&&window.pracResultNext()" aria-label="Следующее задание" title="Следующее задание">
+            Далее
+          </button>
+        </div>
+      </div>
+      <div class="prac-result-map" id="prac-result-map" hidden>
+        <div class="prac-result-count" id="prac-result-count"></div>
+        <div class="prac-result-picks" id="prac-result-picks"></div>
+        <button type="button" class="prac-candy prac-map-back" onclick="window.pracResultList&&window.pracResultList()" aria-label="Назад" title="Назад">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6 1.4-1.4L10.8 12l4.6-4.6z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>`;
+}
+
+function hideResult(): void {
+  const el = document.getElementById('prac-result');
+  if (!el) return;
+  el.hidden = true;
+  el.classList.remove('on', 'fail', 'map');
+  const map = document.getElementById('prac-result-map');
+  const end = document.getElementById('prac-result-end');
+  if (map) map.hidden = true;
+  if (end) end.hidden = false;
+}
+
+function showMap(): void {
+  const el = document.getElementById('prac-result');
+  const map = document.getElementById('prac-result-map');
+  const end = document.getElementById('prac-result-end');
+  const picks = document.getElementById('prac-result-picks');
+  const count = document.getElementById('prac-result-count');
+  if (!el || !map || !end || !picks) return;
+  picks.innerHTML = levelTilesHtml();
+  const done = readCleared().size;
+  if (count) {
+    count.innerHTML = `${done}/${CHALLENGES.length}<svg class="prac-count-star" viewBox="0 0 64 64" aria-hidden="true"><path d="${STAR_PATH}"/></svg>`;
+  }
+  end.hidden = true;
+  map.hidden = false;
+  el.classList.add('on', 'map');
+  el.hidden = false;
+}
+
+function hideMap(): void {
+  const el = document.getElementById('prac-result');
+  const map = document.getElementById('prac-result-map');
+  const end = document.getElementById('prac-result-end');
+  if (map) map.hidden = true;
+  if (end) end.hidden = false;
+  el?.classList.remove('map');
+}
+
+function showResult(kind: 'win' | 'fail', _subtitle: string): void {
+  const el = document.getElementById('prac-result');
+  if (!el) return;
+  const title = document.getElementById('prac-result-title');
+  const stars = document.getElementById('prac-result-stars');
+  const sub = document.getElementById('prac-result-sub');
+  const win = kind === 'win';
+  if (win) markCleared(challenge.id);
+  const total = challenge.stars.length;
+  const got = world.state.starsGot;
+  if (title) {
+    title.textContent = win
+      ? 'Отлично!'
+      : world.state.message === 'timeout'
+        ? 'Время!'
+        : world.state.message === 'crash'
+          ? 'Упс!'
+          : 'Ещё раз!';
+  }
+  if (stars) {
+    stars.innerHTML = Array.from({ length: total }, (_, i) => starSvg(i < got, i)).join('');
+  }
+  if (sub) sub.textContent = `Собрано ${got} из ${total}`;
+  hideMap();
+  const nextBtn = document.getElementById('prac-result-next');
+  if (nextBtn) nextBtn.hidden = !win;
+  el.classList.toggle('fail', !win);
+  el.hidden = false;
+  el.classList.add('on');
+}
+
+function nextChallenge(): ChallengeDef | null {
+  const i = CHALLENGES.findIndex((c) => c.id === challenge.id);
+  return CHALLENGES[i + 1] ?? null;
+}
+
 function bodyHtml(): string {
   const chips = CHALLENGES.map(
     (c) =>
@@ -310,21 +503,25 @@ function bodyHtml(): string {
       <aside class="prac-cats" aria-label="Категории">${catsHtml()}</aside>
       <div class="prac-code-col">
         <div id="blocklyDiv"></div>
+        <button type="button" class="prac-curtain" id="prac-palette" onclick="window.pracPalette&&window.pracPalette()" aria-expanded="${paletteOpen ? 'true' : 'false'}" aria-label="${paletteOpen ? 'Скрыть блоки' : 'Показать блоки'}" title="${paletteOpen ? 'Скрыть блоки' : 'Показать блоки'}">
+          <span class="prac-curtain-grip" aria-hidden="true"></span>
+        </button>
       </div>
       <section class="prac-robot" aria-label="3D робот">
         <div id="spikeCanvas"></div>
+        <div class="prac-star-hud" id="prac-star-hud">${starHudHtml()}</div>
         <div class="prac-orbit-hint">тяни · колёсико зум</div>
       </section>
       ${aiPanelHtml()}
       <div class="prac-toolbar">
         <div class="prac-status ${statusKind}" id="prac-status">${esc(statusText)}</div>
         <button type="button" class="btn outline prac-ai-open" id="prac-ai-open" onclick="window.pracAiToggle&&window.pracAiToggle()">Наставник</button>
-        <button type="button" class="btn outline" id="prac-palette" onclick="window.pracPalette&&window.pracPalette()">${paletteOpen ? 'Скрыть блоки' : 'Показать блоки'}</button>
         <button type="button" class="btn outline" onclick="window.pracReset&&window.pracReset()">Сброс</button>
         <button type="button" class="btn outline" onclick="window.pracWorkbook&&window.pracWorkbook()">Тетрадь</button>
         <button type="button" class="btn ghost" onclick="window.pracBack&&window.pracBack()">← Путь</button>
         <button type="button" class="prac-play" id="prac-run" ${busy ? 'disabled' : ''} onclick="window.pracRun&&window.pracRun()" title="Play" aria-label="Play">▶</button>
       </div>
+      ${resultHtml()}
     </div>
   </div>`;
 }
@@ -344,7 +541,12 @@ function paintShell(): void {
   const runBtn = document.getElementById('prac-run') as HTMLButtonElement | null;
   if (runBtn) runBtn.disabled = busy;
   const palBtn = document.getElementById('prac-palette');
-  if (palBtn) palBtn.textContent = paletteOpen ? 'Скрыть блоки' : 'Показать блоки';
+  if (palBtn) {
+    const label = paletteOpen ? 'Скрыть блоки' : 'Показать блоки';
+    palBtn.setAttribute('aria-label', label);
+    palBtn.setAttribute('title', label);
+    palBtn.setAttribute('aria-expanded', paletteOpen ? 'true' : 'false');
+  }
   document.querySelectorAll('.prac-chip').forEach((el) => {
     const btn = el as HTMLButtonElement;
     const id = (btn.getAttribute('onclick') || '').match(/pracPick\('([^']+)'\)/)?.[1];
@@ -352,6 +554,7 @@ function paintShell(): void {
   });
   const hint = document.querySelector('.prac-hint');
   if (hint) hint.textContent = localized(challenge.hint, lang());
+  paintStarsHud();
   const rail = document.querySelector('.prac-cats');
   if (rail) rail.innerHTML = catsHtml();
 }
@@ -390,6 +593,7 @@ function setPalette(open: boolean): void {
     card.classList.remove('palette-off');
     flyout.setVisible(true);
     Blockly.svgResize(workspace);
+    syncCurtain();
     return;
   }
 
@@ -400,6 +604,15 @@ function setPalette(open: boolean): void {
     flyout.setVisible(false);
     Blockly.svgResize(workspace);
   }, CURTAIN_MS);
+}
+
+/** Keep the SPIKE-style grab tab glued to the flyout’s right edge. */
+function syncCurtain(): void {
+  const card = document.querySelector('.prac-spike') as HTMLElement | null;
+  const flyout = workspace?.getFlyout();
+  if (!card || !flyout || !paletteOpen) return;
+  const w = Math.round(flyout.getWidth());
+  if (w > 0) card.style.setProperty('--flyout-w', `${w}px`);
 }
 
 /** The palette may never take more of the editor than the program itself. */
@@ -427,8 +640,8 @@ function fitPaletteScale(): void {
     EDITOR_MAX_SCALE,
     Math.max(EDITOR_MIN_SCALE, (editorWidth * PALETTE_MAX_SHARE) / naturalWidth),
   );
-  if (Math.abs(wanted - scale) < 0.01) return;
-  workspace.setScale(wanted);
+  if (Math.abs(wanted - scale) >= 0.01) workspace.setScale(wanted);
+  syncCurtain();
 }
 
 function showFlyout(catId: string): void {
@@ -547,6 +760,7 @@ function mountWorkspace(): void {
   });
   world.onRender((state, dt) => {
     scene?.sync(state, dt);
+    paintStarsHud();
   });
   world.startIdleLoop();
   scene.sync(world.state, 0);
@@ -695,6 +909,7 @@ whenReady(() => {
         failed: world.state.failed,
         speed: world.state.speed,
         motorPair: world.state.motorPair,
+        starsGot: world.state.starsGot,
       }),
       move: (dir, amount, unit) => world.move(dir, amount, unit),
       moveSteer: (steering, amount, unit) => world.moveSteer(steering, amount, unit),
@@ -702,7 +917,9 @@ whenReady(() => {
       setDrivePorts: (left, right) => world.setDrivePorts(left, right),
       reset: () => {
         world.reset(challenge);
+        scene?.applyChallenge(challenge);
         scene?.sync(world.state, 0);
+        paintStarsHud();
       },
       gridCm: () => GRID_CM,
     };
@@ -830,7 +1047,7 @@ window.pracPalette = () => {
   setPalette(!paletteOpen);
   statusText = paletteOpen
     ? 'Палитра открыта — тяни блоки на программу'
-    : 'Блоки спрятаны. «Показать блоки» или клик по кружку вернёт их';
+    : 'Блоки спрятаны. Потяни шторку или нажми кружок категории';
   statusKind = '';
   paintShell();
 };
@@ -855,6 +1072,7 @@ window.pracCat = (id: string) => {
 
 window.pracPick = (id: string) => {
   if (busy) return;
+  if (!isChallengeUnlocked(id)) return;
   autosaveEnabled = false;
   teardownMount();
   challenge = challengeById(id);
@@ -874,6 +1092,7 @@ window.pracPick = (id: string) => {
 
 window.pracReset = () => {
   if (busy) return;
+  hideResult();
   world.reset(challenge);
   scene?.applyChallenge(challenge);
   scene?.sync(world.state, 0);
@@ -882,9 +1101,42 @@ window.pracReset = () => {
   paintShell();
 };
 
+window.pracResultRetry = () => {
+  if (busy) return;
+  window.pracReset?.();
+};
+
+window.pracResultNext = () => {
+  if (busy) return;
+  if (!readCleared().has(challenge.id)) return;
+  const next = nextChallenge();
+  if (next) {
+    window.pracPick?.(next.id);
+    return;
+  }
+  window.pracBack?.();
+};
+
+window.pracResultList = () => {
+  const el = document.getElementById('prac-result');
+  if (el?.classList.contains('map')) hideMap();
+  else showMap();
+};
+
+window.pracResultChoose = (id: string) => {
+  if (busy) return;
+  if (!isChallengeUnlocked(id)) return;
+  if (id === challenge.id) {
+    window.pracReset?.();
+    return;
+  }
+  window.pracPick?.(id);
+};
+
 window.pracRun = async () => {
   if (busy || !workspace) return;
   busy = true;
+  hideResult();
   statusText = 'Выполняется программа…';
   statusKind = '';
   world.reset(challenge);
@@ -908,21 +1160,24 @@ window.pracRun = async () => {
     } else if (result === 'win' || world.state.won) {
       statusText = 'Задание выполнено! Можно открыть тетрадь';
       statusKind = 'ok';
-      window.toast?.('Практика пройдена');
+      showResult('win', localized(challenge.title, lang()));
     } else if (result === 'fail' || world.state.failed) {
       statusText =
         world.state.message === 'timeout'
           ? 'Время вышло — упрости программу'
           : 'Столкновение — измени маршрут';
       statusKind = 'err';
+      showResult('fail', statusText);
     } else if (result === 'error') {
       statusText = 'Ошибка в программе — проверь блоки';
       statusKind = 'err';
-    } else {
+    } else if (result !== 'stop') {
       statusText = world.state.won
         ? 'Задание выполнено!'
         : 'Программа завершена. Робот не в зоне — попробуй ещё';
       statusKind = world.state.won ? 'ok' : 'err';
+      if (world.state.won) showResult('win', localized(challenge.title, lang()));
+      else showResult('fail', statusText);
     }
   } finally {
     busy = false;
