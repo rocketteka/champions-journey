@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CJ — организатор лиги</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/index.html" aria-label="Назад на карту пути">
+        <span id="logo"></span>
+        <span class="brand-text">
+          <b>Организатор</b>
+          <i>Неделя лиги: карта, блоки, проверка</i>
+        </span>
+      </a>
+      <div class="spacer"></div>
+      <button class="icon-btn" id="voice" title="Голос подсказок" aria-label="Голос подсказок"></button>
+      <span id="theme-slot"></span>
+      <button class="icon-btn" id="signout" title="Выйти из аккаунта" aria-label="Выйти из аккаунта" hidden></button>
+    </header>
+
+    <main id="admin">
+      <!-- Проходная: пока не ясно, кто перед экраном, рабочий стол не строим. -->
+      <section id="gate" class="gate"></section>
+
+      <!-- Рабочий стол организатора: слева список недель, справа редактор. -->
+      <div id="work" hidden>
+        <aside id="col-list">
+          <div id="list-head">
+            <button class="btn primary" id="new"></button>
+            <div class="from-sandbox">
+              <span class="hint">Из песочницы:</span>
+              <div id="from-sandbox"></div>
+            </div>
+          </div>
+          <div id="list"></div>
+        </aside>
+
+        <section id="col-edit">
+          <div id="edit-head">
+            <span class="status-pill" id="status-pill"></span>
+            <b id="head-title">Задание не выбрано</b>
+            <span class="spacer"></span>
+            <div id="pub-actions"></div>
+            <a class="btn" id="preview" target="_blank" rel="noopener" hidden></a>
+          </div>
+          <div id="pub-problems" class="problems" hidden></div>
+          <div id="remote-note" class="note-remote" hidden></div>
+
+          <!-- Три шага для того, кто здесь впервые. Видны только у черновика:
+               открытой неделе объяснять уже нечего. -->
+          <ol id="steps" class="steps" hidden>
+            <li><b>1</b><span>Нарисуйте карту и выберите блоки</span></li>
+            <li><b>2</b><span>Соберите мозг и проверьте, что он доезжает</span></li>
+            <li><b>3</b><span>Откройте детям</span></li>
+          </ol>
+
+          <div id="tabs" role="tablist">
+            <button class="tab on" id="tab-task" type="button" role="tab">Задание</button>
+            <button class="tab" id="tab-ref" type="button" role="tab">Проверка</button>
+            <button class="tab" id="tab-queue" type="button" role="tab">Дети</button>
+          </div>
+
+          <!-- ── Задание ────────────────────────────────────────────────── -->
+          <div id="pane-task" class="pane">
+            <div id="frozen-note" class="note-frozen" hidden></div>
+
+            <div class="fields">
+              <label class="field wide">
+                <span>Название</span>
+                <input id="f-title" type="text" autocomplete="off" placeholder="Например, «Гонка сквозь лес»" />
+              </label>
+              <label class="field">
+                <span>Игра</span>
+                <select id="f-discipline"></select>
+                <small class="field-hint" id="f-game-hint"></small>
+              </label>
+              <label class="field">
+                <span>Правил в мозге</span>
+                <span class="inline">
+                  <input id="f-rules" type="range" min="1" max="8" step="1" />
+                  <b id="f-rules-num">3</b>
+                </span>
+                <small class="field-hint">сколько правил «когда → делай» ребёнок может собрать</small>
+              </label>
+              <label class="field">
+                <span>Начало приёма</span>
+                <input id="f-opens" type="datetime-local" />
+                <small class="field-hint">пусто — как только нажмёте «Открыть детям»</small>
+              </label>
+              <label class="field">
+                <span>Конец приёма</span>
+                <input id="f-closes" type="datetime-local" />
+                <small class="field-hint">после этого часа попытки не принимаются</small>
+              </label>
+            </div>
+
+            <details class="more">
+              <summary>Ещё настройки</summary>
+              <div class="fields">
+                <label class="field">
+                  <span>Неделя</span>
+                  <input id="f-week" type="number" min="0" step="1" />
+                  <small class="field-hint">номер в списке слева; по умолчанию — следующий</small>
+                </label>
+                <label class="field wide">
+                  <span>Фраза Бипа</span>
+                  <input id="f-blurb" type="text" autocomplete="off" placeholder="Одна строка, которой Бип объявит неделю" />
+                </label>
+              </div>
+            </details>
+
+            <!-- Настройки, которые есть не у всякой игры: миссия — секунды на парковке,
+                 случайная линия — столбики и разрывы. Пустая коробка не показывается. -->
+            <section class="box" id="f-params-box" hidden>
+              <h3>Настройки игры</h3>
+              <p class="hint" id="f-params-hint"></p>
+              <div id="f-params" class="fields"></div>
+            </section>
+
+            <section class="box">
+              <h3>Очки</h3>
+              <p class="hint">За что ребёнок получает очки. Выберите готовый вариант или настройте своё.</p>
+              <div id="f-scoring-presets" class="chips" role="radiogroup" aria-label="Очки"></div>
+              <div id="f-scoring" class="scoring" hidden></div>
+            </section>
+
+            <section class="box">
+              <h3>Блоки недели</h3>
+              <p class="hint">Из чего дети собирают мозг. Снятая галочка — блока на неделе нет ни у кого.</p>
+              <div id="f-block-presets" class="chips" role="radiogroup" aria-label="Набор блоков"></div>
+              <div id="f-blocks"></div>
+            </section>
+
+            <section class="box">
+              <h3>Карта</h3>
+              <div id="f-map-mode" class="mode-cards" role="radiogroup" aria-label="Чья карта"></div>
+              <div id="f-map"></div>
+              <div id="f-samples" class="samples" hidden>
+                <h4>Примеры карт, которые получат дети</h4>
+                <div id="f-samples-grid" class="samples-row"></div>
+                <div class="row-actions">
+                  <button class="btn small" id="f-samples-more" type="button"></button>
+                  <span class="hint" id="f-samples-hint"></span>
+                </div>
+              </div>
+            </section>
+
+            <div id="task-errors" class="problems" hidden></div>
+
+            <div class="row-actions">
+              <button class="btn primary" id="save" type="button"></button>
+              <button class="btn danger" id="delete" type="button" hidden></button>
+            </div>
+          </div>
+
+          <!-- ── Проверка ───────────────────────────────────────────────── -->
+          <div id="pane-ref" class="pane" hidden>
+            <div class="ref-cols">
+              <div class="ref-brain">
+                <h3>Ваш мозг</h3>
+                <p class="hint">Соберите мозг, который доезжает: тот же редактор и те же блоки, что у ребёнка.</p>
+                <div id="ref-editor"></div>
+              </div>
+              <div class="ref-run">
+                <div id="stage"></div>
+                <div class="row-actions">
+                  <button class="icon-btn" id="ref-rewind" type="button" title="В начало" aria-label="В начало"></button>
+                  <button class="icon-btn" id="ref-play" type="button" title="Смотреть" aria-label="Смотреть"></button>
+                  <button class="btn primary" id="ref-check" type="button"></button>
+                  <button class="btn" id="ref-save" type="button"></button>
+                </div>
+                <div id="ref-line" class="ref-line"></div>
+                <div id="ref-random" class="ref-random" hidden></div>
+                <div id="ref-stored" class="ref-stored"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Дети: очередь судьи и итоги ────────────────────────────── -->
+          <div id="pane-queue" class="pane" hidden>
+            <div id="q-counters" class="counters"></div>
+            <div id="q-results"></div>
+            <div id="q-table" class="table-wrap"></div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="/src/arena-admin-main.ts"></script>
+  </body>
+</html>

@@ -1,5 +1,17 @@
 {
   "projects": {
-    "default": "champions-journey-ffb8d"
+    "default": "champions-journey-97f98"
+  },
+  "targets": {
+    "champions-journey-97f98": {
+      "hosting": {
+        "app": [
+          "champions-journey-97f98"
+        ],
+        "play": [
+          "champions-journey-play"
+        ]
+      }
+    }
   }
 }

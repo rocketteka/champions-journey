@@ -1,0 +1,140 @@
+/*
+ * Домашка: карточка (одна на урок, лист и вкладку), плитки деталей и лист
+ * снизу, в котором она открывается поверх урока.
+ *
+ * Карточка нарочно громче соседних: в уроке она стояла последней и серой,
+ * и дети её не замечали. Теперь у неё наклейка цвета места «Домашка»,
+ * рамка того же цвета, пока задание ждёт, Бип с заголовком крупно и
+ * зелёная «Сделал!» — единственная зелёная кнопка на карточке.
+ */
+
+.hw-card {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: 0 5px 0 var(--line);
+}
+.hw-card[data-state="todo"] { border-color: var(--place-home); box-shadow: 0 5px 0 var(--place-home); }
+.hw-card[data-state="done"] .hw-parts, .hw-card[data-state="done"] .hw-twist { opacity: 0.6; }
+
+.hw-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.hw-lesson { font-size: var(--fs-xs); font-weight: 900; letter-spacing: 0.06em; color: var(--muted); }
+.hw-state { margin-left: auto; }
+.pill.home { background: var(--place-home-soft); border-color: var(--place-home); color: var(--text); }
+.pill.home svg { color: var(--place-home); }
+
+/* Бип (или обложка урока) с заголовком: нажал — прочитал вслух. */
+.hw-say {
+  display: flex; align-items: center; gap: 12px; width: 100%; text-align: left;
+  padding: 6px; border: none; background: none; border-radius: var(--r-btn);
+  font: inherit; color: inherit; cursor: pointer;
+}
+.hw-say:active { transform: scale(0.98); }
+.hw-bip { width: 64px; height: 64px; flex-shrink: 0; display: block; }
+.hw-bip svg { width: 100%; height: 100%; overflow: visible; }
+.hw-art { width: 84px; height: 84px; flex-shrink: 0; object-fit: contain; }
+.hw-title { flex: 1; min-width: 0; font-size: var(--fs-xl); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; }
+.hw-speaker {
+  width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%;
+  background: var(--panel-2); border: var(--bw) solid var(--line);
+  display: grid; place-items: center; color: var(--muted);
+}
+.hw-speaker svg { width: 24px; height: 24px; }
+
+.hw-text { margin: 0; font-size: var(--fs-md); font-weight: 700; line-height: 1.4; }
+
+.hw-parts { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+.part-tile {
+  position: relative; display: grid; gap: 4px; justify-items: center;
+  padding: 10px 8px 8px; text-decoration: none; color: var(--text);
+  border: var(--bw) solid var(--line); border-radius: var(--r-tile);
+  background: var(--panel-2); box-shadow: 0 var(--lift) 0 var(--line);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+}
+.part-tile:active { transform: translateY(var(--lift)); box-shadow: none; }
+.part-tile img { width: 96px; height: 96px; object-fit: contain; }
+.part-name { font-size: var(--fs-sm); font-weight: 800; }
+.part-badge {
+  position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border-radius: 50%;
+  background: var(--act); color: var(--on-act); display: grid; place-items: center;
+}
+.part-badge svg { width: 18px; height: 18px; }
+
+/* «А ещё попробуй»: лампочка и фраза на подложке паузы — это подсказка, не задание. */
+.hw-twist {
+  display: flex; gap: 10px; align-items: flex-start;
+  padding: 10px 12px; border-radius: var(--r-btn);
+  background: var(--hold-soft); color: var(--text);
+  font-size: var(--fs-sm); font-weight: 700; line-height: 1.4;
+}
+.hw-twist svg { width: 26px; height: 26px; flex-shrink: 0; color: var(--hold-line); }
+
+.hw-actions { display: grid; gap: 10px; }
+.hw-actions .btn { width: 100%; }
+.hw-actions .btn[hidden] { display: none; }
+.hw-card[data-state="locked"] .hw-actions:not(:has(.btn:not([hidden]))) { display: none; }
+@media (min-width: 560px) {
+  .hw-actions { grid-template-columns: 1fr auto; align-items: center; }
+  .hw-actions .btn.hw-open { min-height: 56px; }
+}
+
+/* Лист снизу — как на арене (`arena.css`), урок и вкладка его не грузят. */
+.sheet-root { position: fixed; inset: 0; z-index: 940; display: flex; align-items: flex-end; justify-content: center; }
+.sheet-veil { position: absolute; inset: 0; background: var(--scrim); opacity: 0; transition: opacity 0.18s; }
+.sheet {
+  position: relative; width: min(720px, 100%); max-height: min(86vh, 100% - 24px);
+  display: flex; flex-direction: column;
+  background: var(--panel); color: var(--text);
+  border: var(--bw) solid var(--line); border-bottom: 0;
+  border-radius: var(--r-sheet) var(--r-sheet) 0 0;
+  box-shadow: var(--shadow-lift);
+  transform: translateY(100%); transition: transform 0.2s ease-out;
+}
+.sheet-root.shown .sheet-veil { opacity: 1; }
+.sheet-root.shown .sheet { transform: none; }
+.sheet-root.closing .sheet-veil { opacity: 0; }
+.sheet-root.closing .sheet { transform: translateY(100%); }
+.sheet-handle { display: block; width: 56px; height: 6px; margin: 10px auto 0; border-radius: var(--r-pill); background: var(--line-strong); flex-shrink: 0; }
+.sheet-head { display: flex; align-items: center; gap: 10px; padding: 6px 12px 8px 20px; flex-shrink: 0; }
+.sheet-title { flex: 1; margin: 0; font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; }
+.sheet-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 16px calc(20px + env(safe-area-inset-bottom)); }
+.sheet-body .hw-card { box-shadow: none; }
+
+/* ─── вкладка «Домашка» ─────────────────────────────────────────────────── */
+
+/* Своя прокрутка, как у мастерской: body в приложении не прокручивается. */
+#homework-page {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px 16px calc(28px + env(safe-area-inset-bottom));
+}
+#homework-page > section { width: min(760px, 100%); margin: 0 auto; }
+#homework-page h2 { margin: 24px 0 12px; }
+.topbar .place { --place: var(--place-home); }
+
+.hw-list { display: grid; gap: 16px; }
+
+/* Впереди: обложка, название и замок. Не кнопка — ничего не ждёт нажатия. */
+.hw-ahead { display: grid; gap: 10px; }
+.hw-teaser {
+  display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 8px 12px;
+  border-radius: var(--r-btn); background: color-mix(in srgb, var(--text) 5%, transparent);
+  color: var(--muted);
+}
+.hw-teaser img { width: 56px; height: 56px; object-fit: contain; flex-shrink: 0; filter: grayscale(0.4); opacity: 0.8; }
+.hw-teaser-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; line-height: 1.2; }
+.hw-teaser-text b { font-size: var(--fs-md); font-weight: 900; color: var(--text); }
+.hw-teaser-text i { font-style: normal; font-size: var(--fs-xs); font-weight: 800; }
+
+/* Пусто: Бип машет, одна фраза и дорога на карту. */
+.hw-empty { display: grid; justify-items: center; text-align: center; gap: 8px; padding: 32px 16px; }
+.hw-empty-art { width: 180px; height: 180px; }
+.hw-empty-art svg, .hw-empty-art img { width: 100%; height: 100%; }
+.hw-empty h2 { margin: 0; }
+.hw-empty p { margin: 0 0 12px; font-size: var(--fs-md); font-weight: 700; color: var(--muted); }
+.hw-empty .btn { width: min(420px, 100%); }

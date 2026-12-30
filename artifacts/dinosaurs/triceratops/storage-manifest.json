@@ -1,0 +1,471 @@
+{
+  "bucket": "champions-journey-97f98.firebasestorage.app",
+  "prefix": "lessons/triceratops/versions/ad3c90d54209fdff73f9/",
+  "files": [
+    {
+      "file": "img/wedo_triceratops_01.png",
+      "sha256": "314cfe34efe83e9e98e31f6cc2f37efcdf962d2e08450cd3c3f1325890e19dac",
+      "bytes": 171363
+    },
+    {
+      "file": "img/wedo_triceratops_02.png",
+      "sha256": "3be7ef2c1c068fc477dd74ea869e868acd6018968701ab5e02ec25307d418d1d",
+      "bytes": 143496
+    },
+    {
+      "file": "img/wedo_triceratops_03.png",
+      "sha256": "af032e68bb9c9bd4fd028a81d89df805b06f6a12db3b79799094c30c5f99dc63",
+      "bytes": 355614
+    },
+    {
+      "file": "img/wedo_triceratops_04.png",
+      "sha256": "4056ddf62ae33dd7265064822d36019a2517201369e426ab61397d73ac32b185",
+      "bytes": 213809
+    },
+    {
+      "file": "img/wedo_triceratops_05.png",
+      "sha256": "f0f760979c6fdff7c2f2f377c78bf4df483d39e296288266657efe596b8629ad",
+      "bytes": 582993
+    },
+    {
+      "file": "img/wedo_triceratops_06.png",
+      "sha256": "208e599e31c49aa1bca92ecc81631290f5de5cd30cb490e00ba82ab687a2b848",
+      "bytes": 363371
+    },
+    {
+      "file": "img/wedo_triceratops_07.png",
+      "sha256": "f2f8cce0f9d10b70cb43a4aaf62b2044330aded45f255384357673a8e1970375",
+      "bytes": 284913
+    },
+    {
+      "file": "img/wedo_triceratops_08.png",
+      "sha256": "f13cebfaa01376eb5f7cfe38b251fc49b72feb440b19c870735ce3c6bd7b0915",
+      "bytes": 228867
+    },
+    {
+      "file": "img/wedo_triceratops_09.png",
+      "sha256": "d929ff2b3f4cf85648cccedfcb51ce5ac1787ad15b16bab033e3cf50ec6dc31a",
+      "bytes": 411008
+    },
+    {
+      "file": "img/wedo_triceratops_10.png",
+      "sha256": "c766db2a89b827158a861f1d37818d7f2c5ea879ecffd2be602b34a8c97610a3",
+      "bytes": 389226
+    },
+    {
+      "file": "img/wedo_triceratops_11.png",
+      "sha256": "32a2e94dc67b017874524778e8659ab9a54de02478593ee9e3451f9623272188",
+      "bytes": 444678
+    },
+    {
+      "file": "img/wedo_triceratops_12.png",
+      "sha256": "5ea6ea09ca5421765a7d09f2d3a5dad3fa75fec09b6222e8ce5476180d90c9d0",
+      "bytes": 444310
+    },
+    {
+      "file": "img/wedo_triceratops_13.png",
+      "sha256": "3f658c72b262b72a99f72146218689edb4f98e40260d2e6b3881f3bc53ab0c14",
+      "bytes": 568902
+    },
+    {
+      "file": "img/wedo_triceratops_14.png",
+      "sha256": "3faca264587d128cbaf58c690819358aa9af1be4e55328a31a66bfb0f321fc39",
+      "bytes": 427753
+    },
+    {
+      "file": "img/wedo_triceratops_15.png",
+      "sha256": "23727b995fe7146f8c3f0dd05e1bfb387f978879e3039180d37d4ce31238881e",
+      "bytes": 259020
+    },
+    {
+      "file": "img/wedo_triceratops_16.png",
+      "sha256": "fc50c5f183faedb1505053836a9ff9be766666bdae8574aa3810af0ea1925368",
+      "bytes": 473985
+    },
+    {
+      "file": "img/wedo_triceratops_17.png",
+      "sha256": "6b0f6337aa84e777f47a07323638c1295244cd6e4d96b2c4c68a7da54d5d2602",
+      "bytes": 149563
+    },
+    {
+      "file": "img/wedo_triceratops_18.png",
+      "sha256": "1e84bd81d76f4d635f1d02f142edab06b40b7658c45c284690e2f092a1e173ea",
+      "bytes": 471909
+    },
+    {
+      "file": "img/wedo_triceratops_19.png",
+      "sha256": "fc6fc51246aeec4fedf3b61133dbffd5b4ddb7d06067f4aff530f6187e5de6c5",
+      "bytes": 159953
+    },
+    {
+      "file": "img/wedo_triceratops_20.png",
+      "sha256": "8e7e084a7d64fc89b3c7b8e904171fcc9039bb340566bb0d23c217eeee4194a8",
+      "bytes": 280814
+    },
+    {
+      "file": "img/wedo_triceratops_21.png",
+      "sha256": "c98293d13a0e6ca96e915d7beadf9bb68dae115e81b3a7f997346f587b72b272",
+      "bytes": 302635
+    },
+    {
+      "file": "img/wedo_triceratops_22.png",
+      "sha256": "84564cbba3b9f251d2797863b502e4a0ce5d9b01117cc24318f2a6e5589d5482",
+      "bytes": 319657
+    },
+    {
+      "file": "img/wedo_triceratops_23.png",
+      "sha256": "cc147d188e7a55a72d7d3f30f05414b6984e42823cbb1dc6ce87d5d557b11aa4",
+      "bytes": 306815
+    },
+    {
+      "file": "img/wedo_triceratops_24.png",
+      "sha256": "95e0c5767a479ac5412448fe5fc1fbf403ba92f1820fd3dac71661171f9aa8a2",
+      "bytes": 310602
+    },
+    {
+      "file": "img/wedo_triceratops_25.png",
+      "sha256": "5ed0fb03248508de1de49c3e905ce1160c9596ad7bbbc822468b7a49249f48f8",
+      "bytes": 302499
+    },
+    {
+      "file": "img/wedo_triceratops_26.png",
+      "sha256": "4a2b3609ee67d5fb1cc6ace391964f47aa2c536ce66cfc7d06fabe8dc326d62b",
+      "bytes": 308481
+    },
+    {
+      "file": "img/wedo_triceratops_27.png",
+      "sha256": "d629f67f066f3220e1ebbd5fb9d4afeb749332a06c09d19fe8c194b005d8ad33",
+      "bytes": 318603
+    },
+    {
+      "file": "img/wedo_triceratops_28.png",
+      "sha256": "a0944f5aa733b8a11a58e0a53f9c19762b7410409d7172d7da30a0b5e9ebef04",
+      "bytes": 286123
+    },
+    {
+      "file": "img/wedo_triceratops_29.png",
+      "sha256": "71e1e5f441555c4daa7cae3552d7efcb51dbc64cd90f56c383346c669e49082e",
+      "bytes": 256966
+    },
+    {
+      "file": "img/wedo_triceratops_30.png",
+      "sha256": "180fcb3b2ea0e47562383d3208129f8675bc23b44739ad8d77a726256e328357",
+      "bytes": 589817
+    },
+    {
+      "file": "img/wedo_triceratops_31.png",
+      "sha256": "e46c5f38b7300b2b589d3e65e9ac15a683691cbbeb0e3014132abb6728e3d55b",
+      "bytes": 571499
+    },
+    {
+      "file": "img/wedo_triceratops_32.png",
+      "sha256": "e8e5e40b2cebd22d045e00ca2984fdc88044118628e34093b15d4970a6637a4f",
+      "bytes": 678042
+    },
+    {
+      "file": "img/wedo_triceratops_33.png",
+      "sha256": "bf277ce9df370bd21f5a6272e02a6cf6dc42d3b33bf0deedb6628e216400f965",
+      "bytes": 430390
+    },
+    {
+      "file": "img/wedo_triceratops_34.png",
+      "sha256": "6aa3954f181e203152c256ff4d1a9da4a478b827c387a78f0a3d30c5ad8d734c",
+      "bytes": 240486
+    },
+    {
+      "file": "img/wedo_triceratops_35.png",
+      "sha256": "b6a643d14a516dcb1325e1961c5ee4919ac10d190da8938fcfd8912ced0ed7a2",
+      "bytes": 605083
+    },
+    {
+      "file": "img/wedo_triceratops_36.png",
+      "sha256": "a945606e180b75739771b2f6301e3b10036e41f89e30ba258abd1381bea1c3ea",
+      "bytes": 762182
+    },
+    {
+      "file": "img/wedo_triceratops_37.png",
+      "sha256": "53305029d360af8b8f15e40512b924418f25230d0fae36a936b4bcc524c882e8",
+      "bytes": 492088
+    },
+    {
+      "file": "img/wedo_triceratops_38.png",
+      "sha256": "63c0ba055dd14a0c784bcac35dc395832c26997d01be1d42e7d47d09103d1f1f",
+      "bytes": 263051
+    },
+    {
+      "file": "img/wedo_triceratops_39.png",
+      "sha256": "3bc6c7a1429d8f845f890fb20862049406017cfb7603db5b818c1d52fa8d773e",
+      "bytes": 678145
+    },
+    {
+      "file": "img/wedo_triceratops_40.png",
+      "sha256": "e6e57543c807f082b016f7ace892fb1d662e5491c346cd628f0556ecec7d92fb",
+      "bytes": 696948
+    },
+    {
+      "file": "img/wedo_triceratops_41.png",
+      "sha256": "1c4c5a9123cf18232611320b5f01186515de4c1e28fe1cb428ae1908a02e9a92",
+      "bytes": 833333
+    },
+    {
+      "file": "img/wedo_triceratops_42.png",
+      "sha256": "8d0b50945ebea5e281f1fe33210a40ac724c5772b577b05beb044b0337a6ef64",
+      "bytes": 649313
+    },
+    {
+      "file": "img/wedo_triceratops_43.png",
+      "sha256": "20fb5f6ba8909d90a4261f544a99a81037cd755ad49ec6d5c9dc9e5dfc5c863f",
+      "bytes": 710040
+    },
+    {
+      "file": "img/wedo_triceratops_44.png",
+      "sha256": "9183d1a26bcdd6012563e0e3efacf8996369d75318fe15fec3aa9127eae8a892",
+      "bytes": 429606
+    },
+    {
+      "file": "img/wedo_triceratops_45.png",
+      "sha256": "f05dbbf48bdb51f98465c679a2ee0172dfabab2595cd2ebee4d5ba98f911752b",
+      "bytes": 236905
+    },
+    {
+      "file": "img/wedo_triceratops_46.png",
+      "sha256": "74c94c0a37a4f7a7332203bf59ea300e1d1efe3b4e8f107c009a168b00249752",
+      "bytes": 667656
+    },
+    {
+      "file": "img/wedo_triceratops_47.png",
+      "sha256": "007cc93488095ab66143dfdb775737108c2c84f4d4ef3f212a7d93194039c79b",
+      "bytes": 792710
+    },
+    {
+      "file": "img/wedo_triceratops_48.png",
+      "sha256": "516e0ee7bb0b05ff74d7d4ae333a144d4e0fac3fcfc60985fbed179a3c922f0d",
+      "bytes": 500728
+    },
+    {
+      "file": "img/wedo_triceratops_49.png",
+      "sha256": "046d1044a32a72082eb1f151bf189952d6d3eea00118c5b4fdc1a79e3621d530",
+      "bytes": 268055
+    },
+    {
+      "file": "img/wedo_triceratops_50.png",
+      "sha256": "10b878eb913f10a5c30861727b5dfde34f383321456b2c16646c500dfb29007b",
+      "bytes": 700918
+    },
+    {
+      "file": "img/wedo_triceratops_51.png",
+      "sha256": "86d7d5f66d7ce47d92e1d1847856de3fd461380216d6af7a05d207f7af4356cb",
+      "bytes": 702082
+    },
+    {
+      "file": "img/wedo_triceratops_52.png",
+      "sha256": "7ecda5bce701359755e9516104770eca9d45769fa755549079446cd61ee68383",
+      "bytes": 852347
+    },
+    {
+      "file": "img/wedo_triceratops_53.png",
+      "sha256": "9468afb99744727421c4e0c001d276ff9e5905bbbb88a83aab96e975f17cad32",
+      "bytes": 270223
+    },
+    {
+      "file": "img/wedo_triceratops_54.png",
+      "sha256": "f18d59b1d3de26e03cb086020486507863452970a67e0c74d4acc639d123b529",
+      "bytes": 229577
+    },
+    {
+      "file": "img/wedo_triceratops_55.png",
+      "sha256": "11f48c0c28ee298bd8ff3a0635c7c2ef31a0d77e506f45750e17145db061a0a0",
+      "bytes": 283987
+    },
+    {
+      "file": "img/wedo_triceratops_56.png",
+      "sha256": "098bba768e15b5b7d761db052f924895fdfbe16d1303c92b8651e2a93465b250",
+      "bytes": 320961
+    },
+    {
+      "file": "img/wedo_triceratops_57.png",
+      "sha256": "e55bdc1006cc068bbe69caa974dae639b69ee2f9df6440779b7e6aabc38d941b",
+      "bytes": 283206
+    },
+    {
+      "file": "img/wedo_triceratops_58.png",
+      "sha256": "9e819bf8b0d56c98fdc49045850e5a6b5daac7ad3e7795089962be874d38c324",
+      "bytes": 273149
+    },
+    {
+      "file": "img/wedo_triceratops_59.png",
+      "sha256": "999f5d8b826709c04a969f6da9941114c686f930bbe46296b0b1c6bb9c15325c",
+      "bytes": 159314
+    },
+    {
+      "file": "img/wedo_triceratops_60.png",
+      "sha256": "4e35f207204110506ea163c0fc96d0bd382c20c93c7596b38421631315c966f8",
+      "bytes": 182068
+    },
+    {
+      "file": "img/wedo_triceratops_61.png",
+      "sha256": "4b2aeef89af15f6cda5f09fe543b55b0fe144e914dfb1cf3d5eaf05d1c6b31bb",
+      "bytes": 62579
+    },
+    {
+      "file": "img/wedo_triceratops_62.png",
+      "sha256": "68fa70bb59d7b407c3624b960aac3403688571d4ef7f0e4c2c925976ae2e661b",
+      "bytes": 309962
+    },
+    {
+      "file": "img/wedo_triceratops_63.png",
+      "sha256": "c3d13b20fa3d5d09a8543bb275cdb10705be856415c136145dfc045c02a40d0e",
+      "bytes": 266239
+    },
+    {
+      "file": "img/wedo_triceratops_64.png",
+      "sha256": "10f586c807294f9c75f3cc7adf1cbd33a021cf27f68ce64c8bed2f645956375c",
+      "bytes": 828202
+    },
+    {
+      "file": "img/wedo_triceratops_65.png",
+      "sha256": "eb0c8863d11318094f7e1a27b080ca4313d9b81437060d2118b60abf52903c3e",
+      "bytes": 750181
+    },
+    {
+      "file": "img/wedo_triceratops_66.png",
+      "sha256": "c3e2ed7e69f71b9941e5a0f24adbd858d910e22e8a54c788e3b5573fc57ab40d",
+      "bytes": 368821
+    },
+    {
+      "file": "img/wedo_triceratops_67.png",
+      "sha256": "c8a0a5575eb26a4c690561e69006b0c07dbea66312fa7c1d96971ef49fe7d602",
+      "bytes": 937321
+    },
+    {
+      "file": "img/wedo_triceratops_68.png",
+      "sha256": "0133520b7beb2fafc4932e45e11e9ee2bc2371be09adf006729933214181f782",
+      "bytes": 842734
+    },
+    {
+      "file": "img/wedo_triceratops_69.png",
+      "sha256": "11f960089109be05576d773a3fcc28645070cd989ee7eb49c31fbf41a70f38e7",
+      "bytes": 850222
+    },
+    {
+      "file": "img/wedo_triceratops_70.png",
+      "sha256": "4f4f446993903d354b414c26a638c07954faf0a94fd1617adf0c551146fe8233",
+      "bytes": 846877
+    },
+    {
+      "file": "img/wedo_triceratops_71.png",
+      "sha256": "23cae63a2d6f49642a505ec7e160d12085fac16356e01dbbb47f238b31f747a3",
+      "bytes": 818782
+    },
+    {
+      "file": "img/wedo_triceratops_72.png",
+      "sha256": "678c901eb05b42d971da0c2f175cb1b72c03cb3291d977b18eaafc35e18ad81b",
+      "bytes": 906377
+    },
+    {
+      "file": "img/wedo_triceratops_73.png",
+      "sha256": "c0022db7b35c90ec331b5139985469a6174c4955e238ecf96311b89aaf02027a",
+      "bytes": 925410
+    },
+    {
+      "file": "img/wedo_triceratops_74.png",
+      "sha256": "dc7fd0cf5c89164d5ad582493e5821377b15e848b9313e53f3b44d95b868f39e",
+      "bytes": 1046807
+    },
+    {
+      "file": "img/wedo_triceratops_75.png",
+      "sha256": "7d85528b902dc59651f93295fff1ffc1effb9f29d03c890a66394ce94c258016",
+      "bytes": 958609
+    },
+    {
+      "file": "img/wedo_triceratops_76.png",
+      "sha256": "cbde1cfcb4c9a693aa949b93bc2ce8fbd5fdc6153f10d76865c848f10d1996c4",
+      "bytes": 908873
+    },
+    {
+      "file": "img/wedo_triceratops_77.png",
+      "sha256": "b1486b8cfbfb75f1a4b64802a4b25ed6fa9feccdadf25c64477d102e5aac3324",
+      "bytes": 882058
+    },
+    {
+      "file": "img/wedo_triceratops_78.png",
+      "sha256": "b85eb2331b1042164075062bd502dc3cdb7519658d5f0439cbf7da4cbc8ca471",
+      "bytes": 909083
+    },
+    {
+      "file": "img/wedo_triceratops_79.png",
+      "sha256": "603bba594fe04c3219097b0990e836f146c6f9c669ca26eb5329e99a60bba0de",
+      "bytes": 905795
+    },
+    {
+      "file": "img/wedo_triceratops_80.png",
+      "sha256": "8fd6bcdf64e0f9dd81aa0d9903993585977eea7a1960b03a65920dd894fa2e1c",
+      "bytes": 862023
+    },
+    {
+      "file": "img/wedo_triceratops_81.png",
+      "sha256": "a17066177ef7cf8d7cf2efcc4578bfe38b64210af3ca18370eb84d328263d69b",
+      "bytes": 940477
+    },
+    {
+      "file": "img/wedo_triceratops_82.png",
+      "sha256": "7cc4af42b623b35513c1d53e490ef1d609eab0b3ad3621bc17e5abec2fc33d0d",
+      "bytes": 910753
+    },
+    {
+      "file": "img/wedo_triceratops_83.png",
+      "sha256": "f253b6fcaa3a8b3b43cb2d841634254ea4efea426a13cfd005cd48175fc82638",
+      "bytes": 915361
+    },
+    {
+      "file": "img/wedo_triceratops_84.png",
+      "sha256": "2349bd153c07e755c3c11d9801dfd23cee3344c13f01cdef8d1c8f87be2f7060",
+      "bytes": 878997
+    },
+    {
+      "file": "img/wedo_triceratops_85.png",
+      "sha256": "38da00b2975ab465cb5a093922284746dd2b40f86877fcf01f2362a3b0206c19",
+      "bytes": 907896
+    },
+    {
+      "file": "img/wedo_triceratops_86.png",
+      "sha256": "99119ee8f974cfe9ac703fcf8e02788d36bf68c63289c12a1e0e2012c298e22e",
+      "bytes": 915597
+    },
+    {
+      "file": "img/wedo_triceratops_87.png",
+      "sha256": "79c3633651e2650645d991433e950f31fd2546703b4a6e467395c7496a50973b",
+      "bytes": 945872
+    },
+    {
+      "file": "img/wedo_triceratops_88.png",
+      "sha256": "e47733c3f6661e431322cf23f52bad8e47b9d5906675a855300f7760b724d4a9",
+      "bytes": 880058
+    },
+    {
+      "file": "img/wedo_triceratops_89.png",
+      "sha256": "6dbfc3580f4adf286e2518802e33963ceb6d2b6c1cbb1aa1dff8b4fca575fd62",
+      "bytes": 881440
+    },
+    {
+      "file": "triceratops.mpd",
+      "sha256": "d9fecc14bc32180d9b0eea5e014f79776eaf153f988479fde12a7e55f9769471",
+      "bytes": 804436
+    },
+    {
+      "file": "triceratops.parts.json",
+      "sha256": "e34e9e6b2cafbd960e4caec6ad1b0e9b437b865c8f7ad2602d1e1443fd4cb93c",
+      "bytes": 3449
+    },
+    {
+      "file": "lesson.json",
+      "sha256": "93ad90868460e0dd8bff0fd5536397233deb5b8ee531983c8b1109436d95a21b",
+      "bytes": 32049
+    },
+    {
+      "file": "thumb.png",
+      "sha256": "188194e4720deb1f936d7daf9fd1e49c18263eecd1369897c62d621b448bb8b4",
+      "bytes": 311086
+    }
+  ]
+}

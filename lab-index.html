@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>Опыты</title>
+<style>body{font:14px/1.5 system-ui;background:#0b1020;color:#e6ecff;padding:20px}
+table{border-collapse:collapse;width:100%}td,th{padding:6px 10px;border-bottom:1px solid #223;text-align:left}
+a{color:#7fd7ff}.no{color:#ff7b8a}.yes{color:#6ee7a8}</style></head><body>
+<h1>Опыты игровой мастерской</h1><table id="t"></table>
+<script type="module">
+const runs = await fetch('/lab/_runs.jsonl').then(r => r.text())
+const rows = runs.trim().split('\n').filter(Boolean).map(JSON.parse)
+const cols = ['name','variant','model','title','three','emoji','chars','files','lights','particles','audio','tBuild','actual']
+const t = document.getElementById('t')
+t.innerHTML = '<tr>' + cols.map(c => `<th>${c}</th>`).join('') + '</tr>' +
+  rows.map(r => '<tr>' + cols.map(c => {
+    const v = r[c]
+    const cls = typeof v === 'boolean' ? (v ? 'yes' : 'no') : ''
+    return c === 'name' ? `<td><a href="/lab.html?f=${v}" target="_blank">${v}</a></td>` : `<td class="${cls}">${v}</td>`
+  }).join('') + '</tr>').join('')
+</script></body></html>

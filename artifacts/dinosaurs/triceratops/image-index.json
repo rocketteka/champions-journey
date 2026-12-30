@@ -1,0 +1,1259 @@
+[
+  {
+    "sourcePage": 1,
+    "source": "wedo_triceratops_01.jpg",
+    "image": "wedo_triceratops_01.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "314cfe34efe83e9e98e31f6cc2f37efcdf962d2e08450cd3c3f1325890e19dac"
+  },
+  {
+    "sourcePage": 2,
+    "source": "wedo_triceratops_02.jpg",
+    "image": "wedo_triceratops_02.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "3be7ef2c1c068fc477dd74ea869e868acd6018968701ab5e02ec25307d418d1d"
+  },
+  {
+    "sourcePage": 3,
+    "source": "wedo_triceratops_03.jpg",
+    "image": "wedo_triceratops_03.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "af032e68bb9c9bd4fd028a81d89df805b06f6a12db3b79799094c30c5f99dc63"
+  },
+  {
+    "sourcePage": 4,
+    "source": "wedo_triceratops_04.jpg",
+    "image": "wedo_triceratops_04.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4056ddf62ae33dd7265064822d36019a2517201369e426ab61397d73ac32b185"
+  },
+  {
+    "sourcePage": 5,
+    "source": "wedo_triceratops_05.jpg",
+    "image": "wedo_triceratops_05.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f0f760979c6fdff7c2f2f377c78bf4df483d39e296288266657efe596b8629ad"
+  },
+  {
+    "sourcePage": 6,
+    "source": "wedo_triceratops_06.jpg",
+    "image": "wedo_triceratops_06.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "208e599e31c49aa1bca92ecc81631290f5de5cd30cb490e00ba82ab687a2b848"
+  },
+  {
+    "sourcePage": 7,
+    "source": "wedo_triceratops_07.jpg",
+    "image": "wedo_triceratops_07.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f2f8cce0f9d10b70cb43a4aaf62b2044330aded45f255384357673a8e1970375"
+  },
+  {
+    "sourcePage": 8,
+    "source": "wedo_triceratops_08.jpg",
+    "image": "wedo_triceratops_08.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f13cebfaa01376eb5f7cfe38b251fc49b72feb440b19c870735ce3c6bd7b0915"
+  },
+  {
+    "sourcePage": 9,
+    "source": "wedo_triceratops_09.jpg",
+    "image": "wedo_triceratops_09.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "d929ff2b3f4cf85648cccedfcb51ce5ac1787ad15b16bab033e3cf50ec6dc31a"
+  },
+  {
+    "sourcePage": 10,
+    "source": "wedo_triceratops_10.jpg",
+    "image": "wedo_triceratops_10.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 10,
+        "confidence": 97.019073,
+        "x": 26,
+        "y": 331,
+        "height": 48
+      }
+    ],
+    "sha256": "c766db2a89b827158a861f1d37818d7f2c5ea879ecffd2be602b34a8c97610a3"
+  },
+  {
+    "sourcePage": 11,
+    "source": "wedo_triceratops_11.jpg",
+    "image": "wedo_triceratops_11.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 11,
+        "confidence": 95.934982,
+        "x": 26,
+        "y": 526,
+        "height": 46
+      }
+    ],
+    "sha256": "32a2e94dc67b017874524778e8659ab9a54de02478593ee9e3451f9623272188"
+  },
+  {
+    "sourcePage": 12,
+    "source": "wedo_triceratops_12.jpg",
+    "image": "wedo_triceratops_12.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 12,
+        "confidence": 96.971565,
+        "x": 26,
+        "y": 451,
+        "height": 47
+      }
+    ],
+    "sha256": "5ea6ea09ca5421765a7d09f2d3a5dad3fa75fec09b6222e8ce5476180d90c9d0"
+  },
+  {
+    "sourcePage": 13,
+    "source": "wedo_triceratops_13.jpg",
+    "image": "wedo_triceratops_13.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "3f658c72b262b72a99f72146218689edb4f98e40260d2e6b3881f3bc53ab0c14"
+  },
+  {
+    "sourcePage": 14,
+    "source": "wedo_triceratops_14.jpg",
+    "image": "wedo_triceratops_14.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 14,
+        "confidence": 96.46553,
+        "x": 26,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "3faca264587d128cbaf58c690819358aa9af1be4e55328a31a66bfb0f321fc39"
+  },
+  {
+    "sourcePage": 15,
+    "source": "wedo_triceratops_15.jpg",
+    "image": "wedo_triceratops_15.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "23727b995fe7146f8c3f0dd05e1bfb387f978879e3039180d37d4ce31238881e"
+  },
+  {
+    "sourcePage": 16,
+    "source": "wedo_triceratops_16.jpg",
+    "image": "wedo_triceratops_16.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "fc50c5f183faedb1505053836a9ff9be766666bdae8574aa3810af0ea1925368"
+  },
+  {
+    "sourcePage": 17,
+    "source": "wedo_triceratops_17.jpg",
+    "image": "wedo_triceratops_17.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "6b0f6337aa84e777f47a07323638c1295244cd6e4d96b2c4c68a7da54d5d2602"
+  },
+  {
+    "sourcePage": 18,
+    "source": "wedo_triceratops_18.jpg",
+    "image": "wedo_triceratops_18.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "1e84bd81d76f4d635f1d02f142edab06b40b7658c45c284690e2f092a1e173ea"
+  },
+  {
+    "sourcePage": 19,
+    "source": "wedo_triceratops_19.jpg",
+    "image": "wedo_triceratops_19.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "fc6fc51246aeec4fedf3b61133dbffd5b4ddb7d06067f4aff530f6187e5de6c5"
+  },
+  {
+    "sourcePage": 20,
+    "source": "wedo_triceratops_20.jpg",
+    "image": "wedo_triceratops_20.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 20,
+        "confidence": 96.954727,
+        "x": 22,
+        "y": 159,
+        "height": 48
+      }
+    ],
+    "sha256": "8e7e084a7d64fc89b3c7b8e904171fcc9039bb340566bb0d23c217eeee4194a8"
+  },
+  {
+    "sourcePage": 21,
+    "source": "wedo_triceratops_21.jpg",
+    "image": "wedo_triceratops_21.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 21,
+        "confidence": 96.85289,
+        "x": 21,
+        "y": 336,
+        "height": 47
+      }
+    ],
+    "sha256": "c98293d13a0e6ca96e915d7beadf9bb68dae115e81b3a7f997346f587b72b272"
+  },
+  {
+    "sourcePage": 22,
+    "source": "wedo_triceratops_22.jpg",
+    "image": "wedo_triceratops_22.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 22,
+        "confidence": 96.795868,
+        "x": 21,
+        "y": 313,
+        "height": 48
+      }
+    ],
+    "sha256": "84564cbba3b9f251d2797863b502e4a0ce5d9b01117cc24318f2a6e5589d5482"
+  },
+  {
+    "sourcePage": 23,
+    "source": "wedo_triceratops_23.jpg",
+    "image": "wedo_triceratops_23.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 23,
+        "confidence": 96.489433,
+        "x": 21,
+        "y": 297,
+        "height": 48
+      }
+    ],
+    "sha256": "cc147d188e7a55a72d7d3f30f05414b6984e42823cbb1dc6ce87d5d557b11aa4"
+  },
+  {
+    "sourcePage": 24,
+    "source": "wedo_triceratops_24.jpg",
+    "image": "wedo_triceratops_24.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 24,
+        "confidence": 96.745491,
+        "x": 21,
+        "y": 324,
+        "height": 47
+      }
+    ],
+    "sha256": "95e0c5767a479ac5412448fe5fc1fbf403ba92f1820fd3dac71661171f9aa8a2"
+  },
+  {
+    "sourcePage": 25,
+    "source": "wedo_triceratops_25.jpg",
+    "image": "wedo_triceratops_25.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 25,
+        "confidence": 96.898796,
+        "x": 21,
+        "y": 306,
+        "height": 49
+      }
+    ],
+    "sha256": "5ed0fb03248508de1de49c3e905ce1160c9596ad7bbbc822468b7a49249f48f8"
+  },
+  {
+    "sourcePage": 26,
+    "source": "wedo_triceratops_26.jpg",
+    "image": "wedo_triceratops_26.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 26,
+        "confidence": 96.942764,
+        "x": 21,
+        "y": 324,
+        "height": 48
+      }
+    ],
+    "sha256": "4a2b3609ee67d5fb1cc6ace391964f47aa2c536ce66cfc7d06fabe8dc326d62b"
+  },
+  {
+    "sourcePage": 27,
+    "source": "wedo_triceratops_27.jpg",
+    "image": "wedo_triceratops_27.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 27,
+        "confidence": 96.756889,
+        "x": 22,
+        "y": 302,
+        "height": 47
+      }
+    ],
+    "sha256": "d629f67f066f3220e1ebbd5fb9d4afeb749332a06c09d19fe8c194b005d8ad33"
+  },
+  {
+    "sourcePage": 28,
+    "source": "wedo_triceratops_28.jpg",
+    "image": "wedo_triceratops_28.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 28,
+        "confidence": 96.952621,
+        "x": 22,
+        "y": 278,
+        "height": 48
+      }
+    ],
+    "sha256": "a0944f5aa733b8a11a58e0a53f9c19762b7410409d7172d7da30a0b5e9ebef04"
+  },
+  {
+    "sourcePage": 29,
+    "source": "wedo_triceratops_29.jpg",
+    "image": "wedo_triceratops_29.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 29,
+        "confidence": 96.956329,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "71e1e5f441555c4daa7cae3552d7efcb51dbc64cd90f56c383346c669e49082e"
+  },
+  {
+    "sourcePage": 30,
+    "source": "wedo_triceratops_30.jpg",
+    "image": "wedo_triceratops_30.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 30,
+        "confidence": 96.872864,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "180fcb3b2ea0e47562383d3208129f8675bc23b44739ad8d77a726256e328357"
+  },
+  {
+    "sourcePage": 31,
+    "source": "wedo_triceratops_31.jpg",
+    "image": "wedo_triceratops_31.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 31,
+        "confidence": 95.326134,
+        "x": 21,
+        "y": 396,
+        "height": 48
+      }
+    ],
+    "sha256": "e46c5f38b7300b2b589d3e65e9ac15a683691cbbeb0e3014132abb6728e3d55b"
+  },
+  {
+    "sourcePage": 32,
+    "source": "wedo_triceratops_32.jpg",
+    "image": "wedo_triceratops_32.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 32,
+        "confidence": 96.663155,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "e8e5e40b2cebd22d045e00ca2984fdc88044118628e34093b15d4970a6637a4f"
+  },
+  {
+    "sourcePage": 33,
+    "source": "wedo_triceratops_33.jpg",
+    "image": "wedo_triceratops_33.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "bf277ce9df370bd21f5a6272e02a6cf6dc42d3b33bf0deedb6628e216400f965"
+  },
+  {
+    "sourcePage": 34,
+    "source": "wedo_triceratops_34.jpg",
+    "image": "wedo_triceratops_34.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "6aa3954f181e203152c256ff4d1a9da4a478b827c387a78f0a3d30c5ad8d734c"
+  },
+  {
+    "sourcePage": 35,
+    "source": "wedo_triceratops_35.jpg",
+    "image": "wedo_triceratops_35.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "b6a643d14a516dcb1325e1961c5ee4919ac10d190da8938fcfd8912ced0ed7a2"
+  },
+  {
+    "sourcePage": 36,
+    "source": "wedo_triceratops_36.jpg",
+    "image": "wedo_triceratops_36.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 36,
+        "confidence": 96.878716,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "a945606e180b75739771b2f6301e3b10036e41f89e30ba258abd1381bea1c3ea"
+  },
+  {
+    "sourcePage": 37,
+    "source": "wedo_triceratops_37.jpg",
+    "image": "wedo_triceratops_37.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "53305029d360af8b8f15e40512b924418f25230d0fae36a936b4bcc524c882e8"
+  },
+  {
+    "sourcePage": 38,
+    "source": "wedo_triceratops_38.jpg",
+    "image": "wedo_triceratops_38.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "63c0ba055dd14a0c784bcac35dc395832c26997d01be1d42e7d47d09103d1f1f"
+  },
+  {
+    "sourcePage": 39,
+    "source": "wedo_triceratops_39.jpg",
+    "image": "wedo_triceratops_39.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 39,
+        "confidence": 96.959465,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "3bc6c7a1429d8f845f890fb20862049406017cfb7603db5b818c1d52fa8d773e"
+  },
+  {
+    "sourcePage": 40,
+    "source": "wedo_triceratops_40.jpg",
+    "image": "wedo_triceratops_40.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 40,
+        "confidence": 96.197571,
+        "x": 21,
+        "y": 334,
+        "height": 48
+      }
+    ],
+    "sha256": "e6e57543c807f082b016f7ace892fb1d662e5491c346cd628f0556ecec7d92fb"
+  },
+  {
+    "sourcePage": 41,
+    "source": "wedo_triceratops_41.jpg",
+    "image": "wedo_triceratops_41.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 41,
+        "confidence": 96.709145,
+        "x": 21,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "1c4c5a9123cf18232611320b5f01186515de4c1e28fe1cb428ae1908a02e9a92"
+  },
+  {
+    "sourcePage": 42,
+    "source": "wedo_triceratops_42.jpg",
+    "image": "wedo_triceratops_42.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 42,
+        "confidence": 96.616959,
+        "x": 21,
+        "y": 387,
+        "height": 47
+      }
+    ],
+    "sha256": "8d0b50945ebea5e281f1fe33210a40ac724c5772b577b05beb044b0337a6ef64"
+  },
+  {
+    "sourcePage": 43,
+    "source": "wedo_triceratops_43.jpg",
+    "image": "wedo_triceratops_43.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 43,
+        "confidence": 96.972572,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "20fb5f6ba8909d90a4261f544a99a81037cd755ad49ec6d5c9dc9e5dfc5c863f"
+  },
+  {
+    "sourcePage": 44,
+    "source": "wedo_triceratops_44.jpg",
+    "image": "wedo_triceratops_44.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "9183d1a26bcdd6012563e0e3efacf8996369d75318fe15fec3aa9127eae8a892"
+  },
+  {
+    "sourcePage": 45,
+    "source": "wedo_triceratops_45.jpg",
+    "image": "wedo_triceratops_45.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f05dbbf48bdb51f98465c679a2ee0172dfabab2595cd2ebee4d5ba98f911752b"
+  },
+  {
+    "sourcePage": 46,
+    "source": "wedo_triceratops_46.jpg",
+    "image": "wedo_triceratops_46.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 46,
+        "confidence": 96.94458,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "74c94c0a37a4f7a7332203bf59ea300e1d1efe3b4e8f107c009a168b00249752"
+  },
+  {
+    "sourcePage": 47,
+    "source": "wedo_triceratops_47.jpg",
+    "image": "wedo_triceratops_47.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 47,
+        "confidence": 95.295204,
+        "x": 21,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "007cc93488095ab66143dfdb775737108c2c84f4d4ef3f212a7d93194039c79b"
+  },
+  {
+    "sourcePage": 48,
+    "source": "wedo_triceratops_48.jpg",
+    "image": "wedo_triceratops_48.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "516e0ee7bb0b05ff74d7d4ae333a144d4e0fac3fcfc60985fbed179a3c922f0d"
+  },
+  {
+    "sourcePage": 49,
+    "source": "wedo_triceratops_49.jpg",
+    "image": "wedo_triceratops_49.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "046d1044a32a72082eb1f151bf189952d6d3eea00118c5b4fdc1a79e3621d530"
+  },
+  {
+    "sourcePage": 50,
+    "source": "wedo_triceratops_50.jpg",
+    "image": "wedo_triceratops_50.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 50,
+        "confidence": 96.874741,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "10b878eb913f10a5c30861727b5dfde34f383321456b2c16646c500dfb29007b"
+  },
+  {
+    "sourcePage": 51,
+    "source": "wedo_triceratops_51.jpg",
+    "image": "wedo_triceratops_51.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 51,
+        "confidence": 96.119278,
+        "x": 21,
+        "y": 331,
+        "height": 47
+      }
+    ],
+    "sha256": "86d7d5f66d7ce47d92e1d1847856de3fd461380216d6af7a05d207f7af4356cb"
+  },
+  {
+    "sourcePage": 52,
+    "source": "wedo_triceratops_52.jpg",
+    "image": "wedo_triceratops_52.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 52,
+        "confidence": 96.723732,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "7ecda5bce701359755e9516104770eca9d45769fa755549079446cd61ee68383"
+  },
+  {
+    "sourcePage": 53,
+    "source": "wedo_triceratops_53.jpg",
+    "image": "wedo_triceratops_53.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "9468afb99744727421c4e0c001d276ff9e5905bbbb88a83aab96e975f17cad32"
+  },
+  {
+    "sourcePage": 54,
+    "source": "wedo_triceratops_54.jpg",
+    "image": "wedo_triceratops_54.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 84.013031,
+        "x": 42,
+        "y": 542,
+        "height": 234
+      }
+    ],
+    "sha256": "f18d59b1d3de26e03cb086020486507863452970a67e0c74d4acc639d123b529"
+  },
+  {
+    "sourcePage": 55,
+    "source": "wedo_triceratops_55.jpg",
+    "image": "wedo_triceratops_55.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 55,
+        "confidence": 96.910561,
+        "x": 21,
+        "y": 475,
+        "height": 47
+      }
+    ],
+    "sha256": "11f48c0c28ee298bd8ff3a0635c7c2ef31a0d77e506f45750e17145db061a0a0"
+  },
+  {
+    "sourcePage": 56,
+    "source": "wedo_triceratops_56.jpg",
+    "image": "wedo_triceratops_56.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 56,
+        "confidence": 96.663177,
+        "x": 21,
+        "y": 325,
+        "height": 48
+      }
+    ],
+    "sha256": "098bba768e15b5b7d761db052f924895fdfbe16d1303c92b8651e2a93465b250"
+  },
+  {
+    "sourcePage": 57,
+    "source": "wedo_triceratops_57.jpg",
+    "image": "wedo_triceratops_57.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 57,
+        "confidence": 94.01416,
+        "x": 21,
+        "y": 294,
+        "height": 47
+      }
+    ],
+    "sha256": "e55bdc1006cc068bbe69caa974dae639b69ee2f9df6440779b7e6aabc38d941b"
+  },
+  {
+    "sourcePage": 58,
+    "source": "wedo_triceratops_58.jpg",
+    "image": "wedo_triceratops_58.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 58,
+        "confidence": 96.404808,
+        "x": 21,
+        "y": 271,
+        "height": 48
+      }
+    ],
+    "sha256": "9e819bf8b0d56c98fdc49045850e5a6b5daac7ad3e7795089962be874d38c324"
+  },
+  {
+    "sourcePage": 59,
+    "source": "wedo_triceratops_59.jpg",
+    "image": "wedo_triceratops_59.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "999f5d8b826709c04a969f6da9941114c686f930bbe46296b0b1c6bb9c15325c"
+  },
+  {
+    "sourcePage": 60,
+    "source": "wedo_triceratops_60.jpg",
+    "image": "wedo_triceratops_60.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4e35f207204110506ea163c0fc96d0bd382c20c93c7596b38421631315c966f8"
+  },
+  {
+    "sourcePage": 61,
+    "source": "wedo_triceratops_61.jpg",
+    "image": "wedo_triceratops_61.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 61,
+        "confidence": 96.970245,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "4b2aeef89af15f6cda5f09fe543b55b0fe144e914dfb1cf3d5eaf05d1c6b31bb"
+  },
+  {
+    "sourcePage": 62,
+    "source": "wedo_triceratops_62.jpg",
+    "image": "wedo_triceratops_62.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 62,
+        "confidence": 96.089714,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "68fa70bb59d7b407c3624b960aac3403688571d4ef7f0e4c2c925976ae2e661b"
+  },
+  {
+    "sourcePage": 63,
+    "source": "wedo_triceratops_63.jpg",
+    "image": "wedo_triceratops_63.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 63,
+        "confidence": 96.84864,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "c3d13b20fa3d5d09a8543bb275cdb10705be856415c136145dfc045c02a40d0e"
+  },
+  {
+    "sourcePage": 64,
+    "source": "wedo_triceratops_64.jpg",
+    "image": "wedo_triceratops_64.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 64,
+        "confidence": 96.927193,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "10f586c807294f9c75f3cc7adf1cbd33a021cf27f68ce64c8bed2f645956375c"
+  },
+  {
+    "sourcePage": 65,
+    "source": "wedo_triceratops_65.jpg",
+    "image": "wedo_triceratops_65.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 65,
+        "confidence": 96.103935,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "eb0c8863d11318094f7e1a27b080ca4313d9b81437060d2118b60abf52903c3e"
+  },
+  {
+    "sourcePage": 66,
+    "source": "wedo_triceratops_66.jpg",
+    "image": "wedo_triceratops_66.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c3e2ed7e69f71b9941e5a0f24adbd858d910e22e8a54c788e3b5573fc57ab40d"
+  },
+  {
+    "sourcePage": 67,
+    "source": "wedo_triceratops_67.jpg",
+    "image": "wedo_triceratops_67.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 67,
+        "confidence": 96.980461,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "c8a0a5575eb26a4c690561e69006b0c07dbea66312fa7c1d96971ef49fe7d602"
+  },
+  {
+    "sourcePage": 68,
+    "source": "wedo_triceratops_68.jpg",
+    "image": "wedo_triceratops_68.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 68,
+        "confidence": 95.88044,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "0133520b7beb2fafc4932e45e11e9ee2bc2371be09adf006729933214181f782"
+  },
+  {
+    "sourcePage": 69,
+    "source": "wedo_triceratops_69.jpg",
+    "image": "wedo_triceratops_69.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 69,
+        "confidence": 96.967964,
+        "x": 22,
+        "y": 264,
+        "height": 48
+      }
+    ],
+    "sha256": "11f960089109be05576d773a3fcc28645070cd989ee7eb49c31fbf41a70f38e7"
+  },
+  {
+    "sourcePage": 70,
+    "source": "wedo_triceratops_70.jpg",
+    "image": "wedo_triceratops_70.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 70,
+        "confidence": 96.415268,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "4f4f446993903d354b414c26a638c07954faf0a94fd1617adf0c551146fe8233"
+  },
+  {
+    "sourcePage": 71,
+    "source": "wedo_triceratops_71.jpg",
+    "image": "wedo_triceratops_71.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "23cae63a2d6f49642a505ec7e160d12085fac16356e01dbbb47f238b31f747a3"
+  },
+  {
+    "sourcePage": 72,
+    "source": "wedo_triceratops_72.jpg",
+    "image": "wedo_triceratops_72.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 71,
+        "confidence": 90.956596,
+        "x": 21,
+        "y": 276,
+        "height": 46
+      }
+    ],
+    "sha256": "678c901eb05b42d971da0c2f175cb1b72c03cb3291d977b18eaafc35e18ad81b"
+  },
+  {
+    "sourcePage": 73,
+    "source": "wedo_triceratops_73.jpg",
+    "image": "wedo_triceratops_73.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 72,
+        "confidence": 96.048676,
+        "x": 21,
+        "y": 332,
+        "height": 47
+      }
+    ],
+    "sha256": "c0022db7b35c90ec331b5139985469a6174c4955e238ecf96311b89aaf02027a"
+  },
+  {
+    "sourcePage": 74,
+    "source": "wedo_triceratops_74.jpg",
+    "image": "wedo_triceratops_74.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "dc7fd0cf5c89164d5ad582493e5821377b15e848b9313e53f3b44d95b868f39e"
+  },
+  {
+    "sourcePage": 75,
+    "source": "wedo_triceratops_75.jpg",
+    "image": "wedo_triceratops_75.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 74,
+        "confidence": 91.177925,
+        "x": 21,
+        "y": 300,
+        "height": 46
+      }
+    ],
+    "sha256": "7d85528b902dc59651f93295fff1ffc1effb9f29d03c890a66394ce94c258016"
+  },
+  {
+    "sourcePage": 76,
+    "source": "wedo_triceratops_76.jpg",
+    "image": "wedo_triceratops_76.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 75,
+        "confidence": 90.858452,
+        "x": 21,
+        "y": 278,
+        "height": 47
+      }
+    ],
+    "sha256": "cbde1cfcb4c9a693aa949b93bc2ce8fbd5fdc6153f10d76865c848f10d1996c4"
+  },
+  {
+    "sourcePage": 77,
+    "source": "wedo_triceratops_77.jpg",
+    "image": "wedo_triceratops_77.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 76,
+        "confidence": 96.851517,
+        "x": 21,
+        "y": 272,
+        "height": 48
+      }
+    ],
+    "sha256": "b1486b8cfbfb75f1a4b64802a4b25ed6fa9feccdadf25c64477d102e5aac3324"
+  },
+  {
+    "sourcePage": 78,
+    "source": "wedo_triceratops_78.jpg",
+    "image": "wedo_triceratops_78.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 77,
+        "confidence": 75.117783,
+        "x": 21,
+        "y": 274,
+        "height": 46
+      }
+    ],
+    "sha256": "b85eb2331b1042164075062bd502dc3cdb7519658d5f0439cbf7da4cbc8ca471"
+  },
+  {
+    "sourcePage": 79,
+    "source": "wedo_triceratops_79.jpg",
+    "image": "wedo_triceratops_79.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 78,
+        "confidence": 93.865799,
+        "x": 21,
+        "y": 275,
+        "height": 48
+      }
+    ],
+    "sha256": "603bba594fe04c3219097b0990e836f146c6f9c669ca26eb5329e99a60bba0de"
+  },
+  {
+    "sourcePage": 80,
+    "source": "wedo_triceratops_80.jpg",
+    "image": "wedo_triceratops_80.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 79,
+        "confidence": 96.426109,
+        "x": 22,
+        "y": 263,
+        "height": 48
+      }
+    ],
+    "sha256": "8fd6bcdf64e0f9dd81aa0d9903993585977eea7a1960b03a65920dd894fa2e1c"
+  },
+  {
+    "sourcePage": 81,
+    "source": "wedo_triceratops_81.jpg",
+    "image": "wedo_triceratops_81.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 80,
+        "confidence": 96.27211,
+        "x": 21,
+        "y": 308,
+        "height": 48
+      }
+    ],
+    "sha256": "a17066177ef7cf8d7cf2efcc4578bfe38b64210af3ca18370eb84d328263d69b"
+  },
+  {
+    "sourcePage": 82,
+    "source": "wedo_triceratops_82.jpg",
+    "image": "wedo_triceratops_82.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 81,
+        "confidence": 95.573242,
+        "x": 21,
+        "y": 286,
+        "height": 48
+      }
+    ],
+    "sha256": "7cc4af42b623b35513c1d53e490ef1d609eab0b3ad3621bc17e5abec2fc33d0d"
+  },
+  {
+    "sourcePage": 83,
+    "source": "wedo_triceratops_83.jpg",
+    "image": "wedo_triceratops_83.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 82,
+        "confidence": 92.77462,
+        "x": 21,
+        "y": 307,
+        "height": 49
+      }
+    ],
+    "sha256": "f253b6fcaa3a8b3b43cb2d841634254ea4efea426a13cfd005cd48175fc82638"
+  },
+  {
+    "sourcePage": 84,
+    "source": "wedo_triceratops_84.jpg",
+    "image": "wedo_triceratops_84.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 83,
+        "confidence": 95.549171,
+        "x": 21,
+        "y": 280,
+        "height": 48
+      }
+    ],
+    "sha256": "2349bd153c07e755c3c11d9801dfd23cee3344c13f01cdef8d1c8f87be2f7060"
+  },
+  {
+    "sourcePage": 85,
+    "source": "wedo_triceratops_85.jpg",
+    "image": "wedo_triceratops_85.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "38da00b2975ab465cb5a093922284746dd2b40f86877fcf01f2362a3b0206c19"
+  },
+  {
+    "sourcePage": 86,
+    "source": "wedo_triceratops_86.jpg",
+    "image": "wedo_triceratops_86.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "99119ee8f974cfe9ac703fcf8e02788d36bf68c63289c12a1e0e2012c298e22e"
+  },
+  {
+    "sourcePage": 87,
+    "source": "wedo_triceratops_87.jpg",
+    "image": "wedo_triceratops_87.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 86,
+        "confidence": 95.656418,
+        "x": 21,
+        "y": 309,
+        "height": 48
+      }
+    ],
+    "sha256": "79c3633651e2650645d991433e950f31fd2546703b4a6e467395c7496a50973b"
+  },
+  {
+    "sourcePage": 88,
+    "source": "wedo_triceratops_88.jpg",
+    "image": "wedo_triceratops_88.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 87,
+        "confidence": 94.38398,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "e47733c3f6661e431322cf23f52bad8e47b9d5906675a855300f7760b724d4a9"
+  },
+  {
+    "sourcePage": 89,
+    "source": "wedo_triceratops_89.jpg",
+    "image": "wedo_triceratops_89.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 88,
+        "confidence": 93.619186,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "6dbfc3580f4adf286e2518802e33963ceb6d2b6c1cbb1aa1dff8b4fca575fd62"
+  }
+]

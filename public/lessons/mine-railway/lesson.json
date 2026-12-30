@@ -1,0 +1,1828 @@
+{
+  "id": "mine-railway",
+  "title": "Mine railway",
+  "course": "CityCamp WeDo 2.0 EN",
+  "summary": "Mines laid the foundation of many cities thriving nowadays. Assemble your own mine railway and learn what principles were used to operate this machinery. You’ll also code the model with blocks to make it move. To complete this project, you need LEGO® Education WeDo 2.0 (#45300) robotics kit and the dedicated programming app created by the producer.",
+  "thumb": "thumb.jpg",
+  "tabs": [
+    {
+      "id": "consider",
+      "title": "Обсуждение",
+      "kind": "slides",
+      "text": [
+        "Mine railways, together with systems of conveyor belts, enable efficient transport to and from mines. They carry the mined materials, people and all necessary equipment to the farthermost corners of the mine.",
+        "Constructors of mine railways face immense challenges – after all, the railways operate in extreme conditions. Tunnels are tight and located in places as deep as 3500 m underground. Moreover, these constructions have to move vertically in shafts and fore-shafts, as well as horizontally along corridors and tracks.",
+        "A mine railway is a complicated system composed of many elements. Some of them are indispensable: tracks, lighting, underground platforms and stations, or the entire infrastructure necessary to operate the railway. In some mines you can find suspended railways, others have floor-mounted systems in place.",
+        "Perhaps obvious, yet extremely significant in these constructions, are locomotives and wagons designed to transport specific cargo. Such a complicated system also requires instruments and equipment enabling to control and supervise the railway. The locomotive pulls all cars, so it must be dependable. Engineers had to find a means to power the locomotive in a way it could pull heavily loaded wagons.",
+        "There are many methods of operating the mine railway. Some railways are propelled by lines wound about a grand wheel and axle; they are known as cable mine trains. There are also battery-operated and diesel-powered mine locomotives. The drive chosen in each mine depends on its type: whether the threat of methane explosion is high and what is the material transported."
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "image": {
+            "src": "consider-step-001.jpg",
+            "src2x": "consider-step-001@2x.jpg",
+            "w": 864,
+            "h": 540
+          },
+          "parts": []
+        },
+        {
+          "n": 2,
+          "image": {
+            "src": "consider-step-002.jpg",
+            "src2x": "consider-step-002@2x.jpg",
+            "w": 864,
+            "h": 540
+          },
+          "parts": []
+        },
+        {
+          "n": 3,
+          "image": {
+            "src": "consider-step-003.jpg",
+            "src2x": "consider-step-003@2x.jpg",
+            "w": 864,
+            "h": 540
+          },
+          "parts": []
+        },
+        {
+          "n": 4,
+          "image": {
+            "src": "consider-step-004.jpg",
+            "src2x": "consider-step-004@2x.jpg",
+            "w": 864,
+            "h": 540
+          },
+          "parts": []
+        },
+        {
+          "n": 5,
+          "image": {
+            "src": "consider-step-005.jpg",
+            "src2x": "consider-step-005@2x.jpg",
+            "w": 864,
+            "h": 540
+          },
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "create",
+      "title": "Сборка",
+      "kind": "build",
+      "intro": {
+        "src": "create-intro.jpg",
+        "src2x": "create-intro@2x.jpg",
+        "w": 500,
+        "h": 353
+      },
+      "text": [
+        "To build this model, you will need LEGO Education WeDo 2.0 #45300."
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "image": {
+            "src": "create-step-001.jpg",
+            "src2x": "create-step-001@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-010.png",
+              "src2x": "create-part-010@2x.png",
+              "w": 152,
+              "h": 133
+            },
+            {
+              "src": "create-part-011.png",
+              "src2x": "create-part-011@2x.png",
+              "w": 128,
+              "h": 70
+            }
+          ],
+          "assembled": {
+            "src": "create-step-001-done.jpg",
+            "src2x": "create-step-001-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "alt": {
+            "image": {
+              "src": "create-step-001-alt.jpg",
+              "src2x": "create-step-001-alt@2x.jpg",
+              "w": 720,
+              "h": 450
+            },
+            "assembled": {
+              "src": "create-step-001-alt-done.jpg",
+              "src2x": "create-step-001-alt-done@2x.jpg",
+              "w": 720,
+              "h": 450
+            }
+          }
+        },
+        {
+          "n": 2,
+          "image": {
+            "src": "create-step-002.png",
+            "src2x": "create-step-002@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-016.png",
+              "src2x": "create-part-016@2x.png",
+              "w": 229,
+              "h": 121
+            }
+          ],
+          "assembled": {
+            "src": "create-step-002-done.jpg",
+            "src2x": "create-step-002-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "alt": {
+            "image": {
+              "src": "create-step-002-alt.png",
+              "src2x": "create-step-002-alt@2x.png",
+              "w": 720,
+              "h": 450
+            },
+            "assembled": {
+              "src": "create-step-002-alt-done.png",
+              "src2x": "create-step-002-alt-done@2x.png",
+              "w": 720,
+              "h": 450
+            }
+          }
+        },
+        {
+          "n": 3,
+          "image": {
+            "src": "create-step-003.png",
+            "src2x": "create-step-003@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-021.png",
+              "src2x": "create-part-021@2x.png",
+              "w": 51,
+              "h": 44
+            }
+          ],
+          "assembled": {
+            "src": "create-step-003-done.jpg",
+            "src2x": "create-step-003-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 4,
+          "image": {
+            "src": "create-step-004.png",
+            "src2x": "create-step-004@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-004-done.jpg",
+            "src2x": "create-step-004-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 5,
+          "image": {
+            "src": "create-step-005.png",
+            "src2x": "create-step-005@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-026.png",
+              "src2x": "create-part-026@2x.png",
+              "w": 77,
+              "h": 58
+            },
+            {
+              "src": "create-part-027.png",
+              "src2x": "create-part-027@2x.png",
+              "w": 51,
+              "h": 44
+            }
+          ],
+          "assembled": {
+            "src": "create-step-005-done.jpg",
+            "src2x": "create-step-005-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "alt": {
+            "image": {
+              "src": "create-step-005-alt.png",
+              "src2x": "create-step-005-alt@2x.png",
+              "w": 720,
+              "h": 450
+            },
+            "assembled": {
+              "src": "create-step-005-alt-done.png",
+              "src2x": "create-step-005-alt-done@2x.jpg",
+              "w": 720,
+              "h": 450
+            }
+          }
+        },
+        {
+          "n": 6,
+          "image": {
+            "src": "create-step-006.png",
+            "src2x": "create-step-006@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-032.png",
+              "src2x": "create-part-032@2x.png",
+              "w": 102,
+              "h": 58
+            },
+            {
+              "src": "create-part-033.png",
+              "src2x": "create-part-033@2x.png",
+              "w": 36,
+              "h": 28
+            }
+          ],
+          "assembled": {
+            "src": "create-step-006-done.jpg",
+            "src2x": "create-step-006-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "alt": {
+            "image": {
+              "src": "create-step-006-alt.png",
+              "src2x": "create-step-006-alt@2x.png",
+              "w": 720,
+              "h": 450
+            },
+            "assembled": {
+              "src": "create-step-006-alt-done.png",
+              "src2x": "create-step-006-alt-done@2x.png",
+              "w": 720,
+              "h": 450
+            }
+          }
+        },
+        {
+          "n": 7,
+          "image": {
+            "src": "create-step-007.png",
+            "src2x": "create-step-007@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-038.png",
+              "src2x": "create-part-038@2x.png",
+              "w": 77,
+              "h": 45
+            }
+          ],
+          "assembled": {
+            "src": "create-step-007-done.jpg",
+            "src2x": "create-step-007-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 8,
+          "image": {
+            "src": "create-step-008.png",
+            "src2x": "create-step-008@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-041.png",
+              "src2x": "create-part-041@2x.png",
+              "w": 102,
+              "h": 58
+            }
+          ],
+          "assembled": {
+            "src": "create-step-008-done.jpg",
+            "src2x": "create-step-008-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 9,
+          "image": {
+            "src": "create-step-009.png",
+            "src2x": "create-step-009@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-044.png",
+              "src2x": "create-part-044@2x.png",
+              "w": 64,
+              "h": 51
+            }
+          ],
+          "assembled": {
+            "src": "create-step-009-done.png",
+            "src2x": "create-step-009-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 10,
+          "image": {
+            "src": "create-step-010.png",
+            "src2x": "create-step-010@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-047.png",
+              "src2x": "create-part-047@2x.png",
+              "w": 39,
+              "h": 38
+            }
+          ],
+          "assembled": {
+            "src": "create-step-010-done.png",
+            "src2x": "create-step-010-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 11,
+          "image": {
+            "src": "create-step-011.png",
+            "src2x": "create-step-011@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-011-done.png",
+            "src2x": "create-step-011-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 12,
+          "image": {
+            "src": "create-step-012.jpg",
+            "src2x": "create-step-012@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-052.png",
+              "src2x": "create-part-052@2x.png",
+              "w": 77,
+              "h": 101
+            },
+            {
+              "src": "create-part-053.png",
+              "src2x": "create-part-053@2x.png",
+              "w": 84,
+              "h": 49
+            },
+            {
+              "src": "create-part-054.png",
+              "src2x": "create-part-054@2x.png",
+              "w": 41,
+              "h": 34
+            },
+            {
+              "src": "create-part-055.png",
+              "src2x": "create-part-055@2x.png",
+              "w": 18,
+              "h": 19
+            }
+          ],
+          "assembled": {
+            "src": "create-step-012-done.jpg",
+            "src2x": "create-step-012-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 13,
+          "image": {
+            "src": "create-step-013.jpg",
+            "src2x": "create-step-013@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-058.png",
+              "src2x": "create-part-058@2x.png",
+              "w": 38,
+              "h": 29
+            }
+          ],
+          "assembled": {
+            "src": "create-step-013-done.jpg",
+            "src2x": "create-step-013-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 14,
+          "image": {
+            "src": "create-step-014.jpg",
+            "src2x": "create-step-014@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-061.png",
+              "src2x": "create-part-061@2x.png",
+              "w": 46,
+              "h": 29
+            }
+          ],
+          "assembled": {
+            "src": "create-step-014-done.jpg",
+            "src2x": "create-step-014-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 15,
+          "image": {
+            "src": "create-step-015.png",
+            "src2x": "create-step-015@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-065.png",
+              "src2x": "create-part-065@2x.png",
+              "w": 149,
+              "h": 141
+            }
+          ],
+          "assembled": {
+            "src": "create-step-015-done.png",
+            "src2x": "create-step-015-done@2x.png",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 16,
+          "image": {
+            "src": "create-step-016.jpg",
+            "src2x": "create-step-016@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-016-done.png",
+            "src2x": "create-step-016-done@2x.png",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 17,
+          "image": {
+            "src": "create-step-017.jpg",
+            "src2x": "create-step-017@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-070.png",
+              "src2x": "create-part-070@2x.png",
+              "w": 34,
+              "h": 24
+            }
+          ],
+          "assembled": {
+            "src": "create-step-017-done.jpg",
+            "src2x": "create-step-017-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 18,
+          "image": {
+            "src": "create-step-018.jpg",
+            "src2x": "create-step-018@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-018-done.jpg",
+            "src2x": "create-step-018-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 19,
+          "image": {
+            "src": "create-step-019.jpg",
+            "src2x": "create-step-019@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-075.png",
+              "src2x": "create-part-075@2x.png",
+              "w": 39,
+              "h": 44
+            }
+          ],
+          "assembled": {
+            "src": "create-step-019-done.jpg",
+            "src2x": "create-step-019-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 20,
+          "image": {
+            "src": "create-step-020.png",
+            "src2x": "create-step-020@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-020-done.png",
+            "src2x": "create-step-020-done@2x.png",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 21,
+          "image": {
+            "src": "create-step-021.jpg",
+            "src2x": "create-step-021@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-080.png",
+              "src2x": "create-part-080@2x.png",
+              "w": 118,
+              "h": 118
+            }
+          ],
+          "assembled": {
+            "src": "create-step-021-done.png",
+            "src2x": "create-step-021-done@2x.png",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 22,
+          "image": {
+            "src": "create-step-022.jpg",
+            "src2x": "create-step-022@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-083.png",
+              "src2x": "create-part-083@2x.png",
+              "w": 114,
+              "h": 76
+            }
+          ],
+          "assembled": {
+            "src": "create-step-022-done.jpg",
+            "src2x": "create-step-022-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 23,
+          "image": {
+            "src": "create-step-023.jpg",
+            "src2x": "create-step-023@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-023-done.jpg",
+            "src2x": "create-step-023-done@2x.png",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 24,
+          "image": {
+            "src": "create-step-024.jpg",
+            "src2x": "create-step-024@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-088.png",
+              "src2x": "create-part-088@2x.png",
+              "w": 39,
+              "h": 38
+            },
+            {
+              "src": "create-part-089.png",
+              "src2x": "create-part-089@2x.png",
+              "w": 19,
+              "h": 16
+            }
+          ],
+          "assembled": {
+            "src": "create-step-024-done.jpg",
+            "src2x": "create-step-024-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 25,
+          "image": {
+            "src": "create-step-025.jpg",
+            "src2x": "create-step-025@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-092.png",
+              "src2x": "create-part-092@2x.png",
+              "w": 116,
+              "h": 43
+            }
+          ],
+          "assembled": {
+            "src": "create-step-025-done.jpg",
+            "src2x": "create-step-025-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 26,
+          "image": {
+            "src": "create-step-026.jpg",
+            "src2x": "create-step-026@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-026-done.jpg",
+            "src2x": "create-step-026-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 27,
+          "image": {
+            "src": "create-step-027.jpg",
+            "src2x": "create-step-027@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-027-done.jpg",
+            "src2x": "create-step-027-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 28,
+          "image": {
+            "src": "create-step-028.jpg",
+            "src2x": "create-step-028@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-028-done.jpg",
+            "src2x": "create-step-028-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 29,
+          "image": {
+            "src": "create-step-029.jpg",
+            "src2x": "create-step-029@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-029-done.jpg",
+            "src2x": "create-step-029-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 30,
+          "image": {
+            "src": "create-step-030.jpg",
+            "src2x": "create-step-030@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-030-done.jpg",
+            "src2x": "create-step-030-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 31,
+          "image": {
+            "src": "create-step-031.jpg",
+            "src2x": "create-step-031@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-031-done.jpg",
+            "src2x": "create-step-031-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 32,
+          "image": {
+            "src": "create-step-032.jpg",
+            "src2x": "create-step-032@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-107.png",
+              "src2x": "create-part-107@2x.png",
+              "w": 37,
+              "h": 29
+            },
+            {
+              "src": "create-part-108.png",
+              "src2x": "create-part-108@2x.png",
+              "w": 47,
+              "h": 30
+            },
+            {
+              "src": "create-part-109.png",
+              "src2x": "create-part-109@2x.png",
+              "w": 216,
+              "h": 127
+            }
+          ],
+          "assembled": {
+            "src": "create-step-032-done.jpg",
+            "src2x": "create-step-032-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 33,
+          "image": {
+            "src": "create-step-033.jpg",
+            "src2x": "create-step-033@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-112.png",
+              "src2x": "create-part-112@2x.png",
+              "w": 165,
+              "h": 89
+            },
+            {
+              "src": "create-part-113.png",
+              "src2x": "create-part-113@2x.png",
+              "w": 64,
+              "h": 39
+            }
+          ],
+          "assembled": {
+            "src": "create-step-033-done.jpg",
+            "src2x": "create-step-033-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 34,
+          "image": {
+            "src": "create-step-034.jpg",
+            "src2x": "create-step-034@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-116.png",
+              "src2x": "create-part-116@2x.png",
+              "w": 89,
+              "h": 64
+            }
+          ],
+          "assembled": {
+            "src": "create-step-034-done.jpg",
+            "src2x": "create-step-034-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 35,
+          "image": {
+            "src": "create-step-035.jpg",
+            "src2x": "create-step-035@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-035-done.jpg",
+            "src2x": "create-step-035-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 36,
+          "image": {
+            "src": "create-step-036.jpg",
+            "src2x": "create-step-036@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-036-done.jpg",
+            "src2x": "create-step-036-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 37,
+          "image": {
+            "src": "create-step-037.jpg",
+            "src2x": "create-step-037@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-123.png",
+              "src2x": "create-part-123@2x.png",
+              "w": 34,
+              "h": 23
+            }
+          ],
+          "assembled": {
+            "src": "create-step-037-done.jpg",
+            "src2x": "create-step-037-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 38,
+          "image": {
+            "src": "create-step-038.png",
+            "src2x": "create-step-038@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-038-done.png",
+            "src2x": "create-step-038-done@2x.png",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 39,
+          "image": {
+            "src": "create-step-039.png",
+            "src2x": "create-step-039@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-128.png",
+              "src2x": "create-part-128@2x.png",
+              "w": 115,
+              "h": 64
+            }
+          ],
+          "assembled": {
+            "src": "create-step-039-done.png",
+            "src2x": "create-step-039-done@2x.png",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 40,
+          "image": {
+            "src": "create-step-040.png",
+            "src2x": "create-step-040@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-131.png",
+              "src2x": "create-part-131@2x.png",
+              "w": 89,
+              "h": 51
+            }
+          ],
+          "assembled": {
+            "src": "create-step-040-done.png",
+            "src2x": "create-step-040-done@2x.png",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 41,
+          "image": {
+            "src": "create-step-041.png",
+            "src2x": "create-step-041@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 42,
+          "image": {
+            "src": "create-step-042.png",
+            "src2x": "create-step-042@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-042-done.png",
+            "src2x": "create-step-042-done@2x.png",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 43,
+          "image": {
+            "src": "create-step-043.jpg",
+            "src2x": "create-step-043@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-043-done.jpg",
+            "src2x": "create-step-043-done@2x.png",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 44,
+          "image": {
+            "src": "create-step-044.jpg",
+            "src2x": "create-step-044@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-044-done.jpg",
+            "src2x": "create-step-044-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 45,
+          "image": {
+            "src": "create-step-045.jpg",
+            "src2x": "create-step-045@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-045-done.jpg",
+            "src2x": "create-step-045-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 46,
+          "image": {
+            "src": "create-step-046.jpg",
+            "src2x": "create-step-046@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-143.png",
+              "src2x": "create-part-143@2x.png",
+              "w": 39,
+              "h": 38
+            },
+            {
+              "src": "create-part-144.png",
+              "src2x": "create-part-144@2x.png",
+              "w": 39,
+              "h": 26
+            }
+          ],
+          "assembled": {
+            "src": "create-step-046-done.jpg",
+            "src2x": "create-step-046-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 47,
+          "image": {
+            "src": "create-step-047.jpg",
+            "src2x": "create-step-047@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-047-done.jpg",
+            "src2x": "create-step-047-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 48,
+          "image": {
+            "src": "create-step-048.jpg",
+            "src2x": "create-step-048@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-149.png",
+              "src2x": "create-part-149@2x.png",
+              "w": 41,
+              "h": 51
+            }
+          ],
+          "assembled": {
+            "src": "create-step-048-done.jpg",
+            "src2x": "create-step-048-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 49,
+          "image": {
+            "src": "create-step-049.jpg",
+            "src2x": "create-step-049@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-152.png",
+              "src2x": "create-part-152@2x.png",
+              "w": 39,
+              "h": 38
+            }
+          ],
+          "assembled": {
+            "src": "create-step-049-done.jpg",
+            "src2x": "create-step-049-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 50,
+          "image": {
+            "src": "create-step-050.jpg",
+            "src2x": "create-step-050@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-155.png",
+              "src2x": "create-part-155@2x.png",
+              "w": 64,
+              "h": 51
+            }
+          ],
+          "assembled": {
+            "src": "create-step-050-done.jpg",
+            "src2x": "create-step-050-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 51,
+          "image": {
+            "src": "create-step-051.jpg",
+            "src2x": "create-step-051@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-051-done.jpg",
+            "src2x": "create-step-051-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 52,
+          "image": {
+            "src": "create-step-052.jpg",
+            "src2x": "create-step-052@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-160.png",
+              "src2x": "create-part-160@2x.png",
+              "w": 36,
+              "h": 24
+            }
+          ],
+          "assembled": {
+            "src": "create-step-052-done.jpg",
+            "src2x": "create-step-052-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 53,
+          "image": {
+            "src": "create-step-053.jpg",
+            "src2x": "create-step-053@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-053-done.jpg",
+            "src2x": "create-step-053-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 54,
+          "image": {
+            "src": "create-step-054.jpg",
+            "src2x": "create-step-054@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-165.png",
+              "src2x": "create-part-165@2x.png",
+              "w": 34,
+              "h": 24
+            }
+          ],
+          "assembled": {
+            "src": "create-step-054-done.jpg",
+            "src2x": "create-step-054-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 55,
+          "image": {
+            "src": "create-step-055.png",
+            "src2x": "create-step-055@2x.png",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [
+            {
+              "src": "create-part-168.png",
+              "src2x": "create-part-168@2x.png",
+              "w": 49,
+              "h": 47
+            }
+          ],
+          "assembled": {
+            "src": "create-step-055-done.jpg",
+            "src2x": "create-step-055-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 56,
+          "image": {
+            "src": "create-step-056.jpg",
+            "src2x": "create-step-056@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-056-done.jpg",
+            "src2x": "create-step-056-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        },
+        {
+          "n": 57,
+          "image": {
+            "src": "create-step-057.jpg",
+            "src2x": "create-step-057@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": [],
+          "assembled": {
+            "src": "create-step-057-done.jpg",
+            "src2x": "create-step-057-done@2x.jpg",
+            "w": 720,
+            "h": 450
+          }
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Проверка",
+      "kind": "slides",
+      "text": [
+        "This model represents a mine railway. The cart moves on rails up and down.",
+        "The motor, which pulls the cart up with a chain, is controlled by the tilt sensor installed in the \"machinery room\".",
+        "The mine railway robot relies on three electronic elements.",
+        "1. The tilt sensor is placed on a mobile base and allows user to start the motor in either of two directions, or to stop it altogether.",
+        "2. The motor rotates the spool, which reels or unwinds the chain. The chain is attached to the cart, which is then moved upwards, or downwards.",
+        "3. The hub powers and controls the above elements, in accordance with the program created.",
+        "1. The tilt sensor is fixed to the base with two black pins. They slightly resist when turned, so the tilted sensor remains in the chosen position.",
+        "Each position of the tilt sensor is assigned to a particular mode of the motor operation.",
+        "1. The rails for the cart are long and set at an angle. The white bricks, positioned across, maintain a constant distance between the rails.",
+        "2. At the end of the rails, there is a rounded ledge, over which the chain slides.",
+        "1. In front and in the back of the cart there are special bumpers installed. The chain can be easily attached to them.",
+        "2. Like in any other cart, there is place for cargo inside. This way, you can carry it up.",
+        "3. The cart moves on four wheels without tires.",
+        "1. The motor is connected to the spool reeling the chain by means of the worm drive. The motor head propels the worm, which then slowly turns the cogwheel. This transmission is slow, but operates with great force.",
+        "2. The knob fitted at the end of the axle allows the user to rotate the spool when the motor is off.",
+        "3. The chain is reeled on this spool. One end of the chain is attached inside the spool.",
+        "This animation shows how the entire construction works.",
+        "The rotating spool (1) winds, or unwinds the chain, which lifts, or lowers, the cart (2) affixed to its other end."
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "image": {
+            "src": "check-step-001.jpg",
+            "src2x": "check-step-001@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 2,
+          "image": {
+            "src": "check-step-002.jpg",
+            "src2x": "check-step-002@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 3,
+          "image": {
+            "src": "check-step-003.jpg",
+            "src2x": "check-step-003@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 4,
+          "image": {
+            "src": "check-step-004.jpg",
+            "src2x": "check-step-004@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 5,
+          "image": {
+            "src": "check-step-005.jpg",
+            "src2x": "check-step-005@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 6,
+          "image": {
+            "src": "check-step-006.jpg",
+            "src2x": "check-step-006@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 7,
+          "image": {
+            "src": "check-step-007.jpg",
+            "src2x": "check-step-007@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 8,
+          "image": {
+            "src": "check-step-008.jpg",
+            "src2x": "check-step-008@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 9,
+          "image": {
+            "src": "check-step-009.jpg",
+            "src2x": "check-step-009@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 10,
+          "image": {
+            "src": "check-step-010.jpg",
+            "src2x": "check-step-010@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 11,
+          "image": {
+            "src": "check-step-011.jpg",
+            "src2x": "check-step-011@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 12,
+          "image": {
+            "src": "check-step-012.jpg",
+            "src2x": "check-step-012@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 13,
+          "image": {
+            "src": "check-step-013.jpg",
+            "src2x": "check-step-013@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 14,
+          "image": {
+            "src": "check-step-014.jpg",
+            "src2x": "check-step-014@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 15,
+          "image": {
+            "src": "check-step-015.jpg",
+            "src2x": "check-step-015@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 16,
+          "image": {
+            "src": "check-step-016.jpg",
+            "src2x": "check-step-016@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 17,
+          "image": {
+            "src": "check-step-017.jpg",
+            "src2x": "check-step-017@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 18,
+          "image": {
+            "src": "check-step-018.jpg",
+            "src2x": "check-step-018@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 19,
+          "image": {
+            "src": "check-step-019.jpg",
+            "src2x": "check-step-019@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 20,
+          "image": {
+            "src": "check-step-020.jpg",
+            "src2x": "check-step-020@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 21,
+          "image": {
+            "src": "check-step-021.jpg",
+            "src2x": "check-step-021@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 22,
+          "image": {
+            "src": "check-step-022.jpg",
+            "src2x": "check-step-022@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 23,
+          "image": {
+            "src": "check-step-023.jpg",
+            "src2x": "check-step-023@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 24,
+          "image": {
+            "src": "check-step-024.jpg",
+            "src2x": "check-step-024@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 25,
+          "image": {
+            "src": "check-step-025.jpg",
+            "src2x": "check-step-025@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 26,
+          "image": {
+            "src": "check-step-026.jpg",
+            "src2x": "check-step-026@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 27,
+          "image": {
+            "src": "check-step-027.jpg",
+            "src2x": "check-step-027@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 28,
+          "image": {
+            "src": "check-step-028.jpg",
+            "src2x": "check-step-028@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 29,
+          "image": {
+            "src": "check-step-029.jpg",
+            "src2x": "check-step-029@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 30,
+          "image": {
+            "src": "check-step-030.jpg",
+            "src2x": "check-step-030@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 31,
+          "image": {
+            "src": "check-step-031.jpg",
+            "src2x": "check-step-031@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 32,
+          "image": {
+            "src": "check-step-032.jpg",
+            "src2x": "check-step-032@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 33,
+          "image": {
+            "src": "check-step-033.jpg",
+            "src2x": "check-step-033@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 34,
+          "image": {
+            "src": "check-step-034.jpg",
+            "src2x": "check-step-034@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 35,
+          "image": {
+            "src": "check-step-035.jpg",
+            "src2x": "check-step-035@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 36,
+          "image": {
+            "src": "check-step-036.jpg",
+            "src2x": "check-step-036@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 37,
+          "image": {
+            "src": "check-step-037.jpg",
+            "src2x": "check-step-037@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 38,
+          "image": {
+            "src": "check-step-038.jpg",
+            "src2x": "check-step-038@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 39,
+          "image": {
+            "src": "check-step-039.jpg",
+            "src2x": "check-step-039@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 40,
+          "image": {
+            "src": "check-step-040.jpg",
+            "src2x": "check-step-040@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 41,
+          "image": {
+            "src": "check-step-041.jpg",
+            "src2x": "check-step-041@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 42,
+          "image": {
+            "src": "check-step-042.jpg",
+            "src2x": "check-step-042@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 43,
+          "image": {
+            "src": "check-step-043.jpg",
+            "src2x": "check-step-043@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 44,
+          "image": {
+            "src": "check-step-044.jpg",
+            "src2x": "check-step-044@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 45,
+          "image": {
+            "src": "check-step-045.jpg",
+            "src2x": "check-step-045@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        },
+        {
+          "n": 46,
+          "image": {
+            "src": "check-step-046.jpg",
+            "src2x": "check-step-046@2x.jpg",
+            "w": 720,
+            "h": 450
+          },
+          "parts": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#cfeaff" />
+    <title>CJ — Игры ребят</title>
+  </head>
+  <body class="sky" data-nav="game">
+    <header class="topbar">
+      <!-- Выход всегда на виду: из списка — в мои игры, из чужой игры — в список. -->
+      <button class="icon-btn" id="back" title="Назад" aria-label="Назад"></button>
+      <a class="brand" href="/game.html" aria-label="Назад в мои игры">
+        <span id="logo"></span>
+        <span class="brand-text">
+          <b>Игры ребят</b>
+          <i id="brand-sub">Играй в чужие и делай свои</i>
+        </span>
+      </a>
+      <div class="spacer"></div>
+      <button class="icon-btn" id="voice" title="Голос подсказок" aria-label="Голос подсказок"></button>
+      <span id="theme-slot"></span>
+      <button class="icon-btn" id="help" title="Как здесь всё устроено" aria-label="Помощь"></button>
+    </header>
+
+    <!-- Три экрана, показывается один: список, игра, вход. Роутера нет по той
+         же причине, что в мастерской, — страница помещается в один файл. -->
+    <main id="catalog">
+      <!-- Пока не знаем, вошёл ли: заставка, а не экран входа. -->
+      <section id="loading">
+        <div class="spinner" role="status" aria-label="Загрузка"></div>
+      </section>
+
+      <!-- Каталог читают только вошедшие: правила иначе не отдадут ни одной
+           игры, а пустой каталог ребёнок прочитает как «тут ничего нет». -->
+      <section id="gate" hidden>
+        <div class="mascot-box" id="gate-mascot"></div>
+        <h2>Здесь нужен вход</h2>
+        <p class="lead">После него я покажу, во что играют другие ребята</p>
+        <a class="btn primary huge" id="gate-go" href="/account.html">Войти</a>
+      </section>
+
+      <!-- Список. Порядка два, и переключаются они вкладками, как «игра/код»
+           в мастерской: выбор из двух ребёнок делает не думая. -->
+      <section id="list" hidden>
+        <div id="list-top">
+          <div id="tabs">
+            <button class="tab on" id="tab-new">Новые</button>
+            <button class="tab" id="tab-top">Любимые</button>
+          </div>
+          <div class="spacer"></div>
+          <a class="btn" id="to-mine" href="/game.html"></a>
+        </div>
+
+        <div class="grid" id="games"></div>
+
+        <!-- Два разных «ничего нет», и слова у них разные. Пусто по-настоящему
+             — это приглашение «будь первым». Каталог не прочитался — это
+             поломка у нас, и звать в ней ребёнка быть первым значит соврать.
+             Текст и Бипа ставит `renderList()`. -->
+        <div id="empty" hidden>
+          <div class="mascot-box" id="empty-mascot"></div>
+          <h2 id="empty-title">Здесь пока пусто</h2>
+          <p class="lead" id="empty-text">Будь первым: сделай игру и нажми «Показать всем»</p>
+          <a class="btn primary huge" id="empty-go" href="/game.html"></a>
+        </div>
+      </section>
+
+      <!-- Чужая игра: сверху кто сделал и что можно с ней сделать, ниже сама
+           игра во всё оставшееся место. Экран полного внимания: навигация
+           спрятана (`body.focus`), выход один — «назад» слева. -->
+      <section id="play" hidden>
+        <div id="stage">
+          <div id="stage-top">
+            <button class="icon-btn back" id="play-back" aria-label="Назад в каталог"></button>
+            <div id="play-who">
+              <span class="face" id="play-face"></span>
+              <span class="play-words">
+                <b id="play-title"></b>
+                <i id="play-author"></i>
+              </span>
+            </div>
+            <div class="spacer"></div>
+            <!-- «Хочу такую же» — главное действие экрана и единственное
+                 зелёное. «Переделать по-своему» стоит рядом и тише: оно дороже
+                 и дольше, потому что зовёт модель. -->
+            <button class="btn primary" id="take"></button>
+            <button class="btn" id="remix"></button>
+            <button class="icon-btn" id="restart" title="Начать игру заново" aria-label="Начать игру заново"></button>
+          </div>
+
+          <div id="stage-body">
+            <div id="frame"></div>
+
+            <div id="wait" hidden>
+              <div id="wait-head">
+                <div id="wait-mascot"></div>
+                <div id="wait-words">
+                  <b id="wait-title">Запускаю игру</b>
+                  <i id="wait-text">Секундочку</i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Переделать по-своему: поле поверх сцены, а не отдельный экран.
+             Ребёнок в этот момент смотрит на игру и говорит про неё. -->
+        <div id="ask" hidden>
+          <div id="ask-card">
+            <h3>Что поменять в этой игре?</h3>
+            <p class="lead">Я сделаю тебе такую же, но по-твоему</p>
+            <textarea id="ask-text" rows="3" placeholder="Например: пусть будет про дракона, и он летает"></textarea>
+            <div class="ask-row">
+              <button class="icon-btn big" id="ask-mic" title="Сказать голосом" aria-label="Сказать голосом"></button>
+              <button class="btn primary huge" id="ask-go"></button>
+            </div>
+            <button class="btn" id="ask-back"></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/catalog-main.ts"></script>
+  </body>
+</html>

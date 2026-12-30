@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#cfeaff" />
+    <title>CJ — Играем вместе</title>
+  </head>
+  <!-- Площадка друга живёт на втором сайте: навигации между местами здесь
+       нет (ей некуда вести), а небо — то же, что у всех детских страниц. -->
+  <body class="sky">
+    <header class="topbar">
+      <!-- Выход есть всегда, на любом экране площадки: на iPad у страницы нет
+           ни рейла мест, ни кнопки «назад» у браузера. -->
+      <a class="icon-btn" id="back" href="/game.html" title="К моим играм" aria-label="Назад к моим играм"></a>
+      <a class="brand" id="brand" href="/index.html" aria-label="Champions Journey">
+        <span id="logo"></span>
+        <span class="brand-text">
+          <b>Играем вместе</b>
+          <i id="brand-sub">Игра друга</i>
+        </span>
+      </a>
+      <div class="spacer"></div>
+      <button class="icon-btn" id="voice" title="Голос подсказок" aria-label="Голос подсказок"></button>
+      <span id="theme-slot"></span>
+    </header>
+
+    <!-- Страница намеренно тощая: тема, вход, песочница. Ни витрины, ни
+         редактора кода. Друг пришёл играть, а не смотреть чужую мастерскую.
+         Все экраны — секции, показывается одна. -->
+    <main id="play">
+      <!-- Пока не знаем, вошёл ли родитель: заставка, а не экран входа,
+           иначе он мигнёт перед уже вошедшим. -->
+      <section id="loading">
+        <div class="spinner" role="status" aria-label="Загрузка"></div>
+        <a class="btn huge" id="loading-back" href="/game.html" hidden></a>
+      </section>
+
+      <!-- Не вошёл. Вход здесь же: у площадки друга свой origin, и вход на
+           главном сайте сюда не доехал бы. -->
+      <section id="gate" hidden>
+        <div class="mascot-box" id="gate-mascot"></div>
+        <h2>Здесь нужен вход</h2>
+        <p class="lead">После него ты сможешь играть вместе с другом</p>
+        <button class="btn primary huge" id="gate-go"></button>
+      </section>
+
+      <!-- Вошёл, но детей ещё нет или оплата не подтверждена: заведение
+           профиля уже есть на странице родителя. -->
+      <section id="setup" hidden>
+        <div class="mascot-box" id="setup-mascot"></div>
+        <h2>Сначала — кто играет</h2>
+        <p class="lead">Твоего профиля тут ещё нет. Он заводится в кабинете</p>
+        <a class="btn primary huge" id="setup-go">В кабинет</a>
+      </section>
+
+      <!-- Детей несколько: кто играет? Теми же карточками, что у родителя. -->
+      <section id="who" hidden>
+        <h2>Кто играет?</h2>
+        <p class="lead">Нажми на себя</p>
+        <div class="kids" id="kids"></div>
+      </section>
+
+      <!-- Пришли без ссылки: код от друга, крупно. -->
+      <section id="code" hidden>
+        <div class="mascot-box" id="code-mascot"></div>
+        <h2>Введи код от друга</h2>
+        <p class="lead">Пять знаков, как он сказал</p>
+        <div class="code-row">
+          <input id="code-text" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" maxlength="5" placeholder="КОТ42" />
+          <button class="btn primary huge" id="code-go"></button>
+        </div>
+        <p class="lead" id="code-hint"></p>
+      </section>
+
+      <!-- Игра: во весь экран, сверху полоса партии, поверх — лобби. -->
+      <section id="desk" hidden>
+        <div id="stage">
+          <div id="party" hidden></div>
+          <div id="stage-body">
+            <div id="lobby" hidden></div>
+            <div id="frame"></div>
+            <div id="wait" hidden>
+              <div id="wait-head">
+                <div id="wait-mascot"></div>
+                <div id="wait-words">
+                  <b id="wait-title">Запускаю игру</b>
+                  <i id="wait-text">Секундочку</i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Комнаты больше нет или игра не открылась. -->
+      <section id="gone" hidden>
+        <div class="mascot-box" id="gone-mascot"></div>
+        <h2 id="gone-title">Комната закрылась</h2>
+        <p class="lead" id="gone-text">Хозяин вышел из игры. Хочешь сделать такую же себе?</p>
+        <a class="btn primary huge" id="gone-go">Сделать свою игру</a>
+      </section>
+    </main>
+
+    <script type="module" src="/src/play-main.ts"></script>
+  </body>
+</html>

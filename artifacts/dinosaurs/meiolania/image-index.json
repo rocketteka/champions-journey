@@ -1,0 +1,1051 @@
+[
+  {
+    "sourcePage": 1,
+    "source": "wedo_turtle_01.jpg",
+    "image": "wedo_turtle_01.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "23b7190dcdda05507a4b1d3b972162137821f4e83b57194c02bc9f6f1ce5fed1"
+  },
+  {
+    "sourcePage": 2,
+    "source": "wedo_turtle_02.jpg",
+    "image": "wedo_turtle_02.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "11e35da826e8448591d3603609a616a52a3335de132b3344e4ec651e217f30b8"
+  },
+  {
+    "sourcePage": 3,
+    "source": "wedo_turtle_03.jpg",
+    "image": "wedo_turtle_03.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "9ec8e65097e81fbe387fc05865628dfad7a9cb16ab4dad5e87b959ee9d1c05a2"
+  },
+  {
+    "sourcePage": 4,
+    "source": "wedo_turtle_04.jpg",
+    "image": "wedo_turtle_04.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "2c4394697d819a9b2477670f7a30342a5498dddeca4c922bfa0e6c54024004a8"
+  },
+  {
+    "sourcePage": 5,
+    "source": "wedo_turtle_05.jpg",
+    "image": "wedo_turtle_05.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "0499523ccf5acc8ef67071d702c337b013ccbac2fd7675a0d61848257b4ceb33"
+  },
+  {
+    "sourcePage": 6,
+    "source": "wedo_turtle_06.jpg",
+    "image": "wedo_turtle_06.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "bd6ffdbe16fbf9deb795bb636f81ce8e6b6821f512f1a8c8291f85c310dd394a"
+  },
+  {
+    "sourcePage": 7,
+    "source": "wedo_turtle_07.jpg",
+    "image": "wedo_turtle_07.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c68e4bf64526f76b12c641231e9a4ecb25d785335c24bf3419d844dc86d832e4"
+  },
+  {
+    "sourcePage": 8,
+    "source": "wedo_turtle_08.jpg",
+    "image": "wedo_turtle_08.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "7f501b5d158173220eb6279f23d96adbba83bf55ffb6c63edb510a7cfebbbd95"
+  },
+  {
+    "sourcePage": 9,
+    "source": "wedo_turtle_09.jpg",
+    "image": "wedo_turtle_09.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "14396b560ab318781234d5b2b7152eab179abd7a86afb8d50bc54b7b6ff7f1e7"
+  },
+  {
+    "sourcePage": 10,
+    "source": "wedo_turtle_10.jpg",
+    "image": "wedo_turtle_10.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 67.640228,
+        "x": 23,
+        "y": 130,
+        "height": 225
+      }
+    ],
+    "sha256": "5310a81b8b77e27d0d890391edfb7a414142e89cb39dba8f8227f2ffe436c3a1"
+  },
+  {
+    "sourcePage": 11,
+    "source": "wedo_turtle_11.jpg",
+    "image": "wedo_turtle_11.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 69,
+        "confidence": 78.881821,
+        "x": 90,
+        "y": 173,
+        "height": 33
+      },
+      {
+        "n": 11,
+        "confidence": 96.30555,
+        "x": 26,
+        "y": 329,
+        "height": 46
+      }
+    ],
+    "sha256": "97c8d5ff2ee2f15dc08256328b63b4c930c4925f9d6e20b82d2bae12f45fcac1"
+  },
+  {
+    "sourcePage": 12,
+    "source": "wedo_turtle_12.jpg",
+    "image": "wedo_turtle_12.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 12,
+        "confidence": 96.948196,
+        "x": 26,
+        "y": 264,
+        "height": 47
+      }
+    ],
+    "sha256": "9209e2ac5a632192898015724c204d0eaa5cd0c2ac5b301b44dcc8be1b29e44e"
+  },
+  {
+    "sourcePage": 13,
+    "source": "wedo_turtle_13.jpg",
+    "image": "wedo_turtle_13.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 13,
+        "confidence": 96.781906,
+        "x": 26,
+        "y": 277,
+        "height": 48
+      }
+    ],
+    "sha256": "8555e8113c828081d54c1ee5a0577f4e7cb96112509b6a58f0dd8355116ee9be"
+  },
+  {
+    "sourcePage": 14,
+    "source": "wedo_turtle_14.jpg",
+    "image": "wedo_turtle_14.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 14,
+        "confidence": 96.041595,
+        "x": 26,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "95a659e9976f59e17a2ffc5af76696923999a1aa12d50a23b3ff5c1c9ddb86a2"
+  },
+  {
+    "sourcePage": 15,
+    "source": "wedo_turtle_15.jpg",
+    "image": "wedo_turtle_15.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 15,
+        "confidence": 95.491692,
+        "x": 26,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "4ebb92bbaac97bebc3d1adbc21e1e087d6a0fdff91a2b206a606e8a366722abc"
+  },
+  {
+    "sourcePage": 16,
+    "source": "wedo_turtle_16.jpg",
+    "image": "wedo_turtle_16.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "abca1ed0e0bd0aaa2dd4491661201667972c9450a9d89535fe3e7866c97f595f"
+  },
+  {
+    "sourcePage": 17,
+    "source": "wedo_turtle_17.jpg",
+    "image": "wedo_turtle_17.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 17,
+        "confidence": 93.560822,
+        "x": 26,
+        "y": 674,
+        "height": 46
+      }
+    ],
+    "sha256": "6b4ef03c4ec2d62090d1bef9b61b7377ac0e17a5d143f897d86d44a1d18ac02e"
+  },
+  {
+    "sourcePage": 18,
+    "source": "wedo_turtle_18.jpg",
+    "image": "wedo_turtle_18.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 18,
+        "confidence": 96.838387,
+        "x": 26,
+        "y": 306,
+        "height": 48
+      }
+    ],
+    "sha256": "4d7c2dc74fc1a25c746b4c9c3245e1653fd6964483bab1cc1d0860c830ea54f6"
+  },
+  {
+    "sourcePage": 19,
+    "source": "wedo_turtle_19.jpg",
+    "image": "wedo_turtle_19.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 19,
+        "confidence": 97.009117,
+        "x": 26,
+        "y": 299,
+        "height": 48
+      }
+    ],
+    "sha256": "ea4996bc5ca0b6aa6abc89a945545978e294c4bbe95a1e1e6fbf559ce80315f0"
+  },
+  {
+    "sourcePage": 20,
+    "source": "wedo_turtle_20.jpg",
+    "image": "wedo_turtle_20.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 20,
+        "confidence": 96.902664,
+        "x": 21,
+        "y": 366,
+        "height": 48
+      }
+    ],
+    "sha256": "5c4c2d42b3cb730df0b46e1d238d71db37dbfdde55f840972b215237edd80460"
+  },
+  {
+    "sourcePage": 21,
+    "source": "wedo_turtle_21.jpg",
+    "image": "wedo_turtle_21.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 21,
+        "confidence": 96.071831,
+        "x": 22,
+        "y": 270,
+        "height": 47
+      }
+    ],
+    "sha256": "8d5072cc8b983886845bda28f0007685ff8895efe5628ffedc36f21348385013"
+  },
+  {
+    "sourcePage": 22,
+    "source": "wedo_turtle_22.jpg",
+    "image": "wedo_turtle_22.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 22,
+        "confidence": 96.78624,
+        "x": 21,
+        "y": 309,
+        "height": 47
+      }
+    ],
+    "sha256": "1eae0a6923b2bc9d1ab5acf54bac3478e15b1481c41ff95b45a4d30691bfdde1"
+  },
+  {
+    "sourcePage": 23,
+    "source": "wedo_turtle_23.jpg",
+    "image": "wedo_turtle_23.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4580e45e4ecdd0c39876b206f1d115ff0f75ea1afe655c40255f04511e2cf85c"
+  },
+  {
+    "sourcePage": 24,
+    "source": "wedo_turtle_24.jpg",
+    "image": "wedo_turtle_24.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 24,
+        "confidence": 96.639481,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "b74b1606bf89be757ceffe46d24e3f22696a53833d1ffcd2d14e007d7c588712"
+  },
+  {
+    "sourcePage": 25,
+    "source": "wedo_turtle_25.jpg",
+    "image": "wedo_turtle_25.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 25,
+        "confidence": 96.884834,
+        "x": 21,
+        "y": 347,
+        "height": 48
+      }
+    ],
+    "sha256": "9c92599c26a5ab5571d0b01abd5cb2681923f896423f53b0102202d908f29e1b"
+  },
+  {
+    "sourcePage": 26,
+    "source": "wedo_turtle_26.jpg",
+    "image": "wedo_turtle_26.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 26,
+        "confidence": 96.348701,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "f8435731166efa0eb2f9cd4fb1c1d1077a6a743b0b6d4024fd4164c99b16f519"
+  },
+  {
+    "sourcePage": 27,
+    "source": "wedo_turtle_27.jpg",
+    "image": "wedo_turtle_27.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 27,
+        "confidence": 96.69857,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "cb2b9f872e422e4305367b284898ec3283888215f57a2bcff385bb8f854ed7ac"
+  },
+  {
+    "sourcePage": 28,
+    "source": "wedo_turtle_28.jpg",
+    "image": "wedo_turtle_28.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 28,
+        "confidence": 96.61573,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "fe96b5cfe351395ff543cc9f9829a341bbaf6437d60de239e4d4a8bce9ecd68c"
+  },
+  {
+    "sourcePage": 29,
+    "source": "wedo_turtle_29.jpg",
+    "image": "wedo_turtle_29.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 29,
+        "confidence": 96.871223,
+        "x": 21,
+        "y": 406,
+        "height": 48
+      }
+    ],
+    "sha256": "909bea1a3c1e438a624b91a096f5aeac2a06153c57537a851e05d55562acda99"
+  },
+  {
+    "sourcePage": 30,
+    "source": "wedo_turtle_30.jpg",
+    "image": "wedo_turtle_30.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "8768860142a1886ad1eaa7e94a24fd12004809a648cfc220c5e1c14fa69c5985"
+  },
+  {
+    "sourcePage": 31,
+    "source": "wedo_turtle_31.jpg",
+    "image": "wedo_turtle_31.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 31,
+        "confidence": 95.391022,
+        "x": 21,
+        "y": 159,
+        "height": 48
+      }
+    ],
+    "sha256": "a0b6ce2765a92b44706ffcb2662f6fc7ce2da450452303292fd478193e96c970"
+  },
+  {
+    "sourcePage": 32,
+    "source": "wedo_turtle_32.jpg",
+    "image": "wedo_turtle_32.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 32,
+        "confidence": 96.663155,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "62244f6a882498e937115806e6e37e86e84e6c0493b4e4b325a9e50228e11b52"
+  },
+  {
+    "sourcePage": 33,
+    "source": "wedo_turtle_33.jpg",
+    "image": "wedo_turtle_33.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 33,
+        "confidence": 96.937752,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "89363b4a21e3a86d2096622d01060335b13cb931e1e7f7c5927c1a0f6aa6d779"
+  },
+  {
+    "sourcePage": 34,
+    "source": "wedo_turtle_34.jpg",
+    "image": "wedo_turtle_34.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "884a4e9964399139abfc1083fc7e9a698af91a893573aa59fc7b677a14d7db3b"
+  },
+  {
+    "sourcePage": 35,
+    "source": "wedo_turtle_35.jpg",
+    "image": "wedo_turtle_35.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 35,
+        "confidence": 96.867134,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "6dc239cb4fbb87045e03d486febd321e859ec9f66ae6677df8ff3768283c29b6"
+  },
+  {
+    "sourcePage": 36,
+    "source": "wedo_turtle_36.jpg",
+    "image": "wedo_turtle_36.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 36,
+        "confidence": 96.916565,
+        "x": 21,
+        "y": 414,
+        "height": 49
+      }
+    ],
+    "sha256": "9b8541ff037659da3240764ab900770a9ca655bb4cf98acd200172821a85d8ed"
+  },
+  {
+    "sourcePage": 37,
+    "source": "wedo_turtle_37.jpg",
+    "image": "wedo_turtle_37.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 37,
+        "confidence": 96.668167,
+        "x": 21,
+        "y": 270,
+        "height": 48
+      }
+    ],
+    "sha256": "0b709626340100f1a3bc710273032b7a003a925dd090cfbe9510aa0794f04298"
+  },
+  {
+    "sourcePage": 38,
+    "source": "wedo_turtle_38.jpg",
+    "image": "wedo_turtle_38.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 38,
+        "confidence": 96.880211,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "7c5f6bd5ebe0479e299ee2d0163587b64327b0a200dd4d97db0def94a9798d62"
+  },
+  {
+    "sourcePage": 39,
+    "source": "wedo_turtle_39.jpg",
+    "image": "wedo_turtle_39.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "1399b66a4f7bae7de1424ec7336251445db8de16966fa4ffa57279671375d68d"
+  },
+  {
+    "sourcePage": 40,
+    "source": "wedo_turtle_40.jpg",
+    "image": "wedo_turtle_40.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "01f6df2674cf9a4e0f11a1534972dc6ece38ba2350983521475db41cc3c867c2"
+  },
+  {
+    "sourcePage": 41,
+    "source": "wedo_turtle_41.jpg",
+    "image": "wedo_turtle_41.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 41,
+        "confidence": 96.833054,
+        "x": 21,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "4531044888912aa2e77285c68b8045c7308b52c0b27d467ebb3549549d249549"
+  },
+  {
+    "sourcePage": 42,
+    "source": "wedo_turtle_42.jpg",
+    "image": "wedo_turtle_42.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "92bed7d43aa80d1ef42b23772501bc556a84a414c0604a3f26131df9a04e2736"
+  },
+  {
+    "sourcePage": 43,
+    "source": "wedo_turtle_43.jpg",
+    "image": "wedo_turtle_43.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 43,
+        "confidence": 96.958504,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "2268554c2638a43cbd939b3166ffe3d5b1c68b6888e21b3b0a92b99d7da6110b"
+  },
+  {
+    "sourcePage": 44,
+    "source": "wedo_turtle_44.jpg",
+    "image": "wedo_turtle_44.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "6f4fda79e91b3fec8f95abf8c1c3cf5e9f70a99cc4f413a45acbdd756d710571"
+  },
+  {
+    "sourcePage": 45,
+    "source": "wedo_turtle_45.jpg",
+    "image": "wedo_turtle_45.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "59efe3e6331bd036d164fb50be3585ecef090f6be33d526b3dec8e23ab632ec4"
+  },
+  {
+    "sourcePage": 46,
+    "source": "wedo_turtle_46.jpg",
+    "image": "wedo_turtle_46.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 46,
+        "confidence": 96.903633,
+        "x": 21,
+        "y": 415,
+        "height": 48
+      }
+    ],
+    "sha256": "777f4e845fa10f164770f9a7569a45abc76e3b881072e330e3b98bee43808f5c"
+  },
+  {
+    "sourcePage": 47,
+    "source": "wedo_turtle_47.jpg",
+    "image": "wedo_turtle_47.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 47,
+        "confidence": 96.48848,
+        "x": 21,
+        "y": 271,
+        "height": 46
+      }
+    ],
+    "sha256": "e193508300084f2c8db4beb8d05d28ee35eee0beaccceb458787ea04d81663af"
+  },
+  {
+    "sourcePage": 48,
+    "source": "wedo_turtle_48.jpg",
+    "image": "wedo_turtle_48.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 48,
+        "confidence": 96.492203,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "ad2d4565b5b687c579306eaf921da1d0ee852e21bd605bc8c333e174498bc4d1"
+  },
+  {
+    "sourcePage": 49,
+    "source": "wedo_turtle_49.jpg",
+    "image": "wedo_turtle_49.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "687c7476daa4cb70afb256f86540be49a6a10a4771c1ff4def53dc1b6921b028"
+  },
+  {
+    "sourcePage": 50,
+    "source": "wedo_turtle_50.jpg",
+    "image": "wedo_turtle_50.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "21d1c1162d4a6b6198474ef164fa98a7a230f39e524fede67e6e53af86a81664"
+  },
+  {
+    "sourcePage": 51,
+    "source": "wedo_turtle_51.jpg",
+    "image": "wedo_turtle_51.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 51,
+        "confidence": 96.605515,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "a9313515109fb8bf5be30abb81e1ac519aea2e36fb4cb898b6b1bb442ce67510"
+  },
+  {
+    "sourcePage": 52,
+    "source": "wedo_turtle_52.jpg",
+    "image": "wedo_turtle_52.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "a79d175db81c1ac6c4a3b1f26689153985dd5ea845d8bc4f897f54ed15f16f11"
+  },
+  {
+    "sourcePage": 53,
+    "source": "wedo_turtle_53.jpg",
+    "image": "wedo_turtle_53.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 53,
+        "confidence": 96.974075,
+        "x": 21,
+        "y": 159,
+        "height": 48
+      }
+    ],
+    "sha256": "57863a1ae90fabab484f33ed263d11fb5614971fe15061477d0e73c26ef42922"
+  },
+  {
+    "sourcePage": 54,
+    "source": "wedo_turtle_54.jpg",
+    "image": "wedo_turtle_54.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 54,
+        "confidence": 96.262375,
+        "x": 21,
+        "y": 372,
+        "height": 47
+      }
+    ],
+    "sha256": "184abc13e5f1c3cac47d9825c194309f8c0d21c4c11cf97390ec9c492ca8649f"
+  },
+  {
+    "sourcePage": 55,
+    "source": "wedo_turtle_55.jpg",
+    "image": "wedo_turtle_55.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 55,
+        "confidence": 96.798981,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "71f038c86317b0088d63e7e76305050fc39dbeb546c996e8af020c404708da81"
+  },
+  {
+    "sourcePage": 56,
+    "source": "wedo_turtle_56.jpg",
+    "image": "wedo_turtle_56.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "b1b6f2310f7af9be9a3bb0a47050f2a18d82b11959c4c26b2d4ab78953266407"
+  },
+  {
+    "sourcePage": 57,
+    "source": "wedo_turtle_57.jpg",
+    "image": "wedo_turtle_57.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 56,
+        "confidence": 96.777267,
+        "x": 21,
+        "y": 281,
+        "height": 48
+      }
+    ],
+    "sha256": "56dbbc7efc1f484a6f9a2bd75b410b984a13f9e060492d5eb238241df34a1dc4"
+  },
+  {
+    "sourcePage": 58,
+    "source": "wedo_turtle_58.jpg",
+    "image": "wedo_turtle_58.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 57,
+        "confidence": 91.811523,
+        "x": 21,
+        "y": 288,
+        "height": 47
+      }
+    ],
+    "sha256": "41d2be4f81b5154f2940848c5e0ca063387cafd144236c6a0d97d08b28b2b49a"
+  },
+  {
+    "sourcePage": 59,
+    "source": "wedo_turtle_59.jpg",
+    "image": "wedo_turtle_59.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 58,
+        "confidence": 96.757309,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "8c85bde3f7e618faad4ea578810a3316ed0753f8a4d499837dd6d3e171b60183"
+  },
+  {
+    "sourcePage": 60,
+    "source": "wedo_turtle_60.jpg",
+    "image": "wedo_turtle_60.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "bb621514b07134a2c432b31d04296979751fdcc64b6e7d5d24df54429e1ab251"
+  },
+  {
+    "sourcePage": 61,
+    "source": "wedo_turtle_61.jpg",
+    "image": "wedo_turtle_61.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "17edd6bc831b252b9da30762e7ab032bffef79edb145c54703b5766f0e54881b"
+  },
+  {
+    "sourcePage": 62,
+    "source": "wedo_turtle_62.jpg",
+    "image": "wedo_turtle_62.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 61,
+        "confidence": 96.970245,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "2183fa2b41613791bdb8d01cfaf988799ba2257ee8cdd03cc2d66dc86a59d751"
+  },
+  {
+    "sourcePage": 63,
+    "source": "wedo_turtle_63.jpg",
+    "image": "wedo_turtle_63.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 62,
+        "confidence": 97.014626,
+        "x": 22,
+        "y": 323,
+        "height": 49
+      }
+    ],
+    "sha256": "8137e618ca2849bdeb415f9dd5e645a887451f02bc69e92f5f6547e4637d1917"
+  },
+  {
+    "sourcePage": 64,
+    "source": "wedo_turtle_64.jpg",
+    "image": "wedo_turtle_64.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 63,
+        "confidence": 96.953751,
+        "x": 22,
+        "y": 315,
+        "height": 48
+      }
+    ],
+    "sha256": "49ab749920960461aaa21e55d151d91c6b7f9e6c6db0b4274f5c6a8357f97ec5"
+  },
+  {
+    "sourcePage": 65,
+    "source": "wedo_turtle_65.jpg",
+    "image": "wedo_turtle_65.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "d3f880f14fd3dcd3030004d76ddf0b8a52cd543f10bf6a63c50b89ff7fc8c7b8"
+  },
+  {
+    "sourcePage": 66,
+    "source": "wedo_turtle_66.jpg",
+    "image": "wedo_turtle_66.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f494871e3be5ef9271defd738f20f70fa515bba79cc0300af9c151cdacbc8105"
+  },
+  {
+    "sourcePage": 67,
+    "source": "wedo_turtle_67.jpg",
+    "image": "wedo_turtle_67.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 66,
+        "confidence": 96.948792,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "cbbad0942b27cba5d3660354e34535f4a98af3cbb23b99c9ec28c00a7599670a"
+  },
+  {
+    "sourcePage": 68,
+    "source": "wedo_turtle_68.jpg",
+    "image": "wedo_turtle_68.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 47.285492,
+        "x": 42,
+        "y": 150,
+        "height": 161
+      }
+    ],
+    "sha256": "a0c9728f495b735996c37590a2de772a757e290384b79176d45e0a5398760a7a"
+  },
+  {
+    "sourcePage": 69,
+    "source": "wedo_turtle_69.jpg",
+    "image": "wedo_turtle_69.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "848d254b89ca3ab4bc1570d2884a168e606ae1d8fd7f739fa148471ca65e4975"
+  },
+  {
+    "sourcePage": 70,
+    "source": "wedo_turtle_70.jpg",
+    "image": "wedo_turtle_70.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 69,
+        "confidence": 96.966171,
+        "x": 22,
+        "y": 312,
+        "height": 49
+      }
+    ],
+    "sha256": "62f32df23e3c6cdbc63fc693c58fb1e1d9d7044b67bfab0d12fc524485806655"
+  },
+  {
+    "sourcePage": 71,
+    "source": "wedo_turtle_71.jpg",
+    "image": "wedo_turtle_71.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 70,
+        "confidence": 96.537483,
+        "x": 21,
+        "y": 275,
+        "height": 48
+      }
+    ],
+    "sha256": "4f741772e16368a118970f0a65750c8379c11938bc407ac65f43737b4845deaa"
+  },
+  {
+    "sourcePage": 72,
+    "source": "wedo_turtle_72.jpg",
+    "image": "wedo_turtle_72.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 71,
+        "confidence": 93.084793,
+        "x": 21,
+        "y": 301,
+        "height": 46
+      }
+    ],
+    "sha256": "e814742deb02e8d7cd6b7b8b0d6b3738f4c2969ab4c8960036a1f1ec3c1e6c33"
+  },
+  {
+    "sourcePage": 73,
+    "source": "wedo_turtle_73.jpg",
+    "image": "wedo_turtle_73.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 72,
+        "confidence": 95.760605,
+        "x": 21,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "5d65328649cc1de5f5d725f6fd914209d642da4779ca53a3f824d9b51f0e9da9"
+  },
+  {
+    "sourcePage": 74,
+    "source": "wedo_turtle_74.jpg",
+    "image": "wedo_turtle_74.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 73,
+        "confidence": 95.257454,
+        "x": 21,
+        "y": 282,
+        "height": 48
+      }
+    ],
+    "sha256": "61950b17c410206f84f7b4608d8d6aff3119392b8df2be36eb16b34c29625e74"
+  }
+]

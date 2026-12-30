@@ -1,0 +1,992 @@
+{
+  "id": "meiolania",
+  "title": "Мейолания",
+  "course": "Мир динозавров",
+  "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+  "tabs": [
+    {
+      "id": "build",
+      "title": "Собираем",
+      "kind": "build",
+      "steps": [
+        {
+          "n": 1,
+          "sourcePage": 1,
+          "modelStep": 0,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_01.png",
+            "src2x": "wedo_turtle_01.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 2,
+          "sourcePage": 2,
+          "modelStep": 1,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_02.png",
+            "src2x": "wedo_turtle_02.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 3,
+          "sourcePage": 3,
+          "modelStep": 2,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_03.png",
+            "src2x": "wedo_turtle_03.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 4,
+          "sourcePage": 4,
+          "modelStep": 3,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_04.png",
+            "src2x": "wedo_turtle_04.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 5,
+          "sourcePage": 5,
+          "modelStep": 3,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_05.png",
+            "src2x": "wedo_turtle_05.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 6,
+          "sourcePage": 6,
+          "modelStep": 4,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_06.png",
+            "src2x": "wedo_turtle_06.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 7,
+          "sourcePage": 7,
+          "modelStep": 5,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_07.png",
+            "src2x": "wedo_turtle_07.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 8,
+          "sourcePage": 8,
+          "modelStep": 6,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_08.png",
+            "src2x": "wedo_turtle_08.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 9,
+          "sourcePage": 9,
+          "modelStep": 7,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_09.png",
+            "src2x": "wedo_turtle_09.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 10,
+          "sourcePage": 10,
+          "modelStep": 8,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_10.png",
+            "src2x": "wedo_turtle_10.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 11,
+          "sourcePage": 11,
+          "modelStep": 9,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_11.png",
+            "src2x": "wedo_turtle_11.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 12,
+          "sourcePage": 12,
+          "modelStep": 10,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_12.png",
+            "src2x": "wedo_turtle_12.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 13,
+          "sourcePage": 13,
+          "modelStep": 11,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_13.png",
+            "src2x": "wedo_turtle_13.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 14,
+          "sourcePage": 14,
+          "modelStep": 11,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_14.png",
+            "src2x": "wedo_turtle_14.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 15,
+          "sourcePage": 15,
+          "modelStep": 11,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_15.png",
+            "src2x": "wedo_turtle_15.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 16,
+          "sourcePage": 16,
+          "modelStep": 11,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_16.png",
+            "src2x": "wedo_turtle_16.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 17,
+          "sourcePage": 17,
+          "modelStep": 12,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_17.png",
+            "src2x": "wedo_turtle_17.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 18,
+          "sourcePage": 18,
+          "modelStep": 13,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_18.png",
+            "src2x": "wedo_turtle_18.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 19,
+          "sourcePage": 19,
+          "modelStep": 14,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_19.png",
+            "src2x": "wedo_turtle_19.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 20,
+          "sourcePage": 20,
+          "modelStep": 15,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_20.png",
+            "src2x": "wedo_turtle_20.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 21,
+          "sourcePage": 21,
+          "modelStep": 16,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_21.png",
+            "src2x": "wedo_turtle_21.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 22,
+          "sourcePage": 22,
+          "modelStep": 16,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_22.png",
+            "src2x": "wedo_turtle_22.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 23,
+          "sourcePage": 23,
+          "modelStep": 17,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_23.png",
+            "src2x": "wedo_turtle_23.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 24,
+          "sourcePage": 24,
+          "modelStep": 17,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_24.png",
+            "src2x": "wedo_turtle_24.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 25,
+          "sourcePage": 25,
+          "modelStep": 18,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_25.png",
+            "src2x": "wedo_turtle_25.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 26,
+          "sourcePage": 26,
+          "modelStep": 18,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_26.png",
+            "src2x": "wedo_turtle_26.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 27,
+          "sourcePage": 27,
+          "modelStep": 18,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_27.png",
+            "src2x": "wedo_turtle_27.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 28,
+          "sourcePage": 28,
+          "modelStep": 18,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_28.png",
+            "src2x": "wedo_turtle_28.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 29,
+          "sourcePage": 29,
+          "modelStep": 19,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_29.png",
+            "src2x": "wedo_turtle_29.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 30,
+          "sourcePage": 30,
+          "modelStep": 20,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_30.png",
+            "src2x": "wedo_turtle_30.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 31,
+          "sourcePage": 31,
+          "modelStep": 20,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_31.png",
+            "src2x": "wedo_turtle_31.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 32,
+          "sourcePage": 32,
+          "modelStep": 20,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_32.png",
+            "src2x": "wedo_turtle_32.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 33,
+          "sourcePage": 33,
+          "modelStep": 20,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_33.png",
+            "src2x": "wedo_turtle_33.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 34,
+          "sourcePage": 34,
+          "modelStep": 21,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_34.png",
+            "src2x": "wedo_turtle_34.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 35,
+          "sourcePage": 35,
+          "modelStep": 21,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_35.png",
+            "src2x": "wedo_turtle_35.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 36,
+          "sourcePage": 36,
+          "modelStep": 22,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_36.png",
+            "src2x": "wedo_turtle_36.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 37,
+          "sourcePage": 37,
+          "modelStep": 23,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_37.png",
+            "src2x": "wedo_turtle_37.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 38,
+          "sourcePage": 38,
+          "modelStep": 23,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_38.png",
+            "src2x": "wedo_turtle_38.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 39,
+          "sourcePage": 39,
+          "modelStep": 24,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_39.png",
+            "src2x": "wedo_turtle_39.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 40,
+          "sourcePage": 40,
+          "modelStep": 24,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_40.png",
+            "src2x": "wedo_turtle_40.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 41,
+          "sourcePage": 41,
+          "modelStep": 24,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_41.png",
+            "src2x": "wedo_turtle_41.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 42,
+          "sourcePage": 42,
+          "modelStep": 25,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_42.png",
+            "src2x": "wedo_turtle_42.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 43,
+          "sourcePage": 43,
+          "modelStep": 25,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_43.png",
+            "src2x": "wedo_turtle_43.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 44,
+          "sourcePage": 44,
+          "modelStep": 26,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_44.png",
+            "src2x": "wedo_turtle_44.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 45,
+          "sourcePage": 45,
+          "modelStep": 26,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_45.png",
+            "src2x": "wedo_turtle_45.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 46,
+          "sourcePage": 46,
+          "modelStep": 27,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_46.png",
+            "src2x": "wedo_turtle_46.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 47,
+          "sourcePage": 47,
+          "modelStep": 28,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_47.png",
+            "src2x": "wedo_turtle_47.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 48,
+          "sourcePage": 48,
+          "modelStep": 28,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_48.png",
+            "src2x": "wedo_turtle_48.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 49,
+          "sourcePage": 49,
+          "modelStep": 29,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_49.png",
+            "src2x": "wedo_turtle_49.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 50,
+          "sourcePage": 50,
+          "modelStep": 29,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_50.png",
+            "src2x": "wedo_turtle_50.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 51,
+          "sourcePage": 51,
+          "modelStep": 29,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_51.png",
+            "src2x": "wedo_turtle_51.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 52,
+          "sourcePage": 52,
+          "modelStep": 30,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_52.png",
+            "src2x": "wedo_turtle_52.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 53,
+          "sourcePage": 53,
+          "modelStep": 30,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_53.png",
+            "src2x": "wedo_turtle_53.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 54,
+          "sourcePage": 54,
+          "modelStep": 31,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_54.png",
+            "src2x": "wedo_turtle_54.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 55,
+          "sourcePage": 55,
+          "modelStep": 31,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_55.png",
+            "src2x": "wedo_turtle_55.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 56,
+          "sourcePage": 57,
+          "modelStep": 32,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_57.png",
+            "src2x": "wedo_turtle_57.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 57,
+          "sourcePage": 58,
+          "modelStep": 33,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_58.png",
+            "src2x": "wedo_turtle_58.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 58,
+          "sourcePage": 59,
+          "modelStep": 33,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_59.png",
+            "src2x": "wedo_turtle_59.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 59,
+          "sourcePage": 60,
+          "modelStep": 34,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_60.png",
+            "src2x": "wedo_turtle_60.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 60,
+          "sourcePage": 61,
+          "modelStep": 35,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_61.png",
+            "src2x": "wedo_turtle_61.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 61,
+          "sourcePage": 62,
+          "modelStep": 35,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_62.png",
+            "src2x": "wedo_turtle_62.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 62,
+          "sourcePage": 63,
+          "modelStep": 36,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_63.png",
+            "src2x": "wedo_turtle_63.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 63,
+          "sourcePage": 64,
+          "modelStep": 37,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_64.png",
+            "src2x": "wedo_turtle_64.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 64,
+          "sourcePage": 65,
+          "modelStep": 38,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_65.png",
+            "src2x": "wedo_turtle_65.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 65,
+          "sourcePage": 66,
+          "modelStep": 39,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_66.png",
+            "src2x": "wedo_turtle_66.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 66,
+          "sourcePage": 67,
+          "modelStep": 39,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_67.png",
+            "src2x": "wedo_turtle_67.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 67,
+          "sourcePage": 68,
+          "modelStep": 40,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_68.png",
+            "src2x": "wedo_turtle_68.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 68,
+          "sourcePage": 69,
+          "modelStep": 40,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_69.png",
+            "src2x": "wedo_turtle_69.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 69,
+          "sourcePage": 70,
+          "modelStep": 41,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_70.png",
+            "src2x": "wedo_turtle_70.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 70,
+          "sourcePage": 71,
+          "modelStep": 42,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_71.png",
+            "src2x": "wedo_turtle_71.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 71,
+          "sourcePage": 72,
+          "modelStep": 43,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_72.png",
+            "src2x": "wedo_turtle_72.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 72,
+          "sourcePage": 73,
+          "modelStep": 43,
+          "addsParts": false,
+          "hint": "Сверь сборку с изображением перед следующим шагом.",
+          "image": {
+            "src": "wedo_turtle_73.png",
+            "src2x": "wedo_turtle_73.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        },
+        {
+          "n": 73,
+          "sourcePage": 74,
+          "modelStep": 44,
+          "addsParts": true,
+          "image": {
+            "src": "wedo_turtle_74.png",
+            "src2x": "wedo_turtle_74.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": []
+        }
+      ]
+    }
+  ]
+}

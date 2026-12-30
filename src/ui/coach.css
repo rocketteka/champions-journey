@@ -1,0 +1,71 @@
+/*
+ * Подсветка элемента и пузырь Бипа. Стили лежат рядом с coach.ts.
+ *
+ * Пузырь — единственное на экране, у чего есть настоящая тень: он лежит
+ * поверх всего, и ребёнок должен видеть, что это «сверху», а не часть
+ * страницы. Рамка зелёная, потому что Бип говорит «жми сюда» — и кнопка
+ * в пузыре ровно одна зелёная.
+ *
+ * `@keyframes coach-pop` и `coach-ring` отсюда используют и панель Бипа
+ * (`src/assist/assist.css`) — переименовывать их нельзя.
+ */
+
+.coach-root { position: fixed; inset: 0; z-index: 900; }
+.coach-root.blocking { pointer-events: auto; }
+
+/*
+ * «Дырка» в затемнении — это не маска, а огромная тень вокруг прозрачного
+ * прямоугольника. Так подсветка едет вместе с элементом одним свойством
+ * и не требует пересчёта четырёх накладок при каждом скролле.
+ */
+.coach-hole {
+  position: absolute;
+  border-radius: var(--r-card);
+  box-shadow: 0 0 0 9999px var(--scrim);
+  outline: 4px solid var(--act);
+  outline-offset: 3px;
+  transition: top 0.28s cubic-bezier(0.3, 0.8, 0.3, 1), left 0.28s cubic-bezier(0.3, 0.8, 0.3, 1),
+              width 0.28s, height 0.28s;
+  pointer-events: none;
+}
+.coach-hole::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  outline: 4px solid var(--act);
+  animation: coach-ring 1.5s ease-out infinite;
+}
+@keyframes coach-ring {
+  0% { transform: scale(1); opacity: 0.85; }
+  100% { transform: scale(1.14); opacity: 0; }
+}
+
+/* Без цели — просто затемнение под пузырём (приветствие, поздравление). */
+.coach-veil { position: absolute; inset: 0; background: var(--scrim); }
+
+.coach-bubble {
+  position: absolute;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  width: min(460px, calc(100vw - 32px));
+  padding: 18px 20px;
+  background: var(--panel);
+  border: var(--bw) solid var(--act);
+  border-radius: var(--r-sheet);
+  box-shadow: var(--shadow-lift);
+  animation: coach-pop 0.26s cubic-bezier(0.2, 1.3, 0.5, 1);
+}
+@keyframes coach-pop { from { transform: scale(0.9) translateY(8px); opacity: 0; } }
+
+.coach-bubble .coach-face { width: 72px; height: 72px; flex-shrink: 0; }
+.coach-bubble .coach-body { flex: 1; min-width: 0; }
+/* Крупнее обычного текста, но не жирнее заголовка: пузырь читают по слогам. */
+.coach-bubble .coach-text { font-size: var(--fs-lg); font-weight: 800; line-height: 1.32; margin: 4px 0 14px; letter-spacing: -0.01em; }
+.coach-bubble .coach-actions { display: flex; align-items: center; gap: 10px; }
+.coach-bubble .coach-actions .btn { min-height: 56px; padding: 0 20px; }
+.coach-bubble .coach-actions .icon-btn { width: 56px; height: 56px; }
+.coach-dots { display: flex; gap: 6px; margin-left: auto; }
+.coach-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line-strong); }
+.coach-dots i.on { background: var(--act); }

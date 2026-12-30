@@ -1,0 +1,1076 @@
+[
+  {
+    "sourcePage": 1,
+    "source": "wedo_plezio_01.jpg",
+    "image": "wedo_plezio_01.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f5dff40758372bce11dcd75a3a67a9ba285d31a5a8d09487fb339fcb64473bfa"
+  },
+  {
+    "sourcePage": 2,
+    "source": "wedo_plezio_02.jpg",
+    "image": "wedo_plezio_02.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "46c35ec8cf6a88260cd9ef1ec23d7a72d387b1207f76ff0382f397c3c468ff3f"
+  },
+  {
+    "sourcePage": 3,
+    "source": "wedo_plezio_03.jpg",
+    "image": "wedo_plezio_03.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "7af02cbeae5c17834c3e952c9a9439a3abbc2a39c236c838187b283ae899459a"
+  },
+  {
+    "sourcePage": 4,
+    "source": "wedo_plezio_04.jpg",
+    "image": "wedo_plezio_04.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "bf735d5dd69401adf342e392d4474b5e39285a116c16bc2b87a0168d72f7836f"
+  },
+  {
+    "sourcePage": 5,
+    "source": "wedo_plezio_05.jpg",
+    "image": "wedo_plezio_05.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "a7c57665429b92bd186d091fa33d7592b5eaf950dee83898a19b4bd74cf38f9f"
+  },
+  {
+    "sourcePage": 6,
+    "source": "wedo_plezio_06.jpg",
+    "image": "wedo_plezio_06.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "680b030453b69b92f124845834ad8a6bfd787b2dedddaefce14c5d60c6ef333c"
+  },
+  {
+    "sourcePage": 7,
+    "source": "wedo_plezio_07.jpg",
+    "image": "wedo_plezio_07.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4530b690f27b8073f43d01edaa5d4bfe4044051134c977d11d5263b805180ea7"
+  },
+  {
+    "sourcePage": 8,
+    "source": "wedo_plezio_08.jpg",
+    "image": "wedo_plezio_08.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "bfc0663ace3d7ebf2fc87eb6ec1ce169e4b0dc26d8a6a2978614ccf14578a211"
+  },
+  {
+    "sourcePage": 9,
+    "source": "wedo_plezio_09.jpg",
+    "image": "wedo_plezio_09.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "a7f4c9e7006f0b1cfae91096914cd628f704668b1b8ebf703fd5ccc7f43be66c"
+  },
+  {
+    "sourcePage": 10,
+    "source": "wedo_plezio_10.jpg",
+    "image": "wedo_plezio_10.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "2e1e2e52e3bf0b58ec995e6fc447c59822c0465c88f9d43c0d80f597057de00e"
+  },
+  {
+    "sourcePage": 11,
+    "source": "wedo_plezio_11.jpg",
+    "image": "wedo_plezio_11.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "5bffc3431b8bf56a35827616cabf75f4338c209955faef919d1d1a0bde8827f3"
+  },
+  {
+    "sourcePage": 12,
+    "source": "wedo_plezio_12.jpg",
+    "image": "wedo_plezio_12.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 12,
+        "confidence": 96.994644,
+        "x": 26,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "42285a9e638fd3735777c0c096c6b9b3a3d081fd9f0ca37945df53d62962f9f1"
+  },
+  {
+    "sourcePage": 13,
+    "source": "wedo_plezio_13.jpg",
+    "image": "wedo_plezio_13.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 13,
+        "confidence": 96.618469,
+        "x": 26,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "17329036ef757c03a8fe8d44a073ec29df79aeaa764de09e2ef7a10b0affac81"
+  },
+  {
+    "sourcePage": 14,
+    "source": "wedo_plezio_14.jpg",
+    "image": "wedo_plezio_14.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 14,
+        "confidence": 96.146576,
+        "x": 26,
+        "y": 337,
+        "height": 46
+      }
+    ],
+    "sha256": "95d1b9a82495583747c4e038c05c81cdff80e4abd76950098e6c036538e6be88"
+  },
+  {
+    "sourcePage": 15,
+    "source": "wedo_plezio_15.jpg",
+    "image": "wedo_plezio_15.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 15,
+        "confidence": 96.958946,
+        "x": 26,
+        "y": 314,
+        "height": 47
+      }
+    ],
+    "sha256": "a461211897c2b9c9a25e9fafc58a289f1458fea9318ecccb3c8b488db4561172"
+  },
+  {
+    "sourcePage": 16,
+    "source": "wedo_plezio_16.jpg",
+    "image": "wedo_plezio_16.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 16,
+        "confidence": 96.991661,
+        "x": 26,
+        "y": 323,
+        "height": 48
+      }
+    ],
+    "sha256": "e7075f4fc05028302171bc6116193b9926b45499f3207236daa05cb8946113ba"
+  },
+  {
+    "sourcePage": 17,
+    "source": "wedo_plezio_17.jpg",
+    "image": "wedo_plezio_17.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 17,
+        "confidence": 94.463646,
+        "x": 26,
+        "y": 302,
+        "height": 46
+      }
+    ],
+    "sha256": "e07f92000c33598936c7385fb57e76e690b59ba9f146d13e80d3c95d25b023ad"
+  },
+  {
+    "sourcePage": 18,
+    "source": "wedo_plezio_18.jpg",
+    "image": "wedo_plezio_18.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 18,
+        "confidence": 96.87368,
+        "x": 26,
+        "y": 323,
+        "height": 48
+      }
+    ],
+    "sha256": "a28e88f4b022ac74660e2372ea2dda7f73b3c18cce4c5bd05d877b6689f97de0"
+  },
+  {
+    "sourcePage": 19,
+    "source": "wedo_plezio_19.jpg",
+    "image": "wedo_plezio_19.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 19,
+        "confidence": 97.007629,
+        "x": 26,
+        "y": 158,
+        "height": 48
+      }
+    ],
+    "sha256": "790e6aa9b39ea349af67cd436dcc7e95765b6e95ddf685b66d23f8fe715d196e"
+  },
+  {
+    "sourcePage": 20,
+    "source": "wedo_plezio_20.jpg",
+    "image": "wedo_plezio_20.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 32.325272,
+        "x": 40,
+        "y": 150,
+        "height": 161
+      }
+    ],
+    "sha256": "a987e69542feede2a19a65b351c704b93fbe53cd9ef42576f53477e59aaaedde"
+  },
+  {
+    "sourcePage": 21,
+    "source": "wedo_plezio_21.jpg",
+    "image": "wedo_plezio_21.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "2f08763e9ce63bf6e982c71c8e9468d03b20d24cdc07becc12600447a849fb33"
+  },
+  {
+    "sourcePage": 22,
+    "source": "wedo_plezio_22.jpg",
+    "image": "wedo_plezio_22.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 22,
+        "confidence": 96.764404,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "04f4e747b73f94a644c2dffafb0b9e8f24affe45c566897a759f0d51640a03e2"
+  },
+  {
+    "sourcePage": 23,
+    "source": "wedo_plezio_23.jpg",
+    "image": "wedo_plezio_23.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 32.325272,
+        "x": 40,
+        "y": 150,
+        "height": 161
+      }
+    ],
+    "sha256": "a987e69542feede2a19a65b351c704b93fbe53cd9ef42576f53477e59aaaedde"
+  },
+  {
+    "sourcePage": 24,
+    "source": "wedo_plezio_24.jpg",
+    "image": "wedo_plezio_24.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "eae796d149bba7972f45fab1ce6a7d9c16a89aa691320a11bb0dde608b3b3578"
+  },
+  {
+    "sourcePage": 25,
+    "source": "wedo_plezio_25.jpg",
+    "image": "wedo_plezio_25.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 25,
+        "confidence": 96.923264,
+        "x": 22,
+        "y": 293,
+        "height": 48
+      }
+    ],
+    "sha256": "70886bbb7c730d8dc81947e0836b864e5a70350afc8556a3a207d8b8d2caa971"
+  },
+  {
+    "sourcePage": 26,
+    "source": "wedo_plezio_26.jpg",
+    "image": "wedo_plezio_26.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 26,
+        "confidence": 96.348701,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "bf348c26bb19bde06ab279cbd1a9b38f78852de4bde8393d1c8dcf772fb67753"
+  },
+  {
+    "sourcePage": 27,
+    "source": "wedo_plezio_27.jpg",
+    "image": "wedo_plezio_27.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "a01919c838abc4425cada11669c7eae3c174b5da7fcda99700ce563b217fba1d"
+  },
+  {
+    "sourcePage": 28,
+    "source": "wedo_plezio_28.jpg",
+    "image": "wedo_plezio_28.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 28,
+        "confidence": 96.711617,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "4dc6251c0cfdd3a2988d7056e1be55f900dc479793fa81d47988deb4ddd5f08b"
+  },
+  {
+    "sourcePage": 29,
+    "source": "wedo_plezio_29.jpg",
+    "image": "wedo_plezio_29.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 29,
+        "confidence": 96.977928,
+        "x": 22,
+        "y": 281,
+        "height": 48
+      }
+    ],
+    "sha256": "f2452979670463cdb2652e8a81c26d3c23a12a02ec782734f6b0a9ade78e2e45"
+  },
+  {
+    "sourcePage": 30,
+    "source": "wedo_plezio_30.jpg",
+    "image": "wedo_plezio_30.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 30,
+        "confidence": 96.872864,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "30d4b1cb72a6eeda120a8be4cdee8c2031a7e0b9d6bad3d2134ca71c1fef6abd"
+  },
+  {
+    "sourcePage": 31,
+    "source": "wedo_plezio_31.jpg",
+    "image": "wedo_plezio_31.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 31,
+        "confidence": 96.429993,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "5296a27cfdb3f0fdebf9985fc7e6cf92ae5b697034895b72e596cff40f9b7223"
+  },
+  {
+    "sourcePage": 32,
+    "source": "wedo_plezio_32.jpg",
+    "image": "wedo_plezio_32.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 41.719093,
+        "x": 42,
+        "y": 150,
+        "height": 161
+      }
+    ],
+    "sha256": "6091d4ec061ee26a99ed69b5da13240af105f8cdeeec7f1e0e95f5751d34b121"
+  },
+  {
+    "sourcePage": 33,
+    "source": "wedo_plezio_33.jpg",
+    "image": "wedo_plezio_33.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 33,
+        "confidence": 96.808708,
+        "x": 21,
+        "y": 159,
+        "height": 48
+      }
+    ],
+    "sha256": "4a3d5f9578257ac1111b5d883364e9f7b73b94ab23acfabc94d01bc60c34b282"
+  },
+  {
+    "sourcePage": 34,
+    "source": "wedo_plezio_34.jpg",
+    "image": "wedo_plezio_34.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 34,
+        "confidence": 96.313362,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "332d8d877e42010fed6ce5747bf2f29e78f2bed99806472083695ff3873c4c14"
+  },
+  {
+    "sourcePage": 35,
+    "source": "wedo_plezio_35.jpg",
+    "image": "wedo_plezio_35.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "8620015616063f83f9e8b2ce559e7f074e195db7deb05ccc1956c7d1932145cd"
+  },
+  {
+    "sourcePage": 36,
+    "source": "wedo_plezio_36.jpg",
+    "image": "wedo_plezio_36.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 36,
+        "confidence": 96.878716,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "2444a3bc40f35b672b69bbc327f50e20ed1bd4019f2d856d25325fc4ac79223b"
+  },
+  {
+    "sourcePage": 37,
+    "source": "wedo_plezio_37.jpg",
+    "image": "wedo_plezio_37.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 37,
+        "confidence": 96.793571,
+        "x": 21,
+        "y": 334,
+        "height": 49
+      }
+    ],
+    "sha256": "ec7400cf7c15afc67d7739185bea2c2a43ffb1fc1214f8c41688378c503a378a"
+  },
+  {
+    "sourcePage": 38,
+    "source": "wedo_plezio_38.jpg",
+    "image": "wedo_plezio_38.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 38,
+        "confidence": 96.927788,
+        "x": 21,
+        "y": 320,
+        "height": 48
+      }
+    ],
+    "sha256": "91d5f7a82402a7567a05f441238514f7f39e513113679f15f6141d444e9fe50f"
+  },
+  {
+    "sourcePage": 39,
+    "source": "wedo_plezio_39.jpg",
+    "image": "wedo_plezio_39.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 39,
+        "confidence": 96.965508,
+        "x": 21,
+        "y": 302,
+        "height": 48
+      }
+    ],
+    "sha256": "79533b3452ce2adc5c61ff6a7fe48069abc21d98edf7d2082f792d2a43f4f017"
+  },
+  {
+    "sourcePage": 40,
+    "source": "wedo_plezio_40.jpg",
+    "image": "wedo_plezio_40.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 40,
+        "confidence": 96.534744,
+        "x": 21,
+        "y": 323,
+        "height": 49
+      }
+    ],
+    "sha256": "c9b73cdbdff3200b87f719f36bdc9539e28c97b1390d923c8de887672ee7337a"
+  },
+  {
+    "sourcePage": 41,
+    "source": "wedo_plezio_41.jpg",
+    "image": "wedo_plezio_41.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 41,
+        "confidence": 96.903839,
+        "x": 21,
+        "y": 300,
+        "height": 46
+      }
+    ],
+    "sha256": "397e325ffe7956caa85483b147892d7d4cf7d4703f13d57a4d0ccc77e244c0a6"
+  },
+  {
+    "sourcePage": 42,
+    "source": "wedo_plezio_42.jpg",
+    "image": "wedo_plezio_42.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 42,
+        "confidence": 96.744766,
+        "x": 21,
+        "y": 327,
+        "height": 47
+      }
+    ],
+    "sha256": "271aa2adc69f23b939d90fc30477c1825e834b02da3d041db9b749c84e5105bb"
+  },
+  {
+    "sourcePage": 43,
+    "source": "wedo_plezio_43.jpg",
+    "image": "wedo_plezio_43.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 43,
+        "confidence": 96.94809,
+        "x": 21,
+        "y": 303,
+        "height": 48
+      }
+    ],
+    "sha256": "1e48632a81c760e0bcf37aa3566cd1960379888e0df825fda8f32d4ab49d7ba3"
+  },
+  {
+    "sourcePage": 44,
+    "source": "wedo_plezio_44.jpg",
+    "image": "wedo_plezio_44.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f7cc362efa4c4999414dac9fa358da7c9bcd39f43e8f128810d9db31caf1f616"
+  },
+  {
+    "sourcePage": 45,
+    "source": "wedo_plezio_45.jpg",
+    "image": "wedo_plezio_45.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "d1da2e5381762ccfb556f7c2d15da2f6cc6bd6cbfae7e1ca9ba3dd95db064ae9"
+  },
+  {
+    "sourcePage": 46,
+    "source": "wedo_plezio_46.jpg",
+    "image": "wedo_plezio_46.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 46,
+        "confidence": 96.944008,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "c0219411c003e5173a17a921094d4e84bceca6d4fefad8e7832a7fff495e6e25"
+  },
+  {
+    "sourcePage": 47,
+    "source": "wedo_plezio_47.jpg",
+    "image": "wedo_plezio_47.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "d850e7c2e09818fe330cd639a702610ed685c5d4f0603916df4c6bb7037a86a7"
+  },
+  {
+    "sourcePage": 48,
+    "source": "wedo_plezio_48.jpg",
+    "image": "wedo_plezio_48.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "55af2b4833c6f959b521bda5106b8d021b0d8eb6ad35054e1ae83440e29b036c"
+  },
+  {
+    "sourcePage": 49,
+    "source": "wedo_plezio_49.jpg",
+    "image": "wedo_plezio_49.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "808933aba19efe8e6788d63ca4aa7e00fe7bfcf38d88248096825208b4eb6124"
+  },
+  {
+    "sourcePage": 50,
+    "source": "wedo_plezio_50.jpg",
+    "image": "wedo_plezio_50.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 50,
+        "confidence": 96.886024,
+        "x": 21,
+        "y": 457,
+        "height": 48
+      }
+    ],
+    "sha256": "6fda0d7eb9d0f8798d178d216637d5356f7ac6da24bad06f06f16570862649cc"
+  },
+  {
+    "sourcePage": 51,
+    "source": "wedo_plezio_51.jpg",
+    "image": "wedo_plezio_51.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 51,
+        "confidence": 96.727737,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "fd24da28de1efce5b7be1f3e31f6d481056fab5e80296806dee59253b4f9aa87"
+  },
+  {
+    "sourcePage": 52,
+    "source": "wedo_plezio_52.jpg",
+    "image": "wedo_plezio_52.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "e9c54c83c292cc4ecfb3d581535f3096ab792b7b186232d80d7a97b0cf83b401"
+  },
+  {
+    "sourcePage": 53,
+    "source": "wedo_plezio_53.jpg",
+    "image": "wedo_plezio_53.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 53,
+        "confidence": 96.776627,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "3e645803bb68a511c557fc37955941b4fd5641c6fcb1007ead3ee8a07a1d5326"
+  },
+  {
+    "sourcePage": 54,
+    "source": "wedo_plezio_54.jpg",
+    "image": "wedo_plezio_54.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 54,
+        "confidence": 96.47467,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "9320e4dfe4749aa384c70e1f8319004259f47fe13dad8fbb64ad46f6dab937bb"
+  },
+  {
+    "sourcePage": 55,
+    "source": "wedo_plezio_55.jpg",
+    "image": "wedo_plezio_55.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 55,
+        "confidence": 96.789078,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "11dc1f0502175d9d861b6d5d79fafcf893c96ad82fea751746d3fbab73d9b786"
+  },
+  {
+    "sourcePage": 56,
+    "source": "wedo_plezio_56.jpg",
+    "image": "wedo_plezio_56.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 56,
+        "confidence": 96.791214,
+        "x": 21,
+        "y": 470,
+        "height": 49
+      }
+    ],
+    "sha256": "563d40f476b4a04f260185d445171166948dbce88a0c93dcd4ca1d54a8fd39cf"
+  },
+  {
+    "sourcePage": 57,
+    "source": "wedo_plezio_57.jpg",
+    "image": "wedo_plezio_57.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 57,
+        "confidence": 96.082199,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "ab715c7bd16d52f6c183cbb68472b58e06a7381f7484bc22fe70fc8c48357934"
+  },
+  {
+    "sourcePage": 58,
+    "source": "wedo_plezio_58.jpg",
+    "image": "wedo_plezio_58.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 58,
+        "confidence": 96.316628,
+        "x": 21,
+        "y": 387,
+        "height": 48
+      },
+      {
+        "n": 2,
+        "confidence": 59.676254,
+        "x": 23,
+        "y": 131,
+        "height": 224
+      }
+    ],
+    "sha256": "6d8e2de1365ad4956287db5ef4307874119ba338de452cb99be6ba8d574f29a9"
+  },
+  {
+    "sourcePage": 59,
+    "source": "wedo_plezio_59.jpg",
+    "image": "wedo_plezio_59.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 59,
+        "confidence": 96.745094,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "8977b8ef28eef251dfb56f444c8a97899e7b4a535a7dd97936a25fe39d2ee53f"
+  },
+  {
+    "sourcePage": 60,
+    "source": "wedo_plezio_60.jpg",
+    "image": "wedo_plezio_60.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 60,
+        "confidence": 96.461472,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "6636f08a5e693564c2533c3048b36db1f707e44f7760ce4076bb448566b1757a"
+  },
+  {
+    "sourcePage": 61,
+    "source": "wedo_plezio_61.jpg",
+    "image": "wedo_plezio_61.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "e239a5f5f4d5b11e0511409208a37eb522c60263d9227570f151a4a58253fbd4"
+  },
+  {
+    "sourcePage": 62,
+    "source": "wedo_plezio_62.jpg",
+    "image": "wedo_plezio_62.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 62,
+        "confidence": 96.280342,
+        "x": 22,
+        "y": 296,
+        "height": 48
+      }
+    ],
+    "sha256": "533861d78448908f981eff05f2af974e3df024cfc8910fb5c459c58db76b6af4"
+  },
+  {
+    "sourcePage": 63,
+    "source": "wedo_plezio_63.jpg",
+    "image": "wedo_plezio_63.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "5407e59e5a622ec2cf946ddde0d5927efdf89263072153e286b9e587d516e444"
+  },
+  {
+    "sourcePage": 64,
+    "source": "wedo_plezio_64.jpg",
+    "image": "wedo_plezio_64.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "220fadaf5f375242eb4440546a3459be5c6c0b9e9cef58bd1c548b7577fad787"
+  },
+  {
+    "sourcePage": 65,
+    "source": "wedo_plezio_65.jpg",
+    "image": "wedo_plezio_65.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 65,
+        "confidence": 96.623367,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "369f1d15ecc9ed0d9ce32673a86c265e218bb67460c76a8912b3cb063ed4a17a"
+  },
+  {
+    "sourcePage": 66,
+    "source": "wedo_plezio_66.jpg",
+    "image": "wedo_plezio_66.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 66,
+        "confidence": 96.910271,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "0cfb78ee9b4a7a6cd9532ec3a9cd670012c998e0946c38871e9cd8488467064b"
+  },
+  {
+    "sourcePage": 67,
+    "source": "wedo_plezio_67.jpg",
+    "image": "wedo_plezio_67.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 67,
+        "confidence": 96.980461,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "7616b74defed378df32e07341325d08e183c508b2fdfb9119254e764f86847a5"
+  },
+  {
+    "sourcePage": 68,
+    "source": "wedo_plezio_68.jpg",
+    "image": "wedo_plezio_68.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "d889298787634f956be13078a21a8d72c03e42594a7a3148d5d99c0d7b61c09b"
+  },
+  {
+    "sourcePage": 69,
+    "source": "wedo_plezio_69.jpg",
+    "image": "wedo_plezio_69.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 68,
+        "confidence": 96.780602,
+        "x": 22,
+        "y": 342,
+        "height": 48
+      }
+    ],
+    "sha256": "66d14159c429e081a6874cdde72b21597f47a583d5b16b5aeab41675c330225a"
+  },
+  {
+    "sourcePage": 70,
+    "source": "wedo_plezio_70.jpg",
+    "image": "wedo_plezio_70.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 69,
+        "confidence": 96.929428,
+        "x": 22,
+        "y": 303,
+        "height": 48
+      }
+    ],
+    "sha256": "f9ec5fef4367f933bdf6b47c8b0360de4057664b0c6888f428864bbdf8117e16"
+  },
+  {
+    "sourcePage": 71,
+    "source": "wedo_plezio_71.jpg",
+    "image": "wedo_plezio_71.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 70,
+        "confidence": 96.516846,
+        "x": 21,
+        "y": 314,
+        "height": 48
+      }
+    ],
+    "sha256": "d974b1b1a25df4fe291c16ba4f403f82e763bca7397cb22cf42bcb8cf16455ec"
+  },
+  {
+    "sourcePage": 72,
+    "source": "wedo_plezio_72.jpg",
+    "image": "wedo_plezio_72.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 71,
+        "confidence": 89.591019,
+        "x": 21,
+        "y": 265,
+        "height": 46
+      }
+    ],
+    "sha256": "ab5b5953ff0e54d7367ce3d1fa346f51ac7b8885bebff36489eadd3dd208f1f4"
+  },
+  {
+    "sourcePage": 73,
+    "source": "wedo_plezio_73.jpg",
+    "image": "wedo_plezio_73.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 72,
+        "confidence": 96.092201,
+        "x": 21,
+        "y": 286,
+        "height": 47
+      }
+    ],
+    "sha256": "be3ef2bd098f772b61c5d64beabb50ce0881d66b50d07dbaf8568b2084e9131f"
+  },
+  {
+    "sourcePage": 74,
+    "source": "wedo_plezio_74.jpg",
+    "image": "wedo_plezio_74.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c7a85930a0efb29545b8b1231fb8d8f6e9d610b0f05dda5255a4bfddb7feefe6"
+  },
+  {
+    "sourcePage": 75,
+    "source": "wedo_plezio_75.jpg",
+    "image": "wedo_plezio_75.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 74,
+        "confidence": 67.699638,
+        "x": 22,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "4900edf3d69a1558fe440894dc74b5f77c21bdb322efd8d0530da555cc9493c3"
+  }
+]

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#cfeaff" />
+    <title>CJ — Арена</title>
+  </head>
+  <body class="sky" data-nav="arena">
+    <header class="topbar">
+      <a class="brand" href="/index.html" aria-label="Назад на карту пути">
+        <span id="logo"></span>
+        <span class="brand-text">
+          <b>Арена</b>
+          <i>Собери мозг — и в гонку</i>
+        </span>
+      </a>
+      <div class="spacer"></div>
+      <a class="icon-btn" id="league-link" href="/league.html" title="Лига" aria-label="Лига"></a>
+      <button class="icon-btn" id="voice" title="Голос подсказок" aria-label="Голос подсказок"></button>
+      <span id="theme-slot"></span>
+      <button class="icon-btn" id="help" title="Как здесь всё устроено" aria-label="Помощь"></button>
+    </header>
+
+    <!-- Две карточки на небе: слева мозг, справа заезд. На телефоне они
+         складываются в столбик, и наверх выходит заезд — порядок в разметке
+         обратный, его меняет `order` в arena.css. Рейл навигации ставит
+         src/ui/nav.ts (mountNav): арена — это место, а не экран полного
+         внимания, поэтому навигация здесь остаётся. -->
+    <main id="arena">
+      <!-- Левая колонка: трасса, мозг, «Поехали». Разбор ложится поверх. -->
+      <section id="left">
+        <div id="tracks" role="group" aria-label="Трасса"></div>
+
+        <!-- Мозг: скрипты «когда → делай» на холсте Blockly. -->
+        <div id="editor"><p class="editor-wait">Загружаю блоки…</p></div>
+
+        <!-- Лига: что за неделя, приём открыт или нет, где моя попытка. -->
+        <div id="league-bar" hidden></div>
+
+        <div id="go-row">
+          <button class="btn primary huge" id="go"></button>
+          <button class="icon-btn big" id="share" title="Поделиться ссылкой" aria-label="Поделиться ссылкой"></button>
+          <button class="btn huge" id="send" hidden></button>
+        </div>
+
+        <!-- Разбор после заезда. Заполняет src/arena/coach.ts. -->
+        <div id="debrief" hidden></div>
+      </section>
+
+      <!-- Граница между мозгом и заездом: за неё тянут, меняя ширину мозга.
+           Живёт только на широком экране (src/arena/layout.ts). -->
+      <div id="split" role="separator" aria-orientation="vertical" aria-label="Ширина мозга" tabindex="0"
+        title="Потяни, чтобы мозгу было просторнее или теснее"></div>
+
+      <!-- Правая колонка: счёт, сцена, пульт показа. Умеет отстёгиваться в
+           окошко поверх мозга и прятаться совсем — см. src/arena/layout.ts. -->
+      <section id="right">
+        <!-- Шапка окошка: ручка, за которую его двигают, и две кнопки. Видна только в окошке. -->
+        <div id="float-head">
+          <span id="float-grip" aria-hidden="true"></span>
+          <b>Заезд</b>
+          <button class="icon-btn" id="to-dock" type="button" title="Вернуть сцену на место" aria-label="Вернуть сцену на место"></button>
+          <button class="icon-btn" id="to-hide" type="button" title="Спрятать сцену" aria-label="Спрятать сцену"></button>
+        </div>
+
+        <div id="score">
+          <button class="score-cell name" id="score-name-btn" type="button" title="Мой робот: имя и внешность">
+            <i id="score-dot"></i><b id="score-name"></b><span id="score-pen"></span>
+          </button>
+          <span class="score-cell" id="score-time" title="Время"><b>0,0 с</b></span>
+          <span class="score-cell" id="score-stars" title="Звёзды"><b>0/0</b></span>
+          <span class="score-cell" id="score-points" title="Очки"><b>—</b></span>
+        </div>
+
+        <!-- Сцена. Сюда встаёт трёхмерный вид из src/arena/render/view.ts.
+             В углу — кнопка «в окошко»; на телефоне её нет. -->
+        <div id="stage">
+          <div id="stage-tools">
+            <button class="icon-btn" id="to-float" type="button" title="Сцену в окошко" aria-label="Сцену в окошко"></button>
+          </div>
+        </div>
+
+        <div id="playbar">
+          <button class="icon-btn" id="pb-rewind" title="В начало" aria-label="В начало"></button>
+          <button class="icon-btn big" id="pb-play" title="Смотреть" aria-label="Смотреть"></button>
+          <button class="icon-btn" id="pb-speed" title="Скорость показа" aria-label="Скорость показа">×1</button>
+          <button class="btn" id="reroll" hidden></button>
+        </div>
+
+        <!-- Уголок окошка: за него меняют размер. Виден только в окошке. -->
+        <div id="float-size" title="Потяни, чтобы окошко стало больше или меньше" aria-hidden="true"></div>
+      </section>
+
+      <!-- Сцена спрятана: одна кнопка, чтобы вернуть её. -->
+      <button class="btn" id="show-stage" type="button" hidden></button>
+    </main>
+
+    <script type="module" src="/src/arena-main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,593 @@
+/*
+ * «Вершина» — оформление всего приложения. Один файл на все детские
+ * страницы: карта, урок, мастерская, игры, арена, лига. Отдельные стили на
+ * страницу — только про раскладку этой страницы; всё, что ребёнок нажимает,
+ * выглядит одинаково везде и описано здесь.
+ *
+ * Откуда что взялось — docs/DESIGN-SYSTEM.md и docs/design-research/. Коротко,
+ * три правила, из которых выведено остальное:
+ *
+ * 1. Читать необязательно. Действие показывает иконка и цвет, подпись —
+ *    подсказка для того, кто уже умеет читать.
+ * 2. Палец восьмилетки шире курсора. Ничего интерактивного меньше 56px,
+ *    главное действие на экране — 76px и больше.
+ * 3. Зелёный значит «жми сюда» и больше ничего. Серый — «пока нельзя».
+ *    Жёлтый — только звёзды. Все остальные цвета — это цвета МЕСТ (уроки,
+ *    мастерская, игры, арена): они говорят «где я», и на кнопках их не бывает.
+ */
+
+@import url('/fonts/nunito.css');
+
+:root {
+  /* Nunito — округлый гротеск с кириллицей. Лежит в public/fonts подмножествами
+     (~125 КБ на всё), потому что ui-rounded есть только на Apple, а в Chrome и
+     на Android детский интерфейс получал обычный системный шрифт. */
+  --font: "Nunito", ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* ── размеры и форма ─────────────────────────────────────────────────── */
+  --fs-xs: 13px;
+  --fs-sm: 15px;
+  --fs-md: 17px;
+  --fs-lg: 20px;
+  --fs-xl: 24px;
+  --fs-2xl: 30px;
+  --fs-3xl: 38px;
+
+  /* Одна шкала скруглений на всё: кнопки 20, карточки 24, плитки 28, листы 32.
+     Круг — только у круглых кнопок и аватаров, пилюля — только у наклеек. */
+  --r-btn: 20px;
+  --r-card: 24px;
+  --r-tile: 28px;
+  --r-sheet: 32px;
+  --r-pill: 999px;
+
+  /* Толщина рамки и высота «ступеньки» под кнопкой — то, что делает контрол
+     нажимаемым на вид. Больше — игрушечнее, меньше — сайт. */
+  --bw: 3px;
+  --lift: 5px;
+  --lift-big: 6px;
+
+  /* Навигация: рейл слева на широком экране, полоса снизу на узком. */
+  --nav-w: 100px;
+  --nav-h: 76px;
+
+  /* ── цвет действия (зелёный, единственный) ────────────────────────────── */
+  --act: #1fa457;
+  --act-hi: #2fc26a;
+  --act-deep: #16813f;
+  --act-soft: #ddf5e6;
+  --act-soft-2: #bdebd0;
+  --on-act: #ffffff;
+
+  /* ── награда (жёлтый, только звёзды и кубки) ───────────────────────────── */
+  --star: #ffc531;
+  --star-deep: #d99400;
+  --star-soft: #fff1c6;
+
+  /* ── пауза (тёплый, «не из-за тебя») и предупреждение (красный) ─────────── */
+  --hold: #8a5a00;
+  --hold-line: #f5a623;
+  --hold-soft: #fff3d6;
+  --danger: #ef4a4f;
+  --danger-deep: #c62f34;
+  --danger-soft: #ffe1e2;
+
+  /* ── цвета мест: говорят «где я», на кнопках не бывают ──────────────────── */
+  --place-path: #3ea7f2;
+  --place-path-soft: #dcf0ff;
+  --place-make: #ff7a59;
+  --place-make-soft: #ffe4dc;
+  --place-game: #4f8ff7;
+  --place-game-soft: #dfe9ff;
+  --place-arena: #9b7bf5;
+  --place-arena-soft: #ebe4ff;
+  --place-league: #f5b400;
+  --place-league-soft: #fff1c6;
+  --place-home: #e8639b;
+  --place-home-soft: #ffe0ec;
+
+  /* ── плитки блоков (датчик / мотор / всегда) — язык категории, не трогаем ── */
+  --tile-sense-bg: #dbeafe;
+  --tile-sense-line: #60a5fa;
+  --tile-motor-bg: #ffedd5;
+  --tile-motor-line: #fb923c;
+  --tile-always-bg: #ede9fe;
+  --tile-always-line: #a78bfa;
+
+  /* ── нейтрали: одно семейство, прохладное, под небо ─────────────────────── */
+  --sky-1: #cfeaff;
+  --sky-2: #eef7ff;
+  --bg: #eef5fc;
+  --bg-soft: #e2edf7;
+  --panel: #ffffff;
+  --panel-2: #f3f8fd;
+  --line: #d6e2ee;
+  --line-strong: #b9cadb;
+  --text: #0f2540;
+  --muted: #5b6f8a;
+  --shadow: 0 2px 0 rgba(15, 37, 64, 0.05), 0 10px 26px rgba(15, 37, 64, 0.1);
+  --shadow-lift: 0 4px 0 rgba(15, 37, 64, 0.06), 0 18px 44px rgba(15, 37, 64, 0.18);
+  /* Картинки инструкции нарисованы на белом, сцена под них всегда белая. */
+  --stage: #ffffff;
+  --scrim: rgba(8, 22, 40, 0.62);
+
+  /* Старые имена — на них ссылаются страничные стили. Оставлены как синонимы. */
+  --accent: var(--act);
+  --accent-soft: var(--act-soft);
+  --on-accent: var(--on-act);
+  --green-100: var(--act-soft);
+  --green-200: var(--act-soft-2);
+  --green-400: var(--act-hi);
+  --green-500: var(--act);
+  --green-600: var(--act);
+  --green-700: var(--act-deep);
+
+  color-scheme: light;
+}
+
+/* Ночь: тёмно-синее небо, а не серость. Зелёный и жёлтый те же, чуть ярче. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --act: #25b862;
+    --act-hi: #3fd67c;
+    --act-deep: #178a48;
+    --act-soft: #143b26;
+    --act-soft-2: #1b5233;
+    --on-act: #06210f;
+    --star: #ffcd3f;
+    --star-soft: #5a5340;
+    --hold: #ffd27a;
+    --hold-soft: #5a4e3e;
+    --danger-soft: #4d2f4b;
+    /* Ночные подложки мест — не затемнённые пастели (коралл в темноте
+       становится грязью), а цвет места, замешанный в синюю панель. */
+    --place-path-soft: #244673;
+    --place-make-soft: #4a3a58;
+    --place-game-soft: #274273;
+    --place-arena-soft: #353e73;
+    --place-league-soft: #43475a;
+    --place-home-soft: #4a2e44;
+    --tile-sense-bg: #172a4a;
+    --tile-sense-line: #3b82f6;
+    --tile-motor-bg: #42260f;
+    --tile-motor-line: #f97316;
+    --tile-always-bg: #2c2350;
+    --tile-always-line: #8b5cf6;
+    --sky-1: #0b1a33;
+    --sky-2: #101f3a;
+    --bg: #0d1a30;
+    --bg-soft: #122242;
+    --panel: #17284a;
+    --panel-2: #1e3157;
+    --line: #2c4570;
+    --line-strong: #3b5787;
+    --text: #eaf2ff;
+    --muted: #9db2d2;
+    --shadow: 0 2px 0 rgba(0, 0, 0, 0.3), 0 10px 26px rgba(0, 0, 0, 0.45);
+    --shadow-lift: 0 4px 0 rgba(0, 0, 0, 0.35), 0 18px 44px rgba(0, 0, 0, 0.55);
+    --scrim: rgba(2, 8, 20, 0.74);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --act: #25b862;
+  --act-hi: #3fd67c;
+  --act-deep: #178a48;
+  --act-soft: #143b26;
+  --act-soft-2: #1b5233;
+  --on-act: #06210f;
+  --star: #ffcd3f;
+  --star-soft: #5a5340;
+  --hold: #ffd27a;
+  --hold-soft: #5a4e3e;
+  --danger-soft: #4d2f4b;
+  --place-path-soft: #244673;
+  --place-make-soft: #4a3a58;
+  --place-game-soft: #274273;
+  --place-arena-soft: #353e73;
+  --place-league-soft: #43475a;
+  --place-home-soft: #4a2e44;
+  --tile-sense-bg: #172a4a;
+  --tile-sense-line: #3b82f6;
+  --tile-motor-bg: #42260f;
+  --tile-motor-line: #f97316;
+  --tile-always-bg: #2c2350;
+  --tile-always-line: #8b5cf6;
+  --sky-1: #0b1a33;
+  --sky-2: #101f3a;
+  --bg: #0d1a30;
+  --bg-soft: #122242;
+  --panel: #17284a;
+  --panel-2: #1e3157;
+  --line: #2c4570;
+  --line-strong: #3b5787;
+  --text: #eaf2ff;
+  --muted: #9db2d2;
+  --shadow: 0 2px 0 rgba(0, 0, 0, 0.3), 0 10px 26px rgba(0, 0, 0, 0.45);
+  --shadow-lift: 0 4px 0 rgba(0, 0, 0, 0.35), 0 18px 44px rgba(0, 0, 0, 0.55);
+  --scrim: rgba(2, 8, 20, 0.74);
+  color-scheme: dark;
+}
+
+/* ─── основа ─────────────────────────────────────────────────────────────── */
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+  touch-action: manipulation;
+}
+
+/* Небо: детские страницы стоят на нём, а не на белом. */
+body.sky {
+  background: linear-gradient(180deg, var(--sky-1) 0%, var(--sky-2) 42%, var(--bg) 100%) fixed;
+}
+
+body { -webkit-user-select: none; user-select: none; }
+input, textarea, .cm-editor, .selectable { -webkit-user-select: text; user-select: text; }
+
+[hidden] { display: none !important; }
+
+h1, h2, h3, h4 { margin: 0; font-weight: 900; letter-spacing: -0.02em; line-height: 1.15; }
+h1 { font-size: var(--fs-2xl); }
+h2 { font-size: var(--fs-xl); }
+h3 { font-size: var(--fs-lg); }
+p { margin: 0; }
+b, strong { font-weight: 800; }
+.muted { color: var(--muted); }
+.tnum { font-variant-numeric: tabular-nums; }
+
+button { font: inherit; color: inherit; cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+a { color: inherit; }
+img { max-width: 100%; }
+svg { display: block; }
+/* Герой — картинка на прозрачном: вписывается в любую рамку без искажений. */
+img.avatar { display: block; object-fit: contain; }
+
+/* Фокус с клавиатуры — одно кольцо на всё. */
+:where(button, a, [tabindex]):focus-visible { outline: 4px solid var(--place-path); outline-offset: 3px; }
+
+/* ─── шапка ──────────────────────────────────────────────────────────────── */
+
+/*
+ * Шапка на всех страницах одна: слева знак или «назад», в середине название
+ * места, справа служебные круги (голос, тема, подсказка). Служебные круги
+ * нарочно «призрачные» — без рамки и тени: они не соревнуются с содержимым,
+ * а ребёнку важен только «?» с подсказкой, у него рамка есть.
+ */
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: calc(10px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) 10px calc(14px + env(safe-area-inset-left));
+  flex-shrink: 0;
+  background: var(--panel);
+  border-bottom: var(--bw) solid var(--line);
+  min-height: 76px;
+}
+body.sky .topbar { background: transparent; border-bottom-color: transparent; }
+.topbar .spacer { flex: 1; }
+.topbar .icon-btn { --btn-line: transparent; }
+.topbar .icon-btn:not(.primary):not(.on):not(.hub-btn) {
+  background: color-mix(in srgb, var(--panel) 72%, transparent);
+  box-shadow: none;
+  border-color: transparent;
+  backdrop-filter: blur(8px);
+}
+.topbar .icon-btn:not(.primary):not(.on):not(.hub-btn):hover { background: var(--panel); }
+.topbar .icon-btn#help, .topbar .icon-btn.help { border-color: var(--line-strong) !important; box-shadow: 0 4px 0 var(--line-strong) !important; background: var(--panel) !important; }
+
+.brand { text-decoration: none; color: inherit; display: inline-flex; align-items: center; gap: 12px; min-height: 56px; }
+.brand > span:first-child { width: 48px; height: 48px; display: block; flex-shrink: 0; }
+.brand > span:first-child svg { width: 100%; height: 100%; display: block; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.brand-text b { font-size: 19px; font-weight: 900; letter-spacing: -0.02em; }
+.brand-text i { font-style: normal; font-size: var(--fs-xs); font-weight: 800; color: var(--muted); }
+@media (max-width: 620px) {
+  .brand-text { display: none; }
+  /* На телефоне в шапку не помещаются шесть кругов: тема идёт за системой,
+     а знак не нужен — полоса навигации снизу и так говорит, где ты. */
+  .topbar #theme-slot { display: none; }
+  .topbar .brand { display: none; }
+  .topbar { gap: 8px; padding-left: calc(10px + env(safe-area-inset-left)); padding-right: calc(10px + env(safe-area-inset-right)); }
+}
+
+/* Название места в шапке: подпись плюс цвет места точкой перед ней. */
+.place { display: inline-flex; align-items: center; gap: 10px; font-size: var(--fs-lg); font-weight: 900; letter-spacing: -0.02em; min-width: 0; }
+.place i { width: 14px; height: 14px; border-radius: 50%; background: var(--place, var(--act)); flex-shrink: 0; }
+.place span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ─── кнопки ─────────────────────────────────────────────────────────────── */
+
+/*
+ * Кнопка нажимается «в бумагу»: ступенька снизу превращается в сдвиг вниз.
+ * Это единственная анимация, которую ребёнок замечает осознанно, — она
+ * отвечает на вопрос «я вообще попал?». Толщина рамки и ступеньки — из
+ * токенов, чтобы на всех страницах кнопка была одной и той же вещью.
+ */
+.btn {
+  --btn-bg: var(--panel);
+  --btn-line: var(--line-strong);
+  --btn-fg: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 0 24px;
+  border-radius: var(--r-btn);
+  border: var(--bw) solid var(--btn-line);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  box-shadow: 0 var(--lift) 0 var(--btn-line);
+  transform: translateY(0);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, filter 0.15s, background 0.15s;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.btn svg { width: 26px; height: 26px; flex-shrink: 0; }
+.btn:hover:not(:disabled) { filter: brightness(1.04); }
+.btn:active:not(:disabled) { transform: translateY(var(--lift)); box-shadow: 0 0 0 var(--btn-line); }
+.btn:disabled { opacity: 0.45; box-shadow: 0 var(--lift) 0 var(--btn-line); }
+
+.btn.primary { --btn-bg: var(--act); --btn-line: var(--act-deep); --btn-fg: var(--on-act); }
+.btn.primary:hover:not(:disabled) { --btn-bg: var(--act-hi); }
+.btn.danger { --btn-bg: var(--danger); --btn-line: var(--danger-deep); --btn-fg: #fff; }
+.btn.soft { --btn-bg: var(--act-soft); --btn-line: var(--act-soft-2); --btn-fg: var(--act-deep); }
+.btn.ghost { --btn-bg: transparent; --btn-line: transparent; box-shadow: none; }
+.btn.ghost:hover:not(:disabled) { --btn-bg: var(--panel-2); }
+
+/* Главное действие экрана: выше, шире, ступенька толще. */
+.btn.huge {
+  min-height: 76px;
+  padding: 0 32px;
+  font-size: 22px;
+  font-weight: 900;
+  border-radius: var(--r-card);
+  gap: 12px;
+  box-shadow: 0 var(--lift-big) 0 var(--btn-line);
+}
+.btn.huge svg { width: 32px; height: 32px; }
+.btn.huge:active:not(:disabled) { transform: translateY(var(--lift-big)); }
+
+/* Круглая кнопка: иконка без подписи. */
+.icon-btn {
+  --btn-bg: var(--panel);
+  --btn-line: var(--line-strong);
+  --btn-fg: var(--text);
+  display: inline-grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border-radius: 50%;
+  border: var(--bw) solid var(--btn-line);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  box-shadow: 0 4px 0 var(--btn-line);
+  flex-shrink: 0;
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, background 0.15s, border-color 0.15s;
+  text-decoration: none;
+}
+.icon-btn svg { width: 26px; height: 26px; }
+.icon-btn:hover:not(:disabled) { filter: brightness(1.04); }
+.icon-btn:active:not(:disabled) { transform: translateY(4px); box-shadow: none; }
+.icon-btn:disabled { opacity: 0.45; }
+.icon-btn.primary { --btn-bg: var(--act); --btn-line: var(--act-deep); --btn-fg: var(--on-act); }
+.icon-btn.danger { --btn-bg: var(--danger); --btn-line: var(--danger-deep); --btn-fg: #fff; }
+.icon-btn.on { --btn-bg: var(--act-soft); --btn-line: var(--act); --btn-fg: var(--act-deep); }
+.icon-btn.big { width: 76px; height: 76px; box-shadow: 0 var(--lift-big) 0 var(--btn-line); }
+.icon-btn.big svg { width: 36px; height: 36px; }
+.icon-btn.big:active:not(:disabled) { transform: translateY(var(--lift-big)); }
+
+/* ─── поверхности ────────────────────────────────────────────────────────── */
+
+.card {
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: 0 5px 0 var(--line);
+}
+.card.flat { box-shadow: none; }
+.card.lift { box-shadow: 0 5px 0 var(--line), var(--shadow); }
+
+/* Полоса прогресса: толстая, с бликом, скруглённая. */
+.bar {
+  display: block;
+  height: 18px;
+  border-radius: var(--r-pill);
+  background: var(--line);
+  overflow: hidden;
+  position: relative;
+}
+.bar > i {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  background: var(--act);
+  box-shadow: inset 0 4px 0 rgba(255, 255, 255, 0.28);
+  transition: width 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.bar.gold > i { background: var(--star); }
+.bar.thin { height: 10px; }
+.bar.thin > i { box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.3); }
+
+/* Наклейка: состояние словом и цветом. Единственное место, где живёт пилюля. */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--r-pill);
+  background: var(--panel-2);
+  border: 2px solid var(--line);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}
+.pill svg { width: 16px; height: 16px; }
+.pill.act { background: var(--act-soft); border-color: var(--act); color: var(--act-deep); }
+.pill.gold { background: var(--star-soft); border-color: var(--star); color: var(--hold); }
+.pill.hold { background: var(--hold-soft); border-color: var(--hold-line); color: var(--hold); }
+.pill.bad { background: var(--danger-soft); border-color: var(--danger); color: var(--danger-deep); }
+.pill.sky { background: var(--place-path-soft); border-color: var(--place-path); color: var(--text); }
+
+/* Старое имя состояния наклейки. */
+.pill.good { background: var(--act-soft); border-color: var(--act); color: var(--act-deep); }
+
+/* Три звезды под уроком: погашенные серые, заработанные жёлтые. */
+.stars { display: inline-flex; gap: 3px; }
+.stars svg { width: 22px; height: 22px; color: var(--line-strong); }
+.stars svg.on { color: var(--star); filter: drop-shadow(0 2px 0 var(--star-deep)); }
+
+/* Счётчик звёзд — жёлтый, и только он. */
+.stars-count { display: inline-flex; align-items: center; gap: 6px; font-weight: 900; font-variant-numeric: tabular-nums; }
+.stars-count svg { width: 24px; height: 24px; color: var(--star); }
+
+/* ─── навигация между местами ────────────────────────────────────────────── */
+
+/*
+ * Пять мест: путь, мастерская, игры, арена, домашка. На широком экране — рейл
+ * слева (как у Duolingo на планшете), на узком — полоса снизу. Внутри урока
+ * и на столе с игрой навигации нет: там всё внимание одному делу.
+ *
+ * Иконка и цвет места говорят, где ты; подпись — для читающих. Активное
+ * место обведено своим цветом места — не зелёным: зелёный — «жми сюда».
+ */
+.nav {
+  position: fixed;
+  z-index: 50;
+  display: flex;
+  gap: 6px;
+  background: var(--panel);
+  border-top: var(--bw) solid var(--line);
+  left: 0; right: 0; bottom: 0;
+  height: calc(var(--nav-h) + env(safe-area-inset-bottom));
+  padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+  justify-content: space-around;
+}
+body.has-nav { padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom)); }
+
+.nav-item {
+  --place: var(--place-path);
+  --place-soft: var(--place-path-soft);
+  flex: 1;
+  max-width: 132px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 60px;
+  padding: 4px 6px;
+  border: var(--bw) solid transparent;
+  border-radius: var(--r-btn);
+  background: transparent;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  line-height: 1;
+  transition: background 0.15s, color 0.15s, transform 0.08s;
+}
+.nav-item svg { width: 30px; height: 30px; }
+.nav-item:active { transform: scale(0.96); }
+.nav-item.on { background: var(--place-soft); border-color: var(--place); color: var(--text); }
+.nav-item.on svg { color: var(--place); }
+.nav-item[data-place="make"] { --place: var(--place-make); --place-soft: var(--place-make-soft); }
+.nav-item[data-place="game"] { --place: var(--place-game); --place-soft: var(--place-game-soft); }
+.nav-item[data-place="arena"] { --place: var(--place-arena); --place-soft: var(--place-arena-soft); }
+.nav-item[data-place="homework"] { --place: var(--place-home); --place-soft: var(--place-home-soft); }
+/* Пять подписей в полосе снизу: длинную не переносим, а режем — иконка важнее. */
+.nav-item > span { max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/*
+ * Сколько домашек ждёт: кружок цвета места на иконке. Не зелёный — это не
+ * «жми сюда», а «там есть что сделать», и не красный — это не ошибка.
+ */
+.nav-item { position: relative; }
+.nav-badge {
+  position: absolute; top: 4px; left: calc(50% + 8px);
+  min-width: 22px; height: 22px; padding: 0 6px; border-radius: var(--r-pill);
+  background: var(--place-home); color: #fff;
+  font-size: 12px; font-weight: 900; line-height: 22px; text-align: center;
+  border: 2px solid var(--panel);
+}
+
+@media (min-width: 900px) {
+  .nav {
+    top: 0; bottom: 0; right: auto;
+    width: var(--nav-w);
+    height: auto;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 8px;
+    padding: calc(14px + env(safe-area-inset-top)) 10px 14px calc(10px + env(safe-area-inset-left));
+    border-top: 0;
+    border-right: var(--bw) solid var(--line);
+  }
+  body.has-nav { padding-bottom: 0; padding-left: var(--nav-w); }
+  .nav-item { max-width: none; width: 100%; min-height: 72px; gap: 5px; }
+  .nav-item svg { width: 32px; height: 32px; }
+  .nav-badge { top: 6px; left: calc(50% + 10px); }
+  .nav-brand { display: grid; place-items: center; width: 100%; height: 64px; margin-bottom: 6px; text-decoration: none; }
+  .nav-brand svg { width: 50px; height: 50px; }
+  /* Знак уже стоит в рейле — второй такой же в шапке лишний. Текст остаётся. */
+  body.has-nav:not(.focus) .topbar .brand > span:first-child { display: none; }
+  body.has-nav:not(.focus) .topbar .brand:not(:has(.brand-text)) { display: none; }
+}
+@media (max-width: 899px) { .nav-brand { display: none; } }
+
+/* Экран полного внимания (стол с игрой, лепка модели): навигация уходит,
+   отступ под неё тоже. Страница ставит класс сама, когда входит и выходит. */
+body.focus .nav { display: none; }
+body.focus.has-nav { padding-left: 0; padding-bottom: 0; }
+
+/* ─── прочее ─────────────────────────────────────────────────────────────── */
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* «Нельзя»: кнопка мотает головой. */
+.shake { animation: shake 0.34s ease-in-out; }
+@keyframes shake {
+  20% { transform: translateX(-7px) rotate(-2deg); }
+  40% { transform: translateX(7px) rotate(2deg); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+
+/* Появление карточек: снизу и чуть меньше, за 260 мс, без пружины. */
+.pop-in { animation: pop-in 0.26s cubic-bezier(0.23, 1, 0.32, 1) backwards; }
+@keyframes pop-in { from { opacity: 0; transform: translateY(10px) scale(0.97); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* Пока скрипт места грузится, круги шапки ещё без иконок — пустые кольца
+   читаются как «сломалось». Не показываем их, пока не наполнятся. */
+.topbar .icon-btn:empty, .topbar .hero-chip:empty, .topbar #theme-slot:empty { visibility: hidden; }
+/* То же для больших кнопок, чью подпись ставит скрипт места: пустая зелёная
+   плашка в первом кадре выглядит сломанной. */
+main .btn:empty { visibility: hidden; }

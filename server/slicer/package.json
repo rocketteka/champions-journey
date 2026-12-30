@@ -1,0 +1,11 @@
+{
+  "name": "cj-slicer",
+  "description": "Нарезка STL в .gcode.3mf: OrcaSlicer в Cloud Run",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22" },
+  "main": "index.mjs",
+  "dependencies": {
+    "firebase-admin": "^13.0.0"
+  }
+}

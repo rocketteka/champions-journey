@@ -1,38 +1,50 @@
 {
-  "name": "champions-journey",
-  "version": "2.0.0",
+  "name": "robolab-editor",
   "private": true,
+  "version": "0.1.0",
   "type": "module",
-  "main": "index.js",
-  "engines": {
-    "node": ">=20"
-  },
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "build:app-engine": "node scripts/build-app-engine.mjs",
+    "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "start": "node index.js",
-    "typecheck": "tsc -b --noEmit",
-    "firebase:rules": "npx firebase-tools deploy --only firestore:rules",
-    "firebase:seed": "node scripts/seed-test-accounts.mjs",
-    "firebase:bootstrap": "node scripts/bootstrap-firestore.mjs",
-    "lms:dev": "npm run dev:web --prefix lms & npm run dev:api --prefix lms",
-    "test:e2e": "playwright test",
-    "test:e2e:install": "playwright install chromium",
-    "test:ai-proxy": "node tests/ai-proxy.check.mjs"
-  },
-  "dependencies": {
-    "blockly": "^13.2.1",
-    "firebase": "^11.6.0",
-    "js-interpreter": "^6.0.2",
-    "serve": "^14.2.6",
-    "three": "^0.185.1",
-    "typescript": "^5.8.3",
-    "vite": "^6.3.5"
+    "typecheck": "tsc --noEmit",
+    "docs:api": "node scripts/gen-api-docs.mjs",
+    "check:program": "node scripts/check-program.mjs",
+    "parts": "node scripts/scan-parts.mjs",
+    "lesson": "node scripts/import-lesson.mjs",
+    "ios:web": "npm run build && rm -rf ios/web ios/shared && cp -R dist ios/web && cp -R shared ios/shared",
+    "ios:gen": "cd ios && xcodegen generate",
+    "ios:prepare": "npm run ios:web && npm run ios:gen",
+    "dev:lan": "vite --host",
+    "worker": "node scripts/sync-shared.cjs && node functions/worker-local.js",
+    "assist:catalog": "node scripts/gen-assist-catalog.mjs && node scripts/sync-shared.cjs",
+    "assist:try": "node scripts/sync-shared.cjs && node scripts/try-assist.mjs",
+    "rules:test": "node scripts/rules-test.mjs",
+    "test": "node --test 'shared/arena/test/*.test.ts' 'src/arena/school/*.test.ts' 'src/code-school/*.test.ts' 'src/assist/**/*.test.ts' 'shared/assist-blocks/test/*.test.ts' 'shared/assist-lesson/test/*.test.ts'",
+    "test:functions": "node scripts/sync-shared.cjs && node --test functions/test/*.test.js",
+    "test:wedo": "node scripts/test-wedo.mjs",
+    "test:wedo-pilot": "node --test src/hub/wedo-hub.test.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.62.1",
-    "@types/three": "^0.185.4"
+    "@types/three": "^0.185.4",
+    "@types/web-bluetooth": "^0.0.21",
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.2.2"
+  },
+  "dependencies": {
+    "@codemirror/commands": "^6.11.0",
+    "@codemirror/lang-javascript": "^6.2.5",
+    "@codemirror/lang-python": "^6.2.1",
+    "@codemirror/language": "^6.12.4",
+    "@codemirror/search": "^6.7.1",
+    "@codemirror/state": "^6.7.1",
+    "@codemirror/view": "^6.43.9",
+    "@codesandbox/sandpack-client": "^2.19.8",
+    "@lezer/highlight": "^1.2.3",
+    "blockly": "^13.2.1",
+    "firebase": "^12.18.0",
+    "three": "^0.185.1"
   }
 }

@@ -1,0 +1,458 @@
+{
+  "id": "meiolania",
+  "title": "MEIOLANIA",
+  "sourceLessonId": 477,
+  "archiveBytes": 66402034,
+  "files": [
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_01.jpg",
+      "file": "source/wedo_turtle_01.jpg",
+      "bytes": 75766,
+      "sha256": "ea7dc461cecc1872e75d444e7ed062326b7a26a1cfc03d05c0a5273ca0d82471"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_02.jpg",
+      "file": "source/wedo_turtle_02.jpg",
+      "bytes": 172744,
+      "sha256": "f1c463854032f5b52ed1f36cd03bf4a48cc53bda14d47504adb394d7110ca6b3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_03.jpg",
+      "file": "source/wedo_turtle_03.jpg",
+      "bytes": 189246,
+      "sha256": "742c6a859c32354d054527023a9d76848e3e30d79faee86ab33d948c1754dcf9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_04.jpg",
+      "file": "source/wedo_turtle_04.jpg",
+      "bytes": 96702,
+      "sha256": "a37bf6b591ac32a58a9e24e05122d9efd214628cad58545052be33812290c30f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_05.jpg",
+      "file": "source/wedo_turtle_05.jpg",
+      "bytes": 80477,
+      "sha256": "e50d17784e638d689d2d8be0b1eba0aa23c393d6095cde74c10af2ef8b9966f2"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_06.jpg",
+      "file": "source/wedo_turtle_06.jpg",
+      "bytes": 118868,
+      "sha256": "3e92b94de9007d2cf6f54b6215060ddbe2796748c8c12c3c554161b9d593a6c3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_07.jpg",
+      "file": "source/wedo_turtle_07.jpg",
+      "bytes": 74190,
+      "sha256": "aa38d8b7d9c62f35e14156e26e0182247378a8b18e12a721af78129fabd326c1"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_08.jpg",
+      "file": "source/wedo_turtle_08.jpg",
+      "bytes": 78542,
+      "sha256": "4ccf5a09cc1ab8ee121181b1fe09a25c4eea8fccf4742e10e7286e490684c9a9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_09.jpg",
+      "file": "source/wedo_turtle_09.jpg",
+      "bytes": 69315,
+      "sha256": "6f695b8cc902d58e2aed690942a1bbca08880aa38bb06601e7d3e25607d8694f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_10.jpg",
+      "file": "source/wedo_turtle_10.jpg",
+      "bytes": 97677,
+      "sha256": "cbb9131bc31115cd4f2592898821f0138b3eb0ee6db86e38b285bce9db289aa4"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_11.jpg",
+      "file": "source/wedo_turtle_11.jpg",
+      "bytes": 88289,
+      "sha256": "d6d4844a660e2f52c06a3945e76b0b3f12c397767f8ad4eebeae5bae9e16d15b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_12.jpg",
+      "file": "source/wedo_turtle_12.jpg",
+      "bytes": 89654,
+      "sha256": "22211aec1067b24e3b77d203453584b949d31443017d0e77cb1a5e239876620f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_13.jpg",
+      "file": "source/wedo_turtle_13.jpg",
+      "bytes": 76242,
+      "sha256": "c26162e83489a102b9c376149a59f6d4a616bdda432c9a5d6e73ac6e177fcbc5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_14.jpg",
+      "file": "source/wedo_turtle_14.jpg",
+      "bytes": 131460,
+      "sha256": "ab2d045295f73e4ebf2b1c14888dfac773ecd45c257da10ca0a74754395c0f4d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_15.jpg",
+      "file": "source/wedo_turtle_15.jpg",
+      "bytes": 97241,
+      "sha256": "30f7647d8544355cd8911c1d45075170156445efc0ee8ad018a82e8b90ba9d5e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_16.jpg",
+      "file": "source/wedo_turtle_16.jpg",
+      "bytes": 114498,
+      "sha256": "690333583b59ef5d4434bf9910666ac7b5475ffb69ea12fe5fd82327ed42760c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_17.jpg",
+      "file": "source/wedo_turtle_17.jpg",
+      "bytes": 120713,
+      "sha256": "8d513079fe927b159cfe4b28851c5a9dbe28e0007ad4b103477cfb082960413b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_18.jpg",
+      "file": "source/wedo_turtle_18.jpg",
+      "bytes": 80297,
+      "sha256": "ee0e17af8807a3edf3939969f26726403e9b8b443292f53d86810b74b44c6e36"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_19.jpg",
+      "file": "source/wedo_turtle_19.jpg",
+      "bytes": 86862,
+      "sha256": "2fecbddcac1efd7082c33604712d6bdb78cb4935dabf99de79b3db724085bc7b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_20.jpg",
+      "file": "source/wedo_turtle_20.jpg",
+      "bytes": 104649,
+      "sha256": "3910ebd585e8a0f6a53b2451511ae8b2dc7992808c7ec757a30586e929b28aa8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_21.jpg",
+      "file": "source/wedo_turtle_21.jpg",
+      "bytes": 81584,
+      "sha256": "d6401de400494fb2a15ace244e3fd3ce544ef6700e8d933fc6188fa43e48566d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_22.jpg",
+      "file": "source/wedo_turtle_22.jpg",
+      "bytes": 84220,
+      "sha256": "2ea520e99a72dfbc193b55697423a910e80c42c28612c7f7a85f483caa69dfb9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_23.jpg",
+      "file": "source/wedo_turtle_23.jpg",
+      "bytes": 129677,
+      "sha256": "cd611bbf7bc1235f1f6b899723b21de382fdc9f9a3dbb3ebc0200bb6c4fe9118"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_24.jpg",
+      "file": "source/wedo_turtle_24.jpg",
+      "bytes": 109737,
+      "sha256": "e24de7d961cd94c876b954a8c0374f160963a4611858aa8e5e38d61b66c2f0e4"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_25.jpg",
+      "file": "source/wedo_turtle_25.jpg",
+      "bytes": 110353,
+      "sha256": "5ae062586e17965790f3a24a27ce313f40ed6c7ad0ad53736c75e927a33b94ae"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_26.jpg",
+      "file": "source/wedo_turtle_26.jpg",
+      "bytes": 103868,
+      "sha256": "180c46b5608448bc9a88a2f2c326e4e8f6c38665905631fead7918d55f7298ff"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_27.jpg",
+      "file": "source/wedo_turtle_27.jpg",
+      "bytes": 176901,
+      "sha256": "6ca1c8c9a19c5d97643da3762702c05bad7cf9ff45f8a15b730458af5784a3cd"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_28.jpg",
+      "file": "source/wedo_turtle_28.jpg",
+      "bytes": 143362,
+      "sha256": "42c16ec65dd025e546c7fdf4fca0bfd906413383c932f222740e5719ffd93727"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_29.jpg",
+      "file": "source/wedo_turtle_29.jpg",
+      "bytes": 148283,
+      "sha256": "fcf3724e679b07810afc698dcf877153e80cfca4a78ae003431d38bbe4857530"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_30.jpg",
+      "file": "source/wedo_turtle_30.jpg",
+      "bytes": 194853,
+      "sha256": "c449609d579e3a0dbba83521a1a75bd11c0bea768c196a6491a3573772ddd0d3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_31.jpg",
+      "file": "source/wedo_turtle_31.jpg",
+      "bytes": 137365,
+      "sha256": "5c4f5649ff0b16026b4fb17a415c37b1e6af4115ac19ec346863bab4a87ecd1c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_32.jpg",
+      "file": "source/wedo_turtle_32.jpg",
+      "bytes": 122001,
+      "sha256": "7a6b0b1dc621a9c7de430d21183277aa983959aca0d8fa9c5fd3bb4da21165bb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_33.jpg",
+      "file": "source/wedo_turtle_33.jpg",
+      "bytes": 123668,
+      "sha256": "6c1178476180d4145429c20bb5fbb846748b81d95fb664e367a52372194932ba"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_34.jpg",
+      "file": "source/wedo_turtle_34.jpg",
+      "bytes": 172233,
+      "sha256": "8c5ffe4ef392f7a55d2fefb38d335ec4a2751f902a381e19b4ce492b046b82f5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_35.jpg",
+      "file": "source/wedo_turtle_35.jpg",
+      "bytes": 147333,
+      "sha256": "ef1358b6e5f4c1e4e163a4d6776c71676d00b56b8572bf501ad082a3922a5679"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_36.jpg",
+      "file": "source/wedo_turtle_36.jpg",
+      "bytes": 149226,
+      "sha256": "6d9db11d4512cded3dcaa1a7f023b4dfd5501bad5ac905c372ba5203aa883b2d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_37.jpg",
+      "file": "source/wedo_turtle_37.jpg",
+      "bytes": 130963,
+      "sha256": "43c5b7c579bee873360dcfb178b4ea9a3468cd8bdf21e84ddebfdb02ed458a7d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_38.jpg",
+      "file": "source/wedo_turtle_38.jpg",
+      "bytes": 125961,
+      "sha256": "c0fdc4f4962a57cb8f1087c5c2cd258a4c01f6833ea7d322ccc55b510adde264"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_39.jpg",
+      "file": "source/wedo_turtle_39.jpg",
+      "bytes": 123484,
+      "sha256": "98d633e5777562148649d194aef89732480d5b5e99f29ce37bd31d6a8d97ac91"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_40.jpg",
+      "file": "source/wedo_turtle_40.jpg",
+      "bytes": 165031,
+      "sha256": "8851edfbde35a91c2bb97cf074af4c085d7365a962032f4ca07eb518d5efc0d0"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_41.jpg",
+      "file": "source/wedo_turtle_41.jpg",
+      "bytes": 179441,
+      "sha256": "f27a39531b91fe689ba26cddc6a4b6a98647c868482838d1c7beb5a72570f641"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_42.jpg",
+      "file": "source/wedo_turtle_42.jpg",
+      "bytes": 131554,
+      "sha256": "d94b34c3fbbd00702f8ced7101144f736e63174aee6aa4241fca350bada52f14"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_43.jpg",
+      "file": "source/wedo_turtle_43.jpg",
+      "bytes": 150524,
+      "sha256": "619b48b14a88efffc784aace4e5cb1600a9e5fe89795fba7a2f407311cfd4b48"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_44.jpg",
+      "file": "source/wedo_turtle_44.jpg",
+      "bytes": 167174,
+      "sha256": "51f816e332d4cc07bd7061941b2731fa37c2383d4ce6b1fe48dc60a53f372b81"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_45.jpg",
+      "file": "source/wedo_turtle_45.jpg",
+      "bytes": 198466,
+      "sha256": "cb39423c2bf064ab46fa5e3e9c940a6a3fdf1a44d5d1a42c53267c1d57375f79"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_46.jpg",
+      "file": "source/wedo_turtle_46.jpg",
+      "bytes": 159481,
+      "sha256": "802c115edc7ad9ed3eec919f1a06c5d1509aef612887aaa1b98f2f9ef8a08d7e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_47.jpg",
+      "file": "source/wedo_turtle_47.jpg",
+      "bytes": 140066,
+      "sha256": "4d501c9dc7b6f25e37cc7af7312b60c6f1465b3f3aed70b88245a5d663b3fd9a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_48.jpg",
+      "file": "source/wedo_turtle_48.jpg",
+      "bytes": 134930,
+      "sha256": "158c5513b136d8a4d94b526835c921e4a3c22b2886857d600fb33d3a4bdefdaf"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_49.jpg",
+      "file": "source/wedo_turtle_49.jpg",
+      "bytes": 122454,
+      "sha256": "4779d78449f953712834942ff7c9eb1e50f01ec6a108cdddf66f673aa1571926"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_50.jpg",
+      "file": "source/wedo_turtle_50.jpg",
+      "bytes": 175310,
+      "sha256": "52f444edcc4c16364abc03bac2e2575d67509a8b0522ba50b12c49da99fef3a3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_51.jpg",
+      "file": "source/wedo_turtle_51.jpg",
+      "bytes": 200973,
+      "sha256": "8b5f9239f6c41501d60422902cb9304b6d8423f5bd24909670c3dc80febaac28"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_52.jpg",
+      "file": "source/wedo_turtle_52.jpg",
+      "bytes": 124636,
+      "sha256": "bc7883dea9ee6865c01f1a9084e1b2b725ff6268dbedc6ae2617ff53d81b8223"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_53.jpg",
+      "file": "source/wedo_turtle_53.jpg",
+      "bytes": 169119,
+      "sha256": "c0e30c6612d35a838a33af467c07f81a0a6fe16d4681bd2097e314b80b887ca6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_54.jpg",
+      "file": "source/wedo_turtle_54.jpg",
+      "bytes": 174543,
+      "sha256": "40cfebfaecda501b3688f7aaef84ae9aa2b46ef072f1f1e16ef8d79fcc4eb90d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_55.jpg",
+      "file": "source/wedo_turtle_55.jpg",
+      "bytes": 216169,
+      "sha256": "b2f34da9dbe27fc6225bd7d2ab8f3d7a6e7fa8983a83783faf6ed45919fe9531"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_56.jpg",
+      "file": "source/wedo_turtle_56.jpg",
+      "bytes": 146656,
+      "sha256": "daf5c164b8e2ed22da569c64733dec99734cb8d65fb20c90537bcf7431280f9d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_57.jpg",
+      "file": "source/wedo_turtle_57.jpg",
+      "bytes": 169244,
+      "sha256": "999213c9726213f45121d4acd3cf120911541807f939883d0d39cc7ebc3d8b70"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_58.jpg",
+      "file": "source/wedo_turtle_58.jpg",
+      "bytes": 167472,
+      "sha256": "dfc32b6383eae486e4dbdf339e570a424309bd943927842c9d78f98d2fb5c044"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_59.jpg",
+      "file": "source/wedo_turtle_59.jpg",
+      "bytes": 156444,
+      "sha256": "30e79e82c220753a4f4c9b1951803efb3459c715601fc9849aee6a790f6db68d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_60.jpg",
+      "file": "source/wedo_turtle_60.jpg",
+      "bytes": 131993,
+      "sha256": "9603269b6238ba6478c9dfc202d2f6f90f9f1ce6dd9215a2c927bc8d4c0a2608"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_61.jpg",
+      "file": "source/wedo_turtle_61.jpg",
+      "bytes": 110933,
+      "sha256": "9824d73c874626be371f4d9c8084d8339eb3f5afc26fa42c9690e35950c2258c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_62.jpg",
+      "file": "source/wedo_turtle_62.jpg",
+      "bytes": 183629,
+      "sha256": "bd61f7395e0e336e52c6b7e3c5042bbc3e606562978130e6fb2411cada66ae0a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_63.jpg",
+      "file": "source/wedo_turtle_63.jpg",
+      "bytes": 181612,
+      "sha256": "9513f972c6ec253abd562a1cd8bcd5c9db6f9872178a16325a1c261840fa5adb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_64.jpg",
+      "file": "source/wedo_turtle_64.jpg",
+      "bytes": 183790,
+      "sha256": "0226f0146063ca89f2a7b62cf46c0162dce942830724ec9699585771fb7869ce"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_65.jpg",
+      "file": "source/wedo_turtle_65.jpg",
+      "bytes": 188766,
+      "sha256": "b79d7b0d8330894decaeaf9c82e102b74c639d0eaee17b2ee4dca47fba3b4a56"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_66.jpg",
+      "file": "source/wedo_turtle_66.jpg",
+      "bytes": 185067,
+      "sha256": "3a3548a182949a968ab4abe63d5593d07b4b779221afed791383ce83ae51d47e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_67.jpg",
+      "file": "source/wedo_turtle_67.jpg",
+      "bytes": 163292,
+      "sha256": "2e458448747fb804c8964de8fdf356871e42289933e7abeaafa5aa2e4d7edf05"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_68.jpg",
+      "file": "source/wedo_turtle_68.jpg",
+      "bytes": 162606,
+      "sha256": "8f677699cb885810d5e3fdbcbf89526d8fbfffdfe397849f7f7ef0aa0eb6b2b8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_69.jpg",
+      "file": "source/wedo_turtle_69.jpg",
+      "bytes": 229246,
+      "sha256": "1866fa22ced2f44d70dc15e253e8ff2f7c113c973467c481bd0a5fe54826f11a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_70.jpg",
+      "file": "source/wedo_turtle_70.jpg",
+      "bytes": 191069,
+      "sha256": "2f371acdc81e1c11a945ea464042acbd6e893ff2fa0cb89c56884de123ad41da"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_71.jpg",
+      "file": "source/wedo_turtle_71.jpg",
+      "bytes": 187040,
+      "sha256": "c61961dccb195c510ef84a40cb26be1c81a9389e06728d1601b825d02888580c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_72.jpg",
+      "file": "source/wedo_turtle_72.jpg",
+      "bytes": 193135,
+      "sha256": "2069d9e067d2dcbdd8fdea6e81a69fb06a27298154320a75418210b330a0b51b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_73.jpg",
+      "file": "source/wedo_turtle_73.jpg",
+      "bytes": 168498,
+      "sha256": "29e8d9c0f576c623619a2650b95d22d6e3924ae202d9027d1923e01a06f50930"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_turtle_74.jpg",
+      "file": "source/wedo_turtle_74.jpg",
+      "bytes": 180950,
+      "sha256": "302c447544e9fc3eb02baa21f09eee3ca51e533742f0f314c544bf93c42f4947"
+    },
+    {
+      "source": "index.html",
+      "file": "source-index/index.html",
+      "bytes": 24605,
+      "sha256": "9817d5e25c50ef697ee9a6c9d81ad458d48e8b5e72a0cd533c942fb7846ef2e3"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "robolab",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 5173,
+      "autoPort": true
+    },
+    {
+      "name": "robolab-lan",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev:lan"
+      ],
+      "port": 5173,
+      "autoPort": true
+    },
+    {
+      "name": "robolab-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "preview",
+        "--port",
+        "4180"
+      ],
+      "port": 4180
+    },
+    {
+      "name": "film",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/lesson-films/film/film-server.mjs"
+      ],
+      "port": 8773
+    }
+  ]
+}

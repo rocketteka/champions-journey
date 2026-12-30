@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#cfeaff" />
+    <title>CJ — Мастерская</title>
+  </head>
+  <body class="sky" data-nav="make">
+    <header class="topbar">
+      <!-- «Назад» живёт только на столе с моделью: там навигации нет
+           (body.focus), и это единственный выход обратно на витрину. -->
+      <button class="icon-btn" id="back" hidden title="На витрину" aria-label="На витрину"></button>
+      <a class="brand" href="/index.html" aria-label="CJ, на карту пути">
+        <span id="logo"></span>
+      </a>
+      <!-- Название места с точкой цвета места — это и есть «где я»;
+           на телефоне знак прячется, а точка с подписью остаются. -->
+      <span class="place"><i></i><span>Мастерская</span></span>
+      <div class="spacer"></div>
+      <button class="icon-btn" id="voice" title="Голос подсказок" aria-label="Голос подсказок"></button>
+      <span id="theme-slot"></span>
+      <button class="icon-btn" id="help" title="Как здесь всё устроено" aria-label="Помощь"></button>
+    </header>
+
+    <main id="make">
+      <!-- Витрина. Первое, что видно: своя большая кнопка, потом свои модели,
+           потом чужие идеи. Готовые детали внизу — они самые скучные. -->
+      <section id="shelf">
+        <button class="btn primary huge" id="new"></button>
+
+        <h2 id="mine-title" hidden>Мои модели</h2>
+        <div class="grid" id="mine" hidden></div>
+
+        <h2>Идеи</h2>
+        <p class="lead">Нажми — и я слеплю это для тебя</p>
+        <div class="grid" id="ideas"></div>
+
+        <h2 id="parts-title" hidden>Готовые детали</h2>
+        <div class="grid" id="parts" hidden></div>
+      </section>
+
+      <!-- Как придумать: три способа, все три — одинаково большие кнопки. -->
+      <section id="ask" hidden>
+        <button class="icon-btn back" id="ask-back" aria-label="Назад"></button>
+        <h2>Что слепить?</h2>
+        <div id="ways">
+          <button class="way" id="way-voice">
+            <span class="way-icon"></span>
+            <span class="way-text"><b>Сказать голосом</b><i>просто скажи, что хочешь</i></span>
+          </button>
+          <button class="way" id="way-text">
+            <span class="way-icon"></span>
+            <span class="way-text"><b>Написать</b><i>напечатай словами</i></span>
+          </button>
+          <button class="way" id="way-photo">
+            <span class="way-icon"></span>
+            <span class="way-text"><b>Из фотографии</b><i>сделаю героя похожим</i></span>
+          </button>
+        </div>
+        <input type="file" id="photo-input" accept="image/*" hidden />
+
+        <div id="type-box" hidden>
+          <textarea id="type" rows="3" placeholder="Например: дракончик с большими крыльями"></textarea>
+          <button class="btn primary huge" id="type-go"></button>
+        </div>
+      </section>
+
+      <!-- Ожидание. Полторы минуты — это вечность, поэтому здесь и Бип,
+           и полоса, и картинки, которые появляются по мере готовности. -->
+      <section id="work" hidden>
+        <div id="work-mascot"></div>
+        <div id="work-text">Начинаю</div>
+        <div class="bar"><i id="work-bar"></i></div>
+        <div id="work-shots"></div>
+        <button class="btn" id="work-stop"></button>
+      </section>
+
+      <!-- Подтверждение. Стоит перед лепкой нарочно: рисунок делается двадцать
+           секунд, а объём — полторы минуты и за деньги. Дешевле переспросить. -->
+      <section id="approve" hidden>
+        <h2>Такой герой?</h2>
+        <p class="lead">Посмотри со всех сторон. Не нравится — нарисую другого</p>
+        <div id="sheet"></div>
+        <div class="approve-row">
+          <button class="btn primary huge" id="approve-go"></button>
+          <button class="btn" id="approve-again"></button>
+        </div>
+        <button class="btn ghost" id="approve-back"></button>
+      </section>
+
+      <!-- Готовая модель: смотрим, правим, печатаем. -->
+      <section id="made" hidden>
+        <div id="stage">
+          <div id="view"></div>
+          <div id="hud">тяни — повернуть · колесо — приблизить</div>
+        </div>
+
+        <div id="tools">
+          <div class="tool">
+            <label for="size">Размер</label>
+            <div class="size-row">
+              <input type="range" id="size" min="20" max="180" step="5" />
+              <output id="size-out"></output>
+            </div>
+          </div>
+
+          <div class="tool row">
+            <button class="btn" id="turn-left"></button>
+            <button class="btn" id="turn-right"></button>
+            <button class="btn" id="base"></button>
+          </div>
+
+          <div id="facts"></div>
+          <div id="ladder"></div>
+          <div class="row">
+            <button class="btn" id="again"></button>
+            <button class="btn danger" id="drop"></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/make-main.ts"></script>
+  </body>
+</html>

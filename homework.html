@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#cfeaff" />
+    <title>CJ — Домашка</title>
+  </head>
+  <!-- Домашка — место, как мастерская или арена: навигация между местами есть,
+       в шапке имя места с розовой точкой. Список карточек рисует
+       src/homework-main.ts, сама карточка общая с уроком — src/ui/homework-card.ts. -->
+  <body class="sky" data-nav="homework">
+    <header class="topbar">
+      <a class="brand" href="/index.html" aria-label="CJ, на карту пути">
+        <span id="logo"></span>
+      </a>
+      <span class="place"><i></i><span>Домашка</span></span>
+      <div class="spacer"></div>
+      <button class="icon-btn" id="voice" title="Голос подсказок" aria-label="Голос подсказок"></button>
+      <span id="theme-slot"></span>
+      <button class="icon-btn" id="help" title="Как здесь всё устроено" aria-label="Помощь"></button>
+    </header>
+
+    <main id="homework-page">
+      <!-- Пусто: ни одной домашки ещё не открылось. Бип и дорога на карту. -->
+      <section class="hw-empty" id="empty" hidden>
+        <div class="hw-empty-art" id="empty-art"></div>
+        <h2>Домашка появится после урока</h2>
+        <p>Пройди урок до конца — и здесь будет, что сделать дома.</p>
+        <a class="btn primary huge" id="empty-go" href="/index.html"></a>
+      </section>
+
+      <!-- Ждёт: карточки целиком, самые важные наверху. -->
+      <section id="todo" hidden>
+        <h2 id="todo-title"></h2>
+        <div class="hw-list" id="todo-list"></div>
+      </section>
+
+      <!-- Сделано: те же карточки, но тише. -->
+      <section id="done" hidden>
+        <h2>Уже сделано</h2>
+        <div class="hw-list" id="done-list"></div>
+      </section>
+
+      <!-- Впереди: какие домашки откроются после следующих уроков. -->
+      <section id="ahead" hidden>
+        <h2>Впереди</h2>
+        <div class="hw-ahead" id="ahead-list"></div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/homework-main.ts"></script>
+  </body>
+</html>

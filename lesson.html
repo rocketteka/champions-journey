@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#cfeaff" />
+    <title>CJ — урок</title>
+  </head>
+  <!-- Урок — экран полного внимания: навигации между местами нет, выход один,
+       «назад» слева. Небо — только под роликом; сцена сборки белая, холст с
+       блоками красит Blockly. -->
+  <body class="sky">
+    <header class="topbar">
+      <button class="icon-btn" id="back" title="На карту" aria-label="На карту пути"></button>
+      <span class="lesson-name" id="lesson-name"></span>
+      <div class="rail" id="rail"></div>
+      <div class="spacer"></div>
+      <!-- Хаб живёт в шапке, а не в панели задания: состояние показывает цвет
+           кружка, и на части «программируем» он нужен ровно один раз. -->
+      <button class="icon-btn hub-btn" id="connect" hidden title="Подключить хаб" aria-label="Подключить хаб"></button>
+      <!-- Домашка — в шапке на части «программируем»: видна с первой минуты,
+           а не после всех галочек. Точка на кнопке — задание ещё ждёт. -->
+      <button class="icon-btn homework-btn" id="homework-btn" hidden title="Домашка" aria-label="Что сделать дома"></button>
+      <button class="icon-btn" id="voice" title="Голос подсказок" aria-label="Голос подсказок"></button>
+      <span id="theme-slot"></span>
+      <button class="icon-btn" id="help" title="Подсказка" aria-label="Подсказка"></button>
+    </header>
+
+    <main id="stage-host">
+      <!-- часть 1: ролик -->
+      <section class="stage watch" id="stage-watch" hidden>
+        <div class="player" id="player"></div>
+        <div class="watch-actions" id="watch-actions"></div>
+      </section>
+
+      <!-- часть 1, вариант со слайдами: у урока есть колода (`deck` в curriculum.json).
+           Дорожку и стрелки рисует src/player/slides.ts. -->
+      <section class="stage deck-stage" id="stage-deck" hidden></section>
+
+      <!-- часть 2: сборка -->
+      <section class="stage" id="stage-build" hidden>
+        <div class="build-stage" id="build-stage">
+          <div id="callout" hidden></div>
+          <img id="step-img" alt="" draggable="false" />
+          <div id="model-view" hidden></div>
+          <!-- Кнопки вида — круги 76px из общего набора. Две зелёные, как в
+               оригинальном приложении, и одна серая. -->
+          <div id="tools">
+            <!-- Переключатель «модель / картинки». Стоит рядом с кнопками вида,
+                 потому что меняет ровно это — как показана сборка. Серый, а не
+                 зелёный: зелёное в уроке значит «жми, чтобы идти дальше».
+                 Показывается только у уроков, где есть оба варианта. -->
+            <button class="icon-btn big tool alt" id="btn-mode" hidden></button>
+            <button class="icon-btn big primary tool" id="btn-rotate" title="Посмотреть с другой стороны" hidden>
+              <img id="ico-rotate" alt="Другой ракурс" />
+            </button>
+            <button class="icon-btn big primary tool" id="btn-parts" aria-pressed="false" title="Показать, как встанет">
+              <img id="ico-parts" alt="Детали шага" />
+            </button>
+          </div>
+          <div id="grid" hidden><div class="thumbs" id="thumbs"></div></div>
+        </div>
+        <div class="build-nav">
+          <button class="icon-btn big" id="prev" title="Назад" aria-label="Предыдущий шаг"></button>
+          <span class="bar" id="build-bar" title="перейти к шагу"><i></i></span>
+          <span class="build-count" id="build-count">—<small>шаг</small></span>
+          <button class="icon-btn" id="say-step" title="Прочитать вслух" aria-label="Прочитать шаг вслух"></button>
+          <button class="icon-btn" id="all-steps" title="Все шаги" aria-label="Все шаги"></button>
+          <button class="icon-btn big primary" id="next" title="Дальше" aria-label="Следующий шаг"></button>
+        </div>
+      </section>
+
+      <!-- часть 3: программа -->
+      <section class="stage code" id="stage-code" hidden>
+        <div class="code-main">
+          <div id="blockly"></div>
+          <!-- Язычок ящика с заданием: холсту нужна вся ширина, какая есть. -->
+          <button class="icon-btn drawer-tab" id="drawer" aria-expanded="true"
+                  title="Спрятать задание" aria-label="Спрятать задание"></button>
+          <div class="code-run">
+            <button class="icon-btn big danger" id="halt" title="Стоп" aria-label="Остановить" hidden></button>
+            <button class="icon-btn big primary" id="run" title="Запустить" aria-label="Запустить программу"></button>
+          </div>
+        </div>
+        <!-- Стопка карточек: задание, проверка, что происходит. -->
+        <aside class="code-side">
+          <!--
+            Задание — картинкой и голосом. Ребёнок может не читать, поэтому
+            на карточке робот и Бип; текст задания живёт в aria и в голосе.
+            Нажал на робота или на Бипа — Бип рассказал, что делаем.
+          -->
+          <section class="mission card">
+            <button class="mission-row" id="mission-face" title="Прочитать вслух" aria-label="Прочитать задание вслух">
+              <img class="mission-art" id="mission-art" alt="">
+              <span class="mission-speaker"></span>
+            </button>
+            <p id="mission-goal" hidden></p>
+            <!-- Лесенка: по блоку за шаг, всегда одна ступенька. Есть не у каждого урока. -->
+            <div class="guide" id="guide" hidden></div>
+            <button class="btn peek" id="show-answer"></button>
+            <!-- Школа кода: те же кубики на живом динозавре, без хаба. Дверь, не подсказка. -->
+            <a class="btn school-link" id="code-school" href="/code-school.html"></a>
+          </section>
+
+          <!-- Появляется, когда программа собрана: одна карточка за раз. -->
+          <section class="card checks-card" id="checks-card" hidden>
+            <h3>Проверь на модели</h3>
+            <ul class="checks" id="checks"></ul>
+          </section>
+
+          <!-- Служебный лог. Ребёнку не показываем: ошибки Бип и так говорит вслух. -->
+          <section class="card log" id="log-card" hidden>
+            <h3>Что происходит</h3>
+            <div class="code-log" id="code-log"></div>
+          </section>
+
+          <!-- Домашка: что распечатать и что с этим сделать. Есть не у каждого урока.
+               Карточку рисует src/ui/homework-card.ts — та же, что на вкладке «Домашка». -->
+          <section class="homework" id="homework" hidden></section>
+        </aside>
+      </section>
+    </main>
+
+    <!-- Блоки на телефоне живут только лёжа: стоймя холсту не хватает ширины. -->
+    <div id="turn-phone" hidden>
+      <div class="turn-art" id="turn-art"></div>
+      <i class="turn-phone-icon"></i>
+      <p id="turn-text">Поверни телефон боком — так блокам хватит места.</p>
+    </div>
+
+    <div id="lesson-error" hidden></div>
+
+    <script type="module" src="/src/lesson-main.ts"></script>
+  </body>
+</html>

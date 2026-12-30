@@ -1,0 +1,969 @@
+{
+  "module": "arena",
+  "version": 3,
+  "tools": [
+    {
+      "name": "add_rule",
+      "description": "Добавить ОДНО правило «когда → делай» в мозг робота. Одно правило, а не мозг целиком: ребёнок собирает мозг сам. По умолчанию правило встаёт первым (top) — правила про шипы, стены, звёзды и станции работают только выше «всегда — ехать вперёд». Объезд — это шаги «turn left, forward, turn right» под «wall ahead».",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "when": {
+            "type": "object",
+            "description": "условие: шапка (start, always), память робота (carrying) или датчик — вещь (wall, free, spike, star, line, cube, park, blue, finish) и сторона в arg (ahead, left, right, under; у стены и «свободно» under не бывает)",
+            "properties": {
+              "id": {
+                "type": "string",
+                "enum": [
+                  "start",
+                  "always",
+                  "carrying",
+                  "wall",
+                  "free",
+                  "spike",
+                  "star",
+                  "line",
+                  "cube",
+                  "park",
+                  "blue",
+                  "finish"
+                ]
+              },
+              "arg": {
+                "type": "string",
+                "enum": [
+                  "ahead",
+                  "left",
+                  "right",
+                  "under"
+                ]
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          },
+          "do": {
+            "type": "array",
+            "description": "шаги по порядку, от одного до восьми. Один обычный шаг держится долю за долей, пока условие верно; два и больше исполняются по очереди до конца, и робот в это время по сторонам не смотрит",
+            "maxItems": 8,
+            "items": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "enum": [
+                        "forward",
+                        "turn",
+                        "stop",
+                        "wait",
+                        "take",
+                        "drop"
+                      ]
+                    },
+                    "arg": {
+                      "type": "string",
+                      "enum": [
+                        "fast",
+                        "slow",
+                        "left",
+                        "right",
+                        "around"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "id"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "description": "«если проверка: шаги» или «если — иначе» (когда есть else)",
+                  "properties": {
+                    "if": {
+                      "type": "object",
+                      "description": "условие: шапка (start, always), память робота (carrying) или датчик — вещь (wall, free, spike, star, line, cube, park, blue, finish) и сторона в arg (ahead, left, right, under; у стены и «свободно» under не бывает)",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "enum": [
+                            "carrying",
+                            "wall",
+                            "free",
+                            "spike",
+                            "star",
+                            "line",
+                            "cube",
+                            "park",
+                            "blue",
+                            "finish"
+                          ]
+                        },
+                        "arg": {
+                          "type": "string",
+                          "enum": [
+                            "ahead",
+                            "left",
+                            "right",
+                            "under"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "id"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "then": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "object",
+                        "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "enum": [
+                              "forward",
+                              "turn",
+                              "stop",
+                              "wait",
+                              "take",
+                              "drop"
+                            ]
+                          },
+                          "arg": {
+                            "type": "string",
+                            "enum": [
+                              "fast",
+                              "slow",
+                              "left",
+                              "right",
+                              "around"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "id"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "else": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "object",
+                        "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "enum": [
+                              "forward",
+                              "turn",
+                              "stop",
+                              "wait",
+                              "take",
+                              "drop"
+                            ]
+                          },
+                          "arg": {
+                            "type": "string",
+                            "enum": [
+                              "fast",
+                              "slow",
+                              "left",
+                              "right",
+                              "around"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "id"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "if",
+                    "then"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "description": "«повторить N раз: шаги», N от 1 до 10",
+                  "properties": {
+                    "repeat": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 10
+                    },
+                    "do": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "object",
+                        "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "enum": [
+                              "forward",
+                              "turn",
+                              "stop",
+                              "wait",
+                              "take",
+                              "drop"
+                            ]
+                          },
+                          "arg": {
+                            "type": "string",
+                            "enum": [
+                              "fast",
+                              "slow",
+                              "left",
+                              "right",
+                              "around"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "id"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "repeat",
+                    "do"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "description": "«пока не проверка: шаги» — проверяет перед каждым кругом",
+                  "properties": {
+                    "until": {
+                      "type": "object",
+                      "description": "условие: шапка (start, always), память робота (carrying) или датчик — вещь (wall, free, spike, star, line, cube, park, blue, finish) и сторона в arg (ahead, left, right, under; у стены и «свободно» under не бывает)",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "enum": [
+                            "carrying",
+                            "wall",
+                            "free",
+                            "spike",
+                            "star",
+                            "line",
+                            "cube",
+                            "park",
+                            "blue",
+                            "finish"
+                          ]
+                        },
+                        "arg": {
+                          "type": "string",
+                          "enum": [
+                            "ahead",
+                            "left",
+                            "right",
+                            "under"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "id"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "do": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "object",
+                        "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "enum": [
+                              "forward",
+                              "turn",
+                              "stop",
+                              "wait",
+                              "take",
+                              "drop"
+                            ]
+                          },
+                          "arg": {
+                            "type": "string",
+                            "enum": [
+                              "fast",
+                              "slow",
+                              "left",
+                              "right",
+                              "around"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "id"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "until",
+                    "do"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          },
+          "position": {
+            "type": "string",
+            "enum": [
+              "top",
+              "bottom"
+            ],
+            "description": "куда поставить: top — первым (по умолчанию), bottom — последним (только для «всегда — ехать вперёд»)"
+          }
+        },
+        "required": [
+          "when",
+          "do"
+        ],
+        "additionalProperties": false
+      },
+      "model_schema": {
+        "type": "object",
+        "properties": {
+          "when": {
+            "type": "object",
+            "description": "условие: шапка (start, always), память робота (carrying) или датчик — вещь (wall, free, spike, star, line, cube, park, blue, finish) и сторона в arg (ahead, left, right, under; у стены и «свободно» under не бывает)",
+            "properties": {
+              "id": {
+                "type": "string",
+                "enum": [
+                  "start",
+                  "always",
+                  "carrying",
+                  "wall",
+                  "free",
+                  "spike",
+                  "star",
+                  "line",
+                  "cube",
+                  "park",
+                  "blue",
+                  "finish"
+                ]
+              },
+              "arg": {
+                "type": "string",
+                "enum": [
+                  "ahead",
+                  "left",
+                  "right",
+                  "under"
+                ]
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "do": {
+            "type": "array",
+            "description": "шаги по порядку, обычные команды (от одной до восьми)",
+            "items": {
+              "type": "object",
+              "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "enum": [
+                    "forward",
+                    "turn",
+                    "stop",
+                    "wait",
+                    "take",
+                    "drop"
+                  ]
+                },
+                "arg": {
+                  "type": "string",
+                  "enum": [
+                    "fast",
+                    "slow",
+                    "left",
+                    "right",
+                    "around"
+                  ]
+                }
+              },
+              "required": [
+                "id"
+              ]
+            }
+          },
+          "position": {
+            "type": "string",
+            "enum": [
+              "top",
+              "bottom"
+            ]
+          }
+        },
+        "required": [
+          "when",
+          "do"
+        ]
+      }
+    },
+    {
+      "name": "move_rule",
+      "description": "Переставить правило на другое место. Правила читаются сверху вниз, срабатывает первое подходящее: правило, стоящее ниже «всегда», не сработает никогда. «Поднять правило про шипы наверх» — это move_rule с to = 0.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "rule": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "индекс правила из снимка (с нуля, как в rule-<i>)"
+          },
+          "to": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "на какое место поставить (с нуля; 0 — первым)"
+          }
+        },
+        "required": [
+          "rule",
+          "to"
+        ],
+        "additionalProperties": false
+      },
+      "model_schema": {
+        "type": "object",
+        "properties": {
+          "rule": {
+            "type": "integer"
+          },
+          "to": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "rule",
+          "to"
+        ]
+      }
+    },
+    {
+      "name": "remove_rule",
+      "description": "Убрать одно правило. Например, то, что ни разу не сработало, если за лишние правила снимают очки, или второе «всегда».",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "rule": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "индекс правила из снимка (с нуля)"
+          }
+        },
+        "required": [
+          "rule"
+        ],
+        "additionalProperties": false
+      },
+      "model_schema": {
+        "type": "object",
+        "properties": {
+          "rule": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "rule"
+        ]
+      }
+    },
+    {
+      "name": "set_action",
+      "description": "Заменить шаги у существующего правила, оставив условие. Например, «впереди шипы — ехать вперёд» превратить в «впереди шипы — ехать вперёд медленно».",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "rule": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "индекс правила из снимка (с нуля)"
+          },
+          "do": {
+            "type": "array",
+            "description": "шаги по порядку, от одного до восьми. Один обычный шаг держится долю за долей, пока условие верно; два и больше исполняются по очереди до конца, и робот в это время по сторонам не смотрит",
+            "maxItems": 8,
+            "items": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "enum": [
+                        "forward",
+                        "turn",
+                        "stop",
+                        "wait",
+                        "take",
+                        "drop"
+                      ]
+                    },
+                    "arg": {
+                      "type": "string",
+                      "enum": [
+                        "fast",
+                        "slow",
+                        "left",
+                        "right",
+                        "around"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "id"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "description": "«если проверка: шаги» или «если — иначе» (когда есть else)",
+                  "properties": {
+                    "if": {
+                      "type": "object",
+                      "description": "условие: шапка (start, always), память робота (carrying) или датчик — вещь (wall, free, spike, star, line, cube, park, blue, finish) и сторона в arg (ahead, left, right, under; у стены и «свободно» under не бывает)",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "enum": [
+                            "carrying",
+                            "wall",
+                            "free",
+                            "spike",
+                            "star",
+                            "line",
+                            "cube",
+                            "park",
+                            "blue",
+                            "finish"
+                          ]
+                        },
+                        "arg": {
+                          "type": "string",
+                          "enum": [
+                            "ahead",
+                            "left",
+                            "right",
+                            "under"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "id"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "then": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "object",
+                        "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "enum": [
+                              "forward",
+                              "turn",
+                              "stop",
+                              "wait",
+                              "take",
+                              "drop"
+                            ]
+                          },
+                          "arg": {
+                            "type": "string",
+                            "enum": [
+                              "fast",
+                              "slow",
+                              "left",
+                              "right",
+                              "around"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "id"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "else": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "object",
+                        "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "enum": [
+                              "forward",
+                              "turn",
+                              "stop",
+                              "wait",
+                              "take",
+                              "drop"
+                            ]
+                          },
+                          "arg": {
+                            "type": "string",
+                            "enum": [
+                              "fast",
+                              "slow",
+                              "left",
+                              "right",
+                              "around"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "id"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "if",
+                    "then"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "description": "«повторить N раз: шаги», N от 1 до 10",
+                  "properties": {
+                    "repeat": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 10
+                    },
+                    "do": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "object",
+                        "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "enum": [
+                              "forward",
+                              "turn",
+                              "stop",
+                              "wait",
+                              "take",
+                              "drop"
+                            ]
+                          },
+                          "arg": {
+                            "type": "string",
+                            "enum": [
+                              "fast",
+                              "slow",
+                              "left",
+                              "right",
+                              "around"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "id"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "repeat",
+                    "do"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "description": "«пока не проверка: шаги» — проверяет перед каждым кругом",
+                  "properties": {
+                    "until": {
+                      "type": "object",
+                      "description": "условие: шапка (start, always), память робота (carrying) или датчик — вещь (wall, free, spike, star, line, cube, park, blue, finish) и сторона в arg (ahead, left, right, under; у стены и «свободно» under не бывает)",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "enum": [
+                            "carrying",
+                            "wall",
+                            "free",
+                            "spike",
+                            "star",
+                            "line",
+                            "cube",
+                            "park",
+                            "blue",
+                            "finish"
+                          ]
+                        },
+                        "arg": {
+                          "type": "string",
+                          "enum": [
+                            "ahead",
+                            "left",
+                            "right",
+                            "under"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "id"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "do": {
+                      "type": "array",
+                      "maxItems": 8,
+                      "items": {
+                        "type": "object",
+                        "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "enum": [
+                              "forward",
+                              "turn",
+                              "stop",
+                              "wait",
+                              "take",
+                              "drop"
+                            ]
+                          },
+                          "arg": {
+                            "type": "string",
+                            "enum": [
+                              "fast",
+                              "slow",
+                              "left",
+                              "right",
+                              "around"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "id"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "until",
+                    "do"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          }
+        },
+        "required": [
+          "rule",
+          "do"
+        ],
+        "additionalProperties": false
+      },
+      "model_schema": {
+        "type": "object",
+        "properties": {
+          "rule": {
+            "type": "integer"
+          },
+          "do": {
+            "type": "array",
+            "description": "шаги по порядку, обычные команды (от одной до восьми)",
+            "items": {
+              "type": "object",
+              "description": "команда: forward (arg fast по умолчанию / slow), turn (arg left / right / around), stop, wait, take, drop",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "enum": [
+                    "forward",
+                    "turn",
+                    "stop",
+                    "wait",
+                    "take",
+                    "drop"
+                  ]
+                },
+                "arg": {
+                  "type": "string",
+                  "enum": [
+                    "fast",
+                    "slow",
+                    "left",
+                    "right",
+                    "around"
+                  ]
+                }
+              },
+              "required": [
+                "id"
+              ]
+            }
+          }
+        },
+        "required": [
+          "rule",
+          "do"
+        ]
+      }
+    },
+    {
+      "name": "set_when",
+      "description": "Заменить условие-шапку у существующего правила, оставив шаги. Например, ребёнок поставил «слева стена — повернуть», а нужно «впереди стена — повернуть».",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "rule": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "индекс правила из снимка (с нуля)"
+          },
+          "when": {
+            "type": "object",
+            "description": "условие: шапка (start, always), память робота (carrying) или датчик — вещь (wall, free, spike, star, line, cube, park, blue, finish) и сторона в arg (ahead, left, right, under; у стены и «свободно» under не бывает)",
+            "properties": {
+              "id": {
+                "type": "string",
+                "enum": [
+                  "start",
+                  "always",
+                  "carrying",
+                  "wall",
+                  "free",
+                  "spike",
+                  "star",
+                  "line",
+                  "cube",
+                  "park",
+                  "blue",
+                  "finish"
+                ]
+              },
+              "arg": {
+                "type": "string",
+                "enum": [
+                  "ahead",
+                  "left",
+                  "right",
+                  "under"
+                ]
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "rule",
+          "when"
+        ],
+        "additionalProperties": false
+      },
+      "model_schema": {
+        "type": "object",
+        "properties": {
+          "rule": {
+            "type": "integer"
+          },
+          "when": {
+            "type": "object",
+            "description": "условие: шапка (start, always), память робота (carrying) или датчик — вещь (wall, free, spike, star, line, cube, park, blue, finish) и сторона в arg (ahead, left, right, under; у стены и «свободно» under не бывает)",
+            "properties": {
+              "id": {
+                "type": "string",
+                "enum": [
+                  "start",
+                  "always",
+                  "carrying",
+                  "wall",
+                  "free",
+                  "spike",
+                  "star",
+                  "line",
+                  "cube",
+                  "park",
+                  "blue",
+                  "finish"
+                ]
+              },
+              "arg": {
+                "type": "string",
+                "enum": [
+                  "ahead",
+                  "left",
+                  "right",
+                  "under"
+                ]
+              }
+            },
+            "required": [
+              "id"
+            ]
+          }
+        },
+        "required": [
+          "rule",
+          "when"
+        ]
+      }
+    },
+    {
+      "name": "add_hint_rule",
+      "description": "Добавить наверх ГОТОВОЕ правило подсказки ядра — то, что в снимке названо «Готовое правило подсказки». Это единственный способ предложить правило с «если — иначе» (двусторонний объезд стены). Используй, когда подсказка ядра права.",
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "model_schema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ]
+}

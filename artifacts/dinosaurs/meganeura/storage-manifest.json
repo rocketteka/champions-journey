@@ -1,0 +1,521 @@
+{
+  "bucket": "champions-journey-97f98.firebasestorage.app",
+  "prefix": "lessons/meganeura/versions/50851bf240f45e237a6d/",
+  "files": [
+    {
+      "file": "img/wedo_meganevra_01.png",
+      "sha256": "98cb6034b007da79e13a6b82331ba553106f2530f8c852d30f3a5459e6b9008d",
+      "bytes": 390515
+    },
+    {
+      "file": "img/wedo_meganevra_02.png",
+      "sha256": "2a2eb4d10698cffdeeaff2404d5d2f711bcbbfbf9d11b0edb01c1deb1ee1eb51",
+      "bytes": 148371
+    },
+    {
+      "file": "img/wedo_meganevra_03.png",
+      "sha256": "16e0417a9262876e831bacd7740f087e46c4683a34fb4f370f9a9aa449469d3c",
+      "bytes": 311885
+    },
+    {
+      "file": "img/wedo_meganevra_04.png",
+      "sha256": "46480a83828ce87ada0e327ca5aa5c15e35169cfcfbde4014f65b8f1a80e79b3",
+      "bytes": 353604
+    },
+    {
+      "file": "img/wedo_meganevra_05.png",
+      "sha256": "f976374b9cb769b715a60e85c261ecddc74365174d720218ea849ab1705e016d",
+      "bytes": 310344
+    },
+    {
+      "file": "img/wedo_meganevra_06.png",
+      "sha256": "3f16d73f5e3b6c0d873ebb2953626947806a6e0848f3930b3ef7ca239e29f414",
+      "bytes": 278616
+    },
+    {
+      "file": "img/wedo_meganevra_07.png",
+      "sha256": "f83bb54f89b3e5da76685ccf57588e998b7c9adb3409837a7c21a83ab639842a",
+      "bytes": 335146
+    },
+    {
+      "file": "img/wedo_meganevra_08.png",
+      "sha256": "d2673717d895b2ca1a7afe8c36a51dfc9aecc99ceec475bbe65700247559e6fd",
+      "bytes": 118040
+    },
+    {
+      "file": "img/wedo_meganevra_09.png",
+      "sha256": "fc03f16cfae878c7f82210390166c569241be6f2f7a63e4ae21aae14c2d0df2e",
+      "bytes": 271780
+    },
+    {
+      "file": "img/wedo_meganevra_10.png",
+      "sha256": "bc4dec2c2e19ba992b5ff849bf9066200c3b0e01c92f54abb2d925169ff910e5",
+      "bytes": 196590
+    },
+    {
+      "file": "img/wedo_meganevra_11.png",
+      "sha256": "fc12585af78891d49682211795f1c648036648a473463cccc12c4366f0e9a177",
+      "bytes": 236711
+    },
+    {
+      "file": "img/wedo_meganevra_12.png",
+      "sha256": "c4b34551fe4a49d9d2fd7bf4f15e645c00bbf382d6fe6aef95f7a5f643b999a4",
+      "bytes": 172797
+    },
+    {
+      "file": "img/wedo_meganevra_13.png",
+      "sha256": "b7234405d3f2052054a8ab1d9cfb9e2a57a55fcf221ebc2952381267916a9433",
+      "bytes": 439790
+    },
+    {
+      "file": "img/wedo_meganevra_14.png",
+      "sha256": "904eddc7e2c29ddb090056f5171b897070ebbac5dacc4446f4fff4455f28c9d2",
+      "bytes": 380331
+    },
+    {
+      "file": "img/wedo_meganevra_15.png",
+      "sha256": "371f1e53e2547e608b0d2d80e0dc7104f50f26d7d8ea22f768cae131091cf6a9",
+      "bytes": 356424
+    },
+    {
+      "file": "img/wedo_meganevra_16.png",
+      "sha256": "c15ca11a86f0ca77ff00f1d07d83f6687e0bf93b742b978dbbb207809f4f1af5",
+      "bytes": 294707
+    },
+    {
+      "file": "img/wedo_meganevra_17.png",
+      "sha256": "340fce4628afe6bb86879ddfd80b7c8e431284e2bd2d30a8824d2282dade9233",
+      "bytes": 174989
+    },
+    {
+      "file": "img/wedo_meganevra_18.png",
+      "sha256": "ab7604abd7a264431270ee55e4540f71f5d8d3ce7f5f16c9b92e3a54a824ebbc",
+      "bytes": 167742
+    },
+    {
+      "file": "img/wedo_meganevra_19.png",
+      "sha256": "58c6add5c61edee6efa34741f8a6816b613bf7b78a017d79c50f752ab2318327",
+      "bytes": 236009
+    },
+    {
+      "file": "img/wedo_meganevra_20.png",
+      "sha256": "cfb2737a1a90a129ce010f0aad0fbf3ab62a55afbdc204e5baace0b37381d98e",
+      "bytes": 340888
+    },
+    {
+      "file": "img/wedo_meganevra_21.png",
+      "sha256": "35e194693965749821fc3ac1946e6ae704d821f970ed95721756c4f8d65a7442",
+      "bytes": 218640
+    },
+    {
+      "file": "img/wedo_meganevra_22.png",
+      "sha256": "84453cb2f74f7dad969fac94d9cf28a28f4afea36b1d4b39144f001b5b55649c",
+      "bytes": 440086
+    },
+    {
+      "file": "img/wedo_meganevra_23.png",
+      "sha256": "c495bd52630766e89f34def0fea69654585158e87b2cca47ce89dea19a1a2588",
+      "bytes": 170851
+    },
+    {
+      "file": "img/wedo_meganevra_24.png",
+      "sha256": "bc92c48c2b95fb00c8485c856c54d79c3d6816c55eb5f06cf7bc89f5900cd7d6",
+      "bytes": 474588
+    },
+    {
+      "file": "img/wedo_meganevra_25.png",
+      "sha256": "7e12148bc15d9b6945095e8a9aa7b0f75d968528934286e4921bea209ad8633f",
+      "bytes": 351740
+    },
+    {
+      "file": "img/wedo_meganevra_26.png",
+      "sha256": "419497893b824f31f133bedb0325340ff6da2499f3257aab8b675da97ddeec91",
+      "bytes": 720678
+    },
+    {
+      "file": "img/wedo_meganevra_27.png",
+      "sha256": "aefe63e4f1ef01434d7e609d7219b9d912b1ba743919c64e706d296dab50110a",
+      "bytes": 659925
+    },
+    {
+      "file": "img/wedo_meganevra_28.png",
+      "sha256": "aeb9484f62b5b472f4add534953b642e585dc8dcbb3e4c60fa7cc7796804fb51",
+      "bytes": 577361
+    },
+    {
+      "file": "img/wedo_meganevra_29.png",
+      "sha256": "d5eea742157fb0e11a2c68ef7bce849557cf114f995cb9ade7fdce4d9c3c8ae6",
+      "bytes": 737231
+    },
+    {
+      "file": "img/wedo_meganevra_30.png",
+      "sha256": "fe935dfa573c5db7926b56623c924755ee2033ce17b47edf2646cf70076cf527",
+      "bytes": 749205
+    },
+    {
+      "file": "img/wedo_meganevra_31.png",
+      "sha256": "43575af1932450dd1804cbca2c1f1e963eaa64af3f45034727c6c1dcdcf1e126",
+      "bytes": 653062
+    },
+    {
+      "file": "img/wedo_meganevra_32.png",
+      "sha256": "ac1680aa158b0f8a3c83b30d4924a1d80a8e80d4f3c274e4e36c01d3efa7227e",
+      "bytes": 324771
+    },
+    {
+      "file": "img/wedo_meganevra_33.png",
+      "sha256": "c0b74e95802e085bd945ea8521c01cf11596d319e73df49d5163c7e12fe175dd",
+      "bytes": 451897
+    },
+    {
+      "file": "img/wedo_meganevra_34.png",
+      "sha256": "f4d2ae09627ca97a70db38900bd57ba86aff2d3e131843518d9c059fe5f1770f",
+      "bytes": 319213
+    },
+    {
+      "file": "img/wedo_meganevra_35.png",
+      "sha256": "4fd09dc36ca5e6faf6d6e971a09da6c3ba2084bc2f727b8aa850e820dfca83db",
+      "bytes": 320874
+    },
+    {
+      "file": "img/wedo_meganevra_36.png",
+      "sha256": "0213de5140a48a2c8af1706b93aa005cb4c5fb6636e2a29744824ad496123823",
+      "bytes": 430177
+    },
+    {
+      "file": "img/wedo_meganevra_37.png",
+      "sha256": "459add8da14c6c4df4d0b4863d91c8f9cb749d8c4ea6b0a0e431a82a825bc8cb",
+      "bytes": 545716
+    },
+    {
+      "file": "img/wedo_meganevra_38.png",
+      "sha256": "fdc562d36b830ac0ebb1e1da38c4cfbdc3adc86f1df9150dc483c749605468a6",
+      "bytes": 330170
+    },
+    {
+      "file": "img/wedo_meganevra_39.png",
+      "sha256": "2857d79f7a5496ec6614a47801ec5e5edc1999c069f1daa42f3b7cf859214f47",
+      "bytes": 331881
+    },
+    {
+      "file": "img/wedo_meganevra_40.png",
+      "sha256": "3f9d7ca469e16aa10286d0cf275965897c07c4582c5776a6f8c240c8d304815e",
+      "bytes": 710549
+    },
+    {
+      "file": "img/wedo_meganevra_41.png",
+      "sha256": "3fc894c2a96a033f38d3196b4a00c14e8fd0fbe68ca883661d453b06a3365418",
+      "bytes": 618600
+    },
+    {
+      "file": "img/wedo_meganevra_42.png",
+      "sha256": "07b45d1fa85762fb7b983f491f6d8a513f5c732ad2ecfe36342c0da6e74fbc79",
+      "bytes": 825328
+    },
+    {
+      "file": "img/wedo_meganevra_43.png",
+      "sha256": "f93e28675cf56acebc1bc11a631fc0042bb1248d216abb8b77eddca9fd4fe1de",
+      "bytes": 767387
+    },
+    {
+      "file": "img/wedo_meganevra_44.png",
+      "sha256": "449c027511cd9843ff18a803ed958101e1ee0313be1c1ba8323bb5b5d8b727c9",
+      "bytes": 761590
+    },
+    {
+      "file": "img/wedo_meganevra_45.png",
+      "sha256": "0e97fdeccfde7f5763b45ace30f54ab9ad2c43ef075021209e720a4a51592c40",
+      "bytes": 831361
+    },
+    {
+      "file": "img/wedo_meganevra_46.png",
+      "sha256": "cf90d3ab01c01fde24cf575e3146e1731b4d03221736f0e09e9c0de69605d65e",
+      "bytes": 830279
+    },
+    {
+      "file": "img/wedo_meganevra_47.png",
+      "sha256": "12de35ab273fbde85eb7b1f84ddce898d770f845a6554a2e08d6df261513af77",
+      "bytes": 898067
+    },
+    {
+      "file": "img/wedo_meganevra_48.png",
+      "sha256": "c33e1f36c687908d350c97f3a92356e0e98d1fb5729ff2f7039c14f35769ec37",
+      "bytes": 805756
+    },
+    {
+      "file": "img/wedo_meganevra_49.png",
+      "sha256": "ec7c5ffa4dbb0ac091082e6ad25c5f1242a6c5448de71e9ae3d5fa96a5ab724e",
+      "bytes": 301264
+    },
+    {
+      "file": "img/wedo_meganevra_50.png",
+      "sha256": "eb8ad41fbb4ec6a56f8838d189ff06cb93b9cb277470ea779666bf04a52aebd6",
+      "bytes": 437347
+    },
+    {
+      "file": "img/wedo_meganevra_51.png",
+      "sha256": "6753e9a3486c7d65d2984d796ffe8e25ab6854521aaca876ceaaa9e2c8115657",
+      "bytes": 202920
+    },
+    {
+      "file": "img/wedo_meganevra_52.png",
+      "sha256": "b7eb5a5d6f0a41ce81fb2a6092dbe179bc3fd8a7b3cb449a3860ac365dd41653",
+      "bytes": 176136
+    },
+    {
+      "file": "img/wedo_meganevra_53.png",
+      "sha256": "6ce9fc0d6fb3a4e4b801608add7a227bbd80f91b29df1e69b281206349bda8a1",
+      "bytes": 199806
+    },
+    {
+      "file": "img/wedo_meganevra_54.png",
+      "sha256": "4ead639e4d7119dd5e2d8afd3214c58917a7a43ddd78e0a73fb1787948ed8425",
+      "bytes": 198783
+    },
+    {
+      "file": "img/wedo_meganevra_55.png",
+      "sha256": "b6255d6bf7f40b06ecb2f7b72156979f31b6c5318d37d682807d75b243f7f0ad",
+      "bytes": 400035
+    },
+    {
+      "file": "img/wedo_meganevra_56.png",
+      "sha256": "6eb3d4f8b478cf102e48c654380bbab41768d504f15074a53524b0064bdf3265",
+      "bytes": 314471
+    },
+    {
+      "file": "img/wedo_meganevra_57.png",
+      "sha256": "e5d4d8f4afd2a3a8bef7e2c906af0be1be48cd247c1ca266ef8d9e6dddda3fcc",
+      "bytes": 230520
+    },
+    {
+      "file": "img/wedo_meganevra_58.png",
+      "sha256": "500d9b8652789521015aa00d8157609edc858e76ff5645dd0b1601a3e2d00b75",
+      "bytes": 1011925
+    },
+    {
+      "file": "img/wedo_meganevra_59.png",
+      "sha256": "95ffb8168c11b00a908b3ad077e3e6b7d6384829e78dabc2854fc2b95677c27f",
+      "bytes": 957403
+    },
+    {
+      "file": "img/wedo_meganevra_60.png",
+      "sha256": "c85d16b1c748570381f0eb5fddf897ccdd45a6d678ef8e1805b48d9a22768008",
+      "bytes": 270528
+    },
+    {
+      "file": "img/wedo_meganevra_61.png",
+      "sha256": "03f857e7a2433f1c1361137b9c605733ce1ff9fb68e9f4b3b75516a4c4ec716d",
+      "bytes": 1028555
+    },
+    {
+      "file": "img/wedo_meganevra_62.png",
+      "sha256": "7ae3d7c07dcb53ec1babf7c25eb902b7f65f3568dd89f3d6891f20f8ca63bbc9",
+      "bytes": 955041
+    },
+    {
+      "file": "img/wedo_meganevra_63.png",
+      "sha256": "8f8dbec5f22fa390152f2e2cf71afd8a47b7b24b92a9eabb44b0c36eb405c4ba",
+      "bytes": 181997
+    },
+    {
+      "file": "img/wedo_meganevra_64.png",
+      "sha256": "d31eb98e057be372dcf9a07fc7276c8c339cf67bf9d2876878af67b2d4aa2ef7",
+      "bytes": 1008298
+    },
+    {
+      "file": "img/wedo_meganevra_65.png",
+      "sha256": "fe7a1612f52f7884f7f3f63896c2c4befd70f1bfe8874d8d52a083230653999b",
+      "bytes": 1162076
+    },
+    {
+      "file": "img/wedo_meganevra_66.png",
+      "sha256": "a2fd8014c4febc4f94d23c9431b27e3b1011a98501930bcf9e0271b5de439698",
+      "bytes": 1081285
+    },
+    {
+      "file": "img/wedo_meganevra_67.png",
+      "sha256": "05d3b78d0a7a51a85e26a9a1059e6bca6564a94bf126a33f0cab593a56c37f12",
+      "bytes": 1008029
+    },
+    {
+      "file": "img/wedo_meganevra_68.png",
+      "sha256": "53f9d75d4afe22fa1db58900855e40c368c7e1a4c6a215e30cab8de73370120e",
+      "bytes": 1010800
+    },
+    {
+      "file": "img/wedo_meganevra_69.png",
+      "sha256": "067d039912da1aca5600ace4bb6a7a804c2b63ef3c60b21802d37d41e8a0a124",
+      "bytes": 1040328
+    },
+    {
+      "file": "img/wedo_meganevra_70.png",
+      "sha256": "921e4ebf69c56a4a227f0f7c1283886a2bfc31cc25dbbcc953cfd8d75071f6f1",
+      "bytes": 1037327
+    },
+    {
+      "file": "img/wedo_meganevra_71.png",
+      "sha256": "9faa7e7a10e33f368bab92c32d018555b28d430a3bd1ac9aa5cff1c42bdb57e1",
+      "bytes": 954028
+    },
+    {
+      "file": "img/wedo_meganevra_72.png",
+      "sha256": "68eec9a7378452273a482a318298365290a3fea8200da900bf41b3084b7bcc6d",
+      "bytes": 307294
+    },
+    {
+      "file": "img/wedo_meganevra_73.png",
+      "sha256": "d63039d9339461d1d2cd6eb396a0214e805bb4f30a238929399c7c299d72a505",
+      "bytes": 159053
+    },
+    {
+      "file": "img/wedo_meganevra_74.png",
+      "sha256": "8bd7c4ce98c457812245a55441d89303a5cbb9f22eb0e8564babd8869235bf76",
+      "bytes": 165387
+    },
+    {
+      "file": "img/wedo_meganevra_75.png",
+      "sha256": "240a26f10a0eec4ff67c6615b233a131db386cc2b2d69a1fdf46dde168fc77cc",
+      "bytes": 181358
+    },
+    {
+      "file": "img/wedo_meganevra_76.png",
+      "sha256": "12923e6669120cad58a26886b7d0286790978eb9b0fc0a658458cc74fdf20f21",
+      "bytes": 205584
+    },
+    {
+      "file": "img/wedo_meganevra_77.png",
+      "sha256": "79eb59bc73bfc80ec148b08efcf56a789c22183360a782b3b7e79b4eb24d8544",
+      "bytes": 182440
+    },
+    {
+      "file": "img/wedo_meganevra_78.png",
+      "sha256": "c0a51755fdca717a13e8418eee3e2d89fd28348c74e6778ba011b766863a89ad",
+      "bytes": 969575
+    },
+    {
+      "file": "img/wedo_meganevra_79.png",
+      "sha256": "b0719426c8d80a2ce18ea673d85c4915f4bbb811c8059cc56885c0622a0443c4",
+      "bytes": 865516
+    },
+    {
+      "file": "img/wedo_meganevra_80.png",
+      "sha256": "2c6260d65638f9b80ded6f9614ee8615501941a7d4c65d994125c67c2156e907",
+      "bytes": 243499
+    },
+    {
+      "file": "img/wedo_meganevra_81.png",
+      "sha256": "d4ff9e80a930bb305ee1235ba2cb5bfe375f7c2429c2d4ce82b2fa6068de42d8",
+      "bytes": 129988
+    },
+    {
+      "file": "img/wedo_meganevra_82.png",
+      "sha256": "a537fa1b5046edba4c5f2d739fc1fe15da08f3fe8b7abef6a4636ac91bbee0f8",
+      "bytes": 133601
+    },
+    {
+      "file": "img/wedo_meganevra_83.png",
+      "sha256": "3c00b19c4c91337fdba0627c941c0ab8ae88fcd93da6a20b7c70ccd2282eea1f",
+      "bytes": 131870
+    },
+    {
+      "file": "img/wedo_meganevra_84.png",
+      "sha256": "0cb56d55bd68d83300777fe42801e6d8a0076a452f0fd94b82b35e28583bb624",
+      "bytes": 153068
+    },
+    {
+      "file": "img/wedo_meganevra_85.png",
+      "sha256": "c1c020276bc994a4f7fe85aabf82b8d0fa8c95170dcdd5668fd8f65f1a7a30b7",
+      "bytes": 143913
+    },
+    {
+      "file": "img/wedo_meganevra_86.png",
+      "sha256": "2813c839fb1e9905ef59a1ae5510adc629eb08cee1d7bc6896c7c78f32ea338d",
+      "bytes": 144005
+    },
+    {
+      "file": "img/wedo_meganevra_87.png",
+      "sha256": "ca888b53a9987adcbe57d0f1854dcbaea1312cb657d3e64b538e26e2385a4c9a",
+      "bytes": 107500
+    },
+    {
+      "file": "img/wedo_meganevra_88.png",
+      "sha256": "bbec877fbf82142b9c8dc9a4e70f57497d3ad12a2603b62b0baca9533dd8cab9",
+      "bytes": 901408
+    },
+    {
+      "file": "img/wedo_meganevra_89.png",
+      "sha256": "36255f856efdcdf772b428edc4044ea761a2d3e2d99e3330dc56d591c5ca1c27",
+      "bytes": 1238513
+    },
+    {
+      "file": "img/wedo_meganevra_90.png",
+      "sha256": "aecd4c1b7b6cffc812f363c94ebf1a44683e36d69cf88dcd57457cf3013c2091",
+      "bytes": 1218443
+    },
+    {
+      "file": "img/wedo_meganevra_91.png",
+      "sha256": "1483def5b257526341693da54a371b7233e3b2ad08f8c466ee023013877b950f",
+      "bytes": 946008
+    },
+    {
+      "file": "img/wedo_meganevra_92.png",
+      "sha256": "b6964373b6d8af1528b88496acf82e761e95eaf78da17c99517295130820fce8",
+      "bytes": 1349417
+    },
+    {
+      "file": "img/wedo_meganevra_93.png",
+      "sha256": "0b15d0f6fb90b3c43d50765e6df5b2a5f78ae23e0b2476155086c298b74f14ca",
+      "bytes": 1234208
+    },
+    {
+      "file": "img/wedo_meganevra_94.png",
+      "sha256": "7ce5f1388d5cc25559fb882b2e39e67a76beceba2ee8d91f853a89fb3a1b4759",
+      "bytes": 1234600
+    },
+    {
+      "file": "img/wedo_meganevra_95.png",
+      "sha256": "d5de33e460a21902b2d6a394963e0a7d2df442282002644af55fb736ad2dbc53",
+      "bytes": 934901
+    },
+    {
+      "file": "img/wedo_meganevra_96.png",
+      "sha256": "8ebc71cdff44c3efee42282e0eebaefa882fe1d1f06f065ad1d0a648df5615d5",
+      "bytes": 1238571
+    },
+    {
+      "file": "img/wedo_meganevra_97.png",
+      "sha256": "0cd50651600a498ce2a8deb548ae03e279e23f0293bcae2952be40b927739cc1",
+      "bytes": 1373059
+    },
+    {
+      "file": "img/wedo_meganevra_98.png",
+      "sha256": "45a0082bcc899e69966a8461a86cdb377887480d3dad57f72b9245fc2bb8f3b5",
+      "bytes": 1226724
+    },
+    {
+      "file": "img/wedo_meganevra_99.png",
+      "sha256": "7d6529ac84307281c6b75caaa55fa02fb1103d347ab705c67d8e6f551fb2f03e",
+      "bytes": 1230551
+    },
+    {
+      "file": "meganeura.mpd",
+      "sha256": "ec9944f878a998ebcc95c4814706bd549de96a3105309c22363268b7eaf5d42c",
+      "bytes": 820917
+    },
+    {
+      "file": "meganeura.parts.json",
+      "sha256": "198ca06d879b74cef9b266a75d8ed160426c0fe5650e79afa5e6da7747fb8a23",
+      "bytes": 3646
+    },
+    {
+      "file": "lesson.json",
+      "sha256": "9ee6e757772be9217e72613e8f2afd70075c11e453ad5d75675a5a40fb9bb31d",
+      "bytes": 415100
+    },
+    {
+      "file": "thumb.png",
+      "sha256": "df55475a379920dcb12c71ebb6e6c4adb566e688987ef77ce6e9d5bf6a6a87b9",
+      "bytes": 198249
+    }
+  ]
+}

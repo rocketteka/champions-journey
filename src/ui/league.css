@@ -1,0 +1,409 @@
+/*
+ * Лига: лобби ребёнка — задание недели, очередь судьи, таблица, эфир.
+ *
+ * Токены и общие контролы (`.btn`, `.icon-btn`, `.card`, `.pill`, `.nav`)
+ * приходят из theme.css («Вершина»), фишки, плитки, лист и тост — из
+ * arena.css; здесь только своё. Три вещи задают всю страницу:
+ *
+ * 1. Один столбик карточек на небе. Колонок нет даже на большом экране:
+ *    лобби читается как лента новостей про неделю, и порядок «что за
+ *    задание → я как → очередь → таблица» важнее плотности. Ширина
+ *    ограничена, чтобы строка таблицы на мониторе не расползалась на метр.
+ * 2. Зелёного ровно один — кнопка недели. Состояние приёма показывает
+ *    наклейка, и она никогда не зелёная: небесная, пока принимают, тёплая,
+ *    пока судья считает, сиреневая (цвет места «арена»), когда итоги готовы.
+ *    Цвет говорит раньше подписи, а зелёный занят словом «жми».
+ * 3. Ничего интерактивного меньше 56px: строка таблицы — это кнопка на весь
+ *    ряд с рамкой и ступенькой, а не ссылка в тексте.
+ */
+
+/* ─────────────────────────────────────────────────────────────── раскладка */
+
+#league {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 16px calc(24px + env(safe-area-inset-bottom));
+  padding-left: calc(16px + env(safe-area-inset-left));
+  padding-right: calc(16px + env(safe-area-inset-right));
+}
+
+#gate,
+#lobby,
+#air {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+#lobby {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Карточки лобби — `.card` из темы (рамка 3, ступенька 5); тут только набивка. */
+.lg-card {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lg-sub {
+  margin: 0;
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.lg-lead { margin: 0; font-size: var(--fs-md); font-weight: 700; color: var(--text); }
+.lg-lead.strong { font-size: var(--fs-lg); font-weight: 900; letter-spacing: -0.01em; }
+.lg-muted { margin: 0; font-size: var(--fs-sm); font-weight: 700; color: var(--muted); }
+
+.lg-line { display: flex; align-items: center; gap: 12px; }
+.lg-tools { display: flex; gap: 10px; flex-wrap: wrap; }
+.lg-tools .btn { flex: 1; min-width: 160px; justify-content: center; }
+.lg-go .btn { width: 100%; justify-content: center; }
+
+/* Бип. Крупный пластилиновый на заглушке, векторный поменьше в карточках. */
+.lg-face { width: 96px; height: 96px; flex-shrink: 0; }
+.lg-face.big { width: 160px; height: 160px; }
+.lg-face.small { width: 64px; height: 64px; }
+.lg-face svg, .lg-face img { width: 100%; height: 100%; display: block; }
+
+/* ─────────────────────────────────────────────────────────────── заглушка */
+
+/*
+ * Ворота: грузимся, нет входа, не выбран профиль, нет заданий. Бип машет,
+ * заголовок крупный, и первой предлагается дорога, которая открыта прямо
+ * сейчас, — арена. Это карточка с тенью: единственное на странице, что
+ * «всплыло», потому что лобби за ним нет.
+ */
+.lg-gate {
+  padding: 28px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  margin-top: 12px;
+  box-shadow: 0 5px 0 var(--line), var(--shadow);
+}
+.lg-gate h2 { margin: 0; font-size: var(--fs-2xl); font-weight: 900; letter-spacing: -0.02em; }
+.lg-gate .lg-lead { color: var(--muted); max-width: 34em; }
+.lg-gate-actions { display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 380px; margin-top: 8px; }
+.lg-gate-actions .btn { width: 100%; justify-content: center; }
+.lg-gate-actions:empty { display: none; }
+
+/* ─────────────────────────────────────────────────────────────── недели */
+
+/* Ряд недель едет вбок внутри себя; ступенька под фишками требует места снизу. */
+#weeks {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  padding: 2px 2px var(--lift);
+  scrollbar-width: none;
+}
+#weeks::-webkit-scrollbar { display: none; }
+.chip.lg-week { flex-shrink: 0; }
+
+/* ────────────────────────────────────────────────────────── карточка недели */
+
+.lg-head { display: flex; align-items: flex-start; gap: 12px; }
+.lg-title { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.lg-title h2 { margin: 0; font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; }
+.lg-eyebrow { font-size: var(--fs-xs); font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.lg-head .icon-btn { flex-shrink: 0; }
+
+/*
+ * Наклейка состояния. Зелёной не бывает никогда: зелёный на странице занят
+ * кнопкой. Небесная — приём идёт, тёплая — судья считает, сиреневая (цвет
+ * места «арена») — итоги готовы, иди смотреть.
+ */
+.lg-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 8px 16px;
+  border-radius: var(--r-btn);
+  border: var(--bw) solid var(--line);
+  background: var(--panel-2);
+  font-size: var(--fs-md);
+  font-weight: 800;
+  color: var(--text);
+}
+.lg-pill svg { width: 26px; height: 26px; flex-shrink: 0; color: var(--muted); }
+.lg-pill.open { background: var(--place-path-soft); border-color: var(--place-path); }
+.lg-pill.open svg { color: var(--place-path); }
+.lg-pill.wait { background: var(--hold-soft); border-color: var(--hold-line); }
+.lg-pill.wait svg { color: var(--hold); }
+.lg-pill.done { background: var(--place-arena-soft); border-color: var(--place-arena); }
+/* Кубок — жёлтый: награда, ему можно. */
+.lg-pill.done svg { color: var(--star); }
+
+/* Крутилка: судья считает, и это не поломка, а работа. */
+.lg-spin {
+  display: inline-block;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 3px solid var(--line);
+  border-top-color: var(--hold-line);
+  animation: lg-spin 0.9s linear infinite;
+}
+.lg-spin.big { width: 40px; height: 40px; border-width: 4px; }
+@keyframes lg-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .lg-spin { animation-duration: 3s; }
+}
+
+/* Тёплая табличка «подожди»: та же, что подсказка разбора на арене. */
+.lg-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: var(--r-card);
+  background: var(--hold-soft);
+  border: var(--bw) solid var(--hold-line);
+}
+.lg-note svg { width: 26px; height: 26px; flex-shrink: 0; color: var(--hold); }
+.lg-note p { margin: 0; font-size: var(--fs-md); font-weight: 700; color: var(--text); }
+
+/* ───────────────────────────────────────────────────────────────── табло */
+
+.lg-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+
+/* Клетка табло: цифра крупно, подпись мелко. Иконка серая, кроме звёзд —
+   они жёлтые, «засчитано» — зелёное (пройдено), «не вышло» — красное. */
+.lg-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 12px 4px;
+  border-radius: var(--r-card);
+  background: var(--panel-2);
+  border: var(--bw) solid var(--line);
+  text-align: center;
+}
+.lg-stat svg { width: 24px; height: 24px; color: var(--muted); }
+.lg-stat b { font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.lg-stat i { font-style: normal; font-size: var(--fs-xs); font-weight: 800; color: var(--muted); }
+.lg-stat.big b { font-size: var(--fs-2xl); }
+.lg-stat.stars svg { color: var(--star); }
+.lg-stat.good svg { color: var(--act); }
+.lg-stat.bad svg { color: var(--danger); }
+
+.lg-flag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-sm);
+  font-weight: 800;
+  color: var(--muted);
+}
+.lg-flag svg { width: 24px; height: 24px; }
+.lg-flag.yes svg { color: var(--act); }
+.lg-flag.no svg { color: var(--hold-line); }
+
+/* ──────────────────────────────────────────────────────────────── очередь */
+
+.lg-queue { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Фишка в очереди — не кнопка, поэтому ниже 56 можно: наклейка с точкой цвета робота. */
+.lg-queue-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 14px;
+  border-radius: var(--r-pill);
+  border: var(--bw) solid var(--line);
+  background: var(--panel-2);
+  font-size: var(--fs-sm);
+  font-weight: 800;
+}
+/* Того, кого судья смотрит прямо сейчас, видно без подписи. */
+.lg-queue-item.now { border-color: var(--hold-line); background: var(--hold-soft); }
+.lg-queue-item .bot-dot { width: 16px; height: 16px; }
+
+/* ──────────────────────────────────────────────────────────────── таблица */
+
+/* Таблица едет вбок внутри себя: на телефоне колонки не переносятся, а
+   страница целиком горизонтально не ездит никогда. Отступ снизу — под
+   ступеньку последней строки. */
+.lg-table-wrap { overflow-x: auto; overscroll-behavior-x: contain; margin: 0 -4px; padding: 0 4px var(--lift); }
+.lg-table { display: flex; flex-direction: column; gap: 8px; min-width: 470px; }
+
+/* Строка — кнопка на весь ряд: рамка, ступенька, проваливается при нажатии. */
+.lg-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 60px;
+  padding: 6px 14px;
+  border-radius: var(--r-btn);
+  border: var(--bw) solid var(--line);
+  background: var(--panel);
+  color: var(--text);
+  text-align: left;
+  box-shadow: 0 4px 0 var(--line);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, border-color 0.15s, background 0.15s;
+}
+.lg-row:hover { border-color: var(--line-strong); box-shadow: 0 4px 0 var(--line-strong); }
+.lg-row:active { transform: translateY(4px); box-shadow: none; }
+/* Своя строка — мягко-зелёная с зелёной рамкой, как выбранная фишка на арене: «это ты». */
+.lg-row.me { border-color: var(--act); background: var(--act-soft); box-shadow: 0 4px 0 var(--act); }
+.lg-row.me:hover { border-color: var(--act); box-shadow: 0 4px 0 var(--act); }
+
+.lg-rank {
+  width: 36px;
+  flex-shrink: 0;
+  font-size: var(--fs-lg);
+  font-weight: 900;
+  color: var(--muted);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.lg-row.me .lg-rank { color: var(--act-deep); }
+.lg-row .bot-dot { width: 20px; height: 20px; }
+.lg-name { flex: 1; min-width: 120px; font-size: var(--fs-md); font-weight: 900; letter-spacing: -0.01em; }
+
+.lg-num { display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; min-width: 74px; }
+.lg-num svg { width: 20px; height: 20px; color: var(--muted); }
+.lg-num b { font-size: var(--fs-md); font-weight: 800; font-variant-numeric: tabular-nums; }
+.lg-num.stars svg { color: var(--star); }
+
+/* ──────────────────────────────────────────────────────── повтор и эфир */
+
+/* Сцена: своя высота, потому что канвас сам её не занимает. Карточка с
+   рамкой и ступенькой, как сцена на арене. */
+.lg-stage {
+  min-height: 300px;
+  height: 44vh;
+  max-height: 460px;
+  border-radius: var(--r-tile);
+  overflow: hidden;
+  background: var(--stage);
+  border: var(--bw) solid var(--line);
+  box-shadow: 0 var(--lift) 0 var(--line);
+}
+.lg-stage canvas { display: block; width: 100%; height: 100%; }
+
+.lg-scoreline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 14px 0 10px;
+}
+.lg-cell { display: inline-flex; align-items: center; gap: 6px; }
+.lg-cell svg { width: 22px; height: 22px; color: var(--muted); }
+.lg-cell.stars svg { color: var(--star); }
+.lg-cell b { font-size: var(--fs-md); font-weight: 900; font-variant-numeric: tabular-nums; }
+.lg-cell.name { flex: 1; min-width: 0; }
+.lg-cell.name b { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lg-cell .bot-dot { width: 18px; height: 18px; opacity: 1; }
+
+.lg-playbar { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 14px; }
+.lg-speed { font-size: var(--fs-md); font-weight: 900; }
+
+/* ────────────────────────────────────────────────────────────────── эфир */
+
+#air { display: flex; flex-direction: column; gap: 12px; }
+
+/* Шапка эфира — цвет места «арена»: говорит «где я», а не «жми». */
+.lg-air-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 10px 18px;
+  border-radius: var(--r-card);
+  border: var(--bw) solid var(--place-arena);
+  background: var(--place-arena-soft);
+  flex-wrap: wrap;
+}
+.lg-air-place { font-size: var(--fs-sm); font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.lg-air-head .bot-dot { width: 20px; height: 20px; opacity: 1; }
+.lg-air-name { font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; }
+.lg-air-score { font-size: var(--fs-sm); font-weight: 700; color: var(--muted); }
+
+.lg-air-stage { height: 52vh; max-height: 560px; }
+
+.lg-air-tools { display: flex; gap: 10px; flex-wrap: wrap; }
+.lg-air-next { flex: 1; min-width: 200px; justify-content: center; }
+.lg-air-stop { min-width: 140px; justify-content: center; }
+
+/*
+ * Пьедестал: второй, первый, третий — как на настоящем. Первый — в
+ * жёлтом: это награда, единственное место, где жёлтый красит карточку.
+ */
+.lg-podium {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 0 var(--lift);
+}
+.lg-slot {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 6px 16px;
+  border-radius: var(--r-card);
+  border: var(--bw) solid var(--line);
+  background: var(--panel);
+  box-shadow: 0 var(--lift) 0 var(--line);
+  text-align: center;
+}
+.lg-slot-robot { width: 100%; height: 110px; }
+.lg-slot.p1 { border-color: var(--star); background: var(--star-soft); box-shadow: 0 var(--lift) 0 var(--star-deep); }
+.lg-slot.p1 .lg-slot-robot { height: 150px; }
+.lg-slot-rank {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: var(--fs-lg);
+  font-weight: 900;
+  background: var(--panel-2);
+  border: var(--bw) solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+/* Единица на кубке — жёлтая, чернила тёмные в обеих темах: на жёлтом иначе не прочесть. */
+.lg-slot.p1 .lg-slot-rank { background: var(--star); border-color: var(--star-deep); color: #3a2b0c; }
+.lg-slot-name { font-size: var(--fs-md); font-weight: 900; letter-spacing: -0.01em; overflow-wrap: anywhere; }
+.lg-slot-score { font-size: var(--fs-xs); font-weight: 800; color: var(--muted); }
+
+/* ───────────────────────────────────────────────────────────────── телефон */
+
+@media (max-width: 560px) {
+  #league { padding-left: calc(12px + env(safe-area-inset-left)); padding-right: calc(12px + env(safe-area-inset-right)); }
+  .lg-card { padding: 14px; }
+  .lg-title h2 { font-size: var(--fs-lg); }
+  .lg-stats { grid-template-columns: repeat(2, 1fr); }
+  .lg-stat.big b { font-size: var(--fs-xl); }
+  .lg-gate h2 { font-size: var(--fs-xl); }
+  .lg-face { width: 76px; height: 76px; }
+  .lg-face.big { width: 128px; height: 128px; }
+  .lg-face.small { width: 52px; height: 52px; }
+  .lg-tools .btn { min-width: 0; }
+  .lg-air-stage { height: 40vh; }
+  .lg-air-name { font-size: var(--fs-lg); }
+  .lg-slot-robot { height: 76px; }
+  .lg-slot.p1 .lg-slot-robot { height: 104px; }
+}

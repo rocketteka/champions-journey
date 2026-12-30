@@ -1,0 +1,1389 @@
+[
+  {
+    "sourcePage": 1,
+    "source": "wedo_meganevra_01.jpg",
+    "image": "wedo_meganevra_01.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "98cb6034b007da79e13a6b82331ba553106f2530f8c852d30f3a5459e6b9008d"
+  },
+  {
+    "sourcePage": 2,
+    "source": "wedo_meganevra_02.jpg",
+    "image": "wedo_meganevra_02.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "2a2eb4d10698cffdeeaff2404d5d2f711bcbbfbf9d11b0edb01c1deb1ee1eb51"
+  },
+  {
+    "sourcePage": 3,
+    "source": "wedo_meganevra_03.jpg",
+    "image": "wedo_meganevra_03.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "16e0417a9262876e831bacd7740f087e46c4683a34fb4f370f9a9aa449469d3c"
+  },
+  {
+    "sourcePage": 4,
+    "source": "wedo_meganevra_04.jpg",
+    "image": "wedo_meganevra_04.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "46480a83828ce87ada0e327ca5aa5c15e35169cfcfbde4014f65b8f1a80e79b3"
+  },
+  {
+    "sourcePage": 5,
+    "source": "wedo_meganevra_05.jpg",
+    "image": "wedo_meganevra_05.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f976374b9cb769b715a60e85c261ecddc74365174d720218ea849ab1705e016d"
+  },
+  {
+    "sourcePage": 6,
+    "source": "wedo_meganevra_06.jpg",
+    "image": "wedo_meganevra_06.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "3f16d73f5e3b6c0d873ebb2953626947806a6e0848f3930b3ef7ca239e29f414"
+  },
+  {
+    "sourcePage": 7,
+    "source": "wedo_meganevra_07.jpg",
+    "image": "wedo_meganevra_07.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f83bb54f89b3e5da76685ccf57588e998b7c9adb3409837a7c21a83ab639842a"
+  },
+  {
+    "sourcePage": 8,
+    "source": "wedo_meganevra_08.jpg",
+    "image": "wedo_meganevra_08.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "d2673717d895b2ca1a7afe8c36a51dfc9aecc99ceec475bbe65700247559e6fd"
+  },
+  {
+    "sourcePage": 9,
+    "source": "wedo_meganevra_09.jpg",
+    "image": "wedo_meganevra_09.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "fc03f16cfae878c7f82210390166c569241be6f2f7a63e4ae21aae14c2d0df2e"
+  },
+  {
+    "sourcePage": 10,
+    "source": "wedo_meganevra_10.jpg",
+    "image": "wedo_meganevra_10.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 10,
+        "confidence": 97.016151,
+        "x": 26,
+        "y": 301,
+        "height": 48
+      }
+    ],
+    "sha256": "bc4dec2c2e19ba992b5ff849bf9066200c3b0e01c92f54abb2d925169ff910e5"
+  },
+  {
+    "sourcePage": 11,
+    "source": "wedo_meganevra_11.jpg",
+    "image": "wedo_meganevra_11.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 11,
+        "confidence": 96.397118,
+        "x": 26,
+        "y": 343,
+        "height": 46
+      }
+    ],
+    "sha256": "fc12585af78891d49682211795f1c648036648a473463cccc12c4366f0e9a177"
+  },
+  {
+    "sourcePage": 12,
+    "source": "wedo_meganevra_12.jpg",
+    "image": "wedo_meganevra_12.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 12,
+        "confidence": 96.867134,
+        "x": 26,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "c4b34551fe4a49d9d2fd7bf4f15e645c00bbf382d6fe6aef95f7a5f643b999a4"
+  },
+  {
+    "sourcePage": 13,
+    "source": "wedo_meganevra_13.jpg",
+    "image": "wedo_meganevra_13.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 13,
+        "confidence": 96.61393,
+        "x": 26,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "b7234405d3f2052054a8ab1d9cfb9e2a57a55fcf221ebc2952381267916a9433"
+  },
+  {
+    "sourcePage": 14,
+    "source": "wedo_meganevra_14.jpg",
+    "image": "wedo_meganevra_14.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 14,
+        "confidence": 96.041595,
+        "x": 26,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "904eddc7e2c29ddb090056f5171b897070ebbac5dacc4446f4fff4455f28c9d2"
+  },
+  {
+    "sourcePage": 15,
+    "source": "wedo_meganevra_15.jpg",
+    "image": "wedo_meganevra_15.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "371f1e53e2547e608b0d2d80e0dc7104f50f26d7d8ea22f768cae131091cf6a9"
+  },
+  {
+    "sourcePage": 16,
+    "source": "wedo_meganevra_16.jpg",
+    "image": "wedo_meganevra_16.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 16,
+        "confidence": 97.005486,
+        "x": 26,
+        "y": 471,
+        "height": 48
+      }
+    ],
+    "sha256": "c15ca11a86f0ca77ff00f1d07d83f6687e0bf93b742b978dbbb207809f4f1af5"
+  },
+  {
+    "sourcePage": 17,
+    "source": "wedo_meganevra_17.jpg",
+    "image": "wedo_meganevra_17.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 17,
+        "confidence": 96.883202,
+        "x": 26,
+        "y": 271,
+        "height": 46
+      }
+    ],
+    "sha256": "340fce4628afe6bb86879ddfd80b7c8e431284e2bd2d30a8824d2282dade9233"
+  },
+  {
+    "sourcePage": 18,
+    "source": "wedo_meganevra_18.jpg",
+    "image": "wedo_meganevra_18.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 18,
+        "confidence": 96.885597,
+        "x": 26,
+        "y": 303,
+        "height": 48
+      }
+    ],
+    "sha256": "ab7604abd7a264431270ee55e4540f71f5d8d3ce7f5f16c9b92e3a54a824ebbc"
+  },
+  {
+    "sourcePage": 19,
+    "source": "wedo_meganevra_19.jpg",
+    "image": "wedo_meganevra_19.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "58c6add5c61edee6efa34741f8a6816b613bf7b78a017d79c50f752ab2318327"
+  },
+  {
+    "sourcePage": 20,
+    "source": "wedo_meganevra_20.jpg",
+    "image": "wedo_meganevra_20.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 20,
+        "confidence": 96.91993,
+        "x": 22,
+        "y": 342,
+        "height": 48
+      }
+    ],
+    "sha256": "cfb2737a1a90a129ce010f0aad0fbf3ab62a55afbdc204e5baace0b37381d98e"
+  },
+  {
+    "sourcePage": 21,
+    "source": "wedo_meganevra_21.jpg",
+    "image": "wedo_meganevra_21.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 21,
+        "confidence": 96.868996,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "35e194693965749821fc3ac1946e6ae704d821f970ed95721756c4f8d65a7442"
+  },
+  {
+    "sourcePage": 22,
+    "source": "wedo_meganevra_22.jpg",
+    "image": "wedo_meganevra_22.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "84453cb2f74f7dad969fac94d9cf28a28f4afea36b1d4b39144f001b5b55649c"
+  },
+  {
+    "sourcePage": 23,
+    "source": "wedo_meganevra_23.jpg",
+    "image": "wedo_meganevra_23.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c495bd52630766e89f34def0fea69654585158e87b2cca47ce89dea19a1a2588"
+  },
+  {
+    "sourcePage": 24,
+    "source": "wedo_meganevra_24.jpg",
+    "image": "wedo_meganevra_24.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 24,
+        "confidence": 96.721519,
+        "x": 22,
+        "y": 336,
+        "height": 47
+      }
+    ],
+    "sha256": "bc92c48c2b95fb00c8485c856c54d79c3d6816c55eb5f06cf7bc89f5900cd7d6"
+  },
+  {
+    "sourcePage": 25,
+    "source": "wedo_meganevra_25.jpg",
+    "image": "wedo_meganevra_25.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 25,
+        "confidence": 96.510056,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "7e12148bc15d9b6945095e8a9aa7b0f75d968528934286e4921bea209ad8633f"
+  },
+  {
+    "sourcePage": 26,
+    "source": "wedo_meganevra_26.jpg",
+    "image": "wedo_meganevra_26.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 26,
+        "confidence": 96.782127,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "419497893b824f31f133bedb0325340ff6da2499f3257aab8b675da97ddeec91"
+  },
+  {
+    "sourcePage": 27,
+    "source": "wedo_meganevra_27.jpg",
+    "image": "wedo_meganevra_27.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 27,
+        "confidence": 96.69857,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "aefe63e4f1ef01434d7e609d7219b9d912b1ba743919c64e706d296dab50110a"
+  },
+  {
+    "sourcePage": 28,
+    "source": "wedo_meganevra_28.jpg",
+    "image": "wedo_meganevra_28.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "aeb9484f62b5b472f4add534953b642e585dc8dcbb3e4c60fa7cc7796804fb51"
+  },
+  {
+    "sourcePage": 29,
+    "source": "wedo_meganevra_29.jpg",
+    "image": "wedo_meganevra_29.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 29,
+        "confidence": 96.972778,
+        "x": 21,
+        "y": 339,
+        "height": 48
+      }
+    ],
+    "sha256": "d5eea742157fb0e11a2c68ef7bce849557cf114f995cb9ade7fdce4d9c3c8ae6"
+  },
+  {
+    "sourcePage": 30,
+    "source": "wedo_meganevra_30.jpg",
+    "image": "wedo_meganevra_30.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "fe935dfa573c5db7926b56623c924755ee2033ce17b47edf2646cf70076cf527"
+  },
+  {
+    "sourcePage": 31,
+    "source": "wedo_meganevra_31.jpg",
+    "image": "wedo_meganevra_31.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 31,
+        "confidence": 96.429993,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "43575af1932450dd1804cbca2c1f1e963eaa64af3f45034727c6c1dcdcf1e126"
+  },
+  {
+    "sourcePage": 32,
+    "source": "wedo_meganevra_32.jpg",
+    "image": "wedo_meganevra_32.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "ac1680aa158b0f8a3c83b30d4924a1d80a8e80d4f3c274e4e36c01d3efa7227e"
+  },
+  {
+    "sourcePage": 33,
+    "source": "wedo_meganevra_33.jpg",
+    "image": "wedo_meganevra_33.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 33,
+        "confidence": 96.835197,
+        "x": 21,
+        "y": 440,
+        "height": 48
+      }
+    ],
+    "sha256": "c0b74e95802e085bd945ea8521c01cf11596d319e73df49d5163c7e12fe175dd"
+  },
+  {
+    "sourcePage": 34,
+    "source": "wedo_meganevra_34.jpg",
+    "image": "wedo_meganevra_34.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f4d2ae09627ca97a70db38900bd57ba86aff2d3e131843518d9c059fe5f1770f"
+  },
+  {
+    "sourcePage": 35,
+    "source": "wedo_meganevra_35.jpg",
+    "image": "wedo_meganevra_35.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4fd09dc36ca5e6faf6d6e971a09da6c3ba2084bc2f727b8aa850e820dfca83db"
+  },
+  {
+    "sourcePage": 36,
+    "source": "wedo_meganevra_36.jpg",
+    "image": "wedo_meganevra_36.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 36,
+        "confidence": 96.933914,
+        "x": 21,
+        "y": 396,
+        "height": 49
+      }
+    ],
+    "sha256": "0213de5140a48a2c8af1706b93aa005cb4c5fb6636e2a29744824ad496123823"
+  },
+  {
+    "sourcePage": 37,
+    "source": "wedo_meganevra_37.jpg",
+    "image": "wedo_meganevra_37.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 37,
+        "confidence": 96.677505,
+        "x": 21,
+        "y": 473,
+        "height": 48
+      }
+    ],
+    "sha256": "459add8da14c6c4df4d0b4863d91c8f9cb749d8c4ea6b0a0e431a82a825bc8cb"
+  },
+  {
+    "sourcePage": 38,
+    "source": "wedo_meganevra_38.jpg",
+    "image": "wedo_meganevra_38.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 38,
+        "confidence": 96.900558,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "fdc562d36b830ac0ebb1e1da38c4cfbdc3adc86f1df9150dc483c749605468a6"
+  },
+  {
+    "sourcePage": 39,
+    "source": "wedo_meganevra_39.jpg",
+    "image": "wedo_meganevra_39.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 39,
+        "confidence": 96.976082,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "2857d79f7a5496ec6614a47801ec5e5edc1999c069f1daa42f3b7cf859214f47"
+  },
+  {
+    "sourcePage": 40,
+    "source": "wedo_meganevra_40.jpg",
+    "image": "wedo_meganevra_40.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 40,
+        "confidence": 96.549393,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "3f9d7ca469e16aa10286d0cf275965897c07c4582c5776a6f8c240c8d304815e"
+  },
+  {
+    "sourcePage": 41,
+    "source": "wedo_meganevra_41.jpg",
+    "image": "wedo_meganevra_41.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 41,
+        "confidence": 96.709145,
+        "x": 21,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "3fc894c2a96a033f38d3196b4a00c14e8fd0fbe68ca883661d453b06a3365418"
+  },
+  {
+    "sourcePage": 42,
+    "source": "wedo_meganevra_42.jpg",
+    "image": "wedo_meganevra_42.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 42,
+        "confidence": 96.488747,
+        "x": 21,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "07b45d1fa85762fb7b983f491f6d8a513f5c732ad2ecfe36342c0da6e74fbc79"
+  },
+  {
+    "sourcePage": 43,
+    "source": "wedo_meganevra_43.jpg",
+    "image": "wedo_meganevra_43.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f93e28675cf56acebc1bc11a631fc0042bb1248d216abb8b77eddca9fd4fe1de"
+  },
+  {
+    "sourcePage": 44,
+    "source": "wedo_meganevra_44.jpg",
+    "image": "wedo_meganevra_44.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "449c027511cd9843ff18a803ed958101e1ee0313be1c1ba8323bb5b5d8b727c9"
+  },
+  {
+    "sourcePage": 45,
+    "source": "wedo_meganevra_45.jpg",
+    "image": "wedo_meganevra_45.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "0e97fdeccfde7f5763b45ace30f54ab9ad2c43ef075021209e720a4a51592c40"
+  },
+  {
+    "sourcePage": 46,
+    "source": "wedo_meganevra_46.jpg",
+    "image": "wedo_meganevra_46.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 46,
+        "confidence": 96.929832,
+        "x": 21,
+        "y": 274,
+        "height": 48
+      }
+    ],
+    "sha256": "cf90d3ab01c01fde24cf575e3146e1731b4d03221736f0e09e9c0de69605d65e"
+  },
+  {
+    "sourcePage": 47,
+    "source": "wedo_meganevra_47.jpg",
+    "image": "wedo_meganevra_47.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 47,
+        "confidence": 96.74926,
+        "x": 21,
+        "y": 392,
+        "height": 46
+      }
+    ],
+    "sha256": "12de35ab273fbde85eb7b1f84ddce898d770f845a6554a2e08d6df261513af77"
+  },
+  {
+    "sourcePage": 48,
+    "source": "wedo_meganevra_48.jpg",
+    "image": "wedo_meganevra_48.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 48,
+        "confidence": 96.492203,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "c33e1f36c687908d350c97f3a92356e0e98d1fb5729ff2f7039c14f35769ec37"
+  },
+  {
+    "sourcePage": 49,
+    "source": "wedo_meganevra_49.jpg",
+    "image": "wedo_meganevra_49.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "ec7c5ffa4dbb0ac091082e6ad25c5f1242a6c5448de71e9ae3d5fa96a5ab724e"
+  },
+  {
+    "sourcePage": 50,
+    "source": "wedo_meganevra_50.jpg",
+    "image": "wedo_meganevra_50.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "eb8ad41fbb4ec6a56f8838d189ff06cb93b9cb277470ea779666bf04a52aebd6"
+  },
+  {
+    "sourcePage": 51,
+    "source": "wedo_meganevra_51.jpg",
+    "image": "wedo_meganevra_51.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 51,
+        "confidence": 96.09993,
+        "x": 21,
+        "y": 339,
+        "height": 47
+      }
+    ],
+    "sha256": "6753e9a3486c7d65d2984d796ffe8e25ab6854521aaca876ceaaa9e2c8115657"
+  },
+  {
+    "sourcePage": 52,
+    "source": "wedo_meganevra_52.jpg",
+    "image": "wedo_meganevra_52.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 52,
+        "confidence": 96.66272,
+        "x": 21,
+        "y": 303,
+        "height": 48
+      }
+    ],
+    "sha256": "b7eb5a5d6f0a41ce81fb2a6092dbe179bc3fd8a7b3cb449a3860ac365dd41653"
+  },
+  {
+    "sourcePage": 53,
+    "source": "wedo_meganevra_53.jpg",
+    "image": "wedo_meganevra_53.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 53,
+        "confidence": 96.953323,
+        "x": 21,
+        "y": 292,
+        "height": 48
+      }
+    ],
+    "sha256": "6ce9fc0d6fb3a4e4b801608add7a227bbd80f91b29df1e69b281206349bda8a1"
+  },
+  {
+    "sourcePage": 54,
+    "source": "wedo_meganevra_54.jpg",
+    "image": "wedo_meganevra_54.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 54,
+        "confidence": 96.095863,
+        "x": 21,
+        "y": 337,
+        "height": 47
+      }
+    ],
+    "sha256": "4ead639e4d7119dd5e2d8afd3214c58917a7a43ddd78e0a73fb1787948ed8425"
+  },
+  {
+    "sourcePage": 55,
+    "source": "wedo_meganevra_55.jpg",
+    "image": "wedo_meganevra_55.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "b6255d6bf7f40b06ecb2f7b72156979f31b6c5318d37d682807d75b243f7f0ad"
+  },
+  {
+    "sourcePage": 56,
+    "source": "wedo_meganevra_56.jpg",
+    "image": "wedo_meganevra_56.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 56,
+        "confidence": 96.889336,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "6eb3d4f8b478cf102e48c654380bbab41768d504f15074a53524b0064bdf3265"
+  },
+  {
+    "sourcePage": 57,
+    "source": "wedo_meganevra_57.jpg",
+    "image": "wedo_meganevra_57.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 57,
+        "confidence": 95.858772,
+        "x": 21,
+        "y": 272,
+        "height": 47
+      }
+    ],
+    "sha256": "e5d4d8f4afd2a3a8bef7e2c906af0be1be48cd247c1ca266ef8d9e6dddda3fcc"
+  },
+  {
+    "sourcePage": 58,
+    "source": "wedo_meganevra_58.jpg",
+    "image": "wedo_meganevra_58.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 58,
+        "confidence": 96.650696,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "500d9b8652789521015aa00d8157609edc858e76ff5645dd0b1601a3e2d00b75"
+  },
+  {
+    "sourcePage": 59,
+    "source": "wedo_meganevra_59.jpg",
+    "image": "wedo_meganevra_59.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 59,
+        "confidence": 96.769417,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "95ffb8168c11b00a908b3ad077e3e6b7d6384829e78dabc2854fc2b95677c27f"
+  },
+  {
+    "sourcePage": 60,
+    "source": "wedo_meganevra_60.jpg",
+    "image": "wedo_meganevra_60.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c85d16b1c748570381f0eb5fddf897ccdd45a6d678ef8e1805b48d9a22768008"
+  },
+  {
+    "sourcePage": 61,
+    "source": "wedo_meganevra_61.jpg",
+    "image": "wedo_meganevra_61.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 61,
+        "confidence": 95.789413,
+        "x": 22,
+        "y": 310,
+        "height": 48
+      }
+    ],
+    "sha256": "03f857e7a2433f1c1361137b9c605733ce1ff9fb68e9f4b3b75516a4c4ec716d"
+  },
+  {
+    "sourcePage": 62,
+    "source": "wedo_meganevra_62.jpg",
+    "image": "wedo_meganevra_62.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 62,
+        "confidence": 96.028839,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "7ae3d7c07dcb53ec1babf7c25eb902b7f65f3568dd89f3d6891f20f8ca63bbc9"
+  },
+  {
+    "sourcePage": 63,
+    "source": "wedo_meganevra_63.jpg",
+    "image": "wedo_meganevra_63.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "8f8dbec5f22fa390152f2e2cf71afd8a47b7b24b92a9eabb44b0c36eb405c4ba"
+  },
+  {
+    "sourcePage": 64,
+    "source": "wedo_meganevra_64.jpg",
+    "image": "wedo_meganevra_64.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "d31eb98e057be372dcf9a07fc7276c8c339cf67bf9d2876878af67b2d4aa2ef7"
+  },
+  {
+    "sourcePage": 65,
+    "source": "wedo_meganevra_65.jpg",
+    "image": "wedo_meganevra_65.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "fe7a1612f52f7884f7f3f63896c2c4befd70f1bfe8874d8d52a083230653999b"
+  },
+  {
+    "sourcePage": 66,
+    "source": "wedo_meganevra_66.jpg",
+    "image": "wedo_meganevra_66.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 66,
+        "confidence": 96.910271,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "a2fd8014c4febc4f94d23c9431b27e3b1011a98501930bcf9e0271b5de439698"
+  },
+  {
+    "sourcePage": 67,
+    "source": "wedo_meganevra_67.jpg",
+    "image": "wedo_meganevra_67.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "05d3b78d0a7a51a85e26a9a1059e6bca6564a94bf126a33f0cab593a56c37f12"
+  },
+  {
+    "sourcePage": 68,
+    "source": "wedo_meganevra_68.jpg",
+    "image": "wedo_meganevra_68.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 67,
+        "confidence": 96.9851,
+        "x": 22,
+        "y": 301,
+        "height": 49
+      }
+    ],
+    "sha256": "53f9d75d4afe22fa1db58900855e40c368c7e1a4c6a215e30cab8de73370120e"
+  },
+  {
+    "sourcePage": 69,
+    "source": "wedo_meganevra_69.jpg",
+    "image": "wedo_meganevra_69.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 68,
+        "confidence": 96.967285,
+        "x": 22,
+        "y": 312,
+        "height": 49
+      }
+    ],
+    "sha256": "067d039912da1aca5600ace4bb6a7a804c2b63ef3c60b21802d37d41e8a0a124"
+  },
+  {
+    "sourcePage": 70,
+    "source": "wedo_meganevra_70.jpg",
+    "image": "wedo_meganevra_70.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 69,
+        "confidence": 96.978195,
+        "x": 22,
+        "y": 312,
+        "height": 49
+      }
+    ],
+    "sha256": "921e4ebf69c56a4a227f0f7c1283886a2bfc31cc25dbbcc953cfd8d75071f6f1"
+  },
+  {
+    "sourcePage": 71,
+    "source": "wedo_meganevra_71.jpg",
+    "image": "wedo_meganevra_71.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 70,
+        "confidence": 96.415268,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "9faa7e7a10e33f368bab92c32d018555b28d430a3bd1ac9aa5cff1c42bdb57e1"
+  },
+  {
+    "sourcePage": 72,
+    "source": "wedo_meganevra_72.jpg",
+    "image": "wedo_meganevra_72.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "68eec9a7378452273a482a318298365290a3fea8200da900bf41b3084b7bcc6d"
+  },
+  {
+    "sourcePage": 73,
+    "source": "wedo_meganevra_73.jpg",
+    "image": "wedo_meganevra_73.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 72,
+        "confidence": 95.963364,
+        "x": 21,
+        "y": 312,
+        "height": 48
+      }
+    ],
+    "sha256": "d63039d9339461d1d2cd6eb396a0214e805bb4f30a238929399c7c299d72a505"
+  },
+  {
+    "sourcePage": 74,
+    "source": "wedo_meganevra_74.jpg",
+    "image": "wedo_meganevra_74.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 73,
+        "confidence": 96.013786,
+        "x": 22,
+        "y": 318,
+        "height": 48
+      }
+    ],
+    "sha256": "8bd7c4ce98c457812245a55441d89303a5cbb9f22eb0e8564babd8869235bf76"
+  },
+  {
+    "sourcePage": 75,
+    "source": "wedo_meganevra_75.jpg",
+    "image": "wedo_meganevra_75.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 74,
+        "confidence": 93.260208,
+        "x": 21,
+        "y": 319,
+        "height": 46
+      }
+    ],
+    "sha256": "240a26f10a0eec4ff67c6615b233a131db386cc2b2d69a1fdf46dde168fc77cc"
+  },
+  {
+    "sourcePage": 76,
+    "source": "wedo_meganevra_76.jpg",
+    "image": "wedo_meganevra_76.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 15,
+        "confidence": 83.259552,
+        "x": 21,
+        "y": 276,
+        "height": 47
+      }
+    ],
+    "sha256": "12923e6669120cad58a26886b7d0286790978eb9b0fc0a658458cc74fdf20f21"
+  },
+  {
+    "sourcePage": 77,
+    "source": "wedo_meganevra_77.jpg",
+    "image": "wedo_meganevra_77.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 76,
+        "confidence": 96.649269,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "79eb59bc73bfc80ec148b08efcf56a789c22183360a782b3b7e79b4eb24d8544"
+  },
+  {
+    "sourcePage": 78,
+    "source": "wedo_meganevra_78.jpg",
+    "image": "wedo_meganevra_78.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c0a51755fdca717a13e8418eee3e2d89fd28348c74e6778ba011b766863a89ad"
+  },
+  {
+    "sourcePage": 79,
+    "source": "wedo_meganevra_79.jpg",
+    "image": "wedo_meganevra_79.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 78,
+        "confidence": 96.147713,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "b0719426c8d80a2ce18ea673d85c4915f4bbb811c8059cc56885c0622a0443c4"
+  },
+  {
+    "sourcePage": 80,
+    "source": "wedo_meganevra_80.jpg",
+    "image": "wedo_meganevra_80.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "2c6260d65638f9b80ded6f9614ee8615501941a7d4c65d994125c67c2156e907"
+  },
+  {
+    "sourcePage": 81,
+    "source": "wedo_meganevra_81.jpg",
+    "image": "wedo_meganevra_81.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 80,
+        "confidence": 95.988342,
+        "x": 21,
+        "y": 323,
+        "height": 49
+      }
+    ],
+    "sha256": "d4ff9e80a930bb305ee1235ba2cb5bfe375f7c2429c2d4ce82b2fa6068de42d8"
+  },
+  {
+    "sourcePage": 82,
+    "source": "wedo_meganevra_82.jpg",
+    "image": "wedo_meganevra_82.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 81,
+        "confidence": 95.177765,
+        "x": 21,
+        "y": 323,
+        "height": 49
+      }
+    ],
+    "sha256": "a537fa1b5046edba4c5f2d739fc1fe15da08f3fe8b7abef6a4636ac91bbee0f8"
+  },
+  {
+    "sourcePage": 83,
+    "source": "wedo_meganevra_83.jpg",
+    "image": "wedo_meganevra_83.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 82,
+        "confidence": 56.725868,
+        "x": 21,
+        "y": 285,
+        "height": 48
+      }
+    ],
+    "sha256": "3c00b19c4c91337fdba0627c941c0ab8ae88fcd93da6a20b7c70ccd2282eea1f"
+  },
+  {
+    "sourcePage": 84,
+    "source": "wedo_meganevra_84.jpg",
+    "image": "wedo_meganevra_84.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "0cb56d55bd68d83300777fe42801e6d8a0076a452f0fd94b82b35e28583bb624"
+  },
+  {
+    "sourcePage": 85,
+    "source": "wedo_meganevra_85.jpg",
+    "image": "wedo_meganevra_85.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c1c020276bc994a4f7fe85aabf82b8d0fa8c95170dcdd5668fd8f65f1a7a30b7"
+  },
+  {
+    "sourcePage": 86,
+    "source": "wedo_meganevra_86.jpg",
+    "image": "wedo_meganevra_86.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "2813c839fb1e9905ef59a1ae5510adc629eb08cee1d7bc6896c7c78f32ea338d"
+  },
+  {
+    "sourcePage": 87,
+    "source": "wedo_meganevra_87.jpg",
+    "image": "wedo_meganevra_87.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 86,
+        "confidence": 91.211273,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "ca888b53a9987adcbe57d0f1854dcbaea1312cb657d3e64b538e26e2385a4c9a"
+  },
+  {
+    "sourcePage": 88,
+    "source": "wedo_meganevra_88.jpg",
+    "image": "wedo_meganevra_88.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 87,
+        "confidence": 95.738121,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "bbec877fbf82142b9c8dc9a4e70f57497d3ad12a2603b62b0baca9533dd8cab9"
+  },
+  {
+    "sourcePage": 89,
+    "source": "wedo_meganevra_89.jpg",
+    "image": "wedo_meganevra_89.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 88,
+        "confidence": 96.032562,
+        "x": 21,
+        "y": 334,
+        "height": 48
+      }
+    ],
+    "sha256": "36255f856efdcdf772b428edc4044ea761a2d3e2d99e3330dc56d591c5ca1c27"
+  },
+  {
+    "sourcePage": 90,
+    "source": "wedo_meganevra_90.jpg",
+    "image": "wedo_meganevra_90.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 89,
+        "confidence": 93.613815,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "aecd4c1b7b6cffc812f363c94ebf1a44683e36d69cf88dcd57457cf3013c2091"
+  },
+  {
+    "sourcePage": 91,
+    "source": "wedo_meganevra_91.jpg",
+    "image": "wedo_meganevra_91.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "1483def5b257526341693da54a371b7233e3b2ad08f8c466ee023013877b950f"
+  },
+  {
+    "sourcePage": 92,
+    "source": "wedo_meganevra_92.jpg",
+    "image": "wedo_meganevra_92.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 90,
+        "confidence": 96.575867,
+        "x": 21,
+        "y": 366,
+        "height": 48
+      }
+    ],
+    "sha256": "b6964373b6d8af1528b88496acf82e761e95eaf78da17c99517295130820fce8"
+  },
+  {
+    "sourcePage": 93,
+    "source": "wedo_meganevra_93.jpg",
+    "image": "wedo_meganevra_93.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 91,
+        "confidence": 96.801346,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "0b15d0f6fb90b3c43d50765e6df5b2a5f78ae23e0b2476155086c298b74f14ca"
+  },
+  {
+    "sourcePage": 94,
+    "source": "wedo_meganevra_94.jpg",
+    "image": "wedo_meganevra_94.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 92,
+        "confidence": 96.439949,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "7ce5f1388d5cc25559fb882b2e39e67a76beceba2ee8d91f853a89fb3a1b4759"
+  },
+  {
+    "sourcePage": 95,
+    "source": "wedo_meganevra_95.jpg",
+    "image": "wedo_meganevra_95.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "d5de33e460a21902b2d6a394963e0a7d2df442282002644af55fb736ad2dbc53"
+  },
+  {
+    "sourcePage": 96,
+    "source": "wedo_meganevra_96.jpg",
+    "image": "wedo_meganevra_96.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 93,
+        "confidence": 96.904732,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "8ebc71cdff44c3efee42282e0eebaefa882fe1d1f06f065ad1d0a648df5615d5"
+  },
+  {
+    "sourcePage": 97,
+    "source": "wedo_meganevra_97.jpg",
+    "image": "wedo_meganevra_97.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 61.715282,
+        "x": 23,
+        "y": 131,
+        "height": 224
+      }
+    ],
+    "sha256": "0cd50651600a498ce2a8deb548ae03e279e23f0293bcae2952be40b927739cc1"
+  },
+  {
+    "sourcePage": 98,
+    "source": "wedo_meganevra_98.jpg",
+    "image": "wedo_meganevra_98.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 95,
+        "confidence": 96.191422,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "45a0082bcc899e69966a8461a86cdb377887480d3dad57f72b9245fc2bb8f3b5"
+  },
+  {
+    "sourcePage": 99,
+    "source": "wedo_meganevra_99.jpg",
+    "image": "wedo_meganevra_99.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 96,
+        "confidence": 96.795189,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "7d6529ac84307281c6b75caaa55fa02fb1103d347ab705c67d8e6f551fb2f03e"
+  }
+]

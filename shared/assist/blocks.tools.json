@@ -1,0 +1,149 @@
+{
+  "module": "blocks",
+  "version": 1,
+  "tools": [
+    {
+      "name": "set_field",
+      "description": "Поменять значение поля у существующего кубика: скорость, секунды, направление, наклон, цвет, порт мотора. Самое частое действие.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "block": {
+            "type": "string",
+            "description": "id блока из снимка"
+          },
+          "field": {
+            "type": "string",
+            "description": "имя поля из каталога, например SPEED, SECONDS, DIRECTION, PORT"
+          },
+          "value": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "новое значение: число для числовых полей, ключ варианта для списков (FORWARD, ON, NEAR, PRESSED, A...)"
+          }
+        },
+        "required": [
+          "block",
+          "field",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "insert_after",
+      "description": "Вставить новый блок сразу после указанного, в ту же цепочку. Всё, что шло следом, сдвигается вниз.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "block": {
+            "type": "string",
+            "description": "id блока, после которого вставить"
+          },
+          "type": {
+            "type": "string",
+            "description": "тип нового блока из каталога, например robolab_wait"
+          },
+          "fields": {
+            "type": "object",
+            "description": "значения полей нового блока, например {\"SECONDS\": 2}",
+            "additionalProperties": {
+              "type": [
+                "number",
+                "string"
+              ]
+            }
+          }
+        },
+        "required": [
+          "block",
+          "type"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "insert_into",
+      "description": "Положить новый кубик первым внутрь кубика с телом: «повторить», «всегда», «если наклон», «если близко», «если нажали», «если видит цвет».",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "block": {
+            "type": "string",
+            "description": "id блока-контейнера"
+          },
+          "type": {
+            "type": "string",
+            "description": "тип нового блока из каталога"
+          },
+          "fields": {
+            "type": "object",
+            "description": "значения полей нового блока",
+            "additionalProperties": {
+              "type": [
+                "number",
+                "string"
+              ]
+            }
+          }
+        },
+        "required": [
+          "block",
+          "type"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "wrap_in",
+      "description": "Обернуть кубик в новый кубик с телом: например, положить «если близко» внутрь «всегда». Оборачивается только этот кубик; всё, что было под ним, остаётся снаружи, под обёрткой.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "block": {
+            "type": "string",
+            "description": "id блока, который обернуть"
+          },
+          "type": {
+            "type": "string",
+            "description": "тип обёртки: robolab_forever, robolab_repeat, robolab_if_tilt, robolab_if_distance, robolab_if_force, robolab_if_color"
+          },
+          "fields": {
+            "type": "object",
+            "description": "значения полей обёртки, например {\"TIMES\": 4}",
+            "additionalProperties": {
+              "type": [
+                "number",
+                "string"
+              ]
+            }
+          }
+        },
+        "required": [
+          "block",
+          "type"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "remove_block",
+      "description": "Убрать один кубик. Кубики под ним подтягиваются на его место; содержимое его тела, если было, тоже.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "block": {
+            "type": "string",
+            "description": "id блока, который убрать"
+          }
+        },
+        "required": [
+          "block"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

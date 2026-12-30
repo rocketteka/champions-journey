@@ -1,0 +1,3 @@
+# Packed LDraw library exports retain their original mixed line endings and
+# publication hashes. Review/edit the source .ldr models instead.
+public/models/*.mpd -text -diff linguist-generated=true

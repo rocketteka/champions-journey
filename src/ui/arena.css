@@ -1,0 +1,841 @@
+/*
+ * Арена: ребёнок собирает мозг робота из правил и смотрит заезд.
+ *
+ * Токены и общие контролы (`.btn`, `.icon-btn`, `.card`, `.pill`, `.nav`) —
+ * из theme.css («Вершина», docs/DESIGN-SYSTEM.md); здесь только своё. Цвета
+ * плиток блоков (датчик / мотор / всегда) тоже живут в theme.css — это язык
+ * всей категории, и он один на арену, лобби и кабинет организатора.
+ *
+ * Три вещи задают всю страницу:
+ *
+ * 1. Две карточки на небе: слева мозг, справа заезд. Мозг — текст, поэтому
+ *    его ширина в пикселях: строке правила нужна одна и та же длина на любом
+ *    мониторе. Заезд — во всё остальное. На телефоне столбик, и заезд
+ *    наверху: смотреть важнее, чем править, а править можно и прокрутив вниз.
+ * 2. Плитки трёх цветов, по роду блока: синие — датчики («когда»),
+ *    оранжевые — моторы («делай»), фиолетовые — «всегда». Цвет говорит то
+ *    же, что подпись, и раньше неё. Зелёного среди них нет: зелёный на
+ *    странице один — «Поехали» (в разборе его сменяет «Ещё раз», и «Поехали»
+ *    в этот момент закрыт разбором).
+ * 3. Ничего интерактивного меньше 56 пикселей, «Поехали» и плитки в листе
+ *    выбора — 76. Рамка 3 и ступенька 5 — у всего, что нажимается.
+ */
+
+/* ─────────────────────────────────────────────────────────────── раскладка */
+
+/* Бип живёт в углу всей страницы, поэтому у `#arena` своя система координат. */
+#arena {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: 12px;
+  padding: 0 12px 12px;
+  overflow: hidden;
+}
+#arena .assist-fab { right: 20px; bottom: 22px; }
+#arena .assist-panel { right: 16px; bottom: 116px; }
+
+/*
+ * Карточка мозга. 560 — палитра столбиком плюс место под правило с
+ * действиями; сцене справа при этом всё ещё просторно. С рейлом навигации
+ * (100px) на планшете лёжа (1024) 560 уже не помещается, поэтому ниже 1200
+ * колонка ужимается до 500: сцена остаётся самым большим на экране.
+ * Кому тесно, тот тянет границу `#split`: тогда ширина приходит переменной
+ * `--left-w` из src/arena/layout.ts, а эти числа — только по умолчанию.
+ */
+#left {
+  position: relative;
+  width: var(--left-w, 560px);
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-tile);
+  box-shadow: 0 var(--lift) 0 var(--line);
+}
+@media (max-width: 1199px) {
+  #left { width: var(--left-w, 500px); }
+}
+
+#right {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  gap: 12px;
+  padding: 0 0 4px;
+}
+
+/* ─────────────────────────────────────────────────── граница и окошко */
+
+/*
+ * Три раскладки на широком экране (src/arena/layout.ts), одна разметка:
+ *
+ * - `mode-dock` — как всегда, две карточки рядом; между ними граница
+ *   `#split`, за которую тянут. Видимая ручка — пилюля посередине, как
+ *   ручка листа; полоса захвата — вся высота и 24 пикселя в ширину.
+ * - `mode-float` — сцена отстёгнута в окошко поверх мозга: та же колонка
+ *   `#right`, только `position: fixed`, со своей шапкой и уголком. Мозг
+ *   занимает всю ширину.
+ * - `mode-hidden` — сцены нет, в углу одна кнопка «Показать заезд».
+ *
+ * На телефоне (столбик) всего этого нет: граница спрятана, окошко не
+ * отстёгивается, и классы режимов ни на что не влияют.
+ */
+#split {
+  display: none;
+  flex: 0 0 24px;
+  align-self: stretch;
+  position: relative;
+  cursor: col-resize;
+  touch-action: none;
+  border-radius: 12px;
+  outline: none;
+}
+#split::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 64px;
+  transform: translate(-50%, -50%);
+  border-radius: var(--r-pill);
+  background: var(--line-strong);
+  transition: background 0.15s, transform 0.15s;
+}
+#split:hover::before,
+#split:focus-visible::before,
+#arena.dragging #split::before { background: var(--act); transform: translate(-50%, -50%) scaleX(1.6); }
+#split:focus-visible { box-shadow: inset 0 0 0 3px var(--act-soft-2); }
+
+/* Пока тянут, ни холст, ни сцена событий не получают: указатель захвачен ручкой, а это страховка. */
+#arena.dragging, #arena.moving { user-select: none; }
+#arena.dragging { cursor: col-resize; }
+#arena.moving { cursor: grabbing; }
+#arena.dragging #editor, #arena.dragging #stage canvas, #arena.moving #editor, #arena.moving #stage canvas { pointer-events: none; }
+
+/* Кнопка «в окошко» — в углу сцены, над холстом и над облачком робота. */
+#stage-tools {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 3;
+  display: flex;
+  gap: 8px;
+}
+
+/* Шапка окошка и уголок — только в окошке. */
+#float-head { display: none; }
+#float-size { display: none; }
+#show-stage { display: none; }
+
+@media (min-width: 861px) {
+  #arena.mode-dock { gap: 0; }
+  #arena.mode-dock #split { display: block; }
+
+  #arena.mode-float #left, #arena.mode-hidden #left { width: auto; flex: 1; }
+
+  #arena.mode-float #right {
+    position: fixed;
+    left: var(--float-x, auto);
+    top: var(--float-y, 80px);
+    width: var(--float-w, 400px);
+    height: auto;
+    min-height: 0;
+    z-index: 30;
+    padding: 4px 8px 10px;
+    gap: 8px;
+    overflow: visible;
+    background: var(--panel);
+    border: var(--bw) solid var(--line-strong);
+    border-radius: var(--r-tile);
+    box-shadow: var(--shadow-lift);
+  }
+  #arena.mode-float #float-head {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 0 2px 6px;
+    cursor: grab;
+    touch-action: none;
+  }
+  #arena.mode-float #float-head b { flex: 1; font-size: var(--fs-md); font-weight: 900; letter-spacing: -0.01em; }
+  #float-grip { display: inline-flex; color: var(--muted); }
+  #float-grip svg { width: 26px; height: 26px; }
+  #arena.mode-float #float-size {
+    display: block;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 44px;
+    height: 44px;
+    cursor: nwse-resize;
+    touch-action: none;
+    z-index: 2;
+  }
+  #arena.mode-float #float-size::after {
+    content: "";
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    width: 16px;
+    height: 16px;
+    border-right: 4px solid var(--line-strong);
+    border-bottom: 4px solid var(--line-strong);
+    border-radius: 0 0 6px 0;
+  }
+  #arena.mode-float #float-size:hover::after { border-color: var(--act); }
+  #arena.mode-float #stage-tools { display: none; }
+  #arena.mode-float #stage {
+    flex: none;
+    min-height: 0;
+    height: calc(var(--float-w, 400px) * 0.66);
+    border-radius: var(--r-card);
+  }
+  #arena.mode-float #playbar { padding-bottom: 0; padding-right: 36px; }
+  #arena.mode-float .score-cell { padding: 0 10px; font-size: var(--fs-sm); gap: 6px; }
+  #arena.mode-float .score-cell.name b { display: none; }
+  #arena.mode-float #reroll span { display: none; }
+  #arena.mode-float #reroll { margin-left: 0; }
+
+  /* Мозг во всю ширину: разбор и «Поехали» шире карточки не растут, иначе
+     кнопка в полтора метра и заголовок у одного края, кнопки у другого. */
+  #arena.mode-float #debrief, #arena.mode-hidden #debrief {
+    right: auto;
+    width: min(760px, max(420px, calc(100% - var(--float-w, 400px) - 40px)));
+    border-right: var(--bw) solid var(--line);
+    border-radius: calc(var(--r-tile) - var(--bw)) 0 0 calc(var(--r-tile) - var(--bw));
+  }
+  #arena.mode-hidden #debrief { width: min(760px, 100%); }
+  #arena.mode-float #go-row, #arena.mode-hidden #go-row { grid-template-columns: minmax(0, 620px) auto; justify-content: center; }
+  #arena.mode-float #tracks .chip, #arena.mode-hidden #tracks .chip { flex: 0 1 280px; }
+
+  /* Сцена спрятана: одна кнопка рядом с Бипом, чтобы вернуть её. */
+  #arena.mode-hidden #show-stage { display: inline-flex; position: absolute; right: 112px; bottom: 34px; z-index: 5; }
+}
+
+@media (max-width: 860px) {
+  #stage-tools { display: none; }
+}
+
+/* ───────────────────────────────────────────────────────────────── фишки */
+
+/*
+ * Фишка: трасса, шасси, наклейка, неделя в лиге. Кнопка с иконкой и словом,
+ * 56 в высоту, рамка 3 и ступенька 5 — та же вещь, что `.btn`, только
+ * компактнее. Выбранная — мягко-зелёная с зелёной рамкой, как `.btn.soft`
+ * и `.icon-btn.on` в теме: это «выбрано», а не «жми» — «жми» здесь только
+ * «Поехали».
+ */
+.chip {
+  --btn-bg: var(--panel);
+  --btn-line: var(--line-strong);
+  --btn-fg: var(--text);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 56px;
+  padding: 0 16px;
+  border-radius: var(--r-btn);
+  border: var(--bw) solid var(--btn-line);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-size: var(--fs-sm);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  box-shadow: 0 var(--lift) 0 var(--btn-line);
+  transform: translateY(0);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, background 0.15s, border-color 0.15s;
+}
+.chip svg { width: 24px; height: 24px; flex-shrink: 0; }
+.chip:hover:not(:disabled) { filter: brightness(1.04); }
+.chip:active:not(:disabled) { transform: translateY(var(--lift)); box-shadow: 0 0 0 var(--btn-line); }
+.chip:disabled { opacity: 0.45; }
+.chip.on { --btn-bg: var(--act-soft); --btn-line: var(--act); --btn-fg: var(--act-deep); }
+
+#tracks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 12px 0;
+  flex-shrink: 0;
+}
+/* Фишки по три в ряд, лишние переносятся: турниров может быть несколько
+   разом, и четыре фишки в одну строку не читались. Название в две строки,
+   а не с многоточием: «Звёздная тр…» ребёнку ни о чём. */
+#tracks .chip { flex: 1 1 calc(33.333% - 6px); min-width: 0; justify-content: center; padding: 0 10px; gap: 6px; }
+#tracks .chip span { min-width: 0; text-align: left; }
+/* Песочница — одна фишка на все три трассы; какая выбрана, видно по подписи. */
+#tracks .chip.sandbox svg { color: var(--muted); }
+#tracks .chip.sandbox.on svg { color: var(--act-deep); }
+/* Кубок турнира — жёлтый: кубки, как и звёзды, — награда, им можно. */
+#tracks .chip.league svg { color: var(--star); }
+/* Автошкола — дверь на другую страницу: ссылка в форме фишки, цвет места арены. */
+a.chip { text-decoration: none; }
+#tracks .chip.school svg { color: var(--place-arena); }
+
+/* Лист «первый раз на арене?»: крупный Бип, фраза и две кнопки столбиком. */
+.welcome { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.welcome-art { width: 150px; height: 150px; }
+.welcome .lead { max-width: 440px; }
+.sheet-body .btn.huge + .btn.huge { margin-top: 10px; }
+
+/* ─────────────────────────────────────────────────────────────────── мозг */
+
+#editor {
+  flex: 1;
+  /* Ниже этого мозг не читается; на низком экране колонка прокрутится сама. */
+  min-height: 320px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 12px;
+  /*
+   * Свой контекст наложения — чтобы слои Blockly остались внутри мозга.
+   *
+   * Blockly раздаёт своим частям z-index сам: палитре 20, её полосе
+   * прокрутки — 30. Без изоляции эти числа встают в один ряд с нашими, и
+   * полоса прокрутки палитры (тонкая синяя пилюля) рисуется поверх карточки
+   * разбора, которая лежит на всём мозге. Поднимать разбор до 31 —
+   * соревнование, в котором следующая версия Blockly выиграет: изоляция
+   * закрывает вопрос целиком, а порядок частей внутри мозга не меняет.
+   */
+  isolation: isolate;
+}
+/* Холст Blockly — «колодец» внутри карточки: свой фон (--panel-2 задаёт тема
+   Blockly в blockly-brain.ts), рамка и скругление под карточку. Отступы
+   снаружи, а не внутри: Blockly меряет коробку сам, и внутренний отступ
+   сбивал бы ему пиксели. */
+#editor.brain-blockly {
+  margin: 12px;
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-card);
+}
+.editor-wait { margin: 24px 12px; color: var(--muted); font-size: var(--fs-md); font-weight: 700; text-align: center; }
+
+/*
+ * Правило — карточка внутри карточки. Два состояния — те же, что у блоков
+ * на холсте (arena-blockly.css): рулит роботом прямо сейчас — зелёная рамка
+ * и кольцо; за весь заезд не пригодилось — блёклое.
+ */
+.rule {
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--panel-2);
+  padding: 10px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.15s, box-shadow 0.15s, opacity 0.2s, filter 0.2s;
+}
+.rule.on { border-color: var(--act); box-shadow: 0 0 0 4px var(--act-soft); }
+.rule.never { opacity: 0.42; filter: grayscale(0.7); }
+
+.rule-no {
+  width: 28px;
+  align-self: center;
+  text-align: center;
+  font-size: var(--fs-sm);
+  font-weight: 900;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+.rule-arrow {
+  align-self: center;
+  color: var(--muted);
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+.rule-arrow svg { width: 20px; height: 20px; }
+
+/*
+ * Плитка блока. Иконка слева крупно, подпись справа в две строки — подпись
+ * для читающих, иконка и цвет для всех. Минимум 56 в высоту, ширина делится
+ * поровну между «когда» и «делай». Цвет плитки — по роду блока, и рамка со
+ * ступенькой того же цвета: плитка выглядит вещью, которую можно взять.
+ */
+.tile {
+  --tile-bg: var(--panel);
+  --tile-line: var(--line-strong);
+  flex: 1;
+  min-width: 0;
+  min-height: 56px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: var(--r-btn);
+  border: var(--bw) solid var(--tile-line);
+  background: var(--tile-bg);
+  color: var(--text);
+  text-align: left;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.15;
+  box-shadow: 0 var(--lift) 0 var(--tile-line);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+}
+button.tile:active { transform: translateY(var(--lift)); box-shadow: 0 0 0 var(--tile-line); }
+.tile-icon { width: 30px; height: 30px; flex-shrink: 0; display: grid; place-items: center; }
+.tile-icon svg { width: 26px; height: 26px; }
+/* Рвать слово можно только когда оно целиком не влезает в строку:
+   «повернут-ь» нечитаемо даже для читающего. */
+.tile-text { min-width: 0; overflow-wrap: break-word; }
+
+.tile.sense { --tile-bg: var(--tile-sense-bg); --tile-line: var(--tile-sense-line); }
+.tile.motor { --tile-bg: var(--tile-motor-bg); --tile-line: var(--tile-motor-line); }
+.tile.always { --tile-bg: var(--tile-always-bg); --tile-line: var(--tile-always-line); }
+/* Управление в списке «только посмотреть»: та же фиолетовая, что у «всегда»; текст может быть длинным. */
+.tile.control { --tile-bg: var(--tile-always-bg); --tile-line: var(--tile-always-line); white-space: normal; }
+
+/* Чужой мозг в лобби и мозг бота: те же плитки, только не кнопки. Действия —
+   столбиком под «когда», как на холсте: стрелка ведёт к первому, остальные под ним. */
+.peek-rules { display: flex; flex-direction: column; gap: 10px; margin: 10px 0 14px; }
+.peek-rule { display: flex; align-items: flex-start; gap: 6px; }
+.peek-rule .tile { cursor: default; }
+.peek-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
+
+/* Сетка плиток в листе выбора: трассы песочницы. */
+.sheet-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+/* Трасса в листе песочницы: та же фишка, но 76 — это главный выбор листа. */
+.chip.track.big {
+  min-height: 76px;
+  width: 100%;
+  font-size: var(--fs-md);
+  justify-content: flex-start;
+  padding: 0 18px;
+  gap: 12px;
+  border-radius: var(--r-card);
+  box-shadow: 0 var(--lift-big) 0 var(--btn-line);
+}
+.chip.track.big svg { width: 32px; height: 32px; }
+.chip.track.big:active:not(:disabled) { transform: translateY(var(--lift-big)); }
+
+/* ─────────────────────────────────────────────────────────────────── лига */
+
+/*
+ * Полоса лиги над «Поехали»: неделя, срок, моя попытка. Не зелёная — зелёная
+ * тут одна. Судья в очереди — обычный цвет; задерживается — тёплый жёлтый
+ * «пауза», как подсказка Бипа (не из-за тебя); посчитал — зелёная рамка,
+ * как у пройденного.
+ */
+#league-bar {
+  flex-shrink: 0;
+  margin: 0 12px 12px;
+  padding: 12px 14px;
+  border-radius: var(--r-card);
+  border: var(--bw) solid var(--line);
+  background: var(--panel-2);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: var(--fs-sm);
+  font-weight: 800;
+}
+#league-bar .lb-head { display: flex; align-items: center; gap: 8px; }
+#league-bar .lb-head svg { width: 22px; height: 22px; color: var(--star); flex-shrink: 0; }
+#league-bar .lb-title { flex: 1; min-width: 0; font-size: var(--fs-md); font-weight: 900; letter-spacing: -0.01em; }
+#league-bar .lb-state { color: var(--muted); font-weight: 700; }
+#league-bar .lb-mine { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+#league-bar .lb-mine > svg { width: 22px; height: 22px; flex-shrink: 0; color: var(--muted); }
+#league-bar .lb-mine b { font-size: var(--fs-lg); font-weight: 900; }
+/* Ссылка в лигу — кнопкой: ничего нажимаемого меньше 56. Компактнее `.btn`, но той же формы. */
+#league-bar .lb-link { margin-left: auto; padding: 0 16px; font-size: var(--fs-sm); }
+#league-bar .lb-link svg { width: 22px; height: 22px; }
+#league-bar.hold { background: var(--hold-soft); border-color: var(--hold-line); }
+#league-bar.hold .lb-mine > svg { color: var(--hold); }
+#league-bar.judged { border-color: var(--act); box-shadow: 0 0 0 4px var(--act-soft); }
+#league-bar.judged .lb-mine > svg { color: var(--act-deep); }
+#league-bar.closed .lb-head, #league-bar.closed .lb-state { opacity: 0.75; }
+#league-bar .spin {
+  width: 20px; height: 20px; border-radius: 50%;
+  border: 3px solid var(--line-strong); border-top-color: var(--hold-line);
+  animation: lb-spin 0.9s linear infinite; flex-shrink: 0;
+}
+@keyframes lb-spin { to { transform: rotate(360deg); } }
+#send.busy { opacity: 0.6; pointer-events: none; }
+
+/* ───────────────────────────────────────────────────────────────── поехали */
+
+/*
+ * Сетка: «Поехали» и ссылка в одной строке, «Отправить» — своей строкой во
+ * всю ширину: три кнопки в одну строку в колонку не помещаются. «Поехали» —
+ * единственная зелёная; «Отправить» — белая, второстепенная: заезд важнее
+ * очереди к судье. Полоса приклеена к низу карточки, чтобы на телефоне
+ * кнопка не уезжала под мозг.
+ */
+#go-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  padding: 12px;
+  border-top: var(--bw) solid var(--line);
+  background: var(--panel);
+  flex-shrink: 0;
+}
+#go { min-width: 0; }
+#send { grid-column: 1 / -1; }
+
+/* ───────────────────────────────────────────────────────────────── разбор */
+
+/*
+ * Ложится на всю карточку мозга, поверх правил и «Поехали»: после заезда
+ * главное действие — «Ещё раз», и второй зелёной кнопки под ним быть не
+ * должно. Бип здесь крупный, пластилиновый: разбор — большой момент.
+ */
+#debrief {
+  position: absolute;
+  inset: 0;
+  /* Выше всего, что лежит в колонке мозга: полосы «Поехали» (4) и самого
+     мозга. Слои Blockly в счёт не идут — они заперты в своём контексте
+     наложения (`isolation` у `#editor` выше). */
+  z-index: 25;
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 14px 14px;
+  /* Скругление карточки минус её рамка: разбор лежит внутри рамки. */
+  border-radius: calc(var(--r-tile) - var(--bw));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  animation: pop-in 0.26s cubic-bezier(0.23, 1, 0.32, 1) backwards;
+}
+
+.debrief-head { display: flex; align-items: center; gap: 12px; }
+.debrief-face { width: 96px; height: 96px; flex-shrink: 0; }
+.debrief-head h3 { flex: 1; margin: 0; font-size: var(--fs-2xl); font-weight: 900; letter-spacing: -0.02em; }
+
+.debrief-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.debrief-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 12px 6px;
+  border-radius: var(--r-card);
+  background: var(--panel-2);
+  border: var(--bw) solid var(--line);
+}
+.debrief-stat svg { width: 24px; height: 24px; color: var(--muted); }
+.debrief-stat b { font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.debrief-stat i { font-style: normal; font-size: var(--fs-xs); color: var(--muted); font-weight: 800; }
+/* Звёзды — единственное жёлтое в разборе; съезды, удары и задания — серые. */
+.debrief-stat.stars svg { color: var(--star); }
+
+.debrief-notes { display: flex; flex-direction: column; gap: 6px; }
+.debrief-notes p { margin: 0; font-size: var(--fs-md); font-weight: 700; }
+.debrief-never { color: var(--muted); }
+
+/* Подсказка Бипа: тёплая карточка, как «пауза» в теме — не ошибка, а совет. */
+.debrief-hint {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-radius: var(--r-card);
+  background: var(--hold-soft);
+  border: var(--bw) solid var(--hold-line);
+}
+.debrief-hint:empty { display: none; }
+.debrief-hint p { margin: 0; font-size: var(--fs-md); font-weight: 700; color: var(--text); }
+.debrief-hint .btn { align-self: flex-start; }
+
+.debrief-actions { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+.debrief-actions .btn { width: 100%; }
+
+/* ─────────────────────────────────────────────────────────────────── счёт */
+
+/*
+ * Табло над сценой: имя (кнопка — открывает «Мой робот»), время, звёзды,
+ * очки. Клетки — наклейки-пилюли; имя — единственная нажимаемая, у неё
+ * рамка потемнее и ступенька.
+ */
+#score {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.score-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 56px;
+  padding: 0 16px;
+  border-radius: var(--r-pill);
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  font-size: var(--fs-md);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.score-cell svg { width: 22px; height: 22px; color: var(--muted); flex-shrink: 0; }
+.score-cell.name { flex: 1; min-width: 0; }
+.score-cell.name b { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+/* Имя — кнопка: тап открывает «Мой робот». Карандаш говорит, что тут можно править. */
+button.score-cell.name {
+  font: inherit;
+  font-weight: 900;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+  border-color: var(--line-strong);
+  box-shadow: 0 4px 0 var(--line-strong);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+}
+button.score-cell.name:active { transform: translateY(4px); box-shadow: none; }
+#score-pen { display: inline-flex; margin-left: auto; color: var(--muted); }
+#score-pen svg { width: 20px; height: 20px; }
+#score-dot { width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0; border: 2px solid rgba(0, 0, 0, 0.18); }
+#score-stars.stars svg { color: var(--star); }
+
+/* ─────────────────────────────────────────────────────────────────── сцена */
+
+/*
+ * Сцена — то, ради чего страница. Растёт во всё свободное место правой
+ * колонки, но не ниже 320: меньше — и карта не читается. Карточка с рамкой
+ * и ступенькой, как всё на небе. Вид из render/ встаёт сюда сам,
+ * `position: relative` нужен облачку над роботом.
+ */
+#stage {
+  position: relative;
+  flex: 1;
+  min-height: 320px;
+  border-radius: var(--r-tile);
+  overflow: hidden;
+  border: var(--bw) solid var(--line);
+  background: var(--panel-2);
+  box-shadow: 0 var(--lift) 0 var(--line);
+}
+#stage canvas { display: block; width: 100%; height: 100%; }
+
+/* ──────────────────────────────────────────────────────────────── пульт */
+
+/* Пульт показа: «в начало», большая «смотреть», скорость. Круги из темы;
+   ×2 подсвечивается как `.icon-btn.on`. Всё не зелёное: заезд уже посчитан. */
+#playbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-shrink: 0;
+  padding-bottom: var(--lift-big);
+}
+#pb-speed { font-size: var(--fs-md); font-weight: 900; }
+#reroll { margin-left: 12px; }
+#reroll svg { width: 26px; height: 26px; }
+
+/* Цветная точка робота: в табло и в строке заезда лобби. */
+.bot-dot { width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0; border: 2px solid rgba(0, 0, 0, 0.18); }
+
+/* ───────────────────────────────────────────────────────────────── лист */
+
+/*
+ * Лист снизу: вуаль на весь экран и панель, выезжающая снизу. Ручка сверху
+ * говорит «это можно сдвинуть вниз» тому, кто крестик ещё не ищет. Лист
+ * всплывающий, поэтому у него тень — единственная, кроме сцены.
+ */
+.sheet-root {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.sheet-veil {
+  position: absolute;
+  inset: 0;
+  background: var(--scrim);
+  opacity: 0;
+  transition: opacity 0.18s;
+}
+.sheet {
+  position: relative;
+  width: min(720px, 100%);
+  max-height: min(86vh, 100% - 24px);
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  color: var(--text);
+  border: var(--bw) solid var(--line);
+  border-bottom: 0;
+  border-radius: var(--r-sheet) var(--r-sheet) 0 0;
+  box-shadow: var(--shadow-lift);
+  transform: translateY(100%);
+  transition: transform 0.2s ease-out;
+}
+.sheet-root.shown .sheet-veil { opacity: 1; }
+.sheet-root.shown .sheet { transform: none; }
+.sheet-root.closing .sheet-veil { opacity: 0; }
+.sheet-root.closing .sheet { transform: translateY(100%); }
+
+.sheet-handle {
+  display: block;
+  width: 56px;
+  height: 6px;
+  margin: 10px auto 0;
+  border-radius: var(--r-pill);
+  background: var(--line-strong);
+  flex-shrink: 0;
+}
+.sheet-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px 8px 20px;
+  flex-shrink: 0;
+}
+.sheet-title { flex: 1; margin: 0; font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; }
+.sheet-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 16px calc(20px + env(safe-area-inset-bottom));
+}
+.sheet-body .lead { margin: 0 0 12px; color: var(--muted); font-size: var(--fs-md); }
+.sheet-body > .btn.huge { width: 100%; }
+
+.share-link {
+  width: 100%;
+  min-height: 56px;
+  font: inherit;
+  font-size: var(--fs-sm);
+  color: var(--text);
+  background: var(--panel-2);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-btn);
+  padding: 14px 16px;
+}
+
+/* ─────────────────────────────────────────────────────────────── мой робот */
+
+.skin-body { display: flex; flex-direction: column; gap: 16px; }
+.skin-top { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.skin-preview {
+  width: 100%;
+  height: 200px;
+  border-radius: var(--r-card);
+  overflow: hidden;
+  background: var(--panel-2);
+  border: var(--bw) solid var(--line);
+}
+.skin-preview canvas { display: block; width: 100%; height: 100%; }
+.skin-name { display: flex; align-items: center; gap: 10px; }
+.skin-name b { font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; }
+
+.skin-row h4 { margin: 0 0 8px; font-size: var(--fs-xs); font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.skin-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.skin-chip.chassis svg, .skin-chip.decal svg { width: 28px; height: 28px; }
+
+/*
+ * Цветная клякса: сама кнопка — круг цвета, имя в подсказке и в голосе.
+ * Выбранная — в зелёном кольце: рамка у неё белая, чтобы цвет читался
+ * целиком, а кольцо снаружи говорит «эта».
+ */
+.skin-chip.swatch {
+  --btn-bg: var(--swatch);
+  --btn-line: var(--panel);
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--line-strong), 0 var(--lift) 0 var(--line-strong);
+}
+.skin-chip.swatch:active { box-shadow: 0 0 0 2px var(--line-strong); }
+.skin-chip.swatch.on { --btn-bg: var(--swatch); --btn-line: var(--panel); box-shadow: 0 0 0 4px var(--act), 0 var(--lift) 0 var(--act); }
+.skin-chip.swatch.on:active { box-shadow: 0 0 0 4px var(--act); }
+.skin-chip.swatch.eye { border-radius: var(--r-btn); }
+.skin-done { width: 100%; margin-top: 4px; }
+
+/* ───────────────────────────────────────────────────────────────── тост */
+
+/*
+ * Тост — тёмная табличка в обеих темах: он ложится поверх чего угодно (небо,
+ * белая карточка, сцена), и один и тот же тёмный цвет читается на всём.
+ * Поэтому цвета здесь ночные из палитры, а не токены страницы.
+ */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  transform: translate(-50%, 20px);
+  z-index: 60;
+  max-width: min(520px, calc(100% - 32px));
+  padding: 14px 22px;
+  border-radius: var(--r-btn);
+  background: #1e3157;
+  color: #eaf2ff;
+  border: var(--bw) solid #3b5787;
+  font-size: var(--fs-md);
+  font-weight: 800;
+  text-align: center;
+  box-shadow: var(--shadow-lift);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s, transform 0.18s;
+}
+.toast.shown { opacity: 1; transform: translate(-50%, 0); }
+/* Полоса навигации снизу: тост поднимается над ней. */
+body.has-nav .toast { bottom: calc(24px + var(--nav-h) + env(safe-area-inset-bottom)); }
+@media (min-width: 900px) { body.has-nav .toast { bottom: calc(24px + env(safe-area-inset-bottom)); } }
+
+/* ──────────────────────────────────────────────────────────────── телефон */
+
+/*
+ * Столбик, и заезд наверху: смотреть важнее, чем править. Порядок меняет
+ * `order`, а не вторая разметка — раскладок две, поведение одно.
+ * Прокручивается вся страница целиком: у мозга своя прокрутка, а «Поехали»
+ * приклеена к низу видимой части.
+ */
+@media (max-width: 860px) {
+  #arena { flex-direction: column; overflow-y: auto; overscroll-behavior: contain; padding: 0 10px 10px; gap: 10px; }
+
+  #right { order: 1; flex: 0 0 auto; overflow: visible; padding-bottom: 0; }
+  #stage { min-height: 300px; height: 46vh; flex: none; }
+  #playbar { padding-bottom: 0; }
+
+  #left { order: 2; width: 100%; flex: 0 0 auto; overflow: visible; }
+  #editor { flex: none; overflow: visible; }
+  /*
+   * Разбор ложится на всю колонку мозга, а она на телефоне выше экрана.
+   * Прижатые к низу кнопки уезжали бы под сгиб, и между подсказкой и
+   * «Ещё раз» зияла бы пустая карточка в пол-экрана: содержимое идёт
+   * сверху вниз подряд, а пустое место остаётся под ним.
+   */
+  .debrief-actions { margin-top: 0; }
+  /* Холсту Blockly нужна высота в пикселях: сам он её не выведет. */
+  #editor.brain-blockly { height: 62vh; min-height: 380px; }
+  #go-row { position: sticky; bottom: 0; z-index: 4; border-radius: 0 0 calc(var(--r-tile) - var(--bw)) calc(var(--r-tile) - var(--bw)); }
+}
+
+@media (max-width: 560px) {
+  #tracks .chip { padding: 0 8px; font-size: 14px; }
+  #tracks .chip svg { width: 20px; height: 20px; }
+  .score-cell { padding: 0 12px; font-size: var(--fs-sm); gap: 6px; }
+  .score-cell.name { flex: 0 0 auto; }
+  .score-cell.name b { display: none; }
+  #playbar { gap: 8px; }
+  #reroll { margin-left: 0; }
+  .sheet-tiles { grid-template-columns: 1fr 1fr; }
+  .debrief-face { width: 80px; height: 80px; }
+  .debrief-head h3 { font-size: var(--fs-xl); }
+}

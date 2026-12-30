@@ -1,0 +1,233 @@
+[
+  {
+    "page": 20,
+    "id": "build-part-0049.ldr",
+    "visible": true,
+    "position": [
+      280,
+      -40,
+      130
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 36,
+    "id": "build-part-0049.ldr",
+    "visible": false,
+    "position": [
+      280,
+      -40,
+      130
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 20,
+    "id": "build-part-0050.ldr",
+    "visible": true,
+    "position": [
+      280,
+      -16,
+      130
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 36,
+    "id": "build-part-0050.ldr",
+    "visible": false,
+    "position": [
+      280,
+      -16,
+      130
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 23,
+    "id": "build-part-0057.ldr",
+    "visible": true,
+    "position": [
+      0,
+      -40,
+      130
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 36,
+    "id": "build-part-0057.ldr",
+    "visible": false,
+    "position": [
+      0,
+      -40,
+      130
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 23,
+    "id": "build-part-0058.ldr",
+    "visible": true,
+    "position": [
+      0,
+      -16,
+      130
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 36,
+    "id": "build-part-0058.ldr",
+    "visible": false,
+    "position": [
+      0,
+      -16,
+      130
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 48,
+    "id": "build-part-0049.ldr",
+    "visible": true,
+    "position": [
+      -10,
+      -88,
+      -20
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 48,
+    "id": "build-part-0050.ldr",
+    "visible": true,
+    "position": [
+      -10,
+      -88,
+      20
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 74,
+    "id": "build-part-0057.ldr",
+    "visible": true,
+    "position": [
+      330,
+      -40,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  }
+]

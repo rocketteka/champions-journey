@@ -1,0 +1,1348 @@
+[
+  {
+    "sourcePage": 1,
+    "source": "wedo_parasaurolophus_01.jpg",
+    "image": "wedo_parasaurolophus_01.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "7444ba6f2771dcff7967cecec8891938901b52e57e30c5df3525e8b615261d07"
+  },
+  {
+    "sourcePage": 2,
+    "source": "wedo_parasaurolophus_02.jpg",
+    "image": "wedo_parasaurolophus_02.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "a2af5bb6a9e4ed40f862e85102ba57c7045009444e1feb0212b9b31768f6e207"
+  },
+  {
+    "sourcePage": 3,
+    "source": "wedo_parasaurolophus_03.jpg",
+    "image": "wedo_parasaurolophus_03.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "76ce5dfe979024489ed563d30df4b5e7ae29f5208fca8c048732edf89bb88a65"
+  },
+  {
+    "sourcePage": 4,
+    "source": "wedo_parasaurolophus_04.jpg",
+    "image": "wedo_parasaurolophus_04.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "59d182c16a0cd8fa43f1bb56452c1d04ace8a8e34be335ef43b2e9d905f3d2ed"
+  },
+  {
+    "sourcePage": 5,
+    "source": "wedo_parasaurolophus_05.jpg",
+    "image": "wedo_parasaurolophus_05.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "774d1e543172dc5c57add7f5bac1a2d821675005d9de4815687a62fb1d92bd9a"
+  },
+  {
+    "sourcePage": 6,
+    "source": "wedo_parasaurolophus_06.jpg",
+    "image": "wedo_parasaurolophus_06.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "dd5ee6b4f3700025503dba4468b41179beb2092e6f42a7dcebc03e933e4d2364"
+  },
+  {
+    "sourcePage": 7,
+    "source": "wedo_parasaurolophus_07.jpg",
+    "image": "wedo_parasaurolophus_07.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "ba031795ae56418dc28b1771422ea9203e2d3badd18977302eb0bc23b7343ef3"
+  },
+  {
+    "sourcePage": 8,
+    "source": "wedo_parasaurolophus_08.jpg",
+    "image": "wedo_parasaurolophus_08.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "d6dabe178f9984db58a6f8eb1e578056931edcafe1a48a27d02b3b38f8c63755"
+  },
+  {
+    "sourcePage": 9,
+    "source": "wedo_parasaurolophus_09.jpg",
+    "image": "wedo_parasaurolophus_09.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "42bcb29c3c29cba1a718182cb5bca48e18a4a01c681c87fcbd48ea1fe5dc18f0"
+  },
+  {
+    "sourcePage": 10,
+    "source": "wedo_parasaurolophus_10.jpg",
+    "image": "wedo_parasaurolophus_10.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 10,
+        "confidence": 97.018356,
+        "x": 26,
+        "y": 297,
+        "height": 48
+      }
+    ],
+    "sha256": "da9cd8eaa47d58de992446c1e1983c5e33c8487ad5daf0fbf377ad41ab3e7f68"
+  },
+  {
+    "sourcePage": 11,
+    "source": "wedo_parasaurolophus_11.jpg",
+    "image": "wedo_parasaurolophus_11.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 11,
+        "confidence": 95.963867,
+        "x": 26,
+        "y": 281,
+        "height": 46
+      }
+    ],
+    "sha256": "6a71d054f9eee96b433e3875a9870bfe6afdbc361e54b59b8f48199bee6d03f6"
+  },
+  {
+    "sourcePage": 12,
+    "source": "wedo_parasaurolophus_12.jpg",
+    "image": "wedo_parasaurolophus_12.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 12,
+        "confidence": 96.979332,
+        "x": 26,
+        "y": 302,
+        "height": 47
+      }
+    ],
+    "sha256": "4ba31ab66fbed64130ecce4b58d006afb4862bfb2adf23f9594bc1ac8593eb83"
+  },
+  {
+    "sourcePage": 13,
+    "source": "wedo_parasaurolophus_13.jpg",
+    "image": "wedo_parasaurolophus_13.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 13,
+        "confidence": 96.848747,
+        "x": 25,
+        "y": 318,
+        "height": 49
+      }
+    ],
+    "sha256": "60ad10b1bf0c5e2b10ceb5dad080ac54d694efcc4ad9fec753730e38f4c2c951"
+  },
+  {
+    "sourcePage": 14,
+    "source": "wedo_parasaurolophus_14.jpg",
+    "image": "wedo_parasaurolophus_14.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 14,
+        "confidence": 95.698082,
+        "x": 26,
+        "y": 526,
+        "height": 46
+      }
+    ],
+    "sha256": "63c8a2275266fb4a872e07ed07485ed1d868c41378f75d12fb99bbd30d4be966"
+  },
+  {
+    "sourcePage": 15,
+    "source": "wedo_parasaurolophus_15.jpg",
+    "image": "wedo_parasaurolophus_15.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 15,
+        "confidence": 96.897293,
+        "x": 26,
+        "y": 448,
+        "height": 47
+      }
+    ],
+    "sha256": "42be676247bcb47c5fe8d14801d269fcaa5a39ac75c6351bf111339785928e86"
+  },
+  {
+    "sourcePage": 16,
+    "source": "wedo_parasaurolophus_16.jpg",
+    "image": "wedo_parasaurolophus_16.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 16,
+        "confidence": 95.80101,
+        "x": 26,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "2659faad3be1757a6d7b4f2e8b12a8d527d33d101e1ae7fd4236ab5f0d0b58f1"
+  },
+  {
+    "sourcePage": 17,
+    "source": "wedo_parasaurolophus_17.jpg",
+    "image": "wedo_parasaurolophus_17.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "b519529cefacdba0c74555ac58cc32c4a5f246f2343a5196f521004f71b12e16"
+  },
+  {
+    "sourcePage": 18,
+    "source": "wedo_parasaurolophus_18.jpg",
+    "image": "wedo_parasaurolophus_18.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c1ae370e7745a54fbdddc4322a5462ab252ef2b43ace34a0909d80e0b6399242"
+  },
+  {
+    "sourcePage": 19,
+    "source": "wedo_parasaurolophus_19.jpg",
+    "image": "wedo_parasaurolophus_19.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 19,
+        "confidence": 95.7873,
+        "x": 26,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "1c0e4617a8c18941fb626e186ef43ca81b2bd9653cc37926e8afa9e053723590"
+  },
+  {
+    "sourcePage": 20,
+    "source": "wedo_parasaurolophus_20.jpg",
+    "image": "wedo_parasaurolophus_20.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 20,
+        "confidence": 96.865295,
+        "x": 21,
+        "y": 474,
+        "height": 48
+      }
+    ],
+    "sha256": "c7b2a15d362d28bdedf650a59cdeefb6ce56f31026594afa0ba228d9cab90042"
+  },
+  {
+    "sourcePage": 21,
+    "source": "wedo_parasaurolophus_21.jpg",
+    "image": "wedo_parasaurolophus_21.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 21,
+        "confidence": 96.868996,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "cc1bb48859bf465dff7208f4747cb8913e5567bef0a596c044a13ec1464bfc5a"
+  },
+  {
+    "sourcePage": 22,
+    "source": "wedo_parasaurolophus_22.jpg",
+    "image": "wedo_parasaurolophus_22.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "ea6afe5f2ec0165c0a412f839aa4b2b39c5e41d499d98deb8c2bdbb7d6632ac3"
+  },
+  {
+    "sourcePage": 23,
+    "source": "wedo_parasaurolophus_23.jpg",
+    "image": "wedo_parasaurolophus_23.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 23,
+        "confidence": 96.82357,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "cc8f0c12d1114376fe03b6de7813d7589e3e951b03ee2f8e01a8228a5d28d2ef"
+  },
+  {
+    "sourcePage": 24,
+    "source": "wedo_parasaurolophus_24.jpg",
+    "image": "wedo_parasaurolophus_24.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c60dbc5fd26dea873f621786f1b380287e739b34561d15af2c0c3dacfbcdf086"
+  },
+  {
+    "sourcePage": 25,
+    "source": "wedo_parasaurolophus_25.jpg",
+    "image": "wedo_parasaurolophus_25.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 25,
+        "confidence": 96.674202,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "fab937bc8eb2f402ae721f95166adbc80079d5d2ffd5c312e088a9ca9962f3e1"
+  },
+  {
+    "sourcePage": 26,
+    "source": "wedo_parasaurolophus_26.jpg",
+    "image": "wedo_parasaurolophus_26.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 26,
+        "confidence": 96.949257,
+        "x": 21,
+        "y": 310,
+        "height": 48
+      }
+    ],
+    "sha256": "5d79616c4697165180a3f9060fe25f777cf2c7dfa28891e113cdd635812150e8"
+  },
+  {
+    "sourcePage": 27,
+    "source": "wedo_parasaurolophus_27.jpg",
+    "image": "wedo_parasaurolophus_27.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 27,
+        "confidence": 96.363098,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "a8a9c05261afa48c92280d9004239c5a05f9239ff42845d9083a4994b28100d6"
+  },
+  {
+    "sourcePage": 28,
+    "source": "wedo_parasaurolophus_28.jpg",
+    "image": "wedo_parasaurolophus_28.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 28,
+        "confidence": 96.933174,
+        "x": 22,
+        "y": 262,
+        "height": 48
+      }
+    ],
+    "sha256": "1c89c53b2b01cc68afb3cbf9171c104006795c254dadcacfa5b66a474ab4273d"
+  },
+  {
+    "sourcePage": 29,
+    "source": "wedo_parasaurolophus_29.jpg",
+    "image": "wedo_parasaurolophus_29.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 35.781792,
+        "x": 76,
+        "y": 186,
+        "height": 143
+      }
+    ],
+    "sha256": "b67936c8cbd8a9d8d34b7615748f284d5f59709389cf8ede0db5a5f0e9280d8f"
+  },
+  {
+    "sourcePage": 30,
+    "source": "wedo_parasaurolophus_30.jpg",
+    "image": "wedo_parasaurolophus_30.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 30,
+        "confidence": 96.872864,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "967fbe7643c21d90ed49e13684b6a84b44232d50b573ce53c61dd50a79860656"
+  },
+  {
+    "sourcePage": 31,
+    "source": "wedo_parasaurolophus_31.jpg",
+    "image": "wedo_parasaurolophus_31.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 31,
+        "confidence": 93.508377,
+        "x": 21,
+        "y": 275,
+        "height": 48
+      }
+    ],
+    "sha256": "3d94daa1461f6a5e5c5d0ab8cb6b050ca2c52d448d852709401a1c227b3209b6"
+  },
+  {
+    "sourcePage": 32,
+    "source": "wedo_parasaurolophus_32.jpg",
+    "image": "wedo_parasaurolophus_32.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 32,
+        "confidence": 96.663155,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "1d10bea23b0ab975b67199e47492de16c9f330b8dcc1ba07f006af6c3c83cc67"
+  },
+  {
+    "sourcePage": 33,
+    "source": "wedo_parasaurolophus_33.jpg",
+    "image": "wedo_parasaurolophus_33.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 33,
+        "confidence": 96.901711,
+        "x": 21,
+        "y": 307,
+        "height": 48
+      }
+    ],
+    "sha256": "59ad566a09670b6900c8f816a52b4ee0293904fe3983aa93e08fbae9b587d78d"
+  },
+  {
+    "sourcePage": 34,
+    "source": "wedo_parasaurolophus_34.jpg",
+    "image": "wedo_parasaurolophus_34.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "a7167978a465f4f29c6bc757250cc21783d0d72cdf6fcce906076dff91f82627"
+  },
+  {
+    "sourcePage": 35,
+    "source": "wedo_parasaurolophus_35.jpg",
+    "image": "wedo_parasaurolophus_35.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 35,
+        "confidence": 96.948425,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "c8f36fef388119015904fb234f2fbbe25dcbbd23d12dda855622ad6675b2e3b6"
+  },
+  {
+    "sourcePage": 36,
+    "source": "wedo_parasaurolophus_36.jpg",
+    "image": "wedo_parasaurolophus_36.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "fb7a3fc58446d743eb3c37b118858b8fe5022f7c02903e0296dea2541aead028"
+  },
+  {
+    "sourcePage": 37,
+    "source": "wedo_parasaurolophus_37.jpg",
+    "image": "wedo_parasaurolophus_37.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 37,
+        "confidence": 96.920021,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "8df11f1d47e6060ca70739e953dda9c67de2509f3addf24ee52c60cac3637e3b"
+  },
+  {
+    "sourcePage": 38,
+    "source": "wedo_parasaurolophus_38.jpg",
+    "image": "wedo_parasaurolophus_38.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 38,
+        "confidence": 96.94352,
+        "x": 21,
+        "y": 273,
+        "height": 48
+      }
+    ],
+    "sha256": "e3a0990576a9778b7be366c4fcfb4c29bb44475aee4faedbe52f6bb2caf5cafc"
+  },
+  {
+    "sourcePage": 39,
+    "source": "wedo_parasaurolophus_39.jpg",
+    "image": "wedo_parasaurolophus_39.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 39,
+        "confidence": 96.945877,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "e6a8e4cd51dd2dc42a2c5dfb1f39e7b798e4663adda58095b061f763ef0da67f"
+  },
+  {
+    "sourcePage": 40,
+    "source": "wedo_parasaurolophus_40.jpg",
+    "image": "wedo_parasaurolophus_40.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 40,
+        "confidence": 96.552597,
+        "x": 21,
+        "y": 300,
+        "height": 48
+      }
+    ],
+    "sha256": "a4d0b17b6da0fa355690e3505da009c30f894b4b55e89e8f9f22d97010807129"
+  },
+  {
+    "sourcePage": 41,
+    "source": "wedo_parasaurolophus_41.jpg",
+    "image": "wedo_parasaurolophus_41.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "79f310e118e319f490ec995dff66310ff01023bfde074ee4f59cc8a72d6c2d20"
+  },
+  {
+    "sourcePage": 42,
+    "source": "wedo_parasaurolophus_42.jpg",
+    "image": "wedo_parasaurolophus_42.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 42,
+        "confidence": 96.67981,
+        "x": 21,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "aabf5a96a5288934644cdd3c18e44a5d3a840aeee5180ca9aa30274d3f3cb7bf"
+  },
+  {
+    "sourcePage": 43,
+    "source": "wedo_parasaurolophus_43.jpg",
+    "image": "wedo_parasaurolophus_43.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f65ebe1b4408ddb0abe3f2ea2b85f841d9ff55483efe0eadfb0483cb080a7249"
+  },
+  {
+    "sourcePage": 44,
+    "source": "wedo_parasaurolophus_44.jpg",
+    "image": "wedo_parasaurolophus_44.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "bdd66bec06f383732afb441800fadf941d7c06f7c2ac4a7e3e6184b9718773a2"
+  },
+  {
+    "sourcePage": 45,
+    "source": "wedo_parasaurolophus_45.jpg",
+    "image": "wedo_parasaurolophus_45.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "9c52b236c1825055ea0ae9d02b0348f6cd8ff333a82bf0ff82be3c1533d7fbdd"
+  },
+  {
+    "sourcePage": 46,
+    "source": "wedo_parasaurolophus_46.jpg",
+    "image": "wedo_parasaurolophus_46.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 46,
+        "confidence": 96.94458,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "ef13abd79c0db017b1ce1f30c0e475386620e20903577015dd9d574a6dd12d60"
+  },
+  {
+    "sourcePage": 47,
+    "source": "wedo_parasaurolophus_47.jpg",
+    "image": "wedo_parasaurolophus_47.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "aeefc0f36c4f702e750847aba284ed9f4aaa4014133738c88402f66633f62b53"
+  },
+  {
+    "sourcePage": 48,
+    "source": "wedo_parasaurolophus_48.jpg",
+    "image": "wedo_parasaurolophus_48.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 48,
+        "confidence": 96.492203,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "c6fe2055c1cb5402085de41414ba36ebe2323955ed71b68b309dea819a666a28"
+  },
+  {
+    "sourcePage": 49,
+    "source": "wedo_parasaurolophus_49.jpg",
+    "image": "wedo_parasaurolophus_49.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 49,
+        "confidence": 96.754387,
+        "x": 21,
+        "y": 273,
+        "height": 48
+      }
+    ],
+    "sha256": "1ffbc457d19ad9b355cbbdb97fffef910ddfcdcda15d62e410143d85a4eee2bf"
+  },
+  {
+    "sourcePage": 50,
+    "source": "wedo_parasaurolophus_50.jpg",
+    "image": "wedo_parasaurolophus_50.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 50,
+        "confidence": 96.904747,
+        "x": 21,
+        "y": 334,
+        "height": 48
+      }
+    ],
+    "sha256": "bf83a8673d72eec35affc163741630523fdcc29a5af374e0488b422f74e24a16"
+  },
+  {
+    "sourcePage": 51,
+    "source": "wedo_parasaurolophus_51.jpg",
+    "image": "wedo_parasaurolophus_51.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 51,
+        "confidence": 96.727737,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "4c513d9e4f51ec168ece8298c3254dc8b882f23bb333b9e67136cf0114c1fd49"
+  },
+  {
+    "sourcePage": 52,
+    "source": "wedo_parasaurolophus_52.jpg",
+    "image": "wedo_parasaurolophus_52.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "835d0f2c14487aaa299fbeafecf419d2ce9bdd1b294b571b3275f040ee7e48b9"
+  },
+  {
+    "sourcePage": 53,
+    "source": "wedo_parasaurolophus_53.jpg",
+    "image": "wedo_parasaurolophus_53.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "44a10bc74941d91912dc7afa432a6f5519008f7f63a198cb78b4abc11a18d1c9"
+  },
+  {
+    "sourcePage": 54,
+    "source": "wedo_parasaurolophus_54.jpg",
+    "image": "wedo_parasaurolophus_54.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 54,
+        "confidence": 96.47467,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "3f2d064b5cb24a607786135cc10a4216014b0fbc801509256bfc85c04212b11d"
+  },
+  {
+    "sourcePage": 55,
+    "source": "wedo_parasaurolophus_55.jpg",
+    "image": "wedo_parasaurolophus_55.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 55,
+        "confidence": 96.789078,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "c3e6206587db5d42fefc9ba6060ba7013fa0d1c213e72adb58c846661e6ce375"
+  },
+  {
+    "sourcePage": 56,
+    "source": "wedo_parasaurolophus_56.jpg",
+    "image": "wedo_parasaurolophus_56.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "80b0a83a67d8ca76c7d5641fb06b26b34fcfb6acf343d56cca4ab9d3b9a6c438"
+  },
+  {
+    "sourcePage": 57,
+    "source": "wedo_parasaurolophus_57.jpg",
+    "image": "wedo_parasaurolophus_57.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 57,
+        "confidence": 94.94062,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "ed068e62707c4b87efba6b450cf323b69927b008b76c98758d844bd3d9833c3f"
+  },
+  {
+    "sourcePage": 58,
+    "source": "wedo_parasaurolophus_58.jpg",
+    "image": "wedo_parasaurolophus_58.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 58,
+        "confidence": 96.261154,
+        "x": 21,
+        "y": 272,
+        "height": 48
+      }
+    ],
+    "sha256": "5e6e5f81c527e53d00c1b195b0d017de21af3ba51b4f8b601a532176eb92a191"
+  },
+  {
+    "sourcePage": 59,
+    "source": "wedo_parasaurolophus_59.jpg",
+    "image": "wedo_parasaurolophus_59.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 59,
+        "confidence": 96.848793,
+        "x": 21,
+        "y": 333,
+        "height": 48
+      }
+    ],
+    "sha256": "80b8f8a27ae6317ff5535c55384cc979c195a4f35ba8e7688a73d47c3d9cfadb"
+  },
+  {
+    "sourcePage": 60,
+    "source": "wedo_parasaurolophus_60.jpg",
+    "image": "wedo_parasaurolophus_60.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 60,
+        "confidence": 96.290482,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "fd62e4b027d5a225ede835185381d7070ca8f84e219dbada7b9406b1b0601799"
+  },
+  {
+    "sourcePage": 61,
+    "source": "wedo_parasaurolophus_61.jpg",
+    "image": "wedo_parasaurolophus_61.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "fc2471b37753a99064e604b0e31946ee44fcef0c9c6d53f002d55da4339ff146"
+  },
+  {
+    "sourcePage": 62,
+    "source": "wedo_parasaurolophus_62.jpg",
+    "image": "wedo_parasaurolophus_62.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 62,
+        "confidence": 96.255661,
+        "x": 22,
+        "y": 388,
+        "height": 48
+      }
+    ],
+    "sha256": "e7967a4624a8e1eb7ee261fbdc91c6eadf68f10bfb123b133f0c6378f3d96fc6"
+  },
+  {
+    "sourcePage": 63,
+    "source": "wedo_parasaurolophus_63.jpg",
+    "image": "wedo_parasaurolophus_63.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 63,
+        "confidence": 96.936989,
+        "x": 22,
+        "y": 281,
+        "height": 48
+      }
+    ],
+    "sha256": "3fdb91225e70ee763116dcd73e23221afb088f7c74435a353f812d1a0902d018"
+  },
+  {
+    "sourcePage": 64,
+    "source": "wedo_parasaurolophus_64.jpg",
+    "image": "wedo_parasaurolophus_64.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4c3f849027a16449755d8acdf3fd2e2d9c77b41cc2a4ad1ff987ab21bee24800"
+  },
+  {
+    "sourcePage": 65,
+    "source": "wedo_parasaurolophus_65.jpg",
+    "image": "wedo_parasaurolophus_65.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "cdea2fc9e8e1119d56343e9283c632900f01e2362d291db4c619c57746c0753e"
+  },
+  {
+    "sourcePage": 66,
+    "source": "wedo_parasaurolophus_66.jpg",
+    "image": "wedo_parasaurolophus_66.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 66,
+        "confidence": 96.990036,
+        "x": 22,
+        "y": 288,
+        "height": 48
+      }
+    ],
+    "sha256": "907df597d3a0d1b9e2d518923e6eeb93f389f48fa288a8a22308dc3a94dc2cf4"
+  },
+  {
+    "sourcePage": 67,
+    "source": "wedo_parasaurolophus_67.jpg",
+    "image": "wedo_parasaurolophus_67.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 67,
+        "confidence": 96.969383,
+        "x": 22,
+        "y": 310,
+        "height": 48
+      }
+    ],
+    "sha256": "a34c716311dcdda22388e14af96fd6b295cc27ae1606dfec1bf4f3ad317e7a5c"
+  },
+  {
+    "sourcePage": 68,
+    "source": "wedo_parasaurolophus_68.jpg",
+    "image": "wedo_parasaurolophus_68.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 68,
+        "confidence": 96.982475,
+        "x": 22,
+        "y": 283,
+        "height": 49
+      }
+    ],
+    "sha256": "df5a5b320643d0de03455b6d64849d33a44aca5592c20b79d8c9f9366e46dcfc"
+  },
+  {
+    "sourcePage": 69,
+    "source": "wedo_parasaurolophus_69.jpg",
+    "image": "wedo_parasaurolophus_69.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 69,
+        "confidence": 96.971512,
+        "x": 22,
+        "y": 273,
+        "height": 48
+      }
+    ],
+    "sha256": "b0495e6b590951ec2a4b87b33969efeaed59632b3aa1f8f11e4ceb3e8c28312a"
+  },
+  {
+    "sourcePage": 70,
+    "source": "wedo_parasaurolophus_70.jpg",
+    "image": "wedo_parasaurolophus_70.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c153f44b539f288b73f83f1c119a591b264b7207a616fd853e999d13763d6a11"
+  },
+  {
+    "sourcePage": 71,
+    "source": "wedo_parasaurolophus_71.jpg",
+    "image": "wedo_parasaurolophus_71.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 71,
+        "confidence": 68.19976,
+        "x": 22,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "e77ddbdafd1e612e5d28465c4e3d5012c35eb5157ca30b1a8403a1387aa026d0"
+  },
+  {
+    "sourcePage": 72,
+    "source": "wedo_parasaurolophus_72.jpg",
+    "image": "wedo_parasaurolophus_72.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 72,
+        "confidence": 94.288498,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "f2947ba215529795158b7d0fd0d03fe0494c46a0e454c0ece5db11c78278f49e"
+  },
+  {
+    "sourcePage": 73,
+    "source": "wedo_parasaurolophus_73.jpg",
+    "image": "wedo_parasaurolophus_73.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 73,
+        "confidence": 95.829094,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "c342c279eaa339acd0dd373ebc2c82ed1c3983ca8a7e18cfbf41796ac8bda072"
+  },
+  {
+    "sourcePage": 74,
+    "source": "wedo_parasaurolophus_74.jpg",
+    "image": "wedo_parasaurolophus_74.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 74,
+        "confidence": 67.699638,
+        "x": 22,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "7b83ffc72740863e2a1819ece64fbc28f16a07ca737f0ec9bbba67a1cec6acea"
+  },
+  {
+    "sourcePage": 75,
+    "source": "wedo_parasaurolophus_75.jpg",
+    "image": "wedo_parasaurolophus_75.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c8ff181496a55b94c1e4b2b7f8a854d9b651950c142e630961616c34c16be804"
+  },
+  {
+    "sourcePage": 76,
+    "source": "wedo_parasaurolophus_76.jpg",
+    "image": "wedo_parasaurolophus_76.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 75,
+        "confidence": 91.673256,
+        "x": 21,
+        "y": 338,
+        "height": 47
+      }
+    ],
+    "sha256": "38890e61d70483f7c986b6e1ff64efe99f77ca62f955d695a0b381aca44967b2"
+  },
+  {
+    "sourcePage": 77,
+    "source": "wedo_parasaurolophus_77.jpg",
+    "image": "wedo_parasaurolophus_77.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 76,
+        "confidence": 96.649269,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "a0e3ba57e1b93a3b704aa457f1baae44fccf5ddd636be2a3dc7ef07f0bc069e8"
+  },
+  {
+    "sourcePage": 78,
+    "source": "wedo_parasaurolophus_78.jpg",
+    "image": "wedo_parasaurolophus_78.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "71b6286d79fbff1e7a4aaf68d91a0c28f0f6b041e12addfed17406d85646805c"
+  },
+  {
+    "sourcePage": 79,
+    "source": "wedo_parasaurolophus_79.jpg",
+    "image": "wedo_parasaurolophus_79.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 52.106422,
+        "x": 42,
+        "y": 150,
+        "height": 161
+      }
+    ],
+    "sha256": "d0a8efa1a31d2a3757d15a7fe165d76ef6e14d8785827b04e3388a5efe2283ef"
+  },
+  {
+    "sourcePage": 80,
+    "source": "wedo_parasaurolophus_80.jpg",
+    "image": "wedo_parasaurolophus_80.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 79,
+        "confidence": 96.693237,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "992a6e512d9ee83e87e311347910f03c97a7ca380e60fd440cd32450abdda07e"
+  },
+  {
+    "sourcePage": 81,
+    "source": "wedo_parasaurolophus_81.jpg",
+    "image": "wedo_parasaurolophus_81.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 80,
+        "confidence": 96.030083,
+        "x": 21,
+        "y": 312,
+        "height": 49
+      }
+    ],
+    "sha256": "e8d2a20d2aa477f9b908df7778351484511a71b5ee0f88445d04e17553731920"
+  },
+  {
+    "sourcePage": 82,
+    "source": "wedo_parasaurolophus_82.jpg",
+    "image": "wedo_parasaurolophus_82.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 81,
+        "confidence": 94.397324,
+        "x": 21,
+        "y": 335,
+        "height": 48
+      }
+    ],
+    "sha256": "6d2d7cf6f4fc92ef5a7a012ec2d4dda3b19ad90d6e4ffe86a84e6d433e6b5ab0"
+  },
+  {
+    "sourcePage": 83,
+    "source": "wedo_parasaurolophus_83.jpg",
+    "image": "wedo_parasaurolophus_83.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 82,
+        "confidence": 89.971748,
+        "x": 21,
+        "y": 286,
+        "height": 48
+      }
+    ],
+    "sha256": "8702106351951a0bf818dd0befca1f17d5e90ad9482061a81c938f8606e0fd07"
+  },
+  {
+    "sourcePage": 84,
+    "source": "wedo_parasaurolophus_84.jpg",
+    "image": "wedo_parasaurolophus_84.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 83,
+        "confidence": 89.997467,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "dedfc396ff61d89a32e5ee992d1d23813cd958fe41f1489c74cc4769756192d0"
+  },
+  {
+    "sourcePage": 85,
+    "source": "wedo_parasaurolophus_85.jpg",
+    "image": "wedo_parasaurolophus_85.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "653f8e6c9aa196858ff700cfbecd4226e067fbafcc3e34da9ac1b1c4e01de6f9"
+  },
+  {
+    "sourcePage": 86,
+    "source": "wedo_parasaurolophus_86.jpg",
+    "image": "wedo_parasaurolophus_86.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 68.275223,
+        "x": 23,
+        "y": 131,
+        "height": 224
+      }
+    ],
+    "sha256": "fec6cbf55d8f726bd972e0be3a1d1b3ea9080699d34562e68803bb42ba21c53b"
+  },
+  {
+    "sourcePage": 87,
+    "source": "wedo_parasaurolophus_87.jpg",
+    "image": "wedo_parasaurolophus_87.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "e91f0024ed4cf4e554ea2c1f6dd71e27e85aa8ae2248f5aa8de9e968877cdc24"
+  },
+  {
+    "sourcePage": 88,
+    "source": "wedo_parasaurolophus_88.jpg",
+    "image": "wedo_parasaurolophus_88.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 86,
+        "confidence": 91.211273,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "5f155fade51969fb70664b42c01a70ca3a5ad9b3363ba7b4009a2df27c859113"
+  },
+  {
+    "sourcePage": 89,
+    "source": "wedo_parasaurolophus_89.jpg",
+    "image": "wedo_parasaurolophus_89.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 87,
+        "confidence": 95.75618,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "7ce82ae4b6d589e0cc7fa8e42d842004a4624024c3388f5f13f2b13968fe2e84"
+  },
+  {
+    "sourcePage": 90,
+    "source": "wedo_parasaurolophus_charging_station_01.jpg",
+    "image": "wedo_parasaurolophus_charging_station_01.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "27ea2326e46231db6f5e7573bc1126c5ec88d0ce3b1f4d445851c1c4cc5d9a2d"
+  },
+  {
+    "sourcePage": 91,
+    "source": "wedo_parasaurolophus_charging_station_02.jpg",
+    "image": "wedo_parasaurolophus_charging_station_02.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "e519fa3a0219dc85f79a90c9c579757d7a91659031cfccf6b4f04527ad90dd5a"
+  },
+  {
+    "sourcePage": 92,
+    "source": "wedo_parasaurolophus_charging_station_03.jpg",
+    "image": "wedo_parasaurolophus_charging_station_03.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c78ad5a09b32d62003124d150384ebbd7d04f5fd859c2f98ad2645c1edb13e6d"
+  },
+  {
+    "sourcePage": 93,
+    "source": "wedo_parasaurolophus_charging_station_04.jpg",
+    "image": "wedo_parasaurolophus_charging_station_04.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "b471852d03f0f9b5da8ff861d9cc82e0a50388af780f695304a85413d3d4eafc"
+  },
+  {
+    "sourcePage": 94,
+    "source": "wedo_parasaurolophus_charging_station_05.jpg",
+    "image": "wedo_parasaurolophus_charging_station_05.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "15cd261171db0bd57dba9bc63768ae600e981285e28c8af75a0f5379a4b7ba1c"
+  },
+  {
+    "sourcePage": 95,
+    "source": "wedo_parasaurolophus_charging_station_06.jpg",
+    "image": "wedo_parasaurolophus_charging_station_06.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "b42345f1ada031405e49cc9a089bd4bda07adfabf697a7a2653c4fc7bb7a18a5"
+  },
+  {
+    "sourcePage": 96,
+    "source": "wedo_parasaurolophus_charging_station_07.jpg",
+    "image": "wedo_parasaurolophus_charging_station_07.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "be83c82537f2b755a248bb18e7ab3fc2f22a26cb06be58df92bfc8daca3ab291"
+  },
+  {
+    "sourcePage": 97,
+    "source": "wedo_parasaurolophus_charging_station_08.jpg",
+    "image": "wedo_parasaurolophus_charging_station_08.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "01eab0edb9cb704a59eb4640aab60b398e615b727d24343853bc38d1c8d31eef"
+  },
+  {
+    "sourcePage": 98,
+    "source": "wedo_parasaurolophus_charging_station_09.jpg",
+    "image": "wedo_parasaurolophus_charging_station_09.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "2041797b5cb277d8c0222a5e04a1510b37e1a154b052dd0e113a64e252e55d36"
+  }
+]

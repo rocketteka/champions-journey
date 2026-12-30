@@ -1,0 +1,469 @@
+[
+  {
+    "sourcePage": 1,
+    "source": "Dino-X_01.jpg",
+    "image": "Dino-X_01.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4efb73faca4ea5ea23bffef9295c041a396defc921b698b8cc62575fabd99ca4"
+  },
+  {
+    "sourcePage": 2,
+    "source": "Dino-X_02.jpg",
+    "image": "Dino-X_02.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f23b5934c76ec2a0ef06867d3c81b330da559cbfeadaa5705435cad8a87f4f6e"
+  },
+  {
+    "sourcePage": 3,
+    "source": "Dino-X_03.jpg",
+    "image": "Dino-X_03.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "6b3eef9f035e26d1c418371a1bad9d72cd6c0240f4158e342dba5575fce9ef86"
+  },
+  {
+    "sourcePage": 4,
+    "source": "Dino-X_04.jpg",
+    "image": "Dino-X_04.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "1941c306d1d72dcd27d21a94a5f85c3c73b8e238f71c4643d92afd5d2f502b81"
+  },
+  {
+    "sourcePage": 5,
+    "source": "Dino-X_05.jpg",
+    "image": "Dino-X_05.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "26e819b7e54114b18758d7d4ffcb0f2c7907f1b661015b04c25170cdecbb3f13"
+  },
+  {
+    "sourcePage": 6,
+    "source": "Dino-X_06.jpg",
+    "image": "Dino-X_06.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 31.193977,
+        "x": 20,
+        "y": 129,
+        "height": 269
+      }
+    ],
+    "sha256": "1f51201978c1ccfe27856fb0039c25dde18713affc0e6728593da79c54941fd5"
+  },
+  {
+    "sourcePage": 7,
+    "source": "Dino-X_07.jpg",
+    "image": "Dino-X_07.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "01fedf223489818c1955ab1889f97e2268c1b89fe327dd5e5cbaf8e4c88d6cdc"
+  },
+  {
+    "sourcePage": 8,
+    "source": "Dino-X_08.jpg",
+    "image": "Dino-X_08.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "2115cf48e9ad952eac1049a2fcf6b732cf612900b38e0ed4c2c6902549b56f08"
+  },
+  {
+    "sourcePage": 9,
+    "source": "Dino-X_09.jpg",
+    "image": "Dino-X_09.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "ef121585b86e12c868fb78820d0959c89b730b0ccb882a1a53442fb7bf22381c"
+  },
+  {
+    "sourcePage": 10,
+    "source": "Dino-X_10.jpg",
+    "image": "Dino-X_10.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 10,
+        "confidence": 96.187546,
+        "x": 26,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "935b1763f5396478d9e7e26f9d01578b51e36ab0c48f5556cdcfc34724284bb5"
+  },
+  {
+    "sourcePage": 11,
+    "source": "Dino-X_11.jpg",
+    "image": "Dino-X_11.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 11,
+        "confidence": 96.492668,
+        "x": 25,
+        "y": 320,
+        "height": 46
+      }
+    ],
+    "sha256": "9238f55c1feb2cdd7ed05f673b4edd0e617a8f2ff6517f8c640dc6a03be57296"
+  },
+  {
+    "sourcePage": 12,
+    "source": "Dino-X_12.jpg",
+    "image": "Dino-X_12.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 12,
+        "confidence": 96.898323,
+        "x": 26,
+        "y": 302,
+        "height": 47
+      }
+    ],
+    "sha256": "28126b1640efbda587a46b54a278d90b8c06508433dae358ff007d0d13bb72f2"
+  },
+  {
+    "sourcePage": 13,
+    "source": "Dino-X_13.jpg",
+    "image": "Dino-X_13.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 13,
+        "confidence": 96.912842,
+        "x": 26,
+        "y": 471,
+        "height": 48
+      }
+    ],
+    "sha256": "b5f8c6e294de058d85ca202a921123b09eaf857e25480eefe0cd69dcce15f641"
+  },
+  {
+    "sourcePage": 14,
+    "source": "Dino-X_14.jpg",
+    "image": "Dino-X_14.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 14,
+        "confidence": 96.041595,
+        "x": 26,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "95c87935151499e47434d55d093ff1e3258a9f42ec82d4c537fc0c5f3ca2f4c6"
+  },
+  {
+    "sourcePage": 15,
+    "source": "Dino-X_15.jpg",
+    "image": "Dino-X_15.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 15,
+        "confidence": 96.986168,
+        "x": 26,
+        "y": 390,
+        "height": 47
+      }
+    ],
+    "sha256": "978b622062ae629e39cd956057197bf9b4bdc695d3ad6fcc37423e3f393152b1"
+  },
+  {
+    "sourcePage": 16,
+    "source": "Dino-X_16.jpg",
+    "image": "Dino-X_16.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 16,
+        "confidence": 95.80101,
+        "x": 26,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "827b66d370eae02f7da33eb0ef7d0e71b0da40c8ba31d4e21d5b61765b65303a"
+  },
+  {
+    "sourcePage": 17,
+    "source": "Dino-X_17.jpg",
+    "image": "Dino-X_17.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c64d9503cf4c5e5bead291de08d3ad6b87e1207f1eb568a119b172a44003b476"
+  },
+  {
+    "sourcePage": 18,
+    "source": "Dino-X_18.jpg",
+    "image": "Dino-X_18.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "fab0d9dc1f3fd95ab92603469674039cc083bbc7cd21ab3168088f352cc8b0be"
+  },
+  {
+    "sourcePage": 19,
+    "source": "Dino-X_19.jpg",
+    "image": "Dino-X_19.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 19,
+        "confidence": 97.014229,
+        "x": 26,
+        "y": 272,
+        "height": 48
+      }
+    ],
+    "sha256": "e1cab508d9c8f1de3b0fb76ff307c93dc4a69bac88153536ef46077fb61a8523"
+  },
+  {
+    "sourcePage": 20,
+    "source": "Dino-X_20.jpg",
+    "image": "Dino-X_20.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 20,
+        "confidence": 96.891243,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "4ed0149b8bf73070141de0527643b10214317a1452301d6ea826be7f51548fcb"
+  },
+  {
+    "sourcePage": 21,
+    "source": "Dino-X_21.jpg",
+    "image": "Dino-X_21.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "bc820b05e35230cc7ef5992f226a77a6d9dae0d014fa4d47e5bc699a93ee3c07"
+  },
+  {
+    "sourcePage": 22,
+    "source": "Dino-X_22.jpg",
+    "image": "Dino-X_22.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "29e5be67c65b2c3c5847cf2ceb51bbf69a4c7dc95f00bf954b8c6b51025aebb7"
+  },
+  {
+    "sourcePage": 23,
+    "source": "Dino-X_23.jpg",
+    "image": "Dino-X_23.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 23,
+        "confidence": 96.956352,
+        "x": 22,
+        "y": 333,
+        "height": 48
+      }
+    ],
+    "sha256": "d78d74621e73b8fe87273d06cd8c077387d444de9923fe2ffcc5be238134ebdb"
+  },
+  {
+    "sourcePage": 24,
+    "source": "Dino-X_24.jpg",
+    "image": "Dino-X_24.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 24,
+        "confidence": 96.68026,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "9c14aebce3058b1d289fcf9b7569c083bcbb94576eb18b0cd367ce5618298836"
+  },
+  {
+    "sourcePage": 25,
+    "source": "Dino-X_25.jpg",
+    "image": "Dino-X_25.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 25,
+        "confidence": 96.966995,
+        "x": 22,
+        "y": 389,
+        "height": 48
+      }
+    ],
+    "sha256": "6cef71ce00ca7dfd9f4f92b4daea49a3f299dc48b2421ed60c9f2667267abb87"
+  },
+  {
+    "sourcePage": 26,
+    "source": "Dino-X_26.jpg",
+    "image": "Dino-X_26.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 26,
+        "confidence": 96.348701,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "84bb5432bca1a23e345eec8e6ab43c3fa8eb58228414f721e8a6fe69e9c19264"
+  },
+  {
+    "sourcePage": 27,
+    "source": "Dino-X_27.jpg",
+    "image": "Dino-X_27.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "41fad3c3248af70dd3ff9281b7c9cb6c83ce399115e16e12f137875ad13be6e9"
+  },
+  {
+    "sourcePage": 28,
+    "source": "Dino-X_28.jpg",
+    "image": "Dino-X_28.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "fbb8972df150532138814f0320b8f0f0fae71cb044a20fa8e26facebfd6a1e1a"
+  },
+  {
+    "sourcePage": 29,
+    "source": "Dino-X_29.jpg",
+    "image": "Dino-X_29.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 29,
+        "confidence": 96.991386,
+        "x": 22,
+        "y": 270,
+        "height": 48
+      }
+    ],
+    "sha256": "ed9641e80b1d3c1bf719429c2e2b06a704a005a9850430f9747e64b79e4ce2e5"
+  },
+  {
+    "sourcePage": 30,
+    "source": "Dino-X_30.jpg",
+    "image": "Dino-X_30.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 30,
+        "confidence": 96.869034,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "ea9323c3fe9062d818b28b58cf4d76901bd74dabb76c759078ad8b2e0ed2ea4e"
+  },
+  {
+    "sourcePage": 31,
+    "source": "Dino-X_31.jpg",
+    "image": "Dino-X_31.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "b4f32fe6fc1793f8f97927516509cece5408294d724efd1991a8292909c4061c"
+  },
+  {
+    "sourcePage": 32,
+    "source": "Dino-X_32.jpg",
+    "image": "Dino-X_32.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "03c03e0b2df56e13e2bb63f82227518c3303d1b253965f75e198250292673a0e"
+  },
+  {
+    "sourcePage": 33,
+    "source": "Dino-X_33.jpg",
+    "image": "Dino-X_33.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 33,
+        "confidence": 96.908783,
+        "x": 21,
+        "y": 333,
+        "height": 48
+      }
+    ],
+    "sha256": "f299f48efb020609133ca1981f772c5a8fa04af0b915b6fe41f6ba46bb4eebea"
+  },
+  {
+    "sourcePage": 34,
+    "source": "Dino-X_34.jpg",
+    "image": "Dino-X_34.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 34,
+        "confidence": 96.268806,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "dfbdd7ff5201922b67d37b8bb9886e38ad4d2eba71fe5def2d61a44d39c3d690"
+  },
+  {
+    "sourcePage": 35,
+    "source": "Dino-X_35.jpg",
+    "image": "Dino-X_35.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 35,
+        "confidence": 96.867134,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "17c6dd0164aa020dc9dae06bc598bbf1d140f6295fa51d53a923978b653acc91"
+  }
+]

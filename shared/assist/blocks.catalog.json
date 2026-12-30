@@ -1,0 +1,628 @@
+{
+  "generatedFrom": "src/editor/blocks.ts",
+  "hardware": "spike",
+  "blocks": [
+    {
+      "type": "robolab_start",
+      "label": "запустить программу",
+      "group": "ход программы",
+      "what": "С этого блока начинается программа. Он должен быть один.",
+      "fields": [],
+      "body": false,
+      "prev": false,
+      "next": true
+    },
+    {
+      "type": "robolab_motor_on",
+      "label": "{PORT} мотор {STATE}",
+      "group": "мотор",
+      "what": "Мотор крутится с заданной скоростью в заданную сторону. «Любой» — первый мотор, который хаб найдёт сам.",
+      "fields": [
+        {
+          "name": "PORT",
+          "kind": "dropdown",
+          "default": "ANY",
+          "options": [
+            {
+              "key": "ANY",
+              "text": "любой"
+            },
+            {
+              "key": "A",
+              "text": "A"
+            },
+            {
+              "key": "B",
+              "text": "B"
+            },
+            {
+              "key": "C",
+              "text": "C"
+            },
+            {
+              "key": "D",
+              "text": "D"
+            },
+            {
+              "key": "E",
+              "text": "E"
+            },
+            {
+              "key": "F",
+              "text": "F"
+            }
+          ]
+        },
+        {
+          "name": "STATE",
+          "kind": "dropdown",
+          "default": "ON",
+          "options": [
+            {
+              "key": "ON",
+              "text": "включить"
+            },
+            {
+              "key": "OFF",
+              "text": "выключить"
+            }
+          ]
+        }
+      ],
+      "body": false,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_motor_speed",
+      "label": "{PORT} скорость мотора {SPEED}",
+      "group": "мотор",
+      "what": "От 0 до 100. Ниже 15 мотор не проворачивается. Если он уже крутится, скорость меняется сразу.",
+      "fields": [
+        {
+          "name": "PORT",
+          "kind": "dropdown",
+          "default": "ANY",
+          "options": [
+            {
+              "key": "ANY",
+              "text": "любой"
+            },
+            {
+              "key": "A",
+              "text": "A"
+            },
+            {
+              "key": "B",
+              "text": "B"
+            },
+            {
+              "key": "C",
+              "text": "C"
+            },
+            {
+              "key": "D",
+              "text": "D"
+            },
+            {
+              "key": "E",
+              "text": "E"
+            },
+            {
+              "key": "F",
+              "text": "F"
+            }
+          ]
+        },
+        {
+          "name": "SPEED",
+          "kind": "number",
+          "default": 60,
+          "min": 0,
+          "max": 100
+        }
+      ],
+      "body": false,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_motor_direction",
+      "label": "{PORT} крутить {DIRECTION}",
+      "group": "мотор",
+      "what": "Мотор начинает крутиться в эту сторону прямо сейчас и не останавливается сам.",
+      "fields": [
+        {
+          "name": "PORT",
+          "kind": "dropdown",
+          "default": "ANY",
+          "options": [
+            {
+              "key": "ANY",
+              "text": "любой"
+            },
+            {
+              "key": "A",
+              "text": "A"
+            },
+            {
+              "key": "B",
+              "text": "B"
+            },
+            {
+              "key": "C",
+              "text": "C"
+            },
+            {
+              "key": "D",
+              "text": "D"
+            },
+            {
+              "key": "E",
+              "text": "E"
+            },
+            {
+              "key": "F",
+              "text": "F"
+            }
+          ]
+        },
+        {
+          "name": "DIRECTION",
+          "kind": "dropdown",
+          "default": "FORWARD",
+          "options": [
+            {
+              "key": "FORWARD",
+              "text": "вперёд"
+            },
+            {
+              "key": "BACKWARD",
+              "text": "назад"
+            }
+          ]
+        }
+      ],
+      "body": false,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_motor_for",
+      "label": "{PORT} крутить {DIRECTION} {SECONDS} секунд",
+      "group": "мотор",
+      "what": "Покрутить и остановиться. Самая частая тройка «включить — подождать — выключить» одним блоком.",
+      "fields": [
+        {
+          "name": "PORT",
+          "kind": "dropdown",
+          "default": "ANY",
+          "options": [
+            {
+              "key": "ANY",
+              "text": "любой"
+            },
+            {
+              "key": "A",
+              "text": "A"
+            },
+            {
+              "key": "B",
+              "text": "B"
+            },
+            {
+              "key": "C",
+              "text": "C"
+            },
+            {
+              "key": "D",
+              "text": "D"
+            },
+            {
+              "key": "E",
+              "text": "E"
+            },
+            {
+              "key": "F",
+              "text": "F"
+            }
+          ]
+        },
+        {
+          "name": "DIRECTION",
+          "kind": "dropdown",
+          "default": "FORWARD",
+          "options": [
+            {
+              "key": "FORWARD",
+              "text": "вперёд"
+            },
+            {
+              "key": "BACKWARD",
+              "text": "назад"
+            }
+          ]
+        },
+        {
+          "name": "SECONDS",
+          "kind": "number",
+          "default": 2,
+          "min": 0.1,
+          "max": 300,
+          "precision": 0.1
+        }
+      ],
+      "body": false,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_wait",
+      "label": "ждать {SECONDS} секунд",
+      "group": "ход программы",
+      "what": "Пауза. Мотор при этом продолжает крутиться.",
+      "fields": [
+        {
+          "name": "SECONDS",
+          "kind": "number",
+          "default": 1,
+          "min": 0,
+          "max": 300
+        }
+      ],
+      "body": false,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_repeat",
+      "label": "повторить {TIMES} раз",
+      "group": "ход программы",
+      "what": "Повторяет вложенные блоки заданное число раз.",
+      "fields": [
+        {
+          "name": "TIMES",
+          "kind": "number",
+          "default": 4,
+          "min": 1,
+          "max": 1000
+        }
+      ],
+      "body": true,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_forever",
+      "label": "всегда",
+      "group": "ход программы",
+      "what": "Повторяет бесконечно. Останавливается кнопкой «Стоп».",
+      "fields": [],
+      "body": true,
+      "prev": true,
+      "next": false
+    },
+    {
+      "type": "robolab_if_tilt",
+      "label": "если наклон {TILT}",
+      "group": "наклон хаба",
+      "what": "Проверяет, как наклонён сам хаб — датчик для этого не нужен. Чтобы следить всё время, положи внутрь блока «всегда».",
+      "fields": [
+        {
+          "name": "TILT",
+          "kind": "dropdown",
+          "default": "FORWARD",
+          "options": [
+            {
+              "key": "FORWARD",
+              "text": "вперёд"
+            },
+            {
+              "key": "BACKWARD",
+              "text": "назад"
+            },
+            {
+              "key": "LEFT",
+              "text": "влево"
+            },
+            {
+              "key": "RIGHT",
+              "text": "вправо"
+            },
+            {
+              "key": "NONE",
+              "text": "ровно"
+            }
+          ]
+        }
+      ],
+      "body": true,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_wait_tilt",
+      "label": "ждать наклона {TILT}",
+      "group": "наклон хаба",
+      "what": "Программа стоит здесь, пока хаб не наклонят как надо.",
+      "fields": [
+        {
+          "name": "TILT",
+          "kind": "dropdown",
+          "default": "FORWARD",
+          "options": [
+            {
+              "key": "FORWARD",
+              "text": "вперёд"
+            },
+            {
+              "key": "BACKWARD",
+              "text": "назад"
+            },
+            {
+              "key": "LEFT",
+              "text": "влево"
+            },
+            {
+              "key": "RIGHT",
+              "text": "вправо"
+            },
+            {
+              "key": "NONE",
+              "text": "ровно"
+            }
+          ]
+        }
+      ],
+      "body": false,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_if_distance",
+      "label": "если {DISTANCE}",
+      "group": "датчик расстояния",
+      "what": "Проверяет датчик движения один раз. Чтобы следить всё время, положи внутрь блока «всегда».",
+      "fields": [
+        {
+          "name": "DISTANCE",
+          "kind": "dropdown",
+          "default": "NEAR",
+          "options": [
+            {
+              "key": "NEAR",
+              "text": "что-то близко"
+            },
+            {
+              "key": "FAR",
+              "text": "ничего рядом"
+            }
+          ]
+        }
+      ],
+      "body": true,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_wait_distance",
+      "label": "ждать пока {DISTANCE}",
+      "group": "датчик расстояния",
+      "what": "Программа стоит здесь, пока перед датчиком не появится (или не уедет) препятствие.",
+      "fields": [
+        {
+          "name": "DISTANCE",
+          "kind": "dropdown",
+          "default": "NEAR",
+          "options": [
+            {
+              "key": "NEAR",
+              "text": "что-то близко"
+            },
+            {
+              "key": "FAR",
+              "text": "ничего рядом"
+            }
+          ]
+        }
+      ],
+      "body": false,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_if_force",
+      "label": "если {FORCE}",
+      "group": "датчик силы (кнопка)",
+      "what": "Проверяет датчик силы один раз. Чтобы следить всё время, положи внутрь блока «всегда».",
+      "fields": [
+        {
+          "name": "FORCE",
+          "kind": "dropdown",
+          "default": "PRESSED",
+          "options": [
+            {
+              "key": "PRESSED",
+              "text": "кнопку нажали"
+            },
+            {
+              "key": "RELEASED",
+              "text": "кнопку отпустили"
+            }
+          ]
+        }
+      ],
+      "body": true,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_wait_force",
+      "label": "ждать пока {FORCE}",
+      "group": "датчик силы (кнопка)",
+      "what": "Программа стоит здесь, пока кнопку не нажмут (или не отпустят).",
+      "fields": [
+        {
+          "name": "FORCE",
+          "kind": "dropdown",
+          "default": "PRESSED",
+          "options": [
+            {
+              "key": "PRESSED",
+              "text": "кнопку нажали"
+            },
+            {
+              "key": "RELEASED",
+              "text": "кнопку отпустили"
+            }
+          ]
+        }
+      ],
+      "body": false,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_if_color",
+      "label": "если видит {COLOR}",
+      "group": "датчик цвета",
+      "what": "Датчик цвета смотрит вниз, на деталь под ним. Держи его близко — с трёх сантиметров он уже не уверен.",
+      "fields": [
+        {
+          "name": "COLOR",
+          "kind": "dropdown",
+          "default": "красный",
+          "options": [
+            {
+              "key": "красный",
+              "text": "красный"
+            },
+            {
+              "key": "жёлтый",
+              "text": "жёлтый"
+            },
+            {
+              "key": "зелёный",
+              "text": "зелёный"
+            },
+            {
+              "key": "синий",
+              "text": "синий"
+            },
+            {
+              "key": "белый",
+              "text": "белый"
+            },
+            {
+              "key": "чёрный",
+              "text": "чёрный"
+            }
+          ]
+        }
+      ],
+      "body": true,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_sound",
+      "label": "сыграть {NOTE} {SECONDS} секунд",
+      "group": "звук и экран хаба",
+      "what": "Играет встроенный динамик хаба.",
+      "fields": [
+        {
+          "name": "NOTE",
+          "kind": "dropdown",
+          "default": "262",
+          "options": [
+            {
+              "key": "262",
+              "text": "до"
+            },
+            {
+              "key": "294",
+              "text": "ре"
+            },
+            {
+              "key": "330",
+              "text": "ми"
+            },
+            {
+              "key": "349",
+              "text": "фа"
+            },
+            {
+              "key": "392",
+              "text": "соль"
+            },
+            {
+              "key": "440",
+              "text": "ля"
+            },
+            {
+              "key": "494",
+              "text": "си"
+            }
+          ]
+        },
+        {
+          "name": "SECONDS",
+          "kind": "number",
+          "default": 0.5,
+          "min": 0.1,
+          "max": 10,
+          "precision": 0.1
+        }
+      ],
+      "body": false,
+      "prev": true,
+      "next": true
+    },
+    {
+      "type": "robolab_screen",
+      "label": "показать {WHAT}",
+      "group": "звук и экран хаба",
+      "what": "Экран из двадцати пяти лампочек на самом хабе.",
+      "fields": [
+        {
+          "name": "WHAT",
+          "kind": "dropdown",
+          "default": "OFF",
+          "options": [
+            {
+              "key": "OFF",
+              "text": "ничего"
+            },
+            {
+              "key": "1",
+              "text": "1"
+            },
+            {
+              "key": "2",
+              "text": "2"
+            },
+            {
+              "key": "3",
+              "text": "3"
+            },
+            {
+              "key": "HEART",
+              "text": "сердце"
+            },
+            {
+              "key": "HAPPY",
+              "text": "улыбку"
+            },
+            {
+              "key": "SAD",
+              "text": "грусть"
+            }
+          ]
+        }
+      ],
+      "body": false,
+      "prev": true,
+      "next": true
+    }
+  ]
+}

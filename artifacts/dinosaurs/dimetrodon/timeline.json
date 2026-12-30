@@ -1,0 +1,462 @@
+[
+  {
+    "n": 1,
+    "sourcePage": 1,
+    "modelStep": 0,
+    "addsParts": true
+  },
+  {
+    "n": 2,
+    "sourcePage": 2,
+    "modelStep": 1,
+    "addsParts": true
+  },
+  {
+    "n": 3,
+    "sourcePage": 3,
+    "modelStep": 2,
+    "addsParts": true
+  },
+  {
+    "n": 4,
+    "sourcePage": 4,
+    "modelStep": 3,
+    "addsParts": true
+  },
+  {
+    "n": 5,
+    "sourcePage": 5,
+    "modelStep": 4,
+    "addsParts": true
+  },
+  {
+    "n": 6,
+    "sourcePage": 6,
+    "modelStep": 5,
+    "addsParts": true
+  },
+  {
+    "n": 7,
+    "sourcePage": 7,
+    "modelStep": 6,
+    "addsParts": true
+  },
+  {
+    "n": 8,
+    "sourcePage": 8,
+    "modelStep": 7,
+    "addsParts": true
+  },
+  {
+    "n": 9,
+    "sourcePage": 9,
+    "modelStep": 8,
+    "addsParts": true
+  },
+  {
+    "n": 10,
+    "sourcePage": 10,
+    "modelStep": 9,
+    "addsParts": true
+  },
+  {
+    "n": 11,
+    "sourcePage": 11,
+    "modelStep": 9,
+    "addsParts": false,
+    "hint": "Проверь переднюю часть корпуса."
+  },
+  {
+    "n": 12,
+    "sourcePage": 12,
+    "modelStep": 10,
+    "addsParts": true
+  },
+  {
+    "n": 13,
+    "sourcePage": 13,
+    "modelStep": 11,
+    "addsParts": true
+  },
+  {
+    "n": 14,
+    "sourcePage": 14,
+    "modelStep": 11,
+    "addsParts": false,
+    "hint": "Проверь крепление мотора."
+  },
+  {
+    "n": 15,
+    "sourcePage": 15,
+    "modelStep": 12,
+    "addsParts": true
+  },
+  {
+    "n": 16,
+    "sourcePage": 16,
+    "modelStep": 13,
+    "addsParts": true
+  },
+  {
+    "n": 17,
+    "sourcePage": 17,
+    "modelStep": 14,
+    "addsParts": true
+  },
+  {
+    "n": 18,
+    "sourcePage": 18,
+    "modelStep": 14,
+    "addsParts": false,
+    "hint": "Проверь шестерёнки с обеих сторон."
+  },
+  {
+    "n": 19,
+    "sourcePage": 19,
+    "modelStep": 15,
+    "addsParts": true
+  },
+  {
+    "n": 20,
+    "sourcePage": 20,
+    "modelStep": 16,
+    "addsParts": true
+  },
+  {
+    "n": 21,
+    "sourcePage": 21,
+    "modelStep": 17,
+    "addsParts": true
+  },
+  {
+    "n": 22,
+    "sourcePage": 22,
+    "modelStep": 18,
+    "addsParts": true
+  },
+  {
+    "n": 23,
+    "sourcePage": 23,
+    "modelStep": 19,
+    "addsParts": true
+  },
+  {
+    "n": 24,
+    "sourcePage": 24,
+    "modelStep": 19,
+    "addsParts": false,
+    "hint": "Подключи провод мотора к хабу. Разъём показан в 2D."
+  },
+  {
+    "n": 25,
+    "sourcePage": 25,
+    "modelStep": 20,
+    "addsParts": true
+  },
+  {
+    "n": 26,
+    "sourcePage": 26,
+    "modelStep": 21,
+    "addsParts": true
+  },
+  {
+    "n": 27,
+    "sourcePage": 27,
+    "modelStep": 22,
+    "addsParts": true
+  },
+  {
+    "n": 28,
+    "sourcePage": 28,
+    "modelStep": 23,
+    "addsParts": true
+  },
+  {
+    "n": 29,
+    "sourcePage": 29,
+    "modelStep": 24,
+    "addsParts": true
+  },
+  {
+    "n": 30,
+    "sourcePage": 30,
+    "modelStep": 25,
+    "addsParts": true
+  },
+  {
+    "n": 31,
+    "sourcePage": 31,
+    "modelStep": 26,
+    "addsParts": true
+  },
+  {
+    "n": 32,
+    "sourcePage": 32,
+    "modelStep": 27,
+    "addsParts": true
+  },
+  {
+    "n": 33,
+    "sourcePage": 33,
+    "modelStep": 27,
+    "addsParts": false,
+    "hint": "Проверь два соединения задней ноги."
+  },
+  {
+    "n": 34,
+    "sourcePage": 34,
+    "modelStep": 28,
+    "addsParts": true
+  },
+  {
+    "n": 35,
+    "sourcePage": 35,
+    "modelStep": 28,
+    "addsParts": false,
+    "hint": "Закрепи переднюю ногу на сером штифте."
+  },
+  {
+    "n": 36,
+    "sourcePage": 36,
+    "modelStep": 29,
+    "addsParts": true
+  },
+  {
+    "n": 37,
+    "sourcePage": 37,
+    "modelStep": 29,
+    "addsParts": false,
+    "hint": "Проверь соединения зелёной тяги."
+  },
+  {
+    "n": 38,
+    "sourcePage": 38,
+    "modelStep": 30,
+    "addsParts": true
+  },
+  {
+    "n": 39,
+    "sourcePage": 39,
+    "modelStep": 31,
+    "addsParts": true
+  },
+  {
+    "n": 40,
+    "sourcePage": 40,
+    "modelStep": 31,
+    "addsParts": false,
+    "hint": "Проверь соединения второй задней ноги."
+  },
+  {
+    "n": 41,
+    "sourcePage": 41,
+    "modelStep": 32,
+    "addsParts": true
+  },
+  {
+    "n": 42,
+    "sourcePage": 42,
+    "modelStep": 32,
+    "addsParts": false,
+    "hint": "Закрепи вторую переднюю ногу."
+  },
+  {
+    "n": 43,
+    "sourcePage": 43,
+    "modelStep": 33,
+    "addsParts": true
+  },
+  {
+    "n": 44,
+    "sourcePage": 44,
+    "modelStep": 33,
+    "addsParts": false,
+    "hint": "Проверь все четыре ноги."
+  },
+  {
+    "n": 45,
+    "sourcePage": 45,
+    "modelStep": 34,
+    "addsParts": true
+  },
+  {
+    "n": 46,
+    "sourcePage": 46,
+    "modelStep": 35,
+    "addsParts": true
+  },
+  {
+    "n": 47,
+    "sourcePage": 47,
+    "modelStep": 36,
+    "addsParts": true
+  },
+  {
+    "n": 48,
+    "sourcePage": 48,
+    "modelStep": 37,
+    "addsParts": true
+  },
+  {
+    "n": 49,
+    "sourcePage": 49,
+    "modelStep": 38,
+    "addsParts": true
+  },
+  {
+    "n": 50,
+    "sourcePage": 50,
+    "modelStep": 39,
+    "addsParts": true
+  },
+  {
+    "n": 51,
+    "sourcePage": 51,
+    "modelStep": 39,
+    "addsParts": false,
+    "hint": "Вставь шарнир головы в переднее гнездо."
+  },
+  {
+    "n": 52,
+    "sourcePage": 52,
+    "modelStep": 39,
+    "addsParts": false,
+    "hint": "Проверь положение головы."
+  },
+  {
+    "n": 53,
+    "sourcePage": 53,
+    "modelStep": 39,
+    "addsParts": false,
+    "hint": "Подключи датчик движения к хабу. Провод показан в 2D."
+  },
+  {
+    "n": 54,
+    "sourcePage": 54,
+    "modelStep": 40,
+    "addsParts": true
+  },
+  {
+    "n": 55,
+    "sourcePage": 55,
+    "modelStep": 40,
+    "addsParts": false,
+    "hint": "Вставь шарнир хвоста в заднее гнездо."
+  },
+  {
+    "n": 56,
+    "sourcePage": 56,
+    "modelStep": 40,
+    "addsParts": false,
+    "hint": "Проверь корпус, ноги, голову и хвост."
+  },
+  {
+    "n": 57,
+    "sourcePage": 58,
+    "modelStep": 41,
+    "addsParts": true
+  },
+  {
+    "n": 58,
+    "sourcePage": 59,
+    "modelStep": 41,
+    "addsParts": false,
+    "hint": "Проверь положение голубой плитки."
+  },
+  {
+    "n": 59,
+    "sourcePage": 60,
+    "modelStep": 42,
+    "addsParts": true
+  },
+  {
+    "n": 60,
+    "sourcePage": 61,
+    "modelStep": 43,
+    "addsParts": true
+  },
+  {
+    "n": 61,
+    "sourcePage": 62,
+    "modelStep": 44,
+    "addsParts": true
+  },
+  {
+    "n": 62,
+    "sourcePage": 63,
+    "modelStep": 45,
+    "addsParts": true
+  },
+  {
+    "n": 63,
+    "sourcePage": 64,
+    "modelStep": 45,
+    "addsParts": false,
+    "hint": "Проверь первую часть паруса."
+  },
+  {
+    "n": 64,
+    "sourcePage": 65,
+    "modelStep": 46,
+    "addsParts": true
+  },
+  {
+    "n": 65,
+    "sourcePage": 66,
+    "modelStep": 46,
+    "addsParts": false,
+    "hint": "Соедини части паруса."
+  },
+  {
+    "n": 66,
+    "sourcePage": 67,
+    "modelStep": 47,
+    "addsParts": true
+  },
+  {
+    "n": 67,
+    "sourcePage": 68,
+    "modelStep": 48,
+    "addsParts": true
+  },
+  {
+    "n": 68,
+    "sourcePage": 69,
+    "modelStep": 49,
+    "addsParts": true
+  },
+  {
+    "n": 69,
+    "sourcePage": 70,
+    "modelStep": 49,
+    "addsParts": false,
+    "hint": "Проверь переднюю часть паруса."
+  },
+  {
+    "n": 70,
+    "sourcePage": 71,
+    "modelStep": 50,
+    "addsParts": true
+  },
+  {
+    "n": 71,
+    "sourcePage": 72,
+    "modelStep": 50,
+    "addsParts": false,
+    "hint": "Парус собран. Проверь все соединения."
+  },
+  {
+    "n": 72,
+    "sourcePage": 73,
+    "modelStep": 50,
+    "addsParts": false,
+    "hint": "Закрепи парус на хабе."
+  },
+  {
+    "n": 73,
+    "sourcePage": 74,
+    "modelStep": 50,
+    "addsParts": false,
+    "hint": "Диметродон собран! Проверь его по картинке."
+  }
+]

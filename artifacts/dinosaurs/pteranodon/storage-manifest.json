@@ -1,0 +1,506 @@
+{
+  "bucket": "champions-journey-97f98.firebasestorage.app",
+  "prefix": "lessons/pteranodon/versions/8578445263d1ed6baa1c/",
+  "files": [
+    {
+      "file": "img/wedo_pterobot_01.png",
+      "sha256": "92c2adb1d59c7b3399cbd1d27811e046b294c8d6344d9f58748f33fd2d224e1e",
+      "bytes": 150619
+    },
+    {
+      "file": "img/wedo_pterobot_02.png",
+      "sha256": "429440517c85b902bda79ce022070a557a624991d2479d87f911e2d9f23567ab",
+      "bytes": 230595
+    },
+    {
+      "file": "img/wedo_pterobot_03.png",
+      "sha256": "0f59b8fdc766d7f29b37c8826785e9386f6fb8436c3c4b33a85f693426fea88b",
+      "bytes": 202085
+    },
+    {
+      "file": "img/wedo_pterobot_04.png",
+      "sha256": "9696afbca5d11562584b94fa92090ea0694975b71e23db7161ceac9a127d954b",
+      "bytes": 277332
+    },
+    {
+      "file": "img/wedo_pterobot_05.png",
+      "sha256": "7d2914c77bc692693d7d92b2ba6bb637b5da5e7e09fb5dd0ac87838fcfb2d647",
+      "bytes": 264389
+    },
+    {
+      "file": "img/wedo_pterobot_06.png",
+      "sha256": "4b6f866bb31107abf01d0ff3d4efa558a6b3c184600dca08f7263a29f79b0f81",
+      "bytes": 267093
+    },
+    {
+      "file": "img/wedo_pterobot_07.png",
+      "sha256": "688ba4ad29af9c349810c57b19ced507cd9ac15433e45507382c4e36efa732c4",
+      "bytes": 296129
+    },
+    {
+      "file": "img/wedo_pterobot_08.png",
+      "sha256": "6dba274f7a861757070026152b55297277fe3c9fae08eed8e479734b12878884",
+      "bytes": 271469
+    },
+    {
+      "file": "img/wedo_pterobot_09.png",
+      "sha256": "9e6c4c05a9ab4c8cebfe53fb4738fb357fa0c0e8455e1e524b4e5109c2889d9f",
+      "bytes": 233121
+    },
+    {
+      "file": "img/wedo_pterobot_10.png",
+      "sha256": "7ae3db722a7d9a4ad16e4ab2e4bb095b863d0cb37485929128f93f3e9d6e8463",
+      "bytes": 286525
+    },
+    {
+      "file": "img/wedo_pterobot_11.png",
+      "sha256": "828b40444688117687b1c2e1c33931701f0e0ad76e33dec1fc9933926047afbe",
+      "bytes": 227268
+    },
+    {
+      "file": "img/wedo_pterobot_12.png",
+      "sha256": "144428df6a2ff4138898e75de1765562c56d270593ed8a4610e2dc37ffbcb5a4",
+      "bytes": 372835
+    },
+    {
+      "file": "img/wedo_pterobot_13.png",
+      "sha256": "7acac6037cd2997fd8aa37e302251d4ad3d1bcda4069dfbeb36b8892f3a2cfbc",
+      "bytes": 174571
+    },
+    {
+      "file": "img/wedo_pterobot_14.png",
+      "sha256": "34d8c4f792d10ba9eb7545a0f7bc032eb571adee49652c2a8d5873eac93ab17b",
+      "bytes": 280080
+    },
+    {
+      "file": "img/wedo_pterobot_15.png",
+      "sha256": "2da1555f831aca3a07fe87be78a6d24d3dbcc2fc39b5b4f925790a8d6f175e9b",
+      "bytes": 192482
+    },
+    {
+      "file": "img/wedo_pterobot_16.png",
+      "sha256": "f51f55150f597454e7065b4d840e8ef948db711a1b6bfc95ec65af1fbcdded30",
+      "bytes": 253007
+    },
+    {
+      "file": "img/wedo_pterobot_17.png",
+      "sha256": "f8cad37055f2bddc0a87f09e52b7ea5cbea32d26ea3afd800a43cad3f6a7a4da",
+      "bytes": 177130
+    },
+    {
+      "file": "img/wedo_pterobot_18.png",
+      "sha256": "4b0da70ac95c59ee5cfffdf26b328a6839f5abc5681b675a05486c19d75daa48",
+      "bytes": 369017
+    },
+    {
+      "file": "img/wedo_pterobot_19.png",
+      "sha256": "20b49f512a3bcd925855e971a9bf1a4daeccbddc26edd9a12a09edc7b9fb7b4e",
+      "bytes": 371182
+    },
+    {
+      "file": "img/wedo_pterobot_20.png",
+      "sha256": "fa6ee0934c7f2ad51b81114aea0c4ad6583071ca7e21759088934afa2d0c7bba",
+      "bytes": 302239
+    },
+    {
+      "file": "img/wedo_pterobot_21.png",
+      "sha256": "77fb123095b02cec88a488383cd5438254b713e765fdd7c8b8d67c4fda9fc5ee",
+      "bytes": 483673
+    },
+    {
+      "file": "img/wedo_pterobot_22.png",
+      "sha256": "07e0aee617210c323e013bee3bceef64cfa5a5a9ff2164eadcdac68a50733b69",
+      "bytes": 113137
+    },
+    {
+      "file": "img/wedo_pterobot_23.png",
+      "sha256": "962c28eec890567e71d37f0662fa608e2a92227f555646ecef429cc8ae3c4400",
+      "bytes": 269571
+    },
+    {
+      "file": "img/wedo_pterobot_24.png",
+      "sha256": "9430c7d680557f30836aa807cf6bd48d6bed694338acf760242e10cefa3004a2",
+      "bytes": 264192
+    },
+    {
+      "file": "img/wedo_pterobot_25.png",
+      "sha256": "28bc4a9729a4bf7ba41b154f5ed35e3611fb64c72d1d844eee672776e38f4d79",
+      "bytes": 426973
+    },
+    {
+      "file": "img/wedo_pterobot_26.png",
+      "sha256": "9a1e7042cb32a92797dce3044b9c1c5bc8884b86cf190d341135b6f6c7d2da92",
+      "bytes": 361142
+    },
+    {
+      "file": "img/wedo_pterobot_27.png",
+      "sha256": "aa2dbd2f210218ab6fd01aa158c4508ad30f913cdb39f6e4a5245826cda38eb2",
+      "bytes": 298327
+    },
+    {
+      "file": "img/wedo_pterobot_28.png",
+      "sha256": "53c9eb368a3d82c5e181aa92c3a03740411eb7f3fe5e78cfbbc90467053392f8",
+      "bytes": 583154
+    },
+    {
+      "file": "img/wedo_pterobot_29.png",
+      "sha256": "9caef9b34329d6e01954a410a6fad029947028e77f2d98570bdc099cfb499665",
+      "bytes": 416117
+    },
+    {
+      "file": "img/wedo_pterobot_30.png",
+      "sha256": "9a40602cfdf0ea3084f49ef097af095c431a836fb9e03eb8d2630702066b3777",
+      "bytes": 205094
+    },
+    {
+      "file": "img/wedo_pterobot_31.png",
+      "sha256": "8eef8adb88bc74e7d14794b838aa944aae2fd35430a80fe8c9623c05fd59d140",
+      "bytes": 293861
+    },
+    {
+      "file": "img/wedo_pterobot_32.png",
+      "sha256": "01d608647a9fd2e269d87d342e057afe3e6b4cf9bdaff09b1a645cf48629ba65",
+      "bytes": 251416
+    },
+    {
+      "file": "img/wedo_pterobot_33.png",
+      "sha256": "062b7d865e290767541cbc9280835b689470fc1d69967b24192b3df99fcbdf7c",
+      "bytes": 262212
+    },
+    {
+      "file": "img/wedo_pterobot_34.png",
+      "sha256": "fe9da4019785d2869062ef7de38098eee5cafa8971a3fc1ac16618bb6a8c92f9",
+      "bytes": 200901
+    },
+    {
+      "file": "img/wedo_pterobot_35.png",
+      "sha256": "c0b082f0be6ebb6ac1e9a393db9d997f1107369cf07f6914d4fb1625d48af79c",
+      "bytes": 641364
+    },
+    {
+      "file": "img/wedo_pterobot_36.png",
+      "sha256": "8e4a9c049dae7ec1c0803a67f08437ce538cb9ddee81d80229c3d9049a8f02a7",
+      "bytes": 575800
+    },
+    {
+      "file": "img/wedo_pterobot_37.png",
+      "sha256": "dc7657f18cf4ea264071d88c1e59f40f6770d8089df698a02cb76880b6103f02",
+      "bytes": 193502
+    },
+    {
+      "file": "img/wedo_pterobot_38.png",
+      "sha256": "1b1eb4c25ac43961986c63a1bce6824e3512f3774f990f666e1c787d2edf7542",
+      "bytes": 294704
+    },
+    {
+      "file": "img/wedo_pterobot_39.png",
+      "sha256": "7e257b1d9c9c19578e33368be319fb9bb8cf3be185a357760f79c96f3d673f89",
+      "bytes": 241505
+    },
+    {
+      "file": "img/wedo_pterobot_40.png",
+      "sha256": "231ffa936f07417f9a82c150650525d2670bbc48439de82507fd9b77a05476cd",
+      "bytes": 252084
+    },
+    {
+      "file": "img/wedo_pterobot_41.png",
+      "sha256": "4d227639e14eaa8b4e4afccd611cd02e692fce8a7597d7ee27a71639c3bfe549",
+      "bytes": 188056
+    },
+    {
+      "file": "img/wedo_pterobot_42.png",
+      "sha256": "fd374f45a40bd8cf206822de3a8daeaa649094df7ae05775e8c8edf433f89867",
+      "bytes": 698546
+    },
+    {
+      "file": "img/wedo_pterobot_43.png",
+      "sha256": "f1b404e1f65157657f36959b61fc19d98e7efcf83359f95b3bd925df1c39e6bc",
+      "bytes": 586487
+    },
+    {
+      "file": "img/wedo_pterobot_44.png",
+      "sha256": "b92a43437d991e887c71dde7d8191a71619f3936c693b3b32b94e16ff8679600",
+      "bytes": 241911
+    },
+    {
+      "file": "img/wedo_pterobot_45.png",
+      "sha256": "2e89fd5c3914c2a68ed1ac7a367616e28927dbb37b032a22d24a4850b70edbc3",
+      "bytes": 180466
+    },
+    {
+      "file": "img/wedo_pterobot_46.png",
+      "sha256": "84633ad184408a4deadb46164798aa487551cee24896878c6a244ec97cd8421a",
+      "bytes": 589035
+    },
+    {
+      "file": "img/wedo_pterobot_47.png",
+      "sha256": "ec165cebb1ee4c2745deefb4a7be15948cd908ad8df87735e4a8943ebf09d778",
+      "bytes": 355972
+    },
+    {
+      "file": "img/wedo_pterobot_48.png",
+      "sha256": "a48d2f8f96059a66c0fd48377ba0c0181245e5db628e618e382928c3dfec6dae",
+      "bytes": 139973
+    },
+    {
+      "file": "img/wedo_pterobot_49.png",
+      "sha256": "ccf853b569723256c1df2ef7c8be5358db584ae3c7afc25f99d2b6e25a4c782c",
+      "bytes": 148426
+    },
+    {
+      "file": "img/wedo_pterobot_50.png",
+      "sha256": "de31eac670da7b9425608370f520703695c8c8291325deb247feffa85ac00b97",
+      "bytes": 172406
+    },
+    {
+      "file": "img/wedo_pterobot_51.png",
+      "sha256": "4ae20e1f2a7a1b5bdafea6210b56cda81706cae0123b09cb1bb2579e82aff8bb",
+      "bytes": 160344
+    },
+    {
+      "file": "img/wedo_pterobot_52.png",
+      "sha256": "ed8215f843757735e8bfc3baa418cce1559c6c670de94c1379a6bc022d022ab5",
+      "bytes": 164317
+    },
+    {
+      "file": "img/wedo_pterobot_53.png",
+      "sha256": "ef14aad5dc30eb7b83fab6e603afec4738a9ce586125996eb501a7fc02bc8a71",
+      "bytes": 182285
+    },
+    {
+      "file": "img/wedo_pterobot_54.png",
+      "sha256": "406b3c1c6ae4aae604861f987d965e41f6530abc3b4ad49cf28fae9e96536fb1",
+      "bytes": 197553
+    },
+    {
+      "file": "img/wedo_pterobot_55.png",
+      "sha256": "97159ca3d2fa43bbc20fb380134d67565757ee35171effcef5b269e383e391d6",
+      "bytes": 204962
+    },
+    {
+      "file": "img/wedo_pterobot_56.png",
+      "sha256": "307715435a7e38945f8bf04b29f7be80039196d9378093d1e3b48f467fc237e9",
+      "bytes": 183621
+    },
+    {
+      "file": "img/wedo_pterobot_57.png",
+      "sha256": "19e4180a94190a08e65f32d48f57a7f6ac05f700139763bd30d3385e6cc45f93",
+      "bytes": 698987
+    },
+    {
+      "file": "img/wedo_pterobot_58.png",
+      "sha256": "69da4526279e1c06cc6955b9427dcce6c6dc1dd93d2a5000e3aaf5183f5111ac",
+      "bytes": 708805
+    },
+    {
+      "file": "img/wedo_pterobot_59.png",
+      "sha256": "9445b001e3f1ffcf28b929180ced815a3edc9a88676062c19fe9b1cfeba17999",
+      "bytes": 736255
+    },
+    {
+      "file": "img/wedo_pterobot_60.png",
+      "sha256": "e059e8416fd8a8aeed88045791f60c498c94b33a1750f23a42b103c46f31ecc2",
+      "bytes": 618062
+    },
+    {
+      "file": "img/wedo_pterobot_61.png",
+      "sha256": "781387444f74cafc25e09c10bbbbdb6240bd6be256d8e17b807fb1029748f43f",
+      "bytes": 664893
+    },
+    {
+      "file": "img/wedo_pterobot_62.png",
+      "sha256": "f6629d2e21d401578dd7c136025960196665d922b636dc1ceb0e20637fbc825f",
+      "bytes": 726532
+    },
+    {
+      "file": "img/wedo_pterobot_63.png",
+      "sha256": "177eae4fb83a44c42d3539c5c68571506783e4c0b6f9121465b86e6fea1af804",
+      "bytes": 772180
+    },
+    {
+      "file": "img/wedo_pterobot_64.png",
+      "sha256": "78aeb5537afa0b64e7745df75dc156a2819d742a4783a89143ab59a8c61fba32",
+      "bytes": 729549
+    },
+    {
+      "file": "img/wedo_pterobot_65.png",
+      "sha256": "44993facf37af8ad00b3bbdda57df48409a63af96cb848fa092aba49703b1df5",
+      "bytes": 753488
+    },
+    {
+      "file": "img/wedo_pterobot_66.png",
+      "sha256": "e06ecf39e71dd3a77dd14959f07b65ce978d9e78c00d0bec9413673614a86e4c",
+      "bytes": 699925
+    },
+    {
+      "file": "img/wedo_pterobot_67.png",
+      "sha256": "484de9f89ca94f5431005dbbf056bb5330167d3cbe7dce6b0947bf41deb7d212",
+      "bytes": 709521
+    },
+    {
+      "file": "img/wedo_pterobot_68.png",
+      "sha256": "7b6090bd81c7237209791740e3116d471c23f03067d72a6b1611810d4fa0b006",
+      "bytes": 325829
+    },
+    {
+      "file": "img/wedo_pterobot_69.png",
+      "sha256": "4bebcb6e4a0a3d2ba0c59f3b767aff29fef2bfd1aa966a229e04f50d6560e168",
+      "bytes": 791533
+    },
+    {
+      "file": "img/wedo_pterobot_70.png",
+      "sha256": "be28dc2e6fa10c58dc3a18efeae9e3dfb0eadf5ab8a9324936fb805af4305679",
+      "bytes": 744411
+    },
+    {
+      "file": "img/wedo_pterobot_71.png",
+      "sha256": "3ae45eea26508e9584c76aee88840434bea463ef347c328f78de4f1919339b75",
+      "bytes": 323999
+    },
+    {
+      "file": "img/wedo_pterobot_72.png",
+      "sha256": "378f990afd5fc8d8ba1ec06cc2a16b7802a285fb47a194a701c54fbc0a5d921c",
+      "bytes": 857184
+    },
+    {
+      "file": "img/wedo_pterobot_73.png",
+      "sha256": "3a753b5c0daa09f19dd5157d679fa3227bc2a1b8ec53a66aa98c7662988fac38",
+      "bytes": 757190
+    },
+    {
+      "file": "img/wedo_pterobot_74.png",
+      "sha256": "2820a3b04616ce3e62cca121114487382d6d6943762464060bd378191775553d",
+      "bytes": 976724
+    },
+    {
+      "file": "img/wedo_pterobot_75.png",
+      "sha256": "415122e17f124609e6b9477992721d137bf65fe0c46cc8d5ae46cc82363107f5",
+      "bytes": 946349
+    },
+    {
+      "file": "img/wedo_pterobot_76.png",
+      "sha256": "50d88f09974b2e47861d1c79106519f2c3e7f93995c210229bb864d31c2e6852",
+      "bytes": 671217
+    },
+    {
+      "file": "img/wedo_pterobot_77.png",
+      "sha256": "96b7ceb5e683e38bcbd20fb25916891bd7d8c00d90affa53fe2b1be33ea740b6",
+      "bytes": 670106
+    },
+    {
+      "file": "img/wedo_pterobot_78.png",
+      "sha256": "92ac102a162582938b747e6033f69ca83f67a4208a94185d365c632972d5cf09",
+      "bytes": 1149014
+    },
+    {
+      "file": "img/wedo_pterobot_79.png",
+      "sha256": "593df115fd47dc30e5e873efcd28a8feb6da1a8f9ad652270dba857200d9e9a6",
+      "bytes": 1142219
+    },
+    {
+      "file": "img/wedo_pterobot_80.png",
+      "sha256": "f9f34ad161678fb7676243870c573b0f90a55e195751e09c01b8c7a01a64d9a9",
+      "bytes": 1161823
+    },
+    {
+      "file": "img/wedo_pterobot_81.png",
+      "sha256": "f35ebb61d88d4bd53a1d7354980de24b117d730b9326c46beedf486162a31f14",
+      "bytes": 1098167
+    },
+    {
+      "file": "img/wedo_pterobot_82.png",
+      "sha256": "8a5c091a57faa672060ed0f37f1c28692aa56d15529ae86f09b682399b2b9a24",
+      "bytes": 749669
+    },
+    {
+      "file": "img/wedo_pterobot_83.png",
+      "sha256": "60e1eb7fcaa94cddb54eea2c90157df24d4240930c3741f5fac5c4c3f2b74d13",
+      "bytes": 528746
+    },
+    {
+      "file": "img/wedo_pterobot_84.png",
+      "sha256": "51959aacbcc82dcbe203a29f3d64b7661ec7f5c6f53461cf19d79bc705183b67",
+      "bytes": 678776
+    },
+    {
+      "file": "img/wedo_pterobot_85.png",
+      "sha256": "5fef4248f876488aa76d857cde4d826339d32fbb4c89a245b50f24cb2ff0a973",
+      "bytes": 768446
+    },
+    {
+      "file": "img/wedo_pterobot_86.png",
+      "sha256": "bae8184112ee7df50ed56c8e3382613396d7a42f4d3b3cbd332b9845d620b265",
+      "bytes": 666456
+    },
+    {
+      "file": "img/wedo_pterobot_87.png",
+      "sha256": "bd23c2eb3ce22cb869394b76ae811a3588bfedbf61464f14089f28faad97511d",
+      "bytes": 667508
+    },
+    {
+      "file": "img/wedo_pterobot_88.png",
+      "sha256": "eb99e6c2309c7841f9ebaafb49753f038ae3b58016a10977824ae718bb51c93a",
+      "bytes": 186491
+    },
+    {
+      "file": "img/wedo_pterobot_89.png",
+      "sha256": "23ae7c662a0c14f0943a0f898eab147cf82c0bcf4dec3acaa88e3f2408ec8f89",
+      "bytes": 83312
+    },
+    {
+      "file": "img/wedo_pterobot_90.png",
+      "sha256": "1a985bf1b99d213c0e84cdabff5884bc0374e8940a7c8ecdb161e679c43f9356",
+      "bytes": 113443
+    },
+    {
+      "file": "img/wedo_pterobot_91.png",
+      "sha256": "19bacbc1d36e8cabc87036cf35b0fa65aa3820e64e9e6cb7793d89732d67afe5",
+      "bytes": 125450
+    },
+    {
+      "file": "img/wedo_pterobot_92.png",
+      "sha256": "70646d263dba3104197ba8e2d667bd40fbaed861b21d0aa946e8412d027698ea",
+      "bytes": 122197
+    },
+    {
+      "file": "img/wedo_pterobot_93.png",
+      "sha256": "b81cfa4dfbb75964fd3fd2a05b5b592b1952045b88ffed060de32be076b845cb",
+      "bytes": 134996
+    },
+    {
+      "file": "img/wedo_pterobot_94.png",
+      "sha256": "4d2b6aa082f046c5728de0ac1836312751bdc0e549e6e56a3a216363773388a6",
+      "bytes": 134755
+    },
+    {
+      "file": "img/wedo_pterobot_95.png",
+      "sha256": "3998d36dd64be9d3411eb33e2ade507ab3eb1942065d8a955f5e115784ecedce",
+      "bytes": 117159
+    },
+    {
+      "file": "img/wedo_pterobot_96.png",
+      "sha256": "53315d27395311348531b6de506755fa30ea3a68112c36d7750b2ce32ca05371",
+      "bytes": 672833
+    },
+    {
+      "file": "pteranodon.mpd",
+      "sha256": "3161450e4888051758d827fa653f6b87e714b0fcd8e3dbf6239bbf2529b143cb",
+      "bytes": 974476
+    },
+    {
+      "file": "pteranodon.parts.json",
+      "sha256": "5c997d2a51b104bf44cfa530f6ab002a8f49d61759aea84276cd0e0d73e951fe",
+      "bytes": 3872
+    },
+    {
+      "file": "lesson.json",
+      "sha256": "364d640b25242986fbbab4b2090595006e06c9863b0009e409d722dd6cd71fed",
+      "bytes": 52422
+    },
+    {
+      "file": "thumb.png",
+      "sha256": "4e930048b54908250062a8ba178e0966d9fb2f079336ee7bd50052dbc66183e4",
+      "bytes": 151238
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+/*
+ * Каталог: игры, которые дети выложили сами.
+ *
+ * Своего здесь мало нарочно. Карточка игры, сетка, сцена с песочницей,
+ * вкладки, заставка и Бип — те же, что в мастерской (`game.css`), и это не
+ * экономия строк: ребёнок, который научился читать витрину своих игр, в
+ * каталоге чужих узнаёт ту же карточку и не учится второй раз. Отличается
+ * только то, чего на витрине нет вовсе, — автор и счётчики.
+ *
+ * Порядок подключения важен: `game.css` идёт раньше и задаёт `.game-card`,
+ * `#stage`, `#wait`, `.mascot-box`, `.spinner`; здесь только надстройка.
+ */
+
+#catalog {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/*
+ * Список прокручивается, экран игры — нет: у игры своя прокрутка внутри
+ * айфрейма, и вторая поверх неё дала бы две полосы рядом. Та же развилка,
+ * что в мастерской.
+ */
+#catalog > section {
+  flex: 1;
+  min-height: 0;
+  width: min(980px, 100%);
+  margin: 0 auto;
+  padding: 12px 16px calc(28px + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+#catalog h2 { font-size: var(--fs-xl); margin: 0; }
+#catalog .lead { color: var(--muted); font-size: var(--fs-md); font-weight: 700; margin: 0; }
+
+/*
+ * Заставка и вход — по центру, как на площадке друга.
+ *
+ * `display` тут задан идентификатором, и спрятать такую секцию атрибутом
+ * `hidden` само по себе нельзя — специфичность не та. Работает это потому,
+ * что `theme.css` объявляет `[hidden] { display: none !important }` один раз
+ * на все страницы; своего правила здесь не нужно.
+ */
+#catalog > #loading,
+#catalog > #gate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+}
+#catalog > #gate .lead { max-width: 38ch; }
+#catalog > #gate .btn { margin-top: 14px; }
+
+/* ─────────────────────────────────────────────────────────────────── список */
+
+#list-top { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; flex-wrap: wrap; }
+#list-top .spacer { flex: 1; }
+
+/*
+ * Счётчики на обложке.
+ *
+ * Тому, кто выложил игру, это единственная обратная связь, а тому, кто
+ * выбирает, — единственная подсказка. Поэтому они на самой обложке, а не в
+ * подписи: подпись читают те, кто читает, а цифру рядом со значком понимают
+ * все. Наклейки на своей поверхности — на любом цвете обложки читаются
+ * одинаково, и в ночи не слепят.
+ */
+.counts {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  display: flex;
+  gap: 6px;
+}
+.counts span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: var(--r-pill);
+  background: var(--panel);
+  border: 2px solid var(--line);
+  color: var(--text);
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.counts svg { width: 15px; height: 15px; }
+
+/* Герой автора в углу обложки: чья это игра, видно раньше, чем прочитано имя. */
+.by {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.by svg, .by img { width: 32px; height: 32px; display: block; overflow: visible; }
+
+/* Своя игра в чужом каталоге: отмечаем, иначе ребёнок возьмёт себе сам себя. */
+.game-card.own .game-cover::after {
+  content: 'моя';
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  padding: 5px 10px;
+  border-radius: var(--r-pill);
+  background: var(--panel);
+  border: 2px solid var(--line);
+  color: var(--text);
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  line-height: 1;
+}
+
+#empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+  padding: 40px 0;
+}
+#empty .lead { max-width: 38ch; }
+#empty .btn { margin-top: 12px; }
+
+/* ────────────────────────────────────────────────────────────── чужая игра */
+
+/*
+ * Экран игры занимает всё: полей секции и её прокрутки у него нет, сцена —
+ * та же карточка, что на столе мастерской. `position: relative` — чтобы поле
+ * «переделать» ложилось поверх сцены, а не поверх всей страницы с шапкой.
+ */
+#catalog > #play {
+  position: relative;
+  padding: 0 14px calc(14px + env(safe-area-inset-bottom));
+  width: 100%;
+  max-width: none;
+  display: flex;
+  overflow: hidden;
+}
+
+#play-who { display: flex; align-items: center; gap: 10px; min-width: 0; }
+#play-who .face { width: 44px; height: 44px; flex-shrink: 0; }
+#play-who .face svg, #play-who .face img { width: 100%; height: 100%; display: block; overflow: visible; }
+.play-words { display: flex; flex-direction: column; min-width: 0; line-height: 1.15; }
+#play-title {
+  font-size: var(--fs-md);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#play-author { font-style: normal; font-size: var(--fs-sm); font-weight: 700; color: var(--muted); }
+
+/* Ожидание в каталоге — только Бип и слова, по центру: полосы здесь нет. */
+#catalog #wait { justify-content: center; align-items: center; padding: 16px; }
+#catalog #wait-head { flex-direction: column; text-align: center; gap: 10px; }
+#catalog #wait-mascot { width: 128px; height: 128px; }
+#catalog #wait-words { align-items: center; }
+
+/* ───────────────────────────────────────────────────── переделать по-своему */
+
+/*
+ * Поле ложится поверх игры, а не уводит на свой экран: ребёнок в этот момент
+ * смотрит на игру и говорит про неё. Уведи его — и он забудет, что хотел.
+ * Лист (`--r-sheet`) с тенью — единственное всплывающее на этом экране.
+ */
+#ask {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: var(--scrim);
+}
+
+#ask-card {
+  width: min(540px, 100%);
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-sheet);
+  box-shadow: var(--shadow-lift);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: pop-in 0.26s cubic-bezier(0.23, 1, 0.32, 1) backwards;
+}
+#ask-card h3 { font-size: var(--fs-xl); }
+#ask-card .lead { margin: 0; }
+#ask-card > .btn:last-child { align-self: center; }
+
+/* ───────────────────────────────────────────────────────────────── телефон */
+
+@media (max-width: 560px) {
+  #catalog > #play { padding: 0 8px calc(8px + env(safe-area-inset-bottom)); }
+  #ask-card { padding: 16px; }
+}

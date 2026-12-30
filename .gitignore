@@ -1,17 +1,51 @@
-.env
-.env.*
-!.env.example
-!.env.production
 node_modules/
 dist/
 .DS_Store
-*.local
-.firebase/
-lms/node_modules/
-lms/**/node_modules/
-lms/**/.next/
-lms/apps/api/.env
-test-results/
-playwright-report/
-.data/
+.env
+.env.local
+*.log
+.vite/
 
+# iOS: генерируется из project.yml и dist, в репозитории не нужно
+ios/build/
+ios/web/
+ios/shared/
+ios/RoboLab.xcodeproj/
+
+# Зависимости облачных функций ставятся на месте, в репозиторий не едут.
+functions/node_modules/
+
+# Кэш выкатки Firebase: хэши уже загруженных файлов. Локальный, у каждого свой.
+.firebase/
+
+# Копия shared/assist для выкатки функций: правда одна, в shared/ (scripts/sync-shared.mjs).
+functions/shared/
+
+# Параметры функций (ASSIST_MIN_INSTANCES) — не секрет, едут в репозиторий.
+!functions/.env
+
+# Готовые игры из лаборатории подсказок (`scripts/lab-game.mjs`): их
+# показывает стенд `/lab.html`, но в репозитории им делать нечего — это
+# результат опытов, а не код.
+public/lab/
+public/art/.raw/
+
+# Dinosaur source/review caches and local Studio sessions. Published PNGs live
+# in Firebase; the editable LDraw models and checked manifests are versioned.
+artifacts/dinosaurs/*/source/
+artifacts/dinosaurs/*/source-index/
+artifacts/dinosaurs/*/instructions/
+artifacts/dinosaurs/*/review-*.jpg
+artifacts/dinosaurs/**/*.io
+artifacts/dinosaurs/*.zip
+artifacts/dinosaurs/**/__pycache__/
+
+# Generated lesson-film media, provider records, previews and local handover files.
+# Keep the reproducible scripts and docs/concepts/lesson-video-handover.md in Git.
+/artifacts/lesson-concepts/
+/artifacts/lesson-video-handover.zip
+/artifacts/lesson-video-handover.zip.sha256
+/artifacts/.lesson-video-handover-*.zip
+
+# Lesson film renders: frames, audio stems, timelines and cuts (scripts/lesson-films/film). Reproducible, not versioned.
+/artifacts/lesson-films/

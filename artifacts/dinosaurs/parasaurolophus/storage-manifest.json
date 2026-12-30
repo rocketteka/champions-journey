@@ -1,0 +1,516 @@
+{
+  "bucket": "champions-journey-97f98.firebasestorage.app",
+  "prefix": "lessons/parasaurolophus/versions/a5feb5aab537c0ca7eab/",
+  "files": [
+    {
+      "file": "img/wedo_parasaurolophus_01.png",
+      "sha256": "7444ba6f2771dcff7967cecec8891938901b52e57e30c5df3525e8b615261d07",
+      "bytes": 202086
+    },
+    {
+      "file": "img/wedo_parasaurolophus_02.png",
+      "sha256": "a2af5bb6a9e4ed40f862e85102ba57c7045009444e1feb0212b9b31768f6e207",
+      "bytes": 321774
+    },
+    {
+      "file": "img/wedo_parasaurolophus_03.png",
+      "sha256": "76ce5dfe979024489ed563d30df4b5e7ae29f5208fca8c048732edf89bb88a65",
+      "bytes": 231817
+    },
+    {
+      "file": "img/wedo_parasaurolophus_04.png",
+      "sha256": "59d182c16a0cd8fa43f1bb56452c1d04ace8a8e34be335ef43b2e9d905f3d2ed",
+      "bytes": 250606
+    },
+    {
+      "file": "img/wedo_parasaurolophus_05.png",
+      "sha256": "774d1e543172dc5c57add7f5bac1a2d821675005d9de4815687a62fb1d92bd9a",
+      "bytes": 235276
+    },
+    {
+      "file": "img/wedo_parasaurolophus_06.png",
+      "sha256": "dd5ee6b4f3700025503dba4468b41179beb2092e6f42a7dcebc03e933e4d2364",
+      "bytes": 319131
+    },
+    {
+      "file": "img/wedo_parasaurolophus_07.png",
+      "sha256": "ba031795ae56418dc28b1771422ea9203e2d3badd18977302eb0bc23b7343ef3",
+      "bytes": 276022
+    },
+    {
+      "file": "img/wedo_parasaurolophus_08.png",
+      "sha256": "d6dabe178f9984db58a6f8eb1e578056931edcafe1a48a27d02b3b38f8c63755",
+      "bytes": 319382
+    },
+    {
+      "file": "img/wedo_parasaurolophus_09.png",
+      "sha256": "42bcb29c3c29cba1a718182cb5bca48e18a4a01c681c87fcbd48ea1fe5dc18f0",
+      "bytes": 468265
+    },
+    {
+      "file": "img/wedo_parasaurolophus_10.png",
+      "sha256": "da9cd8eaa47d58de992446c1e1983c5e33c8487ad5daf0fbf377ad41ab3e7f68",
+      "bytes": 331237
+    },
+    {
+      "file": "img/wedo_parasaurolophus_11.png",
+      "sha256": "6a71d054f9eee96b433e3875a9870bfe6afdbc361e54b59b8f48199bee6d03f6",
+      "bytes": 328459
+    },
+    {
+      "file": "img/wedo_parasaurolophus_12.png",
+      "sha256": "4ba31ab66fbed64130ecce4b58d006afb4862bfb2adf23f9594bc1ac8593eb83",
+      "bytes": 336993
+    },
+    {
+      "file": "img/wedo_parasaurolophus_13.png",
+      "sha256": "60ad10b1bf0c5e2b10ceb5dad080ac54d694efcc4ad9fec753730e38f4c2c951",
+      "bytes": 362894
+    },
+    {
+      "file": "img/wedo_parasaurolophus_14.png",
+      "sha256": "63c8a2275266fb4a872e07ed07485ed1d868c41378f75d12fb99bbd30d4be966",
+      "bytes": 439895
+    },
+    {
+      "file": "img/wedo_parasaurolophus_15.png",
+      "sha256": "42be676247bcb47c5fe8d14801d269fcaa5a39ac75c6351bf111339785928e86",
+      "bytes": 465675
+    },
+    {
+      "file": "img/wedo_parasaurolophus_16.png",
+      "sha256": "2659faad3be1757a6d7b4f2e8b12a8d527d33d101e1ae7fd4236ab5f0d0b58f1",
+      "bytes": 355116
+    },
+    {
+      "file": "img/wedo_parasaurolophus_17.png",
+      "sha256": "b519529cefacdba0c74555ac58cc32c4a5f246f2343a5196f521004f71b12e16",
+      "bytes": 308541
+    },
+    {
+      "file": "img/wedo_parasaurolophus_18.png",
+      "sha256": "c1ae370e7745a54fbdddc4322a5462ab252ef2b43ace34a0909d80e0b6399242",
+      "bytes": 265463
+    },
+    {
+      "file": "img/wedo_parasaurolophus_19.png",
+      "sha256": "1c0e4617a8c18941fb626e186ef43ca81b2bd9653cc37926e8afa9e053723590",
+      "bytes": 408183
+    },
+    {
+      "file": "img/wedo_parasaurolophus_20.png",
+      "sha256": "c7b2a15d362d28bdedf650a59cdeefb6ce56f31026594afa0ba228d9cab90042",
+      "bytes": 578750
+    },
+    {
+      "file": "img/wedo_parasaurolophus_21.png",
+      "sha256": "cc1bb48859bf465dff7208f4747cb8913e5567bef0a596c044a13ec1464bfc5a",
+      "bytes": 403507
+    },
+    {
+      "file": "img/wedo_parasaurolophus_22.png",
+      "sha256": "ea6afe5f2ec0165c0a412f839aa4b2b39c5e41d499d98deb8c2bdbb7d6632ac3",
+      "bytes": 377603
+    },
+    {
+      "file": "img/wedo_parasaurolophus_23.png",
+      "sha256": "cc8f0c12d1114376fe03b6de7813d7589e3e951b03ee2f8e01a8228a5d28d2ef",
+      "bytes": 522428
+    },
+    {
+      "file": "img/wedo_parasaurolophus_24.png",
+      "sha256": "c60dbc5fd26dea873f621786f1b380287e739b34561d15af2c0c3dacfbcdf086",
+      "bytes": 368654
+    },
+    {
+      "file": "img/wedo_parasaurolophus_25.png",
+      "sha256": "fab937bc8eb2f402ae721f95166adbc80079d5d2ffd5c312e088a9ca9962f3e1",
+      "bytes": 610295
+    },
+    {
+      "file": "img/wedo_parasaurolophus_26.png",
+      "sha256": "5d79616c4697165180a3f9060fe25f777cf2c7dfa28891e113cdd635812150e8",
+      "bytes": 604693
+    },
+    {
+      "file": "img/wedo_parasaurolophus_27.png",
+      "sha256": "a8a9c05261afa48c92280d9004239c5a05f9239ff42845d9083a4994b28100d6",
+      "bytes": 497708
+    },
+    {
+      "file": "img/wedo_parasaurolophus_28.png",
+      "sha256": "1c89c53b2b01cc68afb3cbf9171c104006795c254dadcacfa5b66a474ab4273d",
+      "bytes": 539546
+    },
+    {
+      "file": "img/wedo_parasaurolophus_29.png",
+      "sha256": "b67936c8cbd8a9d8d34b7615748f284d5f59709389cf8ede0db5a5f0e9280d8f",
+      "bytes": 235066
+    },
+    {
+      "file": "img/wedo_parasaurolophus_30.png",
+      "sha256": "967fbe7643c21d90ed49e13684b6a84b44232d50b573ce53c61dd50a79860656",
+      "bytes": 554621
+    },
+    {
+      "file": "img/wedo_parasaurolophus_31.png",
+      "sha256": "3d94daa1461f6a5e5c5d0ab8cb6b050ca2c52d448d852709401a1c227b3209b6",
+      "bytes": 535352
+    },
+    {
+      "file": "img/wedo_parasaurolophus_32.png",
+      "sha256": "1d10bea23b0ab975b67199e47492de16c9f330b8dcc1ba07f006af6c3c83cc67",
+      "bytes": 633894
+    },
+    {
+      "file": "img/wedo_parasaurolophus_33.png",
+      "sha256": "59ad566a09670b6900c8f816a52b4ee0293904fe3983aa93e08fbae9b587d78d",
+      "bytes": 559220
+    },
+    {
+      "file": "img/wedo_parasaurolophus_34.png",
+      "sha256": "a7167978a465f4f29c6bc757250cc21783d0d72cdf6fcce906076dff91f82627",
+      "bytes": 723672
+    },
+    {
+      "file": "img/wedo_parasaurolophus_35.png",
+      "sha256": "c8f36fef388119015904fb234f2fbbe25dcbbd23d12dda855622ad6675b2e3b6",
+      "bytes": 522332
+    },
+    {
+      "file": "img/wedo_parasaurolophus_36.png",
+      "sha256": "fb7a3fc58446d743eb3c37b118858b8fe5022f7c02903e0296dea2541aead028",
+      "bytes": 226765
+    },
+    {
+      "file": "img/wedo_parasaurolophus_37.png",
+      "sha256": "8df11f1d47e6060ca70739e953dda9c67de2509f3addf24ee52c60cac3637e3b",
+      "bytes": 601284
+    },
+    {
+      "file": "img/wedo_parasaurolophus_38.png",
+      "sha256": "e3a0990576a9778b7be366c4fcfb4c29bb44475aee4faedbe52f6bb2caf5cafc",
+      "bytes": 582634
+    },
+    {
+      "file": "img/wedo_parasaurolophus_39.png",
+      "sha256": "e6a8e4cd51dd2dc42a2c5dfb1f39e7b798e4663adda58095b061f763ef0da67f",
+      "bytes": 710872
+    },
+    {
+      "file": "img/wedo_parasaurolophus_40.png",
+      "sha256": "a4d0b17b6da0fa355690e3505da009c30f894b4b55e89e8f9f22d97010807129",
+      "bytes": 607228
+    },
+    {
+      "file": "img/wedo_parasaurolophus_41.png",
+      "sha256": "79f310e118e319f490ec995dff66310ff01023bfde074ee4f59cc8a72d6c2d20",
+      "bytes": 767175
+    },
+    {
+      "file": "img/wedo_parasaurolophus_42.png",
+      "sha256": "aabf5a96a5288934644cdd3c18e44a5d3a840aeee5180ca9aa30274d3f3cb7bf",
+      "bytes": 629224
+    },
+    {
+      "file": "img/wedo_parasaurolophus_43.png",
+      "sha256": "f65ebe1b4408ddb0abe3f2ea2b85f841d9ff55483efe0eadfb0483cb080a7249",
+      "bytes": 407793
+    },
+    {
+      "file": "img/wedo_parasaurolophus_44.png",
+      "sha256": "bdd66bec06f383732afb441800fadf941d7c06f7c2ac4a7e3e6184b9718773a2",
+      "bytes": 327863
+    },
+    {
+      "file": "img/wedo_parasaurolophus_45.png",
+      "sha256": "9c52b236c1825055ea0ae9d02b0348f6cd8ff333a82bf0ff82be3c1533d7fbdd",
+      "bytes": 681682
+    },
+    {
+      "file": "img/wedo_parasaurolophus_46.png",
+      "sha256": "ef13abd79c0db017b1ce1f30c0e475386620e20903577015dd9d574a6dd12d60",
+      "bytes": 810656
+    },
+    {
+      "file": "img/wedo_parasaurolophus_47.png",
+      "sha256": "aeefc0f36c4f702e750847aba284ed9f4aaa4014133738c88402f66633f62b53",
+      "bytes": 287383
+    },
+    {
+      "file": "img/wedo_parasaurolophus_48.png",
+      "sha256": "c6fe2055c1cb5402085de41414ba36ebe2323955ed71b68b309dea819a666a28",
+      "bytes": 652061
+    },
+    {
+      "file": "img/wedo_parasaurolophus_49.png",
+      "sha256": "1ffbc457d19ad9b355cbbdb97fffef910ddfcdcda15d62e410143d85a4eee2bf",
+      "bytes": 675311
+    },
+    {
+      "file": "img/wedo_parasaurolophus_50.png",
+      "sha256": "bf83a8673d72eec35affc163741630523fdcc29a5af374e0488b422f74e24a16",
+      "bytes": 741624
+    },
+    {
+      "file": "img/wedo_parasaurolophus_51.png",
+      "sha256": "4c513d9e4f51ec168ece8298c3254dc8b882f23bb333b9e67136cf0114c1fd49",
+      "bytes": 865920
+    },
+    {
+      "file": "img/wedo_parasaurolophus_52.png",
+      "sha256": "835d0f2c14487aaa299fbeafecf419d2ce9bdd1b294b571b3275f040ee7e48b9",
+      "bytes": 409676
+    },
+    {
+      "file": "img/wedo_parasaurolophus_53.png",
+      "sha256": "44a10bc74941d91912dc7afa432a6f5519008f7f63a198cb78b4abc11a18d1c9",
+      "bytes": 326485
+    },
+    {
+      "file": "img/wedo_parasaurolophus_54.png",
+      "sha256": "3f2d064b5cb24a607786135cc10a4216014b0fbc801509256bfc85c04212b11d",
+      "bytes": 760387
+    },
+    {
+      "file": "img/wedo_parasaurolophus_55.png",
+      "sha256": "c3e6206587db5d42fefc9ba6060ba7013fa0d1c213e72adb58c846661e6ce375",
+      "bytes": 861943
+    },
+    {
+      "file": "img/wedo_parasaurolophus_56.png",
+      "sha256": "80b0a83a67d8ca76c7d5641fb06b26b34fcfb6acf343d56cca4ab9d3b9a6c438",
+      "bytes": 292060
+    },
+    {
+      "file": "img/wedo_parasaurolophus_57.png",
+      "sha256": "ed068e62707c4b87efba6b450cf323b69927b008b76c98758d844bd3d9833c3f",
+      "bytes": 726481
+    },
+    {
+      "file": "img/wedo_parasaurolophus_58.png",
+      "sha256": "5e6e5f81c527e53d00c1b195b0d017de21af3ba51b4f8b601a532176eb92a191",
+      "bytes": 745772
+    },
+    {
+      "file": "img/wedo_parasaurolophus_59.png",
+      "sha256": "80b8f8a27ae6317ff5535c55384cc979c195a4f35ba8e7688a73d47c3d9cfadb",
+      "bytes": 807177
+    },
+    {
+      "file": "img/wedo_parasaurolophus_60.png",
+      "sha256": "fd62e4b027d5a225ede835185381d7070ca8f84e219dbada7b9406b1b0601799",
+      "bytes": 937731
+    },
+    {
+      "file": "img/wedo_parasaurolophus_61.png",
+      "sha256": "fc2471b37753a99064e604b0e31946ee44fcef0c9c6d53f002d55da4339ff146",
+      "bytes": 295784
+    },
+    {
+      "file": "img/wedo_parasaurolophus_62.png",
+      "sha256": "e7967a4624a8e1eb7ee261fbdc91c6eadf68f10bfb123b133f0c6378f3d96fc6",
+      "bytes": 170658
+    },
+    {
+      "file": "img/wedo_parasaurolophus_63.png",
+      "sha256": "3fdb91225e70ee763116dcd73e23221afb088f7c74435a353f812d1a0902d018",
+      "bytes": 161715
+    },
+    {
+      "file": "img/wedo_parasaurolophus_64.png",
+      "sha256": "4c3f849027a16449755d8acdf3fd2e2d9c77b41cc2a4ad1ff987ab21bee24800",
+      "bytes": 163751
+    },
+    {
+      "file": "img/wedo_parasaurolophus_65.png",
+      "sha256": "cdea2fc9e8e1119d56343e9283c632900f01e2362d291db4c619c57746c0753e",
+      "bytes": 134305
+    },
+    {
+      "file": "img/wedo_parasaurolophus_66.png",
+      "sha256": "907df597d3a0d1b9e2d518923e6eeb93f389f48fa288a8a22308dc3a94dc2cf4",
+      "bytes": 168725
+    },
+    {
+      "file": "img/wedo_parasaurolophus_67.png",
+      "sha256": "a34c716311dcdda22388e14af96fd6b295cc27ae1606dfec1bf4f3ad317e7a5c",
+      "bytes": 177156
+    },
+    {
+      "file": "img/wedo_parasaurolophus_68.png",
+      "sha256": "df5a5b320643d0de03455b6d64849d33a44aca5592c20b79d8c9f9366e46dcfc",
+      "bytes": 172731
+    },
+    {
+      "file": "img/wedo_parasaurolophus_69.png",
+      "sha256": "b0495e6b590951ec2a4b87b33969efeaed59632b3aa1f8f11e4ceb3e8c28312a",
+      "bytes": 133872
+    },
+    {
+      "file": "img/wedo_parasaurolophus_70.png",
+      "sha256": "c153f44b539f288b73f83f1c119a591b264b7207a616fd853e999d13763d6a11",
+      "bytes": 229098
+    },
+    {
+      "file": "img/wedo_parasaurolophus_71.png",
+      "sha256": "e77ddbdafd1e612e5d28465c4e3d5012c35eb5157ca30b1a8403a1387aa026d0",
+      "bytes": 184813
+    },
+    {
+      "file": "img/wedo_parasaurolophus_72.png",
+      "sha256": "f2947ba215529795158b7d0fd0d03fe0494c46a0e454c0ece5db11c78278f49e",
+      "bytes": 171903
+    },
+    {
+      "file": "img/wedo_parasaurolophus_73.png",
+      "sha256": "c342c279eaa339acd0dd373ebc2c82ed1c3983ca8a7e18cfbf41796ac8bda072",
+      "bytes": 819599
+    },
+    {
+      "file": "img/wedo_parasaurolophus_74.png",
+      "sha256": "7b83ffc72740863e2a1819ece64fbc28f16a07ca737f0ec9bbba67a1cec6acea",
+      "bytes": 801615
+    },
+    {
+      "file": "img/wedo_parasaurolophus_75.png",
+      "sha256": "c8ff181496a55b94c1e4b2b7f8a854d9b651950c142e630961616c34c16be804",
+      "bytes": 779891
+    },
+    {
+      "file": "img/wedo_parasaurolophus_76.png",
+      "sha256": "38890e61d70483f7c986b6e1ff64efe99f77ca62f955d695a0b381aca44967b2",
+      "bytes": 873439
+    },
+    {
+      "file": "img/wedo_parasaurolophus_77.png",
+      "sha256": "a0e3ba57e1b93a3b704aa457f1baae44fccf5ddd636be2a3dc7ef07f0bc069e8",
+      "bytes": 799652
+    },
+    {
+      "file": "img/wedo_parasaurolophus_78.png",
+      "sha256": "71b6286d79fbff1e7a4aaf68d91a0c28f0f6b041e12addfed17406d85646805c",
+      "bytes": 389654
+    },
+    {
+      "file": "img/wedo_parasaurolophus_79.png",
+      "sha256": "d0a8efa1a31d2a3757d15a7fe165d76ef6e14d8785827b04e3388a5efe2283ef",
+      "bytes": 285405
+    },
+    {
+      "file": "img/wedo_parasaurolophus_80.png",
+      "sha256": "992a6e512d9ee83e87e311347910f03c97a7ca380e60fd440cd32450abdda07e",
+      "bytes": 855514
+    },
+    {
+      "file": "img/wedo_parasaurolophus_81.png",
+      "sha256": "e8d2a20d2aa477f9b908df7778351484511a71b5ee0f88445d04e17553731920",
+      "bytes": 919929
+    },
+    {
+      "file": "img/wedo_parasaurolophus_82.png",
+      "sha256": "6d2d7cf6f4fc92ef5a7a012ec2d4dda3b19ad90d6e4ffe86a84e6d433e6b5ab0",
+      "bytes": 956380
+    },
+    {
+      "file": "img/wedo_parasaurolophus_83.png",
+      "sha256": "8702106351951a0bf818dd0befca1f17d5e90ad9482061a81c938f8606e0fd07",
+      "bytes": 888741
+    },
+    {
+      "file": "img/wedo_parasaurolophus_84.png",
+      "sha256": "dedfc396ff61d89a32e5ee992d1d23813cd958fe41f1489c74cc4769756192d0",
+      "bytes": 871752
+    },
+    {
+      "file": "img/wedo_parasaurolophus_85.png",
+      "sha256": "653f8e6c9aa196858ff700cfbecd4226e067fbafcc3e34da9ac1b1c4e01de6f9",
+      "bytes": 817477
+    },
+    {
+      "file": "img/wedo_parasaurolophus_86.png",
+      "sha256": "fec6cbf55d8f726bd972e0be3a1d1b3ea9080699d34562e68803bb42ba21c53b",
+      "bytes": 1094631
+    },
+    {
+      "file": "img/wedo_parasaurolophus_87.png",
+      "sha256": "e91f0024ed4cf4e554ea2c1f6dd71e27e85aa8ae2248f5aa8de9e968877cdc24",
+      "bytes": 920055
+    },
+    {
+      "file": "img/wedo_parasaurolophus_88.png",
+      "sha256": "5f155fade51969fb70664b42c01a70ca3a5ad9b3363ba7b4009a2df27c859113",
+      "bytes": 858728
+    },
+    {
+      "file": "img/wedo_parasaurolophus_89.png",
+      "sha256": "7ce82ae4b6d589e0cc7fa8e42d842004a4624024c3388f5f13f2b13968fe2e84",
+      "bytes": 905110
+    },
+    {
+      "file": "img/wedo_parasaurolophus_charging_station_01.png",
+      "sha256": "27ea2326e46231db6f5e7573bc1126c5ec88d0ce3b1f4d445851c1c4cc5d9a2d",
+      "bytes": 327494
+    },
+    {
+      "file": "img/wedo_parasaurolophus_charging_station_02.png",
+      "sha256": "e519fa3a0219dc85f79a90c9c579757d7a91659031cfccf6b4f04527ad90dd5a",
+      "bytes": 120649
+    },
+    {
+      "file": "img/wedo_parasaurolophus_charging_station_03.png",
+      "sha256": "c78ad5a09b32d62003124d150384ebbd7d04f5fd859c2f98ad2645c1edb13e6d",
+      "bytes": 128366
+    },
+    {
+      "file": "img/wedo_parasaurolophus_charging_station_04.png",
+      "sha256": "b471852d03f0f9b5da8ff861d9cc82e0a50388af780f695304a85413d3d4eafc",
+      "bytes": 129227
+    },
+    {
+      "file": "img/wedo_parasaurolophus_charging_station_05.png",
+      "sha256": "15cd261171db0bd57dba9bc63768ae600e981285e28c8af75a0f5379a4b7ba1c",
+      "bytes": 331812
+    },
+    {
+      "file": "img/wedo_parasaurolophus_charging_station_06.png",
+      "sha256": "b42345f1ada031405e49cc9a089bd4bda07adfabf697a7a2653c4fc7bb7a18a5",
+      "bytes": 209926
+    },
+    {
+      "file": "img/wedo_parasaurolophus_charging_station_07.png",
+      "sha256": "be83c82537f2b755a248bb18e7ab3fc2f22a26cb06be58df92bfc8daca3ab291",
+      "bytes": 185977
+    },
+    {
+      "file": "img/wedo_parasaurolophus_charging_station_08.png",
+      "sha256": "01eab0edb9cb704a59eb4640aab60b398e615b727d24343853bc38d1c8d31eef",
+      "bytes": 207658
+    },
+    {
+      "file": "img/wedo_parasaurolophus_charging_station_09.png",
+      "sha256": "2041797b5cb277d8c0222a5e04a1510b37e1a154b052dd0e113a64e252e55d36",
+      "bytes": 169491
+    },
+    {
+      "file": "parasaurolophus.mpd",
+      "sha256": "e841f494be55e3ea66bd05354c0d1a777d6da042942f8115c5197696c61eca7c",
+      "bytes": 847877
+    },
+    {
+      "file": "parasaurolophus.parts.json",
+      "sha256": "b594164bb4008db47b07b94de352e578287df3ba16b9563e1daf80f0576bbb79",
+      "bytes": 3835
+    },
+    {
+      "file": "lesson.json",
+      "sha256": "33d312f11ed69826a5bd271cccf3d4f08e4d794787cc6e5aa829b25bf9e44924",
+      "bytes": 35918
+    },
+    {
+      "file": "thumb.png",
+      "sha256": "0fb05e03effe4e5882707a4d292b47b452f65172ba7045ef4741d2533dfef231",
+      "bytes": 181199
+    }
+  ]
+}

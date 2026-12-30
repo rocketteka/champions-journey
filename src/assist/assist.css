@@ -1,0 +1,171 @@
+/*
+ * Бип-помощник: кнопка-лицо и панель разговора.
+ *
+ * Правила те же, что у всего детского интерфейса: кнопка-лицо от 76px,
+ * кнопки в панели от 56px, зелёный — «жми сюда» и только у одного действия
+ * за раз («спросить», потом «да, сделай»). Погашенных кнопок нет: то, что
+ * нажать пока нельзя, остаётся живым и говорит, чего не хватает.
+ *
+ * Форма — «Вершина» (docs/DESIGN-SYSTEM.md): рамка 3, ступенька 5, радиусы
+ * из шкалы; панель — лист (`--r-sheet`) с тенью, потому что она всплывает
+ * поверх сцены, а тень в системе положена только всплывающему.
+ */
+
+.assist-fab {
+  position: absolute;
+  /* Справа, рядом с «пуском»: слева лежит палитра блоков, и там его не видно. */
+  right: 132px;
+  bottom: 26px;
+  z-index: 5;
+  width: 80px;
+  height: 80px;
+  padding: 8px;
+  border-radius: 50%;
+  border: var(--bw) solid var(--line-strong);
+  background: var(--panel);
+  box-shadow: 0 var(--lift) 0 var(--line-strong);
+  cursor: pointer;
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, background 0.15s, border-color 0.15s;
+}
+.assist-fab .mascot { overflow: visible; }
+.assist-fab:active { transform: translateY(var(--lift)); box-shadow: 0 0 0 var(--line-strong); }
+/* Открыта панель — лицо «включено»: мягкая зелёная заливка, как у всякого
+   включённого круга (`.icon-btn.on`). */
+.assist-fab.open {
+  border-color: var(--act);
+  background: var(--act-soft);
+  box-shadow: 0 var(--lift) 0 var(--act-deep);
+}
+/* Ответ пришёл, а панель закрыта: лицо просится, чтобы его открыли. */
+.assist-fab.news {
+  animation: assist-nudge 1.1s ease-in-out infinite;
+  border-color: var(--act);
+  box-shadow: 0 var(--lift) 0 var(--act-deep);
+}
+@keyframes assist-nudge {
+  0%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-8px); }
+}
+
+.assist-panel {
+  position: absolute;
+  right: 22px;
+  bottom: 124px;
+  z-index: 6;
+  width: min(440px, calc(100% - 44px));
+  max-height: calc(100% - 140px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background: var(--panel);
+  border: var(--bw) solid var(--act);
+  border-radius: var(--r-sheet);
+  box-shadow: var(--shadow-lift);
+  animation: assist-pop 0.26s cubic-bezier(0.2, 1.3, 0.5, 1);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+/* Единственный перелёт в системе — у пузыря Бипа; панель — тот же пузырь. */
+@keyframes assist-pop { from { transform: scale(0.9) translateY(8px); opacity: 0; } }
+
+.assist-head { display: flex; gap: 12px; align-items: flex-start; }
+.assist-face { width: 64px; height: 64px; flex-shrink: 0; }
+.assist-face .mascot { overflow: visible; }
+.assist-say {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.32;
+  padding: 12px 16px;
+  border-radius: var(--r-btn);
+  background: var(--panel-2);
+}
+.assist-say.thinking i { display: inline-block; animation: assist-dots 1.2s steps(4, end) infinite; overflow: hidden; vertical-align: bottom; width: 1.4em; }
+@keyframes assist-dots { from { width: 0; } to { width: 1.4em; } }
+
+/* Готовые вопросы — обычные белые кнопки, переносятся строками. */
+.assist-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.assist-chips .btn { padding: 0 18px; font-size: 17px; white-space: normal; text-align: left; }
+
+.assist-row { display: flex; gap: 10px; align-items: center; }
+.assist-row input {
+  flex: 1;
+  min-width: 0;
+  min-height: 56px;
+  padding: 0 18px;
+  font: inherit;
+  font-size: var(--fs-md);
+  font-weight: 700;
+  border-radius: var(--r-btn);
+  border: var(--bw) solid var(--line-strong);
+  background: var(--panel);
+  color: var(--text);
+}
+.assist-row input::placeholder { color: var(--muted); opacity: 0.7; }
+/* Фокус — небесный, как кольцо фокуса у кнопок: зелёный занят «спросить». */
+.assist-row input:focus { outline: none; border-color: var(--place-path); }
+.assist-row .icon-btn { width: 56px; height: 56px; flex-shrink: 0; }
+
+/* Что Бип предлагает сделать: список правок словами, потом «да» и «нет».
+   Точки небесные, не зелёные: зелёное здесь — только «да, сделай». */
+.assist-plan {
+  margin: 0;
+  padding: 12px 16px;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  border-radius: var(--r-btn);
+  border: 2px solid var(--line);
+  background: var(--panel-2);
+}
+.assist-plan li { display: flex; gap: 10px; align-items: center; font-size: var(--fs-md); font-weight: 700; }
+.assist-plan li::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: var(--place-path); flex-shrink: 0; }
+
+.assist-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.assist-actions .btn { font-size: 17px; }
+.assist-actions .icon-btn { width: 56px; height: 56px; }
+
+/* «Показать пальцем»: кольцо вокруг того, о чём Бип говорит. Зелёное, как
+   подсветка подсказок, — это не кнопка, а указка. */
+.assist-ring {
+  position: fixed;
+  z-index: 800;
+  pointer-events: none;
+  border-radius: var(--r-btn);
+  outline: 4px solid var(--act);
+  outline-offset: 2px;
+  transition: top 0.2s, left 0.2s, width 0.2s, height 0.2s;
+}
+.assist-ring::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  outline: 4px solid var(--act);
+  animation: assist-ring 1.5s ease-out infinite;
+}
+@keyframes assist-ring {
+  0% { transform: scale(1); opacity: 0.85; }
+  100% { transform: scale(1.14); opacity: 0; }
+}
+
+@media (max-width: 700px), (max-height: 560px) {
+  /* На телефоне лицо меньше, но не меньше 64: это всё ещё кнопка под палец. */
+  .assist-fab { width: 64px; height: 64px; padding: 6px; right: 100px; bottom: 18px; }
+  .assist-panel { right: 12px; bottom: 96px; padding: 12px; gap: 10px; width: min(440px, calc(100% - 24px)); max-height: calc(100% - 110px); border-radius: var(--r-card); }
+  .assist-say { font-size: var(--fs-md); }
+  .assist-face { width: 52px; height: 52px; }
+}
+
+/* Что изменится, если сказать «да»: воркер прогнал правку ядром. Не кнопка —
+   строка рядом с планом, небесная, как точки плана. */
+.assist-verdict {
+  margin: 0;
+  padding: 0 4px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--place-path);
+}

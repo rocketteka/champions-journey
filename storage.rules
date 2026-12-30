@@ -1,0 +1,108 @@
+rules_version = '2';
+
+/**
+ * Правила Storage.
+ *
+ * Тут лежит содержимое уроков: картинки шагов сборки, модели LDraw, детали
+ * под печать. Читает любой вошедший, пишет только админ.
+ *
+ * Гейта по `approved` на каждом файле сознательно нет. В одном уроке под сотню
+ * картинок шагов, и проверка оплаты на файле стоила бы чтения Firestore на
+ * каждую из них — это и деньги, и задержка ровно там, где ребёнок листает
+ * сборку. Платный контент закрывается на уровне списка уроков.
+ */
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function isAdmin() {
+      return signedIn()
+        && firestore.exists(/databases/(default)/documents/admins/$(request.auth.uid));
+    }
+
+    // Картинки сборки, thumb, lesson.json
+    match /lessons/{allPaths=**} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    // Упакованные модели LDraw
+    match /models/{allPaths=**} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    // STL и нарезанные задания для принтера
+    match /parts/{allPaths=**} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    // Герои, когда приедут от нейросети
+    match /avatars/{allPaths=**} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    /**
+     * Ролики уроков: закрыты оплатой, а не только входом.
+     *
+     * Это единственный контент, который стоит гейтить на файле: роликов по
+     * два на урок, и одно чтение Firestore на открытие ролика — ничто рядом
+     * с полутора минутами видео. Файлы кладёт `scripts/lesson-films/film/publish.mjs`
+     * через gsutil, без токена скачивания: ссылку выдаёт SDK каждому зрителю
+     * отдельно, уже после проверки правил. Где какой файл — в Firestore `films/{урок}`.
+     */
+    function approved() {
+      // Сначала клеймы токена (`approved` / `admin`, ставит админ через
+      // Identity Toolkit: scripts/lesson-films/film/approve-claims.mjs): они не
+      // ходят в Firestore. Вызов `firestore.get()` из правил Storage в этом
+      // проекте отказывает (15.09.2026, даже с ролью firestoreServiceAgent),
+      // поэтому он остался лишь запасным путём.
+      return signedIn()
+        && (request.auth.token.get('approved', false) == true
+          || request.auth.token.get('admin', false) == true
+          || isAdmin()
+          || firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.approved == true);
+    }
+
+    match /films/{allPaths=**} {
+      allow read: if approved();
+      allow write: if isAdmin();
+    }
+
+    /**
+     * Модели, которые ребёнок придумал сам.
+     *
+     * Единственное место в этом файле, где пишет не админ. Всё остальное здесь
+     * — содержимое уроков, оно приезжает от нас; а фигурку придумал ребёнок,
+     * и положить её может только он.
+     *
+     * Читает тоже только своя семья. Модель сделана по фотографии ребёнка и
+     * похожа на него — это не тот файл, который стоит отдавать «любому
+     * вошедшему», как картинки сборки.
+     *
+     * Размер ограничен: STL на шестьдесят тысяч треугольников весит около трёх
+     * мегабайт, десять — это уже не модель, а чужой файл под нашим именем.
+     */
+    match /users/{uid}/children/{childId}/creations/{file} {
+      allow read, delete: if isOwner(uid);
+      allow write: if isOwner(uid)
+        && request.resource.size < 10 * 1024 * 1024
+        && (request.resource.contentType.matches('model/.*')
+            || request.resource.contentType.matches('image/.*')
+            || request.resource.contentType == 'application/octet-stream');
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "page": 55,
+    "id": "build-part-0120.ldr",
+    "visible": true,
+    "position": [
+      -240,
+      -24,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 84,
+    "id": "build-part-0120.ldr",
+    "visible": false,
+    "position": [
+      -240,
+      -24,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 89,
+    "id": "build-part-0120.ldr",
+    "visible": true,
+    "position": [
+      260,
+      94,
+      360
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  }
+]

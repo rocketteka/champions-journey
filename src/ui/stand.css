@@ -1,0 +1,84 @@
+/*
+ * Стенд — взрослая страница. Правила детских экранов сюда не переносятся:
+ * тут ручки, подписи и два айфрейма, и читать это будут словами. Оформление
+ * — токены «Вершины», чтобы стенд не выглядел чужим, но без неба и без
+ * картинок: это инструмент, а не место на горе.
+ */
+
+#stand {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px 20px;
+  padding: 12px 16px;
+  border-bottom: var(--bw) solid var(--line);
+  background: var(--panel);
+  flex-shrink: 0;
+}
+
+.knob { display: flex; flex-direction: column; gap: 6px; min-width: 160px; }
+.knob label { font-size: var(--fs-sm); font-weight: 800; color: var(--muted); }
+.knob select {
+  font: inherit;
+  font-weight: 800;
+  color: var(--text);
+  background: var(--panel);
+  border: var(--bw) solid var(--line-strong);
+  border-radius: var(--r-btn);
+  min-height: 48px;
+  padding: 0 14px;
+}
+.knob select:focus { outline: none; border-color: var(--place-path); }
+/* Ползунки системные: взрослому хватит, а зелёный тут — просто цвет ручки. */
+.knob input[type="range"] { min-height: 48px; margin: 0; accent-color: var(--act); }
+.knob.actions { flex-direction: row; gap: 10px; align-items: center; }
+.knob .btn { min-height: 48px; padding: 0 18px; font-size: var(--fs-md); }
+
+/* Ручки задержки нужны только фальшивому проводу: у настоящего их нет. */
+#panel.rtc [data-fake] { display: none; }
+
+.hint { width: 100%; margin: 0; font-size: var(--fs-sm); font-weight: 700; color: var(--muted); }
+
+#panes {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 12px;
+}
+
+.pane {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-card);
+  overflow: hidden;
+  background: var(--panel);
+}
+.pane-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 16px;
+  border-bottom: var(--bw) solid var(--line);
+  font-size: var(--fs-sm);
+  font-weight: 800;
+}
+.pane-state { color: var(--muted); }
+.pane-state.on { color: var(--act-deep); }
+/* Игра рисует себя на белом — под ней всегда белая сцена, и в ночи тоже. */
+.pane-frame { flex: 1; min-height: 0; position: relative; background: var(--stage); }
+
+@media (max-width: 860px) {
+  #panes { grid-template-columns: 1fr; }
+}

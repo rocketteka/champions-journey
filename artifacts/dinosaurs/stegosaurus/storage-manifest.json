@@ -1,0 +1,461 @@
+{
+  "bucket": "champions-journey-97f98.firebasestorage.app",
+  "prefix": "lessons/stegosaurus/versions/b4f83fab3cc94031b567/",
+  "files": [
+    {
+      "file": "img/wedo_stegosaur_01.png",
+      "sha256": "30f2152ce14f64cacaefc4a38cb23ce0b8b68c656620ef9900f91a9db0683bde",
+      "bytes": 191717
+    },
+    {
+      "file": "img/wedo_stegosaur_02.png",
+      "sha256": "855d3c17dcf72ac8241aaff6c3d95915762f301cadadb8e9ceba3a5abc2ec0a0",
+      "bytes": 320769
+    },
+    {
+      "file": "img/wedo_stegosaur_03.png",
+      "sha256": "3229c2f690d41880c4a0cdd1c4d0db3efc7e2a1dca79515855eb2e8205e70b0b",
+      "bytes": 198515
+    },
+    {
+      "file": "img/wedo_stegosaur_04.png",
+      "sha256": "7f5c086e9c92628b63aac9b1e7b33b248cfd474431cdcbe102392b0424b3e81c",
+      "bytes": 237051
+    },
+    {
+      "file": "img/wedo_stegosaur_05.png",
+      "sha256": "6cbbe982637467a045a0646f5299e2ecdedc425f424b31227c7e21b4b00b9450",
+      "bytes": 268822
+    },
+    {
+      "file": "img/wedo_stegosaur_06.png",
+      "sha256": "958f59bdd6c80d2382ccfda074bdcc8e787e45bd3d563286ff235a467dff6e7f",
+      "bytes": 274921
+    },
+    {
+      "file": "img/wedo_stegosaur_07.png",
+      "sha256": "0f57345c35abc7ee87d0986ea32d374f86a24ef538ff62a18c6cb6d6f3191acc",
+      "bytes": 296632
+    },
+    {
+      "file": "img/wedo_stegosaur_08.png",
+      "sha256": "fb81c3204e5f8b0571aecf47d4ecea6e7001fd27cca99aa386da4c894c9e9e96",
+      "bytes": 324493
+    },
+    {
+      "file": "img/wedo_stegosaur_09.png",
+      "sha256": "39a9eac06bf96d0ec0995fd5a11196b8d656de2010d4f86b770f316aee7c5b31",
+      "bytes": 498529
+    },
+    {
+      "file": "img/wedo_stegosaur_10.png",
+      "sha256": "59c839d1f65c67037553c5f4ae186070da10b5eaf913af3d4a556ec00e7fb72c",
+      "bytes": 381662
+    },
+    {
+      "file": "img/wedo_stegosaur_11.png",
+      "sha256": "f2f2f4b6f404d87b54ae4e27bc2c8b4077a6dc73922d77a41ed1a183c773af73",
+      "bytes": 335830
+    },
+    {
+      "file": "img/wedo_stegosaur_12.png",
+      "sha256": "6c923acb98b95e9c5c73fff2370197e5e8205370a6c8c06113d3a5742084633b",
+      "bytes": 226785
+    },
+    {
+      "file": "img/wedo_stegosaur_13.png",
+      "sha256": "62c89900adec01ffd081dc4cdc15fb352f43ba2b0c76e46543b88414eb04ede4",
+      "bytes": 353406
+    },
+    {
+      "file": "img/wedo_stegosaur_14.png",
+      "sha256": "ee715529139c1420a0e9063d7a4738ea8b7d4a79592a3d54ede7425d037a49aa",
+      "bytes": 433431
+    },
+    {
+      "file": "img/wedo_stegosaur_15.png",
+      "sha256": "7523d71d37b0653fbec45e12c71e6fa782dd6796940795afea016db18ebeb4a1",
+      "bytes": 447277
+    },
+    {
+      "file": "img/wedo_stegosaur_16.png",
+      "sha256": "e5f83d3fefd5dd7dd883ca9c82364eed66984c81152266d997905a35a09981f2",
+      "bytes": 595139
+    },
+    {
+      "file": "img/wedo_stegosaur_17.png",
+      "sha256": "521774d38fa209d447f79b0a668b6979b95804788ee76c0191b1379990d16d83",
+      "bytes": 495282
+    },
+    {
+      "file": "img/wedo_stegosaur_18.png",
+      "sha256": "a28818fd8ff85301a8e90a2bdedb9c304aecba476b955d73e473523d8755fda0",
+      "bytes": 229204
+    },
+    {
+      "file": "img/wedo_stegosaur_19.png",
+      "sha256": "6335fc5989681e7c307b6601d992fe8fd7d409a6092d0bebb3dc96aa7ab62423",
+      "bytes": 377480
+    },
+    {
+      "file": "img/wedo_stegosaur_20.png",
+      "sha256": "5add4aa51d95b5cffcba7744ffe04fc6c3918561ad2ef510d13ed842b1a3d52d",
+      "bytes": 268640
+    },
+    {
+      "file": "img/wedo_stegosaur_21.png",
+      "sha256": "f558cf50016f0e019dfe3304d4790bbf09b663f099cb883eb5e7e855cdb46c78",
+      "bytes": 174177
+    },
+    {
+      "file": "img/wedo_stegosaur_22.png",
+      "sha256": "1b10db655f3565ab59937fca5f82d9ef170311c3f77ace7bf5f5f2211ab571bd",
+      "bytes": 268251
+    },
+    {
+      "file": "img/wedo_stegosaur_23.png",
+      "sha256": "0cb6edd7e1640256af42d2042d13d357b947505521d080e35ed68ee763be30da",
+      "bytes": 275935
+    },
+    {
+      "file": "img/wedo_stegosaur_24.png",
+      "sha256": "2f76828880fed0c70e1145b2b4fa6e7370117bfdf730759a6c9fbd544bc80493",
+      "bytes": 271538
+    },
+    {
+      "file": "img/wedo_stegosaur_25.png",
+      "sha256": "04d68bb58ed7247085030144fa583c5a0cc876da7471bb6a2cb6e85752e44313",
+      "bytes": 251083
+    },
+    {
+      "file": "img/wedo_stegosaur_26.png",
+      "sha256": "3d1dcb10c742704c583a94c806e89c36f72274604681a52d39d719fb329ff69c",
+      "bytes": 285163
+    },
+    {
+      "file": "img/wedo_stegosaur_27.png",
+      "sha256": "c200eda5b44299e27edac2399a6e240f19aa4968521654c11c09a428a131857d",
+      "bytes": 265085
+    },
+    {
+      "file": "img/wedo_stegosaur_28.png",
+      "sha256": "338901d4a11ad0497f038a37a55069abcb7fe608c017aee222ee7130290fca79",
+      "bytes": 227993
+    },
+    {
+      "file": "img/wedo_stegosaur_29.png",
+      "sha256": "fce6460c4ea13b6481b961b6694868fa6f26e6a34a197bd9fdd7d7cf58dad29b",
+      "bytes": 574603
+    },
+    {
+      "file": "img/wedo_stegosaur_30.png",
+      "sha256": "e958366106328e13ef690ddb2efe881f5b7aedb3287aaae1416f14951a042744",
+      "bytes": 443931
+    },
+    {
+      "file": "img/wedo_stegosaur_31.png",
+      "sha256": "84bd3c0a5661c6689c706ffc6c0d1b754d729b12dcdee65401f909ddcffe6662",
+      "bytes": 441167
+    },
+    {
+      "file": "img/wedo_stegosaur_32.png",
+      "sha256": "e17a38df65732baa3ca683b0f6e84856c989c19527dd6078b4f938784aa74a9e",
+      "bytes": 507247
+    },
+    {
+      "file": "img/wedo_stegosaur_33.png",
+      "sha256": "6e56f2e619f9a426a05cb36a60246de3a88d4f994cf006f7bf69db33493ebe0e",
+      "bytes": 524560
+    },
+    {
+      "file": "img/wedo_stegosaur_34.png",
+      "sha256": "4b2650b6b79938278374f8814b21100adfac64875e3d330df84ae083187dd234",
+      "bytes": 382013
+    },
+    {
+      "file": "img/wedo_stegosaur_35.png",
+      "sha256": "fd8c2008e2d73c49d42e613cebe99beea63d02e4f4cce24f555f707d6d808d96",
+      "bytes": 175041
+    },
+    {
+      "file": "img/wedo_stegosaur_36.png",
+      "sha256": "0b65d5bd7417e1e51563f77cfee3e2e3e5ca999dc1f891c7e296e352b1ea62cb",
+      "bytes": 615042
+    },
+    {
+      "file": "img/wedo_stegosaur_37.png",
+      "sha256": "b6963d46140eefee41973bfadee49b2f8d815bf6b0086f2d8c2953f3f2ccfb02",
+      "bytes": 608809
+    },
+    {
+      "file": "img/wedo_stegosaur_38.png",
+      "sha256": "55ea8ea0891fa463919bb0efde4cc143406bbe535e25ce48013b163f2dd4fb4f",
+      "bytes": 344244
+    },
+    {
+      "file": "img/wedo_stegosaur_39.png",
+      "sha256": "749d159fc0271a7767e98a1278a9eccdf549b89ad83bdeff0472b13ff9c39953",
+      "bytes": 406523
+    },
+    {
+      "file": "img/wedo_stegosaur_40.png",
+      "sha256": "e982d566023aabc996db77f37da4f10e3e38d4189d704d6838b64879f18944e3",
+      "bytes": 544976
+    },
+    {
+      "file": "img/wedo_stegosaur_41.png",
+      "sha256": "9f9c9227babb352628b8c75c20c9dfc904633802a96d4bc2940a6d0b7e87fb9e",
+      "bytes": 580416
+    },
+    {
+      "file": "img/wedo_stegosaur_42.png",
+      "sha256": "c29eacb0f6bdf6305ee44c54bacd463e02ff6bae4caff78e266f7a92bbeb3bf2",
+      "bytes": 738438
+    },
+    {
+      "file": "img/wedo_stegosaur_43.png",
+      "sha256": "3b2aee764ad9a8df157b1975d0d2a7aaf4c37d9c53157b40d6e4dee9567fb679",
+      "bytes": 563345
+    },
+    {
+      "file": "img/wedo_stegosaur_44.png",
+      "sha256": "6316ccf3e9b59667caa6c6ddf7e0aab5813e970b5b571cd6883c68378a3c8341",
+      "bytes": 587472
+    },
+    {
+      "file": "img/wedo_stegosaur_45.png",
+      "sha256": "2722cb307c100ac6e6eb4a47c8f5b46ce4acf61b6cf81ae7f4a9cc63bcf6e044",
+      "bytes": 383649
+    },
+    {
+      "file": "img/wedo_stegosaur_46.png",
+      "sha256": "a10f92d3b2efaab2ef7591a64468d3a1a4a7cfe12a4f82c2a12f5e1f6c0139d1",
+      "bytes": 176015
+    },
+    {
+      "file": "img/wedo_stegosaur_47.png",
+      "sha256": "24b59ed8e15a32dfa1ef53408e74f71ad80af5f4173a59658c9dc0876c04000e",
+      "bytes": 659378
+    },
+    {
+      "file": "img/wedo_stegosaur_48.png",
+      "sha256": "94f739f4f7a3e91cf1f1b23db6986d72c79137620a5897fcbd6a3ebebe38f166",
+      "bytes": 697740
+    },
+    {
+      "file": "img/wedo_stegosaur_49.png",
+      "sha256": "8e3fda2cbb3cf56a188614f10e9dace9da14ed0ab39c810ee7418e9df47d5832",
+      "bytes": 349638
+    },
+    {
+      "file": "img/wedo_stegosaur_50.png",
+      "sha256": "167f600031e1546f3617302f8a3d52c5bd2eed228004804ebe4c923fba18dc4c",
+      "bytes": 415501
+    },
+    {
+      "file": "img/wedo_stegosaur_51.png",
+      "sha256": "9b63268920e7606eefc5d5a86d4db38733fedbeafb24830638b5cbece9ecfa7c",
+      "bytes": 571902
+    },
+    {
+      "file": "img/wedo_stegosaur_52.png",
+      "sha256": "c26668e880c113d044f57d091a945c86178df7abc6c9f99adb60e34cabda1022",
+      "bytes": 602372
+    },
+    {
+      "file": "img/wedo_stegosaur_53.png",
+      "sha256": "5262dd2eb93a401fa4dc4e917299c6a761571edf56f280a9528b64b15e9b2dcb",
+      "bytes": 724831
+    },
+    {
+      "file": "img/wedo_stegosaur_54.png",
+      "sha256": "c903fa42052452d46def8975c844eaad10faa31474a5743492b914d8d097f39b",
+      "bytes": 388809
+    },
+    {
+      "file": "img/wedo_stegosaur_55.png",
+      "sha256": "64f3c379e5b363a0125426452442a588b84e278ccdc872c06512f775936a7ed9",
+      "bytes": 656479
+    },
+    {
+      "file": "img/wedo_stegosaur_56.png",
+      "sha256": "4243d9c9e48f38431869b1043c8e4a92d8affe5aebed6265e492a378839d1df4",
+      "bytes": 736926
+    },
+    {
+      "file": "img/wedo_stegosaur_57.png",
+      "sha256": "51cfca58b90e3fe642c22d14dd27a077fdbae424c1e30af14fd54f562bcf2d79",
+      "bytes": 655674
+    },
+    {
+      "file": "img/wedo_stegosaur_58.png",
+      "sha256": "4afdb1ea1b969eda4ed3234120e1eb6779f2b5f0de91d7f6f6e2514afd2d5b94",
+      "bytes": 655737
+    },
+    {
+      "file": "img/wedo_stegosaur_59.png",
+      "sha256": "4936d477484918f0a83d1101796520784eb48de4d72fab20cebe655af8170480",
+      "bytes": 263057
+    },
+    {
+      "file": "img/wedo_stegosaur_60.png",
+      "sha256": "b81d07f02c570bc8c49d5ee9fb2b2c3bc7d0ef62ed443dc724bdc4edbbd09b39",
+      "bytes": 336731
+    },
+    {
+      "file": "img/wedo_stegosaur_61.png",
+      "sha256": "33a120e2a6ef056a918da141d3d5257cf7ebd9356d4c867c8edf8ac21cdca782",
+      "bytes": 787105
+    },
+    {
+      "file": "img/wedo_stegosaur_62.png",
+      "sha256": "525908d0acc4ec0d6c0aa3489a761ed7727b859e313f7287fcdb3d66420d1d81",
+      "bytes": 848830
+    },
+    {
+      "file": "img/wedo_stegosaur_63.png",
+      "sha256": "8bc3de0dc4ccb01d89ed62b42539d365e0e91971611dd78c16df45c6a5f3a9c3",
+      "bytes": 734083
+    },
+    {
+      "file": "img/wedo_stegosaur_64.png",
+      "sha256": "207c3c93bf68ac155d5618aea624857373dc45960f0bb53489b230efa212b9a0",
+      "bytes": 770645
+    },
+    {
+      "file": "img/wedo_stegosaur_65.png",
+      "sha256": "8f46c12cd8f01daf1d9dd1946b4a6467292257eac4b47816f4f9caedaee9f042",
+      "bytes": 196358
+    },
+    {
+      "file": "img/wedo_stegosaur_66.png",
+      "sha256": "c44e6839a7ac00736d77c2102c97b50226bcbe10f914e062eed0ea6976c4c8d5",
+      "bytes": 796312
+    },
+    {
+      "file": "img/wedo_stegosaur_67.png",
+      "sha256": "f4db7ea4908400d60605abd085a5bf879d245cd37355505fb19e5b88de6b3406",
+      "bytes": 801372
+    },
+    {
+      "file": "img/wedo_stegosaur_68.png",
+      "sha256": "b7d84e6c24da5570ffca0105307b643b25df2931f995783b7d7d5c80c7017036",
+      "bytes": 775370
+    },
+    {
+      "file": "img/wedo_stegosaur_69.png",
+      "sha256": "2e43765514eaead92ca3c254f73cc3c18cd44f1e7c77a4f525bf0f28a5613cc4",
+      "bytes": 189675
+    },
+    {
+      "file": "img/wedo_stegosaur_70.png",
+      "sha256": "9e79da2be44ce2e74eeca0eaaa64c9e8fefbf2c1e68754f1e538d285531ad147",
+      "bytes": 828030
+    },
+    {
+      "file": "img/wedo_stegosaur_71.png",
+      "sha256": "c2f3aff6edb6e5cfe8e732b27e9a1a5cebd0516b3d92a1ebc13e59c4a665f204",
+      "bytes": 805506
+    },
+    {
+      "file": "img/wedo_stegosaur_72.png",
+      "sha256": "8f94e1a7962d7e971aed186bea9bea783826dc239c60d0ad7e21113d78996426",
+      "bytes": 187675
+    },
+    {
+      "file": "img/wedo_stegosaur_73.png",
+      "sha256": "eead7ae72a5e7c7f6df2c6bcd27f265687b27c610e3ca9c7a919f56f84d3a9f3",
+      "bytes": 61585
+    },
+    {
+      "file": "img/wedo_stegosaur_74.png",
+      "sha256": "50aa500fbe30c24d329ada5a7c94b48c7a2dfccdcb6840597cb908f7020bea84",
+      "bytes": 853761
+    },
+    {
+      "file": "img/wedo_stegosaur_75.png",
+      "sha256": "125c25a42d8e18c13bab1617c69d2d52ead82c31db6e995d3a3b689587ac24f5",
+      "bytes": 806781
+    },
+    {
+      "file": "img/wedo_stegosaur_76.png",
+      "sha256": "49d3ebbbd8a534b246bf7a2d8824929b8e7729217dac156b5321dee865ae34c1",
+      "bytes": 260264
+    },
+    {
+      "file": "img/wedo_stegosaur_77.png",
+      "sha256": "ba7bd13b37a93334a2f4b87f8ec77bb005adf58985acd46ace2157eeef4672a6",
+      "bytes": 59583
+    },
+    {
+      "file": "img/wedo_stegosaur_78.png",
+      "sha256": "9bd1adfa2903cea1e16f1e102820c3c0c9e04b795b2308471e12307a83b34b4a",
+      "bytes": 849628
+    },
+    {
+      "file": "img/wedo_stegosaur_79.png",
+      "sha256": "c4548af788bbbf19d7f6a43a4692353cfe8d3f7bd222c7ccd96ce25920e0460f",
+      "bytes": 818538
+    },
+    {
+      "file": "img/wedo_stegosaur_80.png",
+      "sha256": "504a73de1781cfcf72fe892377f92b9339cf6a414fb4e8dca17db9cc5fff008a",
+      "bytes": 180456
+    },
+    {
+      "file": "img/wedo_stegosaur_81.png",
+      "sha256": "1466669960902ef46b724054777592ef64cf14a07363aa2f7bc48e895710a025",
+      "bytes": 862383
+    },
+    {
+      "file": "img/wedo_stegosaur_82.png",
+      "sha256": "3c24ea7e7a1c3046bacd85adf6104c1df6a6ae26be541ccbe659e6e1fae0ae82",
+      "bytes": 831760
+    },
+    {
+      "file": "img/wedo_stegosaur_83.png",
+      "sha256": "e8e86a21460b3dae0747b0dcda4e44fcd041a3a036f75858a7d4fa8d7e7f48fa",
+      "bytes": 262144
+    },
+    {
+      "file": "img/wedo_stegosaur_84.png",
+      "sha256": "3cb6473d79bafcff06be2f221f9daaac125d6a1656985e624fd31577762d60ee",
+      "bytes": 63996
+    },
+    {
+      "file": "img/wedo_stegosaur_85.png",
+      "sha256": "9a9a701e17fcb800740f8003ceb2e023e8ff3b2f2954dee23beae99c8ae33008",
+      "bytes": 893559
+    },
+    {
+      "file": "img/wedo_stegosaur_86.png",
+      "sha256": "61d7e1ae2165a03c99bc196389f05c52162593af8ebf6d4bf7b4886101f13b1f",
+      "bytes": 869916
+    },
+    {
+      "file": "img/wedo_stegosaur_87.png",
+      "sha256": "a116601bcc1cb7996d71f1027db86781341f023b939d52e5b5e7d3d78d93e60e",
+      "bytes": 843272
+    },
+    {
+      "file": "stegosaurus.mpd",
+      "sha256": "eb7985b9f49ef8ca6017c2de81f3b62eb6927641a4b11419055d0eb64f757f93",
+      "bytes": 762848
+    },
+    {
+      "file": "stegosaurus.parts.json",
+      "sha256": "96025c05c526efb90fa1b703fcee6daa8457e17b4335a6330ef9563325ee7e53",
+      "bytes": 3322
+    },
+    {
+      "file": "lesson.json",
+      "sha256": "9e40c80d1e2a8d5f3a1c8c47d0937bf9ab3134d84152f780299458cf39340ac4",
+      "bytes": 32226
+    },
+    {
+      "file": "thumb.png",
+      "sha256": "f3057e4a09433018bee7bb5be8bc15e1784162f4ec93869e7e7038e7ca905623",
+      "bytes": 208386
+    }
+  ]
+}

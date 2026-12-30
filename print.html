@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RoboLab — печать деталей</title>
+    <style>
+      :root {
+        --bg: #14161a;
+        --panel: #1c1f26;
+        --line: #2b303a;
+        --text: #e6e9ef;
+        --muted: #8b93a3;
+        --accent: #ffb020;
+        --ok: #3ddc84;
+        --err: #ff5c5c;
+        font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body { margin: 0; background: var(--bg); color: var(--text); display: flex; flex-direction: column; }
+      header {
+        display: flex; align-items: center; gap: 12px;
+        padding: 10px 16px; border-bottom: 1px solid var(--line); flex-wrap: wrap;
+      }
+      h1 { font-size: 17px; margin: 0; font-weight: 650; letter-spacing: -0.01em; }
+      h2 { font-size: 12px; margin: 0 0 8px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+      .tag { font-size: 12px; color: var(--muted); }
+      .spacer { flex: 1; }
+      a { color: var(--accent); text-decoration: none; font-size: 13px; }
+      a:hover { text-decoration: underline; }
+
+      button, select {
+        font: inherit; font-size: 13px; padding: 7px 13px; border-radius: 8px;
+        border: 1px solid var(--line); background: var(--panel); color: var(--text);
+        cursor: pointer; white-space: nowrap;
+      }
+      button:hover:not(:disabled), select:hover { border-color: var(--accent); }
+      button:disabled { opacity: 0.4; cursor: not-allowed; }
+      button.primary { background: var(--accent); color: #14161a; border-color: var(--accent); font-weight: 600; }
+
+      #layout { flex: 1; display: grid; grid-template-columns: 240px 1fr 280px; min-height: 0; }
+      #catalog { border-right: 1px solid var(--line); overflow-y: auto; padding: 12px; }
+      #stage { position: relative; min-width: 0; }
+      #view { position: absolute; inset: 0; }
+      #view canvas { display: block; }
+      #side { border-left: 1px solid var(--line); overflow-y: auto; padding: 12px; }
+
+      .part {
+        display: block; width: 100%; text-align: left; margin-bottom: 6px;
+        padding: 9px 11px; line-height: 1.35;
+      }
+      .part.active { border-color: var(--accent); background: #23262f; }
+      .part .name { font-size: 13px; }
+      .part .note { font-size: 11px; color: var(--muted); margin-top: 2px; }
+      .part .badge { font-size: 10px; color: var(--ok); margin-top: 3px; display: block; }
+
+      .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin-bottom: 12px; }
+      table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+      td { padding: 3px 0; vertical-align: top; }
+      td:first-child { color: var(--muted); white-space: nowrap; padding-right: 10px; }
+      td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+      .empty { color: var(--muted); font-size: 12px; }
+      .warn { color: var(--err); font-size: 12px; line-height: 1.4; }
+      .hint { color: var(--muted); font-size: 11.5px; line-height: 1.45; margin-top: 5px; }
+      .hint.warn { color: var(--err); }
+      .way { margin-top: 12px; }
+      .way button { width: 100%; }
+      .field { margin-top: 8px; }
+      .field label { display: block; font-size: 11.5px; color: var(--muted); margin-bottom: 3px; }
+      .field input {
+        width: 100%; font: inherit; font-size: 13px; padding: 6px 9px;
+        border-radius: 7px; border: 1px solid var(--line);
+        background: #14161a; color: var(--text);
+      }
+      .field input:focus { outline: none; border-color: var(--accent); }
+      #pr-status { margin-top: 10px; font-size: 12.5px; }
+      #pr-status table { margin-top: 4px; }
+      .bar { height: 6px; border-radius: 3px; background: #14161a; margin-top: 8px; overflow: hidden; }
+      .bar div { height: 100%; background: var(--ok); transition: width 0.4s ease; }
+      .check { display: flex; align-items: center; gap: 7px; margin-top: 12px; font-size: 12.5px; cursor: pointer; }
+      .check input { width: 17px; height: 17px; accent-color: var(--accent); }
+      #pr-films { margin-top: 8px; }
+      #pr-films button { width: 100%; margin-top: 6px; text-align: left; font-size: 12px; }
+
+      #hud {
+        position: absolute; left: 12px; bottom: 12px; font-size: 11.5px; color: var(--muted);
+        background: rgba(20, 22, 26, 0.78); padding: 6px 10px;
+        border: 1px solid var(--line); border-radius: 8px; pointer-events: none;
+      }
+      #spinner { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font-size: 13px; }
+      [hidden] { display: none !important; }
+
+      /* Телефон и половина экрана на iPad: три колонки не помещаются. */
+      @media (max-width: 900px) {
+        #layout { grid-template-columns: 1fr; grid-template-rows: auto minmax(260px, 1fr) auto; }
+        #catalog { border-right: none; border-bottom: 1px solid var(--line); max-height: 26vh; }
+        #side { border-left: none; border-top: 1px solid var(--line); }
+        header { gap: 8px; padding: 8px 12px; }
+        h1 { font-size: 15px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>RoboLab · печать деталей</h1>
+      <span class="tag" id="count">—</span>
+      <div class="spacer"></div>
+      <span class="tag">Принтер</span>
+      <select id="printer"></select>
+      <button id="reset">Сбросить вид</button>
+      <a href="/index.html">← к редактору</a>
+    </header>
+
+    <div id="layout">
+      <nav id="catalog"><div class="empty">загружаю каталог…</div></nav>
+
+      <div id="stage">
+        <div id="view"></div>
+        <div id="spinner" hidden>читаю модель…</div>
+        <div id="hud">тянуть — повернуть · колесо — приблизить · правой — сдвинуть</div>
+      </div>
+
+      <aside id="side">
+        <section class="panel">
+          <h2>Деталь</h2>
+          <div id="info" class="empty">выберите деталь слева</div>
+        </section>
+
+        <section class="panel" id="printer-panel" hidden>
+          <h2>Мой принтер</h2>
+          <div class="field"><label for="pr-ip">Адрес в сети</label><input id="pr-ip" placeholder="192.168.0.42" inputmode="decimal" /></div>
+          <div class="field"><label for="pr-serial">Серийный номер</label><input id="pr-serial" placeholder="01P00A000000000" /></div>
+          <div class="field"><label for="pr-code">Код доступа</label><input id="pr-code" type="password" placeholder="8 цифр с экрана принтера" inputmode="numeric" /></div>
+          <div class="row" style="margin-top: 10px">
+            <button id="pr-save">Сохранить</button>
+            <button id="pr-check" class="primary">Подключиться</button>
+          </div>
+          <div class="hint" id="pr-note">Настройки лежат на устройстве, код доступа — в защищённом хранилище.</div>
+          <div id="pr-status"></div>
+          <label class="check"><input type="checkbox" id="pr-timelapse" /> снимать таймлапс</label>
+          <div class="hint">печать станет чуть дольше: голова паркуется на каждый кадр</div>
+          <div id="pr-films"></div>
+        </section>
+
+        <section class="panel" id="fit-panel" hidden>
+          <h2>Печать</h2>
+          <div id="fit"></div>
+          <div id="ways"></div>
+        </section>
+      </aside>
+    </div>
+
+    <script type="module" src="/src/print-main.ts"></script>
+  </body>
+</html>

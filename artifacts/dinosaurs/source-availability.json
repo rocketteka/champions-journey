@@ -1,0 +1,150 @@
+{
+  "basis": "Authorized RCV course WeDo_DinoPark_EN, course 49. All construction pages retrieved and checked by ZIP CRC32.",
+  "excludedByUser": [
+    "arthropleura"
+  ],
+  "builds": [
+    {
+      "n": 1,
+      "lessonId": "468",
+      "slug": "dimetrodon",
+      "title": "DIMETRODON",
+      "instructionPages": 74,
+      "instructionPagesAvailable": true,
+      "excludedByUser": false,
+      "published": true,
+      "cloudVerified": true,
+      "constructionSteps": 73
+    },
+    {
+      "n": 2,
+      "lessonId": "469",
+      "slug": "arthropleura",
+      "title": "ARTHROPLEURA",
+      "instructionPages": 101,
+      "instructionPagesAvailable": true,
+      "excludedByUser": true,
+      "published": false
+    },
+    {
+      "n": 3,
+      "lessonId": "470",
+      "slug": "sauropod",
+      "title": "SAUROPOD",
+      "instructionPages": 68,
+      "instructionPagesAvailable": true,
+      "excludedByUser": false,
+      "published": true,
+      "cloudVerified": true,
+      "constructionSteps": 67
+    },
+    {
+      "n": 4,
+      "lessonId": "471",
+      "slug": "plesiosaurus",
+      "title": "PLESIOSAURUS",
+      "instructionPages": 75,
+      "instructionPagesAvailable": true,
+      "excludedByUser": false,
+      "published": true,
+      "cloudVerified": true,
+      "constructionSteps": 74
+    },
+    {
+      "n": 5,
+      "lessonId": "472",
+      "slug": "stegosaurus",
+      "title": "STEGOSAURUS",
+      "instructionPages": 87,
+      "instructionPagesAvailable": true,
+      "excludedByUser": false,
+      "published": true,
+      "cloudVerified": true,
+      "constructionSteps": 86
+    },
+    {
+      "n": 6,
+      "lessonId": "473",
+      "slug": "pteranodon",
+      "title": "PTERANODON",
+      "instructionPages": 96,
+      "instructionPagesAvailable": true,
+      "excludedByUser": false,
+      "published": true,
+      "cloudVerified": true,
+      "constructionSteps": 94
+    },
+    {
+      "n": 7,
+      "lessonId": "474",
+      "slug": "parasaurolophus",
+      "title": "PARASAUROLOPHUS",
+      "instructionPages": 98,
+      "instructionPagesAvailable": true,
+      "excludedByUser": false,
+      "published": true,
+      "cloudVerified": true,
+      "constructionSteps": 96
+    },
+    {
+      "n": 8,
+      "lessonId": "475",
+      "slug": "meganeura",
+      "title": "MEGANEURA",
+      "instructionPages": 99,
+      "instructionPagesAvailable": true,
+      "excludedByUser": false,
+      "published": true,
+      "cloudVerified": true,
+      "constructionSteps": 96
+    },
+    {
+      "n": 9,
+      "lessonId": "476",
+      "slug": "triceratops",
+      "title": "TRICERATOPS",
+      "instructionPages": 89,
+      "instructionPagesAvailable": true,
+      "excludedByUser": false,
+      "published": true,
+      "cloudVerified": true,
+      "constructionSteps": 88
+    },
+    {
+      "n": 10,
+      "lessonId": "477",
+      "slug": "meiolania",
+      "title": "MEIOLANIA",
+      "instructionPages": 74,
+      "instructionPagesAvailable": true,
+      "excludedByUser": false,
+      "published": true,
+      "cloudVerified": true,
+      "constructionSteps": 73
+    },
+    {
+      "n": 11,
+      "lessonId": "478",
+      "slug": "t-rex",
+      "title": "T-REX",
+      "instructionPages": 90,
+      "instructionPagesAvailable": true,
+      "excludedByUser": false,
+      "published": true,
+      "cloudVerified": true,
+      "constructionSteps": 89
+    },
+    {
+      "n": 12,
+      "lessonId": "479",
+      "slug": "dino-x",
+      "title": "DINO-X",
+      "instructionPages": 35,
+      "instructionPagesAvailable": true,
+      "excludedByUser": false,
+      "published": true,
+      "cloudVerified": true,
+      "constructionSteps": 35
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#cfeaff" />
+    <title>CJ — Лига</title>
+  </head>
+  <body class="sky" data-nav="arena">
+    <header class="topbar">
+      <!-- Лига — экран внутри места «Арена»: назад ведёт на арену, а не на
+           карту, и в рейле навигации горит «Арена». -->
+      <a class="icon-btn" id="to-arena" href="/arena.html" title="На арену" aria-label="Назад на арену"></a>
+      <a class="brand" href="/arena.html" aria-label="Назад на арену">
+        <span id="logo"></span>
+        <span class="brand-text">
+          <b>Лига</b>
+          <i>Задание недели и таблица</i>
+        </span>
+      </a>
+      <div class="spacer"></div>
+      <button class="icon-btn" id="voice" title="Голос подсказок" aria-label="Голос подсказок"></button>
+      <span id="theme-slot"></span>
+      <button class="icon-btn" id="help" title="Как здесь всё устроено" aria-label="Помощь"></button>
+    </header>
+
+    <!-- Один столбик сверху вниз, в порядке вопросов ребёнка: «что за неделя»,
+         «а я как», «а очередь идёт», «а кто впереди». Наполняет всё это
+         src/league-main.ts; разметки тут ровно столько, чтобы было куда
+         встать заглушке, лобби и эфиру. -->
+    <main id="league">
+      <!-- Заглушка: грузимся, нет входа, не выбран ребёнок, нет заданий. -->
+      <section id="gate" class="card lg-gate" hidden></section>
+
+      <div id="lobby" hidden>
+        <div id="weeks" role="group" aria-label="Недели"></div>
+        <section id="challenge" class="card lg-card"></section>
+        <section id="mine" class="card lg-card"></section>
+        <section id="queue" class="card lg-card"></section>
+        <section id="table" class="card lg-card"></section>
+      </div>
+
+      <!-- Эфир: во всю ширину и вместо лобби, а не листом поверх него. -->
+      <div id="air" hidden></div>
+    </main>
+
+    <script type="module" src="/src/league-main.ts"></script>
+  </body>
+</html>

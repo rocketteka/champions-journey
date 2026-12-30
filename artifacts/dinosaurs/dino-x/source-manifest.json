@@ -1,0 +1,224 @@
+{
+  "id": "dino-x",
+  "title": "DINO-X",
+  "sourceLessonId": 479,
+  "archiveBytes": 48125178,
+  "files": [
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_01.jpg",
+      "file": "source/Dino-X_01.jpg",
+      "bytes": 91680,
+      "sha256": "049c1cd3f10d37784a76695a439800cd0ee2634630e427384efbd8b23c35375d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_02.jpg",
+      "file": "source/Dino-X_02.jpg",
+      "bytes": 66613,
+      "sha256": "2a12c46fb4d39e1874e949aded249896d08d1484bf7867729bf41e3edff376b2"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_03.jpg",
+      "file": "source/Dino-X_03.jpg",
+      "bytes": 115675,
+      "sha256": "d56aea722c62a5fc8eeb3301f22b7c534257d5b1f437845c91df0db94c571c6a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_04.jpg",
+      "file": "source/Dino-X_04.jpg",
+      "bytes": 72018,
+      "sha256": "ae2dbf5149f0202e50a96b32e7f815af517195bdd14457ffc988013d02bd0a5d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_05.jpg",
+      "file": "source/Dino-X_05.jpg",
+      "bytes": 73401,
+      "sha256": "2e85dce888152715c2846d5520c18578755b0956d890bc5b0bc01e7792875bab"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_06.jpg",
+      "file": "source/Dino-X_06.jpg",
+      "bytes": 138997,
+      "sha256": "27ef571f2f7d1565fd9f2a6d52dde43b62ec4cdb454dea4e45ea4c965a55c12d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_07.jpg",
+      "file": "source/Dino-X_07.jpg",
+      "bytes": 97558,
+      "sha256": "eb2a1ef30c34ba90803bdf461c5808e8e7cdd39649c0578548b33c83181b08ad"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_08.jpg",
+      "file": "source/Dino-X_08.jpg",
+      "bytes": 116472,
+      "sha256": "eaaaf61b188d5e0ea4f7a5a85e1b7e7b99b4cfb3a2efbd1ac6d635dc7a132839"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_09.jpg",
+      "file": "source/Dino-X_09.jpg",
+      "bytes": 155917,
+      "sha256": "1629e1c94c56c64d8e4efb34910c3ee0eb57d88426b3bc7eed242b2eb79ac792"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_10.jpg",
+      "file": "source/Dino-X_10.jpg",
+      "bytes": 114872,
+      "sha256": "4dd493812214756dd8ed6500f9fd88105d54bfa516c7a57a0266c227cd5be5bc"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_11.jpg",
+      "file": "source/Dino-X_11.jpg",
+      "bytes": 108417,
+      "sha256": "8fccf84ba4c7f2c99a00632d3d79d096e70914d2e3e4e316b4bfad7120ca4005"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_12.jpg",
+      "file": "source/Dino-X_12.jpg",
+      "bytes": 103383,
+      "sha256": "d4233207c082798caf7662cb8e62ec62d83fae6a55e2bcf039b2e235b3c185ba"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_13.jpg",
+      "file": "source/Dino-X_13.jpg",
+      "bytes": 139990,
+      "sha256": "694104ab668bd04a9c685dabf18f843a3d1c9ae6864f7707633e5e4bae817aaa"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_14.jpg",
+      "file": "source/Dino-X_14.jpg",
+      "bytes": 86086,
+      "sha256": "54a8fc04e2ae6cb0f3420f76f709d75a65a7394531b5b5e5e18f25c0b7f738e4"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_15.jpg",
+      "file": "source/Dino-X_15.jpg",
+      "bytes": 107905,
+      "sha256": "d054ab0eeb684237083c61c8b394a994e063c3c23904d2f1d68f2af00a43e3f6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_16.jpg",
+      "file": "source/Dino-X_16.jpg",
+      "bytes": 90150,
+      "sha256": "c0df012dbea785161bfefbbbaec0a77dff8efbe67d9852894a69f085902656b2"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_17.jpg",
+      "file": "source/Dino-X_17.jpg",
+      "bytes": 165280,
+      "sha256": "282a5e132814a59e9204975a7ddcc46c65f8caecc18d9a6c34093ff634f70b24"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_18.jpg",
+      "file": "source/Dino-X_18.jpg",
+      "bytes": 152903,
+      "sha256": "1d6004224df41ca102298d0d654d1867da00ba133c1481a0b81c014737eab632"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_19.jpg",
+      "file": "source/Dino-X_19.jpg",
+      "bytes": 110923,
+      "sha256": "f8cccfbc7271e56f55c8b5ee0277f794ae04ee08331c3f87dc9c443e7508a862"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_20.jpg",
+      "file": "source/Dino-X_20.jpg",
+      "bytes": 145569,
+      "sha256": "05264e786161fbf0b145426b7962eca060c70fef50fc710a0f53853552486654"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_21.jpg",
+      "file": "source/Dino-X_21.jpg",
+      "bytes": 161399,
+      "sha256": "4d8714814aedd5303b24c9bcfd74a99666a1afbc5661285d4f5324ac18bbffd0"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_22.jpg",
+      "file": "source/Dino-X_22.jpg",
+      "bytes": 159619,
+      "sha256": "4f18a35265025cfec1bd03152544a32be0143101d9fc5ea4169d5ddfc98915f5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_23.jpg",
+      "file": "source/Dino-X_23.jpg",
+      "bytes": 142124,
+      "sha256": "0083ac33a77a5bdf49c50f1525fc6b9726f28ce019101e9a0f96a13d529280b0"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_24.jpg",
+      "file": "source/Dino-X_24.jpg",
+      "bytes": 167814,
+      "sha256": "ff08eaff6054c70e2f6a66ab2f800440a04a36c2d1763ebe3ba069fcd8f02f17"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_25.jpg",
+      "file": "source/Dino-X_25.jpg",
+      "bytes": 134118,
+      "sha256": "774391d3c570f82706e5a624b19f8c4f97960cf6a005ac70d00230f3c1d3df79"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_26.jpg",
+      "file": "source/Dino-X_26.jpg",
+      "bytes": 111927,
+      "sha256": "06f80f225551b2bd10f6b246bc9bfbd384397ddcd1544cee0b3f3df70039b2dc"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_27.jpg",
+      "file": "source/Dino-X_27.jpg",
+      "bytes": 166234,
+      "sha256": "50343bc24792810b7c55f8c51a800b7d3c520523f93f98c342c052c13fb89092"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_28.jpg",
+      "file": "source/Dino-X_28.jpg",
+      "bytes": 171946,
+      "sha256": "7fe79d40a2eeadde6f8397e3e5f925f37ebba2a8346b014e64c9e70ecb7e582b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_29.jpg",
+      "file": "source/Dino-X_29.jpg",
+      "bytes": 133152,
+      "sha256": "8e08a56147cecd6f9f1d9b3471617c52398ab78b75ff70eaad79fb5060ae7f92"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_30.jpg",
+      "file": "source/Dino-X_30.jpg",
+      "bytes": 177880,
+      "sha256": "60fdde75b0f5b3fb800b5439e50295efa6593605d8f8262a56634a5b8bbf2246"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_31.jpg",
+      "file": "source/Dino-X_31.jpg",
+      "bytes": 158935,
+      "sha256": "3cb4c3ea225185e073edf70937887b4a8b494ba3b17648deac4ca2e4db577e2c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_32.jpg",
+      "file": "source/Dino-X_32.jpg",
+      "bytes": 180264,
+      "sha256": "4bf2ae784f6b22507498967e688c3f86d62241770cd508553dbe57b16132aad6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_33.jpg",
+      "file": "source/Dino-X_33.jpg",
+      "bytes": 160219,
+      "sha256": "8d0ad8cbe6461d25dd7dfc83d028fa70676656a22443379b7ab30583b82118bf"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_34.jpg",
+      "file": "source/Dino-X_34.jpg",
+      "bytes": 189893,
+      "sha256": "d59539705718cf2ec86bc6f815807a630eab6d10d49b212d303d127d13541c52"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/Dino-X_35.jpg",
+      "file": "source/Dino-X_35.jpg",
+      "bytes": 133831,
+      "sha256": "6340b5ac5dd2be815b14aa3e7c6a1581f1fe6c81a7b12ef97467dd600b9cad02"
+    },
+    {
+      "source": "index.html",
+      "file": "source-index/index.html",
+      "bytes": 20020,
+      "sha256": "56cc3322b884a0bc7985672bc32da5903e5c2e88a8fded55e54746cd9c9e1655"
+    }
+  ]
+}

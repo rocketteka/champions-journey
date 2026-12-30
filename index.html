@@ -1,23 +1,105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<meta name="theme-color" content="#58CC02">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles/main.css">
-<link rel="stylesheet" href="/styles/responsive.css">
-<link rel="stylesheet" href="/styles/crm.css">
-<script>try{if(localStorage.getItem('cj_theme')==='dark')document.documentElement.dataset.theme='dark';}catch(e){}</script>
-<title>Champion's Journey — Champion's Journey</title>
-</head>
-<body>
-<div id="app"></div>
-<div id="overlay"></div>
-<script type="module" src="/src/pages/landing.ts"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#cfeaff" />
+    <title>CJ — Champions Journey</title>
+  </head>
+  <!-- `journey` и открытый #journey уже в разметке: пока грузится скрипт, виден
+       экран «Приземляемся…», а не колонка дверей. Без острова renderAll всё снимет. -->
+  <body class="sky journey" data-nav="path">
+    <header class="topbar">
+      <a class="brand" href="/index.html" aria-label="CJ, Champions Journey">
+        <span id="logo"></span>
+        <span class="brand-text">
+          <b>Champions Journey</b>
+          <i id="semester-name">Мир динозавров</i>
+        </span>
+      </a>
+      <div class="spacer"></div>
+      <!-- Герой в шапке: здесь видно «кто я и сколько звёзд» на любом экране. -->
+      <button class="hero-chip" id="hero-chip" title="Мой герой" aria-label="Мой герой"></button>
+      <button class="icon-btn" id="voice" title="Голос подсказок" aria-label="Голос подсказок"></button>
+      <span id="theme-slot"></span>
+      <button class="icon-btn" id="help" title="Как здесь всё устроено" aria-label="Помощь"></button>
+      <!-- Единственная взрослая дверь на детском экране: кабинет родителя. -->
+      <a class="icon-btn" id="grown" href="/account.html" title="Кабинет родителя" aria-label="Кабинет родителя"></a>
+    </header>
+
+    <main id="home">
+      <!-- Остров: живая карта пути, как на iPad. Двенадцать полян с
+           динозаврами, тропа между ними, камера едет вдоль маршрута.
+           Поверх — карточка выбранного урока и одна зелёная кнопка. -->
+      <section id="journey">
+        <div id="jr-scene" tabindex="0" aria-label="Остров динозавров. Двигай карту, нажимай на динозавров."></div>
+        <div id="jr-veil"></div>
+        <div id="jr-landing"><span class="jr-spin"></span><b>Приземляемся…</b></div>
+        <div id="jr-ui">
+          <div class="jr-head">
+            <div class="jr-head-row">
+              <nav class="courses" aria-label="Выбрать курс"></nav>
+              <span class="spacer"></span>
+              <div class="jr-progress" id="jr-progress"></div>
+            </div>
+            <div class="jr-chapter" id="jr-chapter"></div>
+          </div>
+          <section class="jr-card" id="jr-card" aria-live="polite"></section>
+          <div class="jr-tools">
+            <button class="btn" id="jr-home" type="button"></button>
+            <!-- Школа кода: цвет пути — это часть уроков, а не отдельное место. -->
+            <a class="btn" id="jr-school" href="/code-school.html"></a>
+          </div>
+          <div class="jr-bottom">
+            <div class="jr-legend" id="jr-legend"></div>
+            <div class="jr-zoom" role="group" aria-label="Масштаб карты">
+              <button class="icon-btn" id="jr-zoom-out" type="button" title="Отдалить" aria-label="Отдалить карту"></button>
+              <button class="jr-zoom-value" id="jr-zoom-reset" type="button" title="Обычный масштаб" aria-label="Обычный масштаб">100%</button>
+              <button class="icon-btn" id="jr-zoom-in" type="button" title="Приблизить" aria-label="Приблизить карту"></button>
+            </div>
+          </div>
+        </div>
+        <!-- Уроки списком для читалки экрана: остров — картинка, кнопки — здесь. -->
+        <div class="sr-only" id="jr-a11y" aria-label="Уроки"></div>
+      </section>
+
+      <!-- Подъём списком: второй курс, и запасной вид, если WebGL не завёлся. -->
+      <section id="trail-col" hidden>
+        <nav class="courses" id="courses" aria-label="Выбрать курс"></nav>
+        <div id="trail">
+          <svg id="trail-mountain" aria-hidden="true"></svg>
+          <svg id="trail-line" aria-hidden="true"></svg>
+          <div id="nodes"></div>
+        </div>
+        <div id="continue-bar">
+          <button class="btn primary huge" id="continue-trail"></button>
+        </div>
+      </section>
+
+      <!-- Справа на широком экране у списка: герой и двери в другие места. -->
+      <aside id="side">
+        <section class="hero card" id="hero"></section>
+        <div class="doors">
+          <a class="door" data-place="make" href="/make.html">
+            <img src="/art/module-make.png" alt="" draggable="false" />
+            <span class="door-text"><b>Мастерская</b><i>Придумай модель и напечатай</i></span>
+          </a>
+          <a class="door" data-place="game" href="/game.html">
+            <img src="/art/module-game.png" alt="" draggable="false" />
+            <span class="door-text"><b>Мои игры</b><i>Расскажи, какую хочешь</i></span>
+          </a>
+          <a class="door" data-place="arena" href="/arena.html">
+            <img src="/art/module-arena.png" alt="" draggable="false" />
+            <span class="door-text"><b>Арена</b><i>Собери мозг роботу</i></span>
+          </a>
+          <a class="door" data-place="path" href="/code-school.html">
+            <img src="/art/lesson-dino-x.png" alt="" draggable="false" />
+            <span class="door-text"><b>Школа кода</b><i>Научи динозавра ходить</i></span>
+          </a>
+        </div>
+      </aside>
+    </main>
+
+    <script type="module" src="/src/home-main.ts"></script>
+  </body>
 </html>

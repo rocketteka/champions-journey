@@ -1,0 +1,464 @@
+{
+  "id": "plesiosaurus",
+  "title": "PLESIOSAURUS",
+  "sourceLessonId": 471,
+  "archiveBytes": 65936334,
+  "files": [
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_01.jpg",
+      "file": "source/wedo_plezio_01.jpg",
+      "bytes": 140288,
+      "sha256": "231093b88e3fcecf088123d40ad63ca0372a77e2bd29660cd2eb18863432b376"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_02.jpg",
+      "file": "source/wedo_plezio_02.jpg",
+      "bytes": 79509,
+      "sha256": "69f271b45ab505797456b204cbc5e5db6c8928aa4ec38efa0a609cd24dd39004"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_03.jpg",
+      "file": "source/wedo_plezio_03.jpg",
+      "bytes": 120855,
+      "sha256": "6323a23016430b7227db3700b5dc8b71fce0072192f7ec1c69d0b9027270b52c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_04.jpg",
+      "file": "source/wedo_plezio_04.jpg",
+      "bytes": 86849,
+      "sha256": "a6ee1a8620956a72cb90294ed5777655d6addd61fca17643bbf24a7135119a1c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_05.jpg",
+      "file": "source/wedo_plezio_05.jpg",
+      "bytes": 144807,
+      "sha256": "17969a58cdddedc5cdae3a62c23e98175f7a6896f806f1658f50825af27015ed"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_06.jpg",
+      "file": "source/wedo_plezio_06.jpg",
+      "bytes": 137267,
+      "sha256": "64924553fd4f21f564deef9ca5d06a47e1a9e1ac259c06bb9ff897494a58343b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_07.jpg",
+      "file": "source/wedo_plezio_07.jpg",
+      "bytes": 117749,
+      "sha256": "dde5f29b17644ffb5e34a510b1490624b54d53a5141d73c5abd4ed8c6934878e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_08.jpg",
+      "file": "source/wedo_plezio_08.jpg",
+      "bytes": 97775,
+      "sha256": "d8ca8b8d7c4632b0d4d41e65b62c1c92d59d7f00a16e6c387082d0d9a9cd1a5c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_09.jpg",
+      "file": "source/wedo_plezio_09.jpg",
+      "bytes": 118417,
+      "sha256": "e90ac6908a0fa9bfa225202493866d61f71323c6f711886908f0b9281b5beec2"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_10.jpg",
+      "file": "source/wedo_plezio_10.jpg",
+      "bytes": 134826,
+      "sha256": "a8ee3b39501e3f31d871010a15a8ee277cb8b88c7c7c73756d6354f82ba093dc"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_11.jpg",
+      "file": "source/wedo_plezio_11.jpg",
+      "bytes": 132463,
+      "sha256": "66fa0fa603698399b2f8e2fbdedaf5fddfa0def2d76254c5f15e5dbc8deed268"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_12.jpg",
+      "file": "source/wedo_plezio_12.jpg",
+      "bytes": 128965,
+      "sha256": "39e82a19e339ac6b209623572cc5ad7c6624bdb5107520fe38f880736459eb20"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_13.jpg",
+      "file": "source/wedo_plezio_13.jpg",
+      "bytes": 113599,
+      "sha256": "ffa2f987c30617679480b2f3b7005230024d0634d4dbc695e6d8bb2073410e32"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_14.jpg",
+      "file": "source/wedo_plezio_14.jpg",
+      "bytes": 136712,
+      "sha256": "076a136e06b677fb26c6c676ef829c4b9f4f4a2793f2f9780d3eae156f1b660d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_15.jpg",
+      "file": "source/wedo_plezio_15.jpg",
+      "bytes": 131123,
+      "sha256": "43850cbf686cfad31953737a036e041f59a32018d0b7a918f1e728676979f412"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_16.jpg",
+      "file": "source/wedo_plezio_16.jpg",
+      "bytes": 130299,
+      "sha256": "38cd7df7a2ff2a103d2c4747d13c925ec354cbf127e2def42e6b9f3e6e365743"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_17.jpg",
+      "file": "source/wedo_plezio_17.jpg",
+      "bytes": 127183,
+      "sha256": "a5974a87ebe00905b26b482a4a58e1b2c03ae76429063aba1deeb760b8ac7a0a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_18.jpg",
+      "file": "source/wedo_plezio_18.jpg",
+      "bytes": 134495,
+      "sha256": "e254cf6c205fcb2b5a8cbf19393ee68a312998fa1ae9d10af52ab35607ba3f6f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_19.jpg",
+      "file": "source/wedo_plezio_19.jpg",
+      "bytes": 115027,
+      "sha256": "14e44fbd6455a2eacfe8ed10f5eea29cc5dbd58b024a843a50220acc1d0569fb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_20.jpg",
+      "file": "source/wedo_plezio_20.jpg",
+      "bytes": 159059,
+      "sha256": "fdfe9938db76650a1e7737ddd78d91775a9596cfce2b8e7a729dc18eb91a847e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_21.jpg",
+      "file": "source/wedo_plezio_21.jpg",
+      "bytes": 165009,
+      "sha256": "7c6be13d9d7abc42bbfb232507461091b0b3eb48f1b39d3fb5936eb0296ad8b9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_22.jpg",
+      "file": "source/wedo_plezio_22.jpg",
+      "bytes": 170059,
+      "sha256": "36c73a7e12389af0493f8271c21b57377edb4e4a361801e18d0b03e73e19c145"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_23.jpg",
+      "file": "source/wedo_plezio_23.jpg",
+      "bytes": 159059,
+      "sha256": "0a3fe8a83227217496ce26346e123c68c236bc331305d0613fd8ff4df319bda7"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_24.jpg",
+      "file": "source/wedo_plezio_24.jpg",
+      "bytes": 141630,
+      "sha256": "fffcb76e6db122a297ce97724e17863e33a95fe1219224fc2a18ce81c243ba71"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_25.jpg",
+      "file": "source/wedo_plezio_25.jpg",
+      "bytes": 163492,
+      "sha256": "9f98e953f5d3a6d34a3b65b37e762005516fe16956f1ef93a2d1348f352fbc66"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_26.jpg",
+      "file": "source/wedo_plezio_26.jpg",
+      "bytes": 140178,
+      "sha256": "c63234ab4a724ffacab750863e8288b4616d9de3ed72c20c315884e3f1152095"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_27.jpg",
+      "file": "source/wedo_plezio_27.jpg",
+      "bytes": 163340,
+      "sha256": "f55c7a211b2d8eace5ae5752b71e7445dec563b5b416f61dc90250cfdd3fc3e3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_28.jpg",
+      "file": "source/wedo_plezio_28.jpg",
+      "bytes": 160210,
+      "sha256": "adce0e86b606c9969b1fee9e7e435478dde1362d96154beccb1fa3528babedfa"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_29.jpg",
+      "file": "source/wedo_plezio_29.jpg",
+      "bytes": 148182,
+      "sha256": "1fe861eee50d2c982cbdcc8841603900f9b0e45fe8872b8e40d767b7fdc00d07"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_30.jpg",
+      "file": "source/wedo_plezio_30.jpg",
+      "bytes": 162317,
+      "sha256": "652abcf30452a52941f65e382093d7b74b707393514796e405746f78cfd8b687"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_31.jpg",
+      "file": "source/wedo_plezio_31.jpg",
+      "bytes": 152028,
+      "sha256": "e9a2d22b3bcaaadbcd5a189e057d5fdee54bcffdccd339697df438b75395d77d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_32.jpg",
+      "file": "source/wedo_plezio_32.jpg",
+      "bytes": 156932,
+      "sha256": "92bc9cd12680df36b22eb16738ce254cf7c0f63b30aadd99b4874e1646f5b716"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_33.jpg",
+      "file": "source/wedo_plezio_33.jpg",
+      "bytes": 197180,
+      "sha256": "af03ad9f56f09ed4b337b8e481400674d2f40dcbb8ed2c48f62f7b71d913573c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_34.jpg",
+      "file": "source/wedo_plezio_34.jpg",
+      "bytes": 177619,
+      "sha256": "0e6ac5258be44a2cf3a37540ecf9a88c2fccbec0725ffa86ebfd2a4851fa3335"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_35.jpg",
+      "file": "source/wedo_plezio_35.jpg",
+      "bytes": 166510,
+      "sha256": "ee6d83dab93b82ec59b677d17ae3af35b681bc313dc9a19968a8c15b4baf0ca9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_36.jpg",
+      "file": "source/wedo_plezio_36.jpg",
+      "bytes": 192605,
+      "sha256": "f631e7a60e9e822aa0965aecc08db8b9ad7f2471dfbf0bd9b3950b72a82ba565"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_37.jpg",
+      "file": "source/wedo_plezio_37.jpg",
+      "bytes": 200639,
+      "sha256": "c469f0059ec3a6469d86254b53ba8001916a1f23e9f9f8328893a8eb19b35273"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_38.jpg",
+      "file": "source/wedo_plezio_38.jpg",
+      "bytes": 193285,
+      "sha256": "3a92a9a74998a8708af97b6fd8df7c13565c8edf625cce122b97fecbceed2576"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_39.jpg",
+      "file": "source/wedo_plezio_39.jpg",
+      "bytes": 187000,
+      "sha256": "849e39068bb70988f55247ff2b1678739997ec2ff33fa3760415bc1a8d055267"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_40.jpg",
+      "file": "source/wedo_plezio_40.jpg",
+      "bytes": 190478,
+      "sha256": "c00f649ff22e7fa6f75a08315e952427207aaaed06343f8e7d8eebcdadfe0e46"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_41.jpg",
+      "file": "source/wedo_plezio_41.jpg",
+      "bytes": 187642,
+      "sha256": "9cc95ecb53d43972b3db90cf89b36e5bc59b2528ac43417ce1e8f0d8088f3dbd"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_42.jpg",
+      "file": "source/wedo_plezio_42.jpg",
+      "bytes": 193511,
+      "sha256": "1176bb97052f516c2aa6cb624851f5a304344a2b5a4100124959e6278170cce5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_43.jpg",
+      "file": "source/wedo_plezio_43.jpg",
+      "bytes": 186134,
+      "sha256": "a066fa747300d677613eed04a34f5f8384ed921cabaa5930e008ccbfb246fd88"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_44.jpg",
+      "file": "source/wedo_plezio_44.jpg",
+      "bytes": 194280,
+      "sha256": "5d2e0e48692b5d8c6ee39413a43f72b93767eabe31b7fbe7a931616d05d38b5d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_45.jpg",
+      "file": "source/wedo_plezio_45.jpg",
+      "bytes": 188710,
+      "sha256": "56fd8f4bc4404948bbfd415092be90dad0eb2ab372cac6c0bfd2373ce32f064b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_46.jpg",
+      "file": "source/wedo_plezio_46.jpg",
+      "bytes": 176574,
+      "sha256": "9532bbff311c1667c48c9d03a3f45a061fa2feeef96b6c3fbc361ae5978e26fd"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_47.jpg",
+      "file": "source/wedo_plezio_47.jpg",
+      "bytes": 143635,
+      "sha256": "9c7cd6b213b9b5954aff3037b5b199a3dbd5067d0167d40c173baf19ec7ca9a5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_48.jpg",
+      "file": "source/wedo_plezio_48.jpg",
+      "bytes": 172001,
+      "sha256": "790f093b0b441cfe00adf19c4c8947c658e19fc9c574e9f72935799360c24e2d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_49.jpg",
+      "file": "source/wedo_plezio_49.jpg",
+      "bytes": 142665,
+      "sha256": "3ce2e6e1ca7bdb2c3df7bc016aa6f14deeb2b7e35c5891c98c92f4617f8d2143"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_50.jpg",
+      "file": "source/wedo_plezio_50.jpg",
+      "bytes": 146923,
+      "sha256": "94f8293f9299931542f8b92eb3c693dd731c18dc296e381d274c1ef7d70ff399"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_51.jpg",
+      "file": "source/wedo_plezio_51.jpg",
+      "bytes": 111822,
+      "sha256": "694249f4d71a917f029a1afd849942a16ebe50093a8154c4169a52b8b084639c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_52.jpg",
+      "file": "source/wedo_plezio_52.jpg",
+      "bytes": 164039,
+      "sha256": "30d240e7515a9fb39d18537e342d9efe423e5332129dc4514102ae89199f5e80"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_53.jpg",
+      "file": "source/wedo_plezio_53.jpg",
+      "bytes": 145760,
+      "sha256": "6f40f484352754d54cbad09895f1fa129e40cad60ae1a24d1087dc1ce84ed6ab"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_54.jpg",
+      "file": "source/wedo_plezio_54.jpg",
+      "bytes": 126474,
+      "sha256": "2cf1d57e3cabed3af9426b95a4327c4bbd9cdbd6e354a8a6f33331ed95858026"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_55.jpg",
+      "file": "source/wedo_plezio_55.jpg",
+      "bytes": 270288,
+      "sha256": "f4a46384b75ae25d3576bb9bb3b534714f6a188c38d84cf813e41384a9c5bcdb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_56.jpg",
+      "file": "source/wedo_plezio_56.jpg",
+      "bytes": 255877,
+      "sha256": "0f4949c4d6845b8e8ff0569b92db32de0a2df3dd64e8fa416f080cc01894f0cf"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_57.jpg",
+      "file": "source/wedo_plezio_57.jpg",
+      "bytes": 185361,
+      "sha256": "883e6fa4746ed4da982c90492b3fa8820501213dddd563f0c39588382565a538"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_58.jpg",
+      "file": "source/wedo_plezio_58.jpg",
+      "bytes": 223596,
+      "sha256": "01437734bd410d5fcb5e3c97f328bd1122b4514c798fe40f20f8cce6b6113ea0"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_59.jpg",
+      "file": "source/wedo_plezio_59.jpg",
+      "bytes": 187434,
+      "sha256": "c5ed1f27085b8bbe2950ed670220d4ccc58d3c9a615363db3d1d56d98789fb87"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_60.jpg",
+      "file": "source/wedo_plezio_60.jpg",
+      "bytes": 184781,
+      "sha256": "f08f1f8c0c94b84aa476b0e465ecb3659df12ad7d9815965cce05b002408b029"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_61.jpg",
+      "file": "source/wedo_plezio_61.jpg",
+      "bytes": 116069,
+      "sha256": "714da6c3f6681c3a716bf09849f026ef16a3f6cc168856a74ee3ad3ae2dc8223"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_62.jpg",
+      "file": "source/wedo_plezio_62.jpg",
+      "bytes": 62980,
+      "sha256": "dec7f8ed4a0ecb83b342ded362d5f4321a9c3318882384c1cd184228fefb2361"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_63.jpg",
+      "file": "source/wedo_plezio_63.jpg",
+      "bytes": 122321,
+      "sha256": "9695d6df5c0e852e5518c10e2c9fbfcf22d6d069c435bdb3daee7536527d1504"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_64.jpg",
+      "file": "source/wedo_plezio_64.jpg",
+      "bytes": 133832,
+      "sha256": "aaab0de607894e27d8555eefdf5f9724ce1a071cba3ba4f064b8ce0ae9b5b103"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_65.jpg",
+      "file": "source/wedo_plezio_65.jpg",
+      "bytes": 82709,
+      "sha256": "7a5c39cf3ae29b2c74ea8ba1a219324d3bdc2791f8d1c533057d60bedb641e11"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_66.jpg",
+      "file": "source/wedo_plezio_66.jpg",
+      "bytes": 80829,
+      "sha256": "3177cba0ecd94413875d69dab4174fe068253fe2dd3df94bcaf73fabf50a955e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_67.jpg",
+      "file": "source/wedo_plezio_67.jpg",
+      "bytes": 214061,
+      "sha256": "f0d3d525b7b28c0f8e624c74ad77b1e5f817245cc0ea42e974f21090a5e6c890"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_68.jpg",
+      "file": "source/wedo_plezio_68.jpg",
+      "bytes": 153207,
+      "sha256": "49fe8559ed74f24dec74af7b3e86d65791a260656dde705b21be56105a005b6c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_69.jpg",
+      "file": "source/wedo_plezio_69.jpg",
+      "bytes": 236142,
+      "sha256": "ddce700d5876266646eaf18875d40554fa09c699caae48d3f343c8efdafb77a1"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_70.jpg",
+      "file": "source/wedo_plezio_70.jpg",
+      "bytes": 241433,
+      "sha256": "8560368ea1a7cb5bd3f52d1ffe355485cdb357b4bd977ddc94d0f99ee8f6873b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_71.jpg",
+      "file": "source/wedo_plezio_71.jpg",
+      "bytes": 242925,
+      "sha256": "f38d7cf3f79f61486d715af7a449800f6ce760c2e56d47b963bf6b562bdafed2"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_72.jpg",
+      "file": "source/wedo_plezio_72.jpg",
+      "bytes": 227122,
+      "sha256": "79148c360f9cf4221ce75fe213dc3ab2e93e96f005f5085c38cff97d7ed22cf7"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_73.jpg",
+      "file": "source/wedo_plezio_73.jpg",
+      "bytes": 230272,
+      "sha256": "8d21ee096b0d58da11c4a604fef2bb90c8994a844bdf712b16edbb7cd2585d99"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_74.jpg",
+      "file": "source/wedo_plezio_74.jpg",
+      "bytes": 279347,
+      "sha256": "ed4682b15d369f5a7962db2e7bd78b4a6815570aceb952a808d6dd02ac6d6e53"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_plezio_75.jpg",
+      "file": "source/wedo_plezio_75.jpg",
+      "bytes": 228892,
+      "sha256": "3a3cda04ae57c3e9789d174760a8efd1b979cdccdfbf597eaf3af7fab1b80d0a"
+    },
+    {
+      "source": "index.html",
+      "file": "source-index/index.html",
+      "bytes": 26079,
+      "sha256": "86217989e64127111d74f7819098c0988ed4bed2cb47053a767ce8c95188d59d"
+    }
+  ]
+}

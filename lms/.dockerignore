@@ -1,9 +1,0 @@
-node_modules
-**/node_modules
-**/dist
-.git
-apps/web
-docs
-*.md
-.env
-.env.*

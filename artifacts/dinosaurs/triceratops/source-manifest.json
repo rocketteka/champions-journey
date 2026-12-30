@@ -1,0 +1,548 @@
+{
+  "id": "triceratops",
+  "title": "TRICERATOPS",
+  "sourceLessonId": 476,
+  "archiveBytes": 92495547,
+  "files": [
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_01.jpg",
+      "file": "source/wedo_triceratops_01.jpg",
+      "bytes": 61984,
+      "sha256": "1a77a44d63072170ffb4b63a5719d98890c31ceefdad39f91bf07a87ece9c2a9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_02.jpg",
+      "file": "source/wedo_triceratops_02.jpg",
+      "bytes": 54889,
+      "sha256": "1e82b1680f64d796878303d720696262cee8e6dddb2a43723c513689cbf23bc1"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_03.jpg",
+      "file": "source/wedo_triceratops_03.jpg",
+      "bytes": 97523,
+      "sha256": "0cf86d33522e0b2ed67e906dd0a76d1160d77eeae0479d4b61951ab5b564c0ba"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_04.jpg",
+      "file": "source/wedo_triceratops_04.jpg",
+      "bytes": 64376,
+      "sha256": "53bc1e180fbfc7c500494baea921f6906428514ad3bafdf5f65722be038d1051"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_05.jpg",
+      "file": "source/wedo_triceratops_05.jpg",
+      "bytes": 208352,
+      "sha256": "938972a40dba01cdb1765426140ffd8a8010a1c1bf98c5bc4e8011c0227e6c06"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_06.jpg",
+      "file": "source/wedo_triceratops_06.jpg",
+      "bytes": 110614,
+      "sha256": "ea00b85264b153a5f863b56bba0cf9129620c7efc8732fc1efd036f6f3184ddb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_07.jpg",
+      "file": "source/wedo_triceratops_07.jpg",
+      "bytes": 86466,
+      "sha256": "9e8764b4bb71b5415e4343f0ca5d81679ab588a1192c362db4e7c40f09f76b15"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_08.jpg",
+      "file": "source/wedo_triceratops_08.jpg",
+      "bytes": 104229,
+      "sha256": "6195b50a7dc2c3c095d81b956410f79d6ca02e32859753bb6f4e2ea1091a9c13"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_09.jpg",
+      "file": "source/wedo_triceratops_09.jpg",
+      "bytes": 131745,
+      "sha256": "5bbbc47b946e19e265a3ffaf6bb5454cf008e54f81a61a25836edfcd1495c681"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_10.jpg",
+      "file": "source/wedo_triceratops_10.jpg",
+      "bytes": 114038,
+      "sha256": "be18ef7ec4f7979135e08161bb1e4ea3605b66ac94a163b0541fe32dfa47eb60"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_11.jpg",
+      "file": "source/wedo_triceratops_11.jpg",
+      "bytes": 120641,
+      "sha256": "301ef334ba03509ce7d6524ea4ae3971f99e4d2f2f64f7d4f312fa577db95425"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_12.jpg",
+      "file": "source/wedo_triceratops_12.jpg",
+      "bytes": 119985,
+      "sha256": "643de7f18f1ba6732a097517337ad39a5dc1ec6f43df2b087a3ef4318706880f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_13.jpg",
+      "file": "source/wedo_triceratops_13.jpg",
+      "bytes": 155741,
+      "sha256": "2db0608893f2ac10a582c43cf02110d5fd36736ea19dc5af9c7c231ef2291a6b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_14.jpg",
+      "file": "source/wedo_triceratops_14.jpg",
+      "bytes": 120125,
+      "sha256": "2b30430de0699760f89e83f7cc6e36dd4f866c5c8bca62d99b7568ea1143ee5d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_15.jpg",
+      "file": "source/wedo_triceratops_15.jpg",
+      "bytes": 105000,
+      "sha256": "e622ff4cacdb68bdcb05201bca1dc0c1a468f4b69d7d11f50db37e1b4f03f165"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_16.jpg",
+      "file": "source/wedo_triceratops_16.jpg",
+      "bytes": 178572,
+      "sha256": "b55f4ebf7bd07028118748721ab298670a4ae47e60901abe2859690fff77b204"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_17.jpg",
+      "file": "source/wedo_triceratops_17.jpg",
+      "bytes": 74937,
+      "sha256": "b2948422d8b1c4a2f8b35a321097c04803c24c54e864f6f7aedce6bf7a682c18"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_18.jpg",
+      "file": "source/wedo_triceratops_18.jpg",
+      "bytes": 178424,
+      "sha256": "d4c4b0f02729b7eb9c0e29a53b484b76a54ab13987152faa51547754681d2bde"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_19.jpg",
+      "file": "source/wedo_triceratops_19.jpg",
+      "bytes": 76615,
+      "sha256": "fd9a495de4c32dc078820092fecc2acd2ed462e026e811783f0c7d42bdc5227e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_20.jpg",
+      "file": "source/wedo_triceratops_20.jpg",
+      "bytes": 104026,
+      "sha256": "90439b303f1af930c3ed95ffe2d3e0c0b505adc5516ca2a2336b4fb768fcdb28"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_21.jpg",
+      "file": "source/wedo_triceratops_21.jpg",
+      "bytes": 105979,
+      "sha256": "1dd8ce77246c246391b1d427052996eb2307fa072ca8b53d32494b96d9be0e74"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_22.jpg",
+      "file": "source/wedo_triceratops_22.jpg",
+      "bytes": 110913,
+      "sha256": "a6e4b8a8d160b74f7d721016e5285108aff1366a1eab765c9c80092975dd9bf2"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_23.jpg",
+      "file": "source/wedo_triceratops_23.jpg",
+      "bytes": 104718,
+      "sha256": "469b3c81af7d318aa66d1d364ab5610eadc5e5e64e8cf5790c0e5c0a6807449a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_24.jpg",
+      "file": "source/wedo_triceratops_24.jpg",
+      "bytes": 105986,
+      "sha256": "322264cc3268b14a98faee05cffa22325ef505d82863968d376bd0f6dd258787"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_25.jpg",
+      "file": "source/wedo_triceratops_25.jpg",
+      "bytes": 97328,
+      "sha256": "70429ac160eb6ab1105fccc8a03f6f28b80989d962a9a2b8f30874f1e867aa6b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_26.jpg",
+      "file": "source/wedo_triceratops_26.jpg",
+      "bytes": 103058,
+      "sha256": "0e3edd1a4c20d1fe8cfdb57a4028363d795a5d3583ffb50b3a3028aa8a84e78d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_27.jpg",
+      "file": "source/wedo_triceratops_27.jpg",
+      "bytes": 105506,
+      "sha256": "7548464b1cf7f98b05c534ef5f200021d624a3a5ddd879a72f9181619cdfa234"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_28.jpg",
+      "file": "source/wedo_triceratops_28.jpg",
+      "bytes": 95070,
+      "sha256": "3e30ceb5d2ac854d3dbf3ea878674308a242046fb9e5ac0bbdfa1161c1166849"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_29.jpg",
+      "file": "source/wedo_triceratops_29.jpg",
+      "bytes": 89279,
+      "sha256": "1e00a3e9ca6208325d3aa470d8690432e591e05be690671cb06901063928f853"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_30.jpg",
+      "file": "source/wedo_triceratops_30.jpg",
+      "bytes": 163001,
+      "sha256": "b98e169016980cd4f59b1283ec709975c68dfa7844232956c00a8cc321fa0bee"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_31.jpg",
+      "file": "source/wedo_triceratops_31.jpg",
+      "bytes": 157793,
+      "sha256": "35f1547f94875f8268742d36117786f306bf8c4aaffcd2d55723df3122d62108"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_32.jpg",
+      "file": "source/wedo_triceratops_32.jpg",
+      "bytes": 194954,
+      "sha256": "6f273dea0a79e98e14f815e6ff59c4df8ca253b6ba5e0382095433055e183c56"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_33.jpg",
+      "file": "source/wedo_triceratops_33.jpg",
+      "bytes": 167489,
+      "sha256": "2d66c707d64481249e450708507ba1b3e51320cfaeba050c057b0241cb0f9f63"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_34.jpg",
+      "file": "source/wedo_triceratops_34.jpg",
+      "bytes": 106014,
+      "sha256": "b7928567a724f1e25432a61bc887a9603ae75c1470cf17da42148433f5b6800d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_35.jpg",
+      "file": "source/wedo_triceratops_35.jpg",
+      "bytes": 169005,
+      "sha256": "fc1310700c639950456a64f637c1d0e7a124426c8e670be2e350557e6e1ede1c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_36.jpg",
+      "file": "source/wedo_triceratops_36.jpg",
+      "bytes": 216461,
+      "sha256": "9af6d7fcc499c0ca1c384000bcce89357341046bd1c72eabfaa6a6428d5a1614"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_37.jpg",
+      "file": "source/wedo_triceratops_37.jpg",
+      "bytes": 173109,
+      "sha256": "bf7165ef9dff77572cdc0cb629a04a31c82fc2da5da573ce14caa18193b4cb2a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_38.jpg",
+      "file": "source/wedo_triceratops_38.jpg",
+      "bytes": 101831,
+      "sha256": "1d505f2e783dd66c65b89d59a5bca6a3af2e42eb7bb882b233bfea4e6decfa6c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_39.jpg",
+      "file": "source/wedo_triceratops_39.jpg",
+      "bytes": 188074,
+      "sha256": "b4e14fadb04f7959f00f7471b2faa0020c5cd979e847b46400444d230faf529f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_40.jpg",
+      "file": "source/wedo_triceratops_40.jpg",
+      "bytes": 188232,
+      "sha256": "b94fa6c7713a168bc0e5707b69d35ad29df81e99a4391091dd6c28bbf5cbcf99"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_41.jpg",
+      "file": "source/wedo_triceratops_41.jpg",
+      "bytes": 228672,
+      "sha256": "936e7937b7a4371e6923de3776d4b0d689bf933b2d48700f8b7d6af07e31880f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_42.jpg",
+      "file": "source/wedo_triceratops_42.jpg",
+      "bytes": 180747,
+      "sha256": "b8120529c1cd0422b87e5c2ff3d3779be48b8d9e6ff0aff33e30ffe65529e132"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_43.jpg",
+      "file": "source/wedo_triceratops_43.jpg",
+      "bytes": 200637,
+      "sha256": "3ecd02b780df57625915f93a7f3c514ccf92f4659497f09bc3f260784429901a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_44.jpg",
+      "file": "source/wedo_triceratops_44.jpg",
+      "bytes": 166214,
+      "sha256": "d66935960d9d1cc4233178f530140509c3c15d16a92eb7fbccab1012da9003ec"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_45.jpg",
+      "file": "source/wedo_triceratops_45.jpg",
+      "bytes": 103520,
+      "sha256": "ee68856913d09caa5004b2d1e866b068ee0f6956a49ee4475e754329ac80ab15"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_46.jpg",
+      "file": "source/wedo_triceratops_46.jpg",
+      "bytes": 188728,
+      "sha256": "acad4f12a7589fc6ca4ac9d9fbde40a55d3bd78a52c5a9bd3a928aa97e016dce"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_47.jpg",
+      "file": "source/wedo_triceratops_47.jpg",
+      "bytes": 227760,
+      "sha256": "c8b482c293fbc62bc541fa0ee480785190ccf0b863cec9f2a8dde916e256f1f6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_48.jpg",
+      "file": "source/wedo_triceratops_48.jpg",
+      "bytes": 173109,
+      "sha256": "01c2237251da3fcc0e0ad756eeeb6786460ec7e9e61389e060158c4a182549e5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_49.jpg",
+      "file": "source/wedo_triceratops_49.jpg",
+      "bytes": 100192,
+      "sha256": "b4308a32ac013a6555de286d43aebd5f6e8d44c56ddac4c670a166dd54c7dfb5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_50.jpg",
+      "file": "source/wedo_triceratops_50.jpg",
+      "bytes": 195076,
+      "sha256": "0888a31c738cf81d70e0ab1cdcda6c124f01ccb344d0f7a7e84eb257b128c0d6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_51.jpg",
+      "file": "source/wedo_triceratops_51.jpg",
+      "bytes": 192493,
+      "sha256": "8e0a04c4454c824e2317361dbeb2af9836dd9c4caf6de202621f02e6a2238b73"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_52.jpg",
+      "file": "source/wedo_triceratops_52.jpg",
+      "bytes": 240379,
+      "sha256": "a634ef9f3c6564a9175a1f7cf7ae33ee891881c1c36be955bde0b2895b5569c3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_53.jpg",
+      "file": "source/wedo_triceratops_53.jpg",
+      "bytes": 101162,
+      "sha256": "e2d413edd1e7d2b57b38ac89d2ebc23e97654e05ae1588df8563dec2660bab18"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_54.jpg",
+      "file": "source/wedo_triceratops_54.jpg",
+      "bytes": 92526,
+      "sha256": "739f822b23df31cb768c4e20ea8cccd3958ab2d59c6aba40b8e4084246801667"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_55.jpg",
+      "file": "source/wedo_triceratops_55.jpg",
+      "bytes": 86791,
+      "sha256": "bd530a036925c2875e38e12b9ddb987ff297cd71aacf4d672e06e069dada627c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_56.jpg",
+      "file": "source/wedo_triceratops_56.jpg",
+      "bytes": 101509,
+      "sha256": "cbcc426e40c0dd43523e5f532d7a2299488d4e3eb3d52640779ed0d307ef833a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_57.jpg",
+      "file": "source/wedo_triceratops_57.jpg",
+      "bytes": 89836,
+      "sha256": "aa1126966815efdedd823a49ee492e6de7ed0c2d5af196ea5570e0a5056be987"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_58.jpg",
+      "file": "source/wedo_triceratops_58.jpg",
+      "bytes": 85922,
+      "sha256": "67b087fb281d174cdb42fbe4a59cf3ce1180b8880d37b2d6ff72f5c8f64769a7"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_59.jpg",
+      "file": "source/wedo_triceratops_59.jpg",
+      "bytes": 75878,
+      "sha256": "6cfbccc2855798d423c8252293609b7b4de4fcf855b8304be23707d6c8766f0b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_60.jpg",
+      "file": "source/wedo_triceratops_60.jpg",
+      "bytes": 70441,
+      "sha256": "6944b63c63649ad1d528535076610c8fbe8e34e349fb8753ff9836560bf5385d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_61.jpg",
+      "file": "source/wedo_triceratops_61.jpg",
+      "bytes": 34926,
+      "sha256": "45583de5ef655c825da381e9e4a43fe533d8612680b478549fb4a987e53b0dc9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_62.jpg",
+      "file": "source/wedo_triceratops_62.jpg",
+      "bytes": 99361,
+      "sha256": "0f70b22baa6a00a9899d491ce363d9ef0f9e5f9564b435ff72c3cd2f649e32ae"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_63.jpg",
+      "file": "source/wedo_triceratops_63.jpg",
+      "bytes": 86752,
+      "sha256": "a611e973e56edb1d573c8834fd6504028a47072224708b79ada6b09e8e34b76a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_64.jpg",
+      "file": "source/wedo_triceratops_64.jpg",
+      "bytes": 228342,
+      "sha256": "71e2075a0a06562846d41ed51e075047d4933a80ecd972ed577d683bac09f304"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_65.jpg",
+      "file": "source/wedo_triceratops_65.jpg",
+      "bytes": 208042,
+      "sha256": "f2741ad7ebaa44a6d9d47f93a545b345676676cb9bb397f3cff7d8f13f8198db"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_66.jpg",
+      "file": "source/wedo_triceratops_66.jpg",
+      "bytes": 114513,
+      "sha256": "833af4cb35948e72e837b96091e3c54eb7c0cab8fd807829c9a3f350559fe103"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_67.jpg",
+      "file": "source/wedo_triceratops_67.jpg",
+      "bytes": 250745,
+      "sha256": "91ec4898a3dabc692de8bd6bbdcba05762d87f07f9fcc36f460bfd0c91ec97aa"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_68.jpg",
+      "file": "source/wedo_triceratops_68.jpg",
+      "bytes": 226281,
+      "sha256": "b0b13501ea09c5bba1ffa0d787cdf7c00e403c89f1a6c2ea6897a7811b6f1eed"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_69.jpg",
+      "file": "source/wedo_triceratops_69.jpg",
+      "bytes": 226024,
+      "sha256": "5d80abb126600672c9d1cda1d4860067ef76339fec5727d8cb09240b78ea91a8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_70.jpg",
+      "file": "source/wedo_triceratops_70.jpg",
+      "bytes": 223395,
+      "sha256": "904eff99fcf6d40072d3144203601a6d2aea100b23c7dae6eb6847872dc6ebd3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_71.jpg",
+      "file": "source/wedo_triceratops_71.jpg",
+      "bytes": 192271,
+      "sha256": "f6944cce47f874cf2d169dc94925fec60a79aa6b16869f608942859a821dcf63"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_72.jpg",
+      "file": "source/wedo_triceratops_72.jpg",
+      "bytes": 242823,
+      "sha256": "0ae9fd47ff4e5f2db8a5078a978067ae6fb2f6c0b822cb77fd746cad78d7db14"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_73.jpg",
+      "file": "source/wedo_triceratops_73.jpg",
+      "bytes": 248022,
+      "sha256": "5719a988e12c333cbcc609b3bce880f25613c359afcf2f9876b7ff8210b4793b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_74.jpg",
+      "file": "source/wedo_triceratops_74.jpg",
+      "bytes": 293782,
+      "sha256": "fccdaca699f53dfea2003480ee87c6c65f14b8a45bd877fc44eb137c143a929b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_75.jpg",
+      "file": "source/wedo_triceratops_75.jpg",
+      "bytes": 248762,
+      "sha256": "60b11960bb035c3e7397e46abee33ff6f654b0173abde0add9d6daed502f6803"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_76.jpg",
+      "file": "source/wedo_triceratops_76.jpg",
+      "bytes": 235166,
+      "sha256": "c6d3a3d32cb025edbb2bd3ae4d79fadc327bb0afe405911d2bbc666d3ca711da"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_77.jpg",
+      "file": "source/wedo_triceratops_77.jpg",
+      "bytes": 231240,
+      "sha256": "2cb89ef4ed8ca7ad289c779c58d72159519db5b20b740ce529943bdc984afd96"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_78.jpg",
+      "file": "source/wedo_triceratops_78.jpg",
+      "bytes": 238166,
+      "sha256": "f038b582af745e1ff6dfb2e45759475dde83fbc25260d99f5aa6df9c8e99fc7e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_79.jpg",
+      "file": "source/wedo_triceratops_79.jpg",
+      "bytes": 239308,
+      "sha256": "3413d9d4794e1a67832925bbf32cda3f69d68c471f1e91b9ca92bea50e3c66a9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_80.jpg",
+      "file": "source/wedo_triceratops_80.jpg",
+      "bytes": 226218,
+      "sha256": "958ce2135805d409eda1fe4bfb5aec25343710d1633dc9fceafbefef2a6baad0"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_81.jpg",
+      "file": "source/wedo_triceratops_81.jpg",
+      "bytes": 248608,
+      "sha256": "236c8e6ff9bd8a137e6b9fc0b3a9493998cdfc5df51a19ca91cb51ba546510a6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_82.jpg",
+      "file": "source/wedo_triceratops_82.jpg",
+      "bytes": 239915,
+      "sha256": "c32ffdd72d806c323d59db6dacda971bd192594a6d495a1e6731c1240d0e179f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_83.jpg",
+      "file": "source/wedo_triceratops_83.jpg",
+      "bytes": 246119,
+      "sha256": "104d79fefb3b9e7a943c244846998778ffa87a7d3d591dcfb4782e24f11245a0"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_84.jpg",
+      "file": "source/wedo_triceratops_84.jpg",
+      "bytes": 239880,
+      "sha256": "a41eafd9557bf8c15d783f8763cb2111ccec36949c0e125bfea91990acd6e767"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_85.jpg",
+      "file": "source/wedo_triceratops_85.jpg",
+      "bytes": 240934,
+      "sha256": "8631d0f1adc9378041507f8ad229e15db2b32ad3e617da4d072181a720379013"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_86.jpg",
+      "file": "source/wedo_triceratops_86.jpg",
+      "bytes": 242065,
+      "sha256": "2cbe382b59d3b272b60c5246c318926ff13c696afa1c610eee84d9c44d06da1a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_87.jpg",
+      "file": "source/wedo_triceratops_87.jpg",
+      "bytes": 249040,
+      "sha256": "2d8631d7b21bafca61f6da62e2fe38aa587abd4082aa4d1797b0c0b140645c79"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_88.jpg",
+      "file": "source/wedo_triceratops_88.jpg",
+      "bytes": 230831,
+      "sha256": "525a12709d4565cd3ddf73d4c63237f1d37dbf05ec6381007c3bccd524d344c8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_triceratops_89.jpg",
+      "file": "source/wedo_triceratops_89.jpg",
+      "bytes": 232413,
+      "sha256": "408537a1240422d3795a55d6fb128c8b1b27d918f1b6174ab176f11119d9ae6c"
+    },
+    {
+      "source": "index.html",
+      "file": "source-index/index.html",
+      "bytes": 26841,
+      "sha256": "85e663dd2d16b68a6143e6b889e4fda97d545b3ca7277cbf0e4502178d97c1cd"
+    }
+  ]
+}

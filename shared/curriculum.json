@@ -1,0 +1,141 @@
+{
+  "id": "s1",
+  "n": 1,
+  "title": "Первый подъём",
+  "lessons": [
+    {
+      "n": 1,
+      "id": "mine-railway",
+      "title": "Вентилятор",
+      "about": "Вентилятор раскручивается и гонит воздух, а силой ветра управляешь ты.",
+      "emoji": "🌀",
+      "model": "vent",
+      "deck": "dimetrodon",
+      "video": {
+        "seconds": 95
+      },
+      "ready": true
+    },
+    {
+      "n": 2,
+      "id": "race-car",
+      "title": "Гоночная машина",
+      "about": "Машина разгоняется и едет сама.",
+      "emoji": "🏎️",
+      "video": {
+        "seconds": 90
+      },
+      "ready": false
+    },
+    {
+      "n": 3,
+      "id": "tow-truck",
+      "title": "Робот-тягач",
+      "about": "Тягач тянет груз тяжелее себя.",
+      "emoji": "🚜",
+      "video": {
+        "seconds": 100
+      },
+      "ready": false
+    },
+    {
+      "n": 4,
+      "id": "helicopter",
+      "title": "Вертолёт",
+      "about": "Винт раскручивается и не даёт себя остановить.",
+      "emoji": "🚁",
+      "video": {
+        "seconds": 85
+      },
+      "ready": false
+    },
+    {
+      "n": 5,
+      "id": "frog",
+      "title": "Лягушка",
+      "about": "Прыгает, когда ты подносишь руку.",
+      "emoji": "🐸",
+      "video": {
+        "seconds": 95
+      },
+      "ready": false
+    },
+    {
+      "n": 6,
+      "id": "crane",
+      "title": "Подъёмный кран",
+      "about": "Поднимает груз и аккуратно опускает.",
+      "emoji": "🏗️",
+      "video": {
+        "seconds": 105
+      },
+      "ready": false
+    },
+    {
+      "n": 7,
+      "id": "rover",
+      "title": "Луноход",
+      "about": "Едет и сам объезжает препятствие.",
+      "emoji": "🛸",
+      "video": {
+        "seconds": 110
+      },
+      "ready": false
+    },
+    {
+      "n": 8,
+      "id": "sorter",
+      "title": "Сортировщик",
+      "about": "Разбирает детали по местам.",
+      "emoji": "📦",
+      "video": {
+        "seconds": 100
+      },
+      "ready": false
+    },
+    {
+      "n": 9,
+      "id": "robo-arm",
+      "title": "Робо-рука",
+      "about": "Хватает и переставляет предметы.",
+      "emoji": "🦾",
+      "video": {
+        "seconds": 115
+      },
+      "ready": false
+    },
+    {
+      "n": 10,
+      "id": "windmill",
+      "title": "Ветряк",
+      "about": "Ловит ветер и зажигает лампочку.",
+      "emoji": "🌬️",
+      "video": {
+        "seconds": 95
+      },
+      "ready": false
+    },
+    {
+      "n": 11,
+      "id": "goalkeeper",
+      "title": "Вратарь",
+      "about": "Ловит мяч быстрее тебя.",
+      "emoji": "🥅",
+      "video": {
+        "seconds": 105
+      },
+      "ready": false
+    },
+    {
+      "n": 12,
+      "id": "own-robot",
+      "title": "Свой робот",
+      "about": "Придумываешь и собираешь робота сам.",
+      "emoji": "🏆",
+      "video": {
+        "seconds": 120
+      },
+      "ready": false
+    }
+  ]
+}

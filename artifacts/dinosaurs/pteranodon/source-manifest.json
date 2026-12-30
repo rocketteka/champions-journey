@@ -1,0 +1,590 @@
+{
+  "id": "pteranodon",
+  "title": "PTERANODON",
+  "sourceLessonId": 473,
+  "archiveBytes": 73974744,
+  "files": [
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_01.jpg",
+      "file": "source/wedo_pterobot_01.jpg",
+      "bytes": 59377,
+      "sha256": "5e9a68773585e3b2032d9bf07e10584c2e2986ec030d145f8580ab9d99a9b3a6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_02.jpg",
+      "file": "source/wedo_pterobot_02.jpg",
+      "bytes": 86151,
+      "sha256": "43ca9fa9a2aeaa0b08c460650776f1cb28422c3e67c9d7da267e6f7a229363a7"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_03.jpg",
+      "file": "source/wedo_pterobot_03.jpg",
+      "bytes": 74744,
+      "sha256": "5e49f200e70e8b0519f312c9d028df3768e57e83fdbadf6e6d1acccbe380181d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_04.jpg",
+      "file": "source/wedo_pterobot_04.jpg",
+      "bytes": 89673,
+      "sha256": "a85900ed30e3ff8582de5390fe9f486a2dd2e7a13a033aea3965a33e507bff9f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_05.jpg",
+      "file": "source/wedo_pterobot_05.jpg",
+      "bytes": 90885,
+      "sha256": "58ff3a8d2a1434d25be428df10aaedaf0d26b3336fad8616755e14c01f9d24a6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_06.jpg",
+      "file": "source/wedo_pterobot_06.jpg",
+      "bytes": 90413,
+      "sha256": "b06ae66272c24a5bf6bdf764d6737a449c00fb14dd44ed1373c2d172d2d340b1"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_07.jpg",
+      "file": "source/wedo_pterobot_07.jpg",
+      "bytes": 99839,
+      "sha256": "78dc42eb66600645034df62f519ee5a7e90a6a3bc69398c7bd0b6bdbc11e3d2a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_08.jpg",
+      "file": "source/wedo_pterobot_08.jpg",
+      "bytes": 88708,
+      "sha256": "55a07e977e2b144983373181d69612adb9d23cbe10fa5479147b6508955ca9c6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_09.jpg",
+      "file": "source/wedo_pterobot_09.jpg",
+      "bytes": 79702,
+      "sha256": "138f9c1d7696ffec714aa56302e368f34aba094583b7818e94cd890296086b85"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_10.jpg",
+      "file": "source/wedo_pterobot_10.jpg",
+      "bytes": 92229,
+      "sha256": "2623581f072587c08390651d1b4d6ab46827dbd234da453586d8af2635f8a84b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_11.jpg",
+      "file": "source/wedo_pterobot_11.jpg",
+      "bytes": 77260,
+      "sha256": "3c6a1f0f4592ad1ec21527a4c58eba0461749fa16e62fc8aa8912b144dc80f9c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_12.jpg",
+      "file": "source/wedo_pterobot_12.jpg",
+      "bytes": 125454,
+      "sha256": "d2ccc67f3a7393fb5a6a35c8cd9058717878381726cf3b84e5681cf45da459a8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_13.jpg",
+      "file": "source/wedo_pterobot_13.jpg",
+      "bytes": 66798,
+      "sha256": "57c46f0f85c5fe66179c2a15bc6fd4bf8b0f81388b45c8aeae24528bbdcbb56e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_14.jpg",
+      "file": "source/wedo_pterobot_14.jpg",
+      "bytes": 99898,
+      "sha256": "34ddde0d4a883075a1284c29e2042daa78f8b160c77b51c5866c704d6dcd695d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_15.jpg",
+      "file": "source/wedo_pterobot_15.jpg",
+      "bytes": 73066,
+      "sha256": "a81ea6eaaf51be18696adc92a35497c28b15823d393d6c5f636709e7649e8b2b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_16.jpg",
+      "file": "source/wedo_pterobot_16.jpg",
+      "bytes": 81431,
+      "sha256": "0ee4e198d40ce24c5d47cc00cf0979359cfbbab7b05971a5e8515ee37e6d5490"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_17.jpg",
+      "file": "source/wedo_pterobot_17.jpg",
+      "bytes": 63880,
+      "sha256": "cab2d1ab84aa577b611894a4b24c449f03ee2d8e45a5f6dea659b482b0076892"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_18.jpg",
+      "file": "source/wedo_pterobot_18.jpg",
+      "bytes": 112299,
+      "sha256": "8820a2369c4a70cce2b04d0eb2f643fd8d0f81b529bd0829b50a0d85c4b5307d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_19.jpg",
+      "file": "source/wedo_pterobot_19.jpg",
+      "bytes": 112194,
+      "sha256": "defee0a5575ef4578156d0dc9b664984cd69f514502d158ed4e90813ef10c2c8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_20.jpg",
+      "file": "source/wedo_pterobot_20.jpg",
+      "bytes": 93267,
+      "sha256": "ed5c717b347ad54854a5e7d79954a4c528ab1673975684be36a2845ed39ec956"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_21.jpg",
+      "file": "source/wedo_pterobot_21.jpg",
+      "bytes": 145677,
+      "sha256": "bb0f0b4d14d4263a585567afe17a2d6f768d97b5da7455918222c0e3a79d4cab"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_22.jpg",
+      "file": "source/wedo_pterobot_22.jpg",
+      "bytes": 49868,
+      "sha256": "7fae5b3b427318183d1b2a7fc087a44aaf7ee97921e52c2364f6f0b4040907f9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_23.jpg",
+      "file": "source/wedo_pterobot_23.jpg",
+      "bytes": 91789,
+      "sha256": "9a6eac876e9eddc60fe8cfdcba0bf4225b6a29df6938abe9c6bef7132626539d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_24.jpg",
+      "file": "source/wedo_pterobot_24.jpg",
+      "bytes": 87333,
+      "sha256": "478aa99424536df3fe67929ebce43ea250def2bd2b9834bc6aaa9804b04e672e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_25.jpg",
+      "file": "source/wedo_pterobot_25.jpg",
+      "bytes": 115977,
+      "sha256": "edd3c1120fcd3358f9e22774caacc75aa5894023c38afde5eba56a8cfb780b68"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_26.jpg",
+      "file": "source/wedo_pterobot_26.jpg",
+      "bytes": 100609,
+      "sha256": "cdb668de40dadd1e44295f59455cafc7a875764582cc7f79116c103cb668a820"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_27.jpg",
+      "file": "source/wedo_pterobot_27.jpg",
+      "bytes": 85515,
+      "sha256": "e7b6c54631c4fe7d4db55db93fb5c6428affa348ad41a18d57cac5259603c80c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_28.jpg",
+      "file": "source/wedo_pterobot_28.jpg",
+      "bytes": 160494,
+      "sha256": "3cb808092dfc37149da9380bb302907f5d70459a8d1b0abb55ad0957c90f9729"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_29.jpg",
+      "file": "source/wedo_pterobot_29.jpg",
+      "bytes": 111270,
+      "sha256": "e949e74bd783d0c8b3aff3ad107bd9d84f0b2a00d8b67ffd0a390657208c9b01"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_30.jpg",
+      "file": "source/wedo_pterobot_30.jpg",
+      "bytes": 89258,
+      "sha256": "d3df9ba025596c1be124c29d649e62c6d879d6f92c938254abc769017fe4f29f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_31.jpg",
+      "file": "source/wedo_pterobot_31.jpg",
+      "bytes": 100077,
+      "sha256": "1ae5d69a1c299e80b6a4f47b3551c4a052d6b0bb482537f5817cb746bbe0df44"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_32.jpg",
+      "file": "source/wedo_pterobot_32.jpg",
+      "bytes": 86235,
+      "sha256": "22ad69a30932c49a1d2777d14bc7c2942aa05fbf5fdda417db4c029780375e8c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_33.jpg",
+      "file": "source/wedo_pterobot_33.jpg",
+      "bytes": 90415,
+      "sha256": "d2055a4add271de607d79e29013e0857ed668ff175607dc3deaa17c4645f4062"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_34.jpg",
+      "file": "source/wedo_pterobot_34.jpg",
+      "bytes": 73916,
+      "sha256": "eb7f57b33ffe71ac0dcaabbf6b7e3aa73be1e25fb5f1499846f2f7f3c3c3f96c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_35.jpg",
+      "file": "source/wedo_pterobot_35.jpg",
+      "bytes": 174621,
+      "sha256": "8278e21d7e8f23b7765ff5b4f59e592327540bf3d43a49ac0cdacaf72927f08e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_36.jpg",
+      "file": "source/wedo_pterobot_36.jpg",
+      "bytes": 155637,
+      "sha256": "cca3cee7c852806e03b160a7aa97bb6db45396f08d68aa351066c6d757c52471"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_37.jpg",
+      "file": "source/wedo_pterobot_37.jpg",
+      "bytes": 85941,
+      "sha256": "7f763523f8366c4ef32ce631f13e317cbfea51c2182c025ac3f0bc0c09edd4d7"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_38.jpg",
+      "file": "source/wedo_pterobot_38.jpg",
+      "bytes": 100751,
+      "sha256": "0fb4433f741229414082cb75aae0d963b3ab365c125ee7782d107791bccab289"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_39.jpg",
+      "file": "source/wedo_pterobot_39.jpg",
+      "bytes": 83871,
+      "sha256": "fba1f7e0603e81290e989ea30e9d9282e4de6d519d4241a769f642552dbb898c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_40.jpg",
+      "file": "source/wedo_pterobot_40.jpg",
+      "bytes": 86739,
+      "sha256": "c8842de2c7f02f4311d9da449cbd39e37528e05650d6323edad001964d494fa9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_41.jpg",
+      "file": "source/wedo_pterobot_41.jpg",
+      "bytes": 70289,
+      "sha256": "a4a2bc69994dd9a3dca351ee6072c32225153e084645ca6a8c31f0612326a002"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_42.jpg",
+      "file": "source/wedo_pterobot_42.jpg",
+      "bytes": 189286,
+      "sha256": "24bb1a6ed6535037802dc6d80b19ad82b7c8ba6cdfc029eabee6a4ed88b02836"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_43.jpg",
+      "file": "source/wedo_pterobot_43.jpg",
+      "bytes": 162777,
+      "sha256": "f0b2565b04e588ab0a20fc34f0b97b9f29dbd6121ee94247084c59d060e9c22f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_44.jpg",
+      "file": "source/wedo_pterobot_44.jpg",
+      "bytes": 102510,
+      "sha256": "62a5b3e6f36c2fec8825ef7f4811fd4ef878490248ccc938da52affe863f8011"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_45.jpg",
+      "file": "source/wedo_pterobot_45.jpg",
+      "bytes": 86477,
+      "sha256": "eb667cca041ae12f617eddccce5023a79e22e50bf9ad3aad214d717d4b3aeae8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_46.jpg",
+      "file": "source/wedo_pterobot_46.jpg",
+      "bytes": 165909,
+      "sha256": "1e726942252c9d54d974072fb2d44c6ff34757324ce5dcc89ae1ca2ee3f73256"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_47.jpg",
+      "file": "source/wedo_pterobot_47.jpg",
+      "bytes": 115012,
+      "sha256": "9e633cd35cbf8c334abf4f760cf2e2e788b08e06a02669c918f2275233ee139b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_48.jpg",
+      "file": "source/wedo_pterobot_48.jpg",
+      "bytes": 51581,
+      "sha256": "2a7c4c6b2f4a9c7547676b55c27107c2ab6cec04b28a52c7e8c5af90521ea320"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_49.jpg",
+      "file": "source/wedo_pterobot_49.jpg",
+      "bytes": 55947,
+      "sha256": "6570c06c6fc006560ffd04470216f0f6c79e5f74eea189359147ef1cc8ba0611"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_50.jpg",
+      "file": "source/wedo_pterobot_50.jpg",
+      "bytes": 62796,
+      "sha256": "a0988f20d69c19436c244a545a274d59161a6c8d35d9e145bd890bc9c657a7d5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_51.jpg",
+      "file": "source/wedo_pterobot_51.jpg",
+      "bytes": 59358,
+      "sha256": "1f1686630d2edbcf856927d556639be557edf68dbdecc61499cc0e74bf477c3b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_52.jpg",
+      "file": "source/wedo_pterobot_52.jpg",
+      "bytes": 59939,
+      "sha256": "9a780eb52b6534e0bd9d2beec42b628de49c20f53de0b9a773c77cec883f64ec"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_53.jpg",
+      "file": "source/wedo_pterobot_53.jpg",
+      "bytes": 66194,
+      "sha256": "ed009dbecb85cba6738308a6ee00a1b539237740d97e31951d7dce2281bd212f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_54.jpg",
+      "file": "source/wedo_pterobot_54.jpg",
+      "bytes": 69618,
+      "sha256": "820e649d32df90d6a44497e29e0496615ec5a7695af90263575db6ef874814df"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_55.jpg",
+      "file": "source/wedo_pterobot_55.jpg",
+      "bytes": 74226,
+      "sha256": "40d25ccdd4b5403e36fed9245438ab5a78907393b4ab06cc0a5be61bc04078dd"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_56.jpg",
+      "file": "source/wedo_pterobot_56.jpg",
+      "bytes": 68313,
+      "sha256": "e3482f70020e5d14faf1181b2acbcf257dfe11742e5e75f018796992f1e6f15e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_57.jpg",
+      "file": "source/wedo_pterobot_57.jpg",
+      "bytes": 191460,
+      "sha256": "6bf4091c0a2e7182c5089d1477dd34e7b9f8864d3928745597f28b6d63ce8f32"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_58.jpg",
+      "file": "source/wedo_pterobot_58.jpg",
+      "bytes": 194584,
+      "sha256": "801a930e8f76f2ec65900c7d757859cdeded70a5b1577d2e8eb082617aab886a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_59.jpg",
+      "file": "source/wedo_pterobot_59.jpg",
+      "bytes": 196473,
+      "sha256": "666350bc350063d165d1bae89b9797498580ccab4f19ccfda8bd5e01bd9d9ecd"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_60.jpg",
+      "file": "source/wedo_pterobot_60.jpg",
+      "bytes": 169719,
+      "sha256": "92726d6461b049d0d5fdbc45f62f496fe3df660b9e12693100cdd3798d454a55"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_61.jpg",
+      "file": "source/wedo_pterobot_61.jpg",
+      "bytes": 187106,
+      "sha256": "cd02b6f84a2124fadb2cf078a9446ebc2e1a3db2df91de95dd762c3c6ff04250"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_62.jpg",
+      "file": "source/wedo_pterobot_62.jpg",
+      "bytes": 192491,
+      "sha256": "aaf6e3252830e15289b695f592e84673a409ce4f89ef444b8e0a2d75b07881f8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_63.jpg",
+      "file": "source/wedo_pterobot_63.jpg",
+      "bytes": 223481,
+      "sha256": "4b86595d6be81c3c75532db19f874d52b643c507065c4a804f991df3040d06f3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_64.jpg",
+      "file": "source/wedo_pterobot_64.jpg",
+      "bytes": 204725,
+      "sha256": "39750458cdae1755a1e09200a0182eeb213c877a56d0ad43f63246c5e866669e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_65.jpg",
+      "file": "source/wedo_pterobot_65.jpg",
+      "bytes": 205806,
+      "sha256": "bd660d72de903b5acb31ada1e9b5dc0fdff6fba84daa2d9810410486b37a2b0c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_66.jpg",
+      "file": "source/wedo_pterobot_66.jpg",
+      "bytes": 192625,
+      "sha256": "a12dcc1539ce7e613f8eabf6a565d1c3ce26399b3dbe014d0a947cefc2463e3f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_67.jpg",
+      "file": "source/wedo_pterobot_67.jpg",
+      "bytes": 169867,
+      "sha256": "80a5d1f782ba883a6771c7cd55610edfd61e53aeadb2a6f9a28abcf5ea90fe6f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_68.jpg",
+      "file": "source/wedo_pterobot_68.jpg",
+      "bytes": 110334,
+      "sha256": "8e16b549e7a40c28a3d500f7b5565c8346a1c1ed985c10817c6769211a1d08d3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_69.jpg",
+      "file": "source/wedo_pterobot_69.jpg",
+      "bytes": 217210,
+      "sha256": "07b376c316c68dc2436efbe2bcdf1437b0cc10a14fa96ac2165d2295c428bc2d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_70.jpg",
+      "file": "source/wedo_pterobot_70.jpg",
+      "bytes": 203076,
+      "sha256": "db5b59106f2985dfd2aec2dc0fcefc1cf7f5fb47ca354956f7dd993ede99054d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_71.jpg",
+      "file": "source/wedo_pterobot_71.jpg",
+      "bytes": 108802,
+      "sha256": "49e4936f8d5eeec35b4b166d2edff8eef9b979b5a7cb9bdf0ddf33e2ef589a50"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_72.jpg",
+      "file": "source/wedo_pterobot_72.jpg",
+      "bytes": 233897,
+      "sha256": "fc7695a45a4aa316b7a7e076377dd6c68618af672ff474c850664e82df2e1c90"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_73.jpg",
+      "file": "source/wedo_pterobot_73.jpg",
+      "bytes": 205591,
+      "sha256": "9a872677485c89fe2dbf5f77ae4b2ade1d092ce2b0c51ad1bf6616217e1c5eea"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_74.jpg",
+      "file": "source/wedo_pterobot_74.jpg",
+      "bytes": 285278,
+      "sha256": "4ccaff00d7ee404b1f86aeb21910d4791117f5366a97ca571872034aea4d284b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_75.jpg",
+      "file": "source/wedo_pterobot_75.jpg",
+      "bytes": 276179,
+      "sha256": "ce51e603124793627a644a3c6f24d020cd128ae0a0d93be35599f4566a96d798"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_76.jpg",
+      "file": "source/wedo_pterobot_76.jpg",
+      "bytes": 193975,
+      "sha256": "7d1339389c0536398f282577c707df2c0e71cac65d930046e1b454d9729ef1dc"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_77.jpg",
+      "file": "source/wedo_pterobot_77.jpg",
+      "bytes": 187907,
+      "sha256": "5aa40f2b881500f97d0382bf88bf6017ebaa11e43f017321942c183350637c76"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_78.jpg",
+      "file": "source/wedo_pterobot_78.jpg",
+      "bytes": 324563,
+      "sha256": "c45a9c2c98031172a8f5e1562d4e022250e307909eb459bb290143fe9762e871"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_79.jpg",
+      "file": "source/wedo_pterobot_79.jpg",
+      "bytes": 322523,
+      "sha256": "41367a26b2be6dd118dfbfecfce49606a08ef208a5aeb295349492dab77497a8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_80.jpg",
+      "file": "source/wedo_pterobot_80.jpg",
+      "bytes": 327406,
+      "sha256": "9e96eedf4ce0a390ef54025fc07fc85ba0b4158d2770ea502bcea5fda80a3a8e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_81.jpg",
+      "file": "source/wedo_pterobot_81.jpg",
+      "bytes": 311869,
+      "sha256": "2ed09f1e3f6c2f6b9d1e95a7e203f26a47b3e2f61b018154cae70899cef1bd60"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_82.jpg",
+      "file": "source/wedo_pterobot_82.jpg",
+      "bytes": 207722,
+      "sha256": "e04f3a9fc74f22a65798a076587b0062df2ef5613df1e9128434857348f41f15"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_83.jpg",
+      "file": "source/wedo_pterobot_83.jpg",
+      "bytes": 108329,
+      "sha256": "864124a566304c49272022652bfcafa7fff67268bbf086cf9e8fb6aad6a427ba"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_84.jpg",
+      "file": "source/wedo_pterobot_84.jpg",
+      "bytes": 191765,
+      "sha256": "5d13f119459e25885eef0effa56d232aa6da2968d7a60c3971581c5a1b2d7aaf"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_85.jpg",
+      "file": "source/wedo_pterobot_85.jpg",
+      "bytes": 210708,
+      "sha256": "be7dc5d1dd27982e690e0ade068ecaee7eceb21f79bc378d41596c06664df08d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_86.jpg",
+      "file": "source/wedo_pterobot_86.jpg",
+      "bytes": 186359,
+      "sha256": "d3fbc9ae455cab0627a5ec04c47fa64d70282d3cf9d168cbc7c90befcc711ab8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_87.jpg",
+      "file": "source/wedo_pterobot_87.jpg",
+      "bytes": 186219,
+      "sha256": "e21e5bd02eac797225258067e6cabae71549da3f8ae67106a65f05b682a525d1"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_88.jpg",
+      "file": "source/wedo_pterobot_88.jpg",
+      "bytes": 74213,
+      "sha256": "17062e099dc8c0c163647b39060d46775e7121539b7886ff3efbdcce61e2d5a0"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_89.jpg",
+      "file": "source/wedo_pterobot_89.jpg",
+      "bytes": 41215,
+      "sha256": "dbd631dbc8ac07b1ac039cee18cbbc35288230424839ef3582950e037851a53c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_90.jpg",
+      "file": "source/wedo_pterobot_90.jpg",
+      "bytes": 47783,
+      "sha256": "e9e1716bb1fd852fff4d31b5c7b896d812f7fbfa4eba15f801ef1614d9e26b26"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_91.jpg",
+      "file": "source/wedo_pterobot_91.jpg",
+      "bytes": 51629,
+      "sha256": "6bb943700a84c842a5e40c01a3febce3f5b4e5cf29f5de4e589e66afcec811de"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_92.jpg",
+      "file": "source/wedo_pterobot_92.jpg",
+      "bytes": 50419,
+      "sha256": "8f9c9d6e12fab1366daa8b4c71460bd62787e4063bd9756c9b2cfcd8377386c2"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_93.jpg",
+      "file": "source/wedo_pterobot_93.jpg",
+      "bytes": 54250,
+      "sha256": "4cece824053c8a91abba1430ad3d3966863f2ce3427b87af347cea37e5ddac60"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_94.jpg",
+      "file": "source/wedo_pterobot_94.jpg",
+      "bytes": 54537,
+      "sha256": "2409229fa83c8136e446178dd41292291c99329662cccb2b63e242a223721043"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_95.jpg",
+      "file": "source/wedo_pterobot_95.jpg",
+      "bytes": 48669,
+      "sha256": "39846c1702f8ffd680c12c4a541120cc70115640e4826b38731be71e9a47cf7e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_pterobot_96.jpg",
+      "file": "source/wedo_pterobot_96.jpg",
+      "bytes": 185405,
+      "sha256": "5fc6c76139080472489e3e47f8e6a3f4fff745d1f7481b88670178af7f2e2044"
+    },
+    {
+      "source": "index.html",
+      "file": "source-index/index.html",
+      "bytes": 28168,
+      "sha256": "c03d01db782cae8b2458a50853dfb9d7657ffb7ed37ed9ad090f70f9cc569384"
+    }
+  ]
+}

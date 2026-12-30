@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "revision": "7212ab8a59002dca",
+  "poster": "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Fposter.png?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824",
+  "hide": "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Fhide.png?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824",
+  "episodes": {
+    "ru": [
+      "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Fepisode-1-ru.mp4?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824",
+      "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Fepisode-2-ru.mp4?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824",
+      "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Fepisode-3-ru.mp4?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824"
+    ]
+  },
+  "audio": {
+    "ru": {
+      "again": "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Fagain-ru.mp3?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824",
+      "find": "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Ffind-ru.mp3?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824",
+      "found": "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Ffound-ru.mp3?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824",
+      "play": "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Fplay-ru.mp3?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824",
+      "program": "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Fprogram-ru.mp3?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824",
+      "puzzle-done": "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Fpuzzle-done-ru.mp3?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824",
+      "puzzle": "https://firebasestorage.googleapis.com/v0/b/champions-journey-97f98.firebasestorage.app/o/lesson-media%2Fdimetrodon%2F7212ab8a59002dca%2Fpuzzle-ru.mp3?alt=media&token=9a4e8514-4d4c-4a54-a8ee-c8767dfbb824"
+    }
+  },
+  "plannedLanguages": [
+    "ru",
+    "kk",
+    "en"
+  ]
+}

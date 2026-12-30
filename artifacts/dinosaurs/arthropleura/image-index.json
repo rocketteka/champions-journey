@@ -1,0 +1,1438 @@
+[
+  {
+    "sourcePage": 1,
+    "source": "wedo_athropleura_01.jpg",
+    "image": "wedo_athropleura_01.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "68688d04306df1cb4605d230cf63f4b9cc6dfab9d256184070cffc39c713080a"
+  },
+  {
+    "sourcePage": 2,
+    "source": "wedo_athropleura_02.jpg",
+    "image": "wedo_athropleura_02.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "a2890b52ee2ffcd5c06e6c5cb29191f0f7b7f5a681d2712d474fb52a541d145a"
+  },
+  {
+    "sourcePage": 3,
+    "source": "wedo_athropleura_03.jpg",
+    "image": "wedo_athropleura_03.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "d34a113abf0be54c76a2214b479c95198d355590ccda6e39e9daaccf8f3b5897"
+  },
+  {
+    "sourcePage": 4,
+    "source": "wedo_athropleura_04.jpg",
+    "image": "wedo_athropleura_04.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "6c11c78f3355edab7a648bad811884d9b55409dd8d6780ed38fbd91f3b54b25a"
+  },
+  {
+    "sourcePage": 5,
+    "source": "wedo_athropleura_05.jpg",
+    "image": "wedo_athropleura_05.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "93bd66db052824575856d7752a2c9746c3ae43fd34f4e06f03fdb06eec554f19"
+  },
+  {
+    "sourcePage": 6,
+    "source": "wedo_athropleura_06.jpg",
+    "image": "wedo_athropleura_06.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "300db921f5773fc19c7f046c8608a1897f57e477e4e1e59234a9f64ad76abad3"
+  },
+  {
+    "sourcePage": 7,
+    "source": "wedo_athropleura_07.jpg",
+    "image": "wedo_athropleura_07.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4ea6e515ef2246bf4a7f59f10c74d09f22ff49feb907e5f2263a1d2534f8a622"
+  },
+  {
+    "sourcePage": 8,
+    "source": "wedo_athropleura_08.jpg",
+    "image": "wedo_athropleura_08.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "5e98b2055799583c95ee5041237f5cb47b92c94ebdf5aea995e9f039bd5fdbfa"
+  },
+  {
+    "sourcePage": 9,
+    "source": "wedo_athropleura_09.jpg",
+    "image": "wedo_athropleura_09.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "577b1f4e2e51479cb0d3d18615c674ab4946c2bad9233c993ebb3419f60e9a78"
+  },
+  {
+    "sourcePage": 10,
+    "source": "wedo_athropleura_10.jpg",
+    "image": "wedo_athropleura_10.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 10,
+        "confidence": 97.013573,
+        "x": 26,
+        "y": 275,
+        "height": 48
+      }
+    ],
+    "sha256": "bd8919e27b9146be101bb30dd4c08876aa2abdfe3410b6e1136e9cd5d1dc33f8"
+  },
+  {
+    "sourcePage": 11,
+    "source": "wedo_athropleura_11.jpg",
+    "image": "wedo_athropleura_11.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 11,
+        "confidence": 96.519241,
+        "x": 26,
+        "y": 320,
+        "height": 45
+      }
+    ],
+    "sha256": "ae98a9cfcbd51587a9f1ea032dffec40d06387be9e94ce40f9a77ec85bd1d7d2"
+  },
+  {
+    "sourcePage": 12,
+    "source": "wedo_athropleura_12.jpg",
+    "image": "wedo_athropleura_12.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 12,
+        "confidence": 96.856285,
+        "x": 26,
+        "y": 324,
+        "height": 47
+      }
+    ],
+    "sha256": "b1217c663efc63bfc5083e435cf53a164d268bd5f369c34d9660d580b899e402"
+  },
+  {
+    "sourcePage": 13,
+    "source": "wedo_athropleura_13.jpg",
+    "image": "wedo_athropleura_13.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 13,
+        "confidence": 96.92939,
+        "x": 26,
+        "y": 324,
+        "height": 48
+      }
+    ],
+    "sha256": "1e52421836b32ced3d2724835a5da151685f8cfa0c5750025f51f73ac60ae828"
+  },
+  {
+    "sourcePage": 14,
+    "source": "wedo_athropleura_14.jpg",
+    "image": "wedo_athropleura_14.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 14,
+        "confidence": 96.22805,
+        "x": 26,
+        "y": 303,
+        "height": 46
+      }
+    ],
+    "sha256": "38d9123fcd997f072e17cbc094bc3cfc752a1bef2ee8da2c05902ca6521c1fc5"
+  },
+  {
+    "sourcePage": 15,
+    "source": "wedo_athropleura_15.jpg",
+    "image": "wedo_athropleura_15.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 15,
+        "confidence": 96.524971,
+        "x": 26,
+        "y": 298,
+        "height": 47
+      }
+    ],
+    "sha256": "1c595cf0611615865835d9ba9ee4d11ab93605fa81c0e1db568deb36e4cc26ca"
+  },
+  {
+    "sourcePage": 16,
+    "source": "wedo_athropleura_16.jpg",
+    "image": "wedo_athropleura_16.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "794b762c664776df4b10742e74249a7fb5168268a018a73a129ddae8f798b602"
+  },
+  {
+    "sourcePage": 17,
+    "source": "wedo_athropleura_17.jpg",
+    "image": "wedo_athropleura_17.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 17,
+        "confidence": 95.275948,
+        "x": 26,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "9d77c40553ce26d8635511a1ae0c4bd522f983138509fdd8ad3e20bed4ba5379"
+  },
+  {
+    "sourcePage": 18,
+    "source": "wedo_athropleura_18.jpg",
+    "image": "wedo_athropleura_18.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "8f1fd958bc04829cbc3e4b05e1823f4cb1c47a2f2fcd0fc14fdc28576455e5c5"
+  },
+  {
+    "sourcePage": 19,
+    "source": "wedo_athropleura_19.jpg",
+    "image": "wedo_athropleura_19.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "e67c3b590f262e0754f240edcf29039dcb4746d791d754bcf6edfa91fc5052e2"
+  },
+  {
+    "sourcePage": 20,
+    "source": "wedo_athropleura_20.jpg",
+    "image": "wedo_athropleura_20.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 20,
+        "confidence": 96.865295,
+        "x": 21,
+        "y": 474,
+        "height": 48
+      }
+    ],
+    "sha256": "cb664492154cc746c751ec3e2a66d98d55414a5c1d31a69581c4502bdbcd44d3"
+  },
+  {
+    "sourcePage": 21,
+    "source": "wedo_athropleura_21.jpg",
+    "image": "wedo_athropleura_21.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 21,
+        "confidence": 96.929863,
+        "x": 21,
+        "y": 332,
+        "height": 47
+      }
+    ],
+    "sha256": "906d1648575fff1d11853b3250b187904dea71e1b4994b75cbb3ae66750d5dd3"
+  },
+  {
+    "sourcePage": 22,
+    "source": "wedo_athropleura_22.jpg",
+    "image": "wedo_athropleura_22.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 22,
+        "confidence": 96.724495,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "fe9018f6c0bdbbe67fb37ed3b7d3e4c99aa6f0630c3f5ae63d7d0566375ef4c1"
+  },
+  {
+    "sourcePage": 23,
+    "source": "wedo_athropleura_23.jpg",
+    "image": "wedo_athropleura_23.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "9801fc8194e103ac49f4ac69824095f2abc6d0d80a2323b4f9e2c34678d05391"
+  },
+  {
+    "sourcePage": 24,
+    "source": "wedo_athropleura_24.jpg",
+    "image": "wedo_athropleura_24.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 24,
+        "confidence": 96.639481,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "aec281a12862eaa189366b14564ba06df0cc15417365054b0d5bea81980e726a"
+  },
+  {
+    "sourcePage": 25,
+    "source": "wedo_athropleura_25.jpg",
+    "image": "wedo_athropleura_25.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 25,
+        "confidence": 96.555092,
+        "x": 21,
+        "y": 312,
+        "height": 49
+      }
+    ],
+    "sha256": "21400f6c6c55dba589abd488af88dc1e4a9df60ca3f2c1a6651d963c001cb4c2"
+  },
+  {
+    "sourcePage": 26,
+    "source": "wedo_athropleura_26.jpg",
+    "image": "wedo_athropleura_26.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 26,
+        "confidence": 96.801056,
+        "x": 21,
+        "y": 339,
+        "height": 48
+      }
+    ],
+    "sha256": "4e4d8277c6fb756e93473cba7fe11bcb7a82f90b72dfdcf086e1b3f66e1ecc65"
+  },
+  {
+    "sourcePage": 27,
+    "source": "wedo_athropleura_27.jpg",
+    "image": "wedo_athropleura_27.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 27,
+        "confidence": 96.363098,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "0e8f060726dc460a016f602ba5a190a52c86ab770d428efa40e5f18cc8b690fa"
+  },
+  {
+    "sourcePage": 28,
+    "source": "wedo_athropleura_28.jpg",
+    "image": "wedo_athropleura_28.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 28,
+        "confidence": 96.896149,
+        "x": 22,
+        "y": 301,
+        "height": 48
+      }
+    ],
+    "sha256": "44252e0cfe519bda677270b96edde60c65d41940cebbbf96b764e95fc2967fd6"
+  },
+  {
+    "sourcePage": 29,
+    "source": "wedo_athropleura_29.jpg",
+    "image": "wedo_athropleura_29.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 29,
+        "confidence": 96.965591,
+        "x": 21,
+        "y": 323,
+        "height": 48
+      }
+    ],
+    "sha256": "7e0793c3e1f9e2f90037bce8dd4b61ab73c69eb13d85df6abf71f47b6d290143"
+  },
+  {
+    "sourcePage": 30,
+    "source": "wedo_athropleura_30.jpg",
+    "image": "wedo_athropleura_30.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 30,
+        "confidence": 96.944611,
+        "x": 21,
+        "y": 386,
+        "height": 49
+      }
+    ],
+    "sha256": "bf62e83a9e48d494e6209d4c8503f9400d2834d5a2e5876a75ae940cbe14d5c8"
+  },
+  {
+    "sourcePage": 31,
+    "source": "wedo_athropleura_31.jpg",
+    "image": "wedo_athropleura_31.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 31,
+        "confidence": 94.010139,
+        "x": 21,
+        "y": 319,
+        "height": 48
+      }
+    ],
+    "sha256": "24daa474a16060574b52db4cf90f44fd4d292925e38b424d5f3eb4e4a3caec28"
+  },
+  {
+    "sourcePage": 32,
+    "source": "wedo_athropleura_32.jpg",
+    "image": "wedo_athropleura_32.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 32,
+        "confidence": 96.652496,
+        "x": 21,
+        "y": 302,
+        "height": 48
+      }
+    ],
+    "sha256": "170c7edae7ef56e309a2c940c807f2a73c5cef59a56b2326b01fcd090585857a"
+  },
+  {
+    "sourcePage": 33,
+    "source": "wedo_athropleura_33.jpg",
+    "image": "wedo_athropleura_33.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 33,
+        "confidence": 96.839615,
+        "x": 21,
+        "y": 262,
+        "height": 48
+      }
+    ],
+    "sha256": "54ac7ee084b47475ebb25fbfa3e574af215fd050d06927603730b09948d2c575"
+  },
+  {
+    "sourcePage": 34,
+    "source": "wedo_athropleura_34.jpg",
+    "image": "wedo_athropleura_34.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "09c4915a1c400e925350cc50850857970f8290662c9b9c710d128571b8814f83"
+  },
+  {
+    "sourcePage": 35,
+    "source": "wedo_athropleura_35.jpg",
+    "image": "wedo_athropleura_35.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c1bdcc9114a8ecf6fa9f468edc3812c00e4e91f783a0d2439e6691a3e77762a2"
+  },
+  {
+    "sourcePage": 36,
+    "source": "wedo_athropleura_36.jpg",
+    "image": "wedo_athropleura_36.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "326320da18a125d1fd5506cb946d97052ea98236ba3129d60834021660e48873"
+  },
+  {
+    "sourcePage": 37,
+    "source": "wedo_athropleura_37.jpg",
+    "image": "wedo_athropleura_37.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 37,
+        "confidence": 96.865059,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "8c933c1814be80546fa98c8500eb2ed617d39366598ecafb2777561cb1f07154"
+  },
+  {
+    "sourcePage": 38,
+    "source": "wedo_athropleura_38.jpg",
+    "image": "wedo_athropleura_38.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 38,
+        "confidence": 96.92292,
+        "x": 21,
+        "y": 307,
+        "height": 49
+      }
+    ],
+    "sha256": "48b00c52a02c76b81a193885d2058a34c39f4319a4ff35ff3b1209c23d010a91"
+  },
+  {
+    "sourcePage": 39,
+    "source": "wedo_athropleura_39.jpg",
+    "image": "wedo_athropleura_39.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 39,
+        "confidence": 96.945877,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "b7ed2d4d1557f46f4f705af5216ac36bb7e8d7d9b27a8a88435c8be23bbe7c32"
+  },
+  {
+    "sourcePage": 40,
+    "source": "wedo_athropleura_40.jpg",
+    "image": "wedo_athropleura_40.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 40,
+        "confidence": 96.549393,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "25e37d1d97ffe7dc0e588c26a28c0c538b11cd23b427043f36e30c30be985007"
+  },
+  {
+    "sourcePage": 41,
+    "source": "wedo_athropleura_41.jpg",
+    "image": "wedo_athropleura_41.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 41,
+        "confidence": 96.709145,
+        "x": 21,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "3c2a5652f325a4a3cc1b177e86689ee1bdf56cdae3f000c18cdda158976abe9d"
+  },
+  {
+    "sourcePage": 42,
+    "source": "wedo_athropleura_42.jpg",
+    "image": "wedo_athropleura_42.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 42,
+        "confidence": 96.711639,
+        "x": 21,
+        "y": 159,
+        "height": 47
+      }
+    ],
+    "sha256": "50d2876437916bfabb77ed99ec13fd9c25e52dc353725019f0640548a39f8c0f"
+  },
+  {
+    "sourcePage": 43,
+    "source": "wedo_athropleura_43.jpg",
+    "image": "wedo_athropleura_43.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 43,
+        "confidence": 96.958504,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "ff8d2a84bb1fa3797fcc5e4a60ca4dcb88e6316d27735ad04911c70f53d32b57"
+  },
+  {
+    "sourcePage": 44,
+    "source": "wedo_athropleura_44.jpg",
+    "image": "wedo_athropleura_44.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "701accf671f1c404281925f6f3d3b3d321835d88c9f811a44abcc9e8b0d94890"
+  },
+  {
+    "sourcePage": 45,
+    "source": "wedo_athropleura_45.jpg",
+    "image": "wedo_athropleura_45.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "19cef6a10f1783ccc29be6cba70c89170db7fde99bb19c36eca255919eca6d26"
+  },
+  {
+    "sourcePage": 46,
+    "source": "wedo_athropleura_46.jpg",
+    "image": "wedo_athropleura_46.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4eb6fb1cdef00a7625bd302a6c92f670e8bc7d9c5d3e7ae46f65156a95ee794f"
+  },
+  {
+    "sourcePage": 47,
+    "source": "wedo_athropleura_47.jpg",
+    "image": "wedo_athropleura_47.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 47,
+        "confidence": 96.341248,
+        "x": 21,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "20d3a2480e8f754d428f1c3d80a814adb80230c168a514103341c8560ffc9ba4"
+  },
+  {
+    "sourcePage": 48,
+    "source": "wedo_athropleura_48.jpg",
+    "image": "wedo_athropleura_48.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 48,
+        "confidence": 96.648132,
+        "x": 21,
+        "y": 274,
+        "height": 48
+      }
+    ],
+    "sha256": "b56a260ed1eea085cb7c5236b6ef1bed8e35f5a818e4b5845744b9180255b047"
+  },
+  {
+    "sourcePage": 49,
+    "source": "wedo_athropleura_49.jpg",
+    "image": "wedo_athropleura_49.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 49,
+        "confidence": 96.651093,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "128d5147bb9ebab009112501fdb78dc5aac810a755a552baa192a8cefb7b98da"
+  },
+  {
+    "sourcePage": 50,
+    "source": "wedo_athropleura_50.jpg",
+    "image": "wedo_athropleura_50.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "28e7153f521b9f5e9da795f1e22311a6b096dae5b0c82d4eb5e6f2ebb8370637"
+  },
+  {
+    "sourcePage": 51,
+    "source": "wedo_athropleura_51.jpg",
+    "image": "wedo_athropleura_51.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 51,
+        "confidence": 96.605515,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "f5d837041d44b248f29e4c048b770c6ba89378c49077f0e74f17737580c690af"
+  },
+  {
+    "sourcePage": 52,
+    "source": "wedo_athropleura_52.jpg",
+    "image": "wedo_athropleura_52.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 52,
+        "confidence": 96.629341,
+        "x": 21,
+        "y": 271,
+        "height": 48
+      }
+    ],
+    "sha256": "30c4aeb5f857273e4205d229c2c1b125e41d9e19897f5ec3cb218bdf034c6b52"
+  },
+  {
+    "sourcePage": 53,
+    "source": "wedo_athropleura_53.jpg",
+    "image": "wedo_athropleura_53.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 53,
+        "confidence": 96.728561,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "5890773e3954458a5e4ba62ed7e26a8122608d8a5899420596d2db69ece5c8bc"
+  },
+  {
+    "sourcePage": 54,
+    "source": "wedo_athropleura_54.jpg",
+    "image": "wedo_athropleura_54.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "779bb76305b79e56508386616dc78b4b836452783f03a6fa95928a20be23113b"
+  },
+  {
+    "sourcePage": 55,
+    "source": "wedo_athropleura_55.jpg",
+    "image": "wedo_athropleura_55.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 54,
+        "confidence": 96.197365,
+        "x": 21,
+        "y": 301,
+        "height": 48
+      }
+    ],
+    "sha256": "386e499fef6d7dbeaf6b0f79f951219f5d318c644048d5950121591573c46073"
+  },
+  {
+    "sourcePage": 56,
+    "source": "wedo_athropleura_56.jpg",
+    "image": "wedo_athropleura_56.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "1f086b43a81b5a160acb8619a87ad442e4463b83382a228b68b27ba6f241d20b"
+  },
+  {
+    "sourcePage": 57,
+    "source": "wedo_athropleura_57.jpg",
+    "image": "wedo_athropleura_57.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 56,
+        "confidence": 96.937073,
+        "x": 21,
+        "y": 301,
+        "height": 48
+      }
+    ],
+    "sha256": "26742d397f24b74c299f9d246669d6a865f255e6e685338887c23278603cb719"
+  },
+  {
+    "sourcePage": 58,
+    "source": "wedo_athropleura_58.jpg",
+    "image": "wedo_athropleura_58.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 57,
+        "confidence": 96.082199,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "d5341c7fa0acf3d77e16412925b27c7fb4edb761d15d2ca0b78c6357a0ede9b4"
+  },
+  {
+    "sourcePage": 59,
+    "source": "wedo_athropleura_59.jpg",
+    "image": "wedo_athropleura_59.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 58,
+        "confidence": 96.467163,
+        "x": 21,
+        "y": 336,
+        "height": 48
+      }
+    ],
+    "sha256": "d74467155a17670ae80a72560e8c76e00a39404204fcec6ae4ba58748769008c"
+  },
+  {
+    "sourcePage": 60,
+    "source": "wedo_athropleura_60.jpg",
+    "image": "wedo_athropleura_60.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 59,
+        "confidence": 96.978905,
+        "x": 21,
+        "y": 429,
+        "height": 48
+      }
+    ],
+    "sha256": "04d38b32a968cf73c37a1c56362bb04b9af08fbcba8903542542e6396415d913"
+  },
+  {
+    "sourcePage": 61,
+    "source": "wedo_athropleura_61.jpg",
+    "image": "wedo_athropleura_61.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 60,
+        "confidence": 96.752701,
+        "x": 22,
+        "y": 286,
+        "height": 48
+      }
+    ],
+    "sha256": "bac1ec10b7911f36cd6f4c8630eac1746222a9a04ea2ea8b04bb8412f1e3e368"
+  },
+  {
+    "sourcePage": 62,
+    "source": "wedo_athropleura_62.jpg",
+    "image": "wedo_athropleura_62.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 61,
+        "confidence": 96.099243,
+        "x": 22,
+        "y": 269,
+        "height": 48
+      }
+    ],
+    "sha256": "4c9bb11955fdedb36d0c9e8bf8e84cc939516a145ea25226d4ccaeaf445abb49"
+  },
+  {
+    "sourcePage": 63,
+    "source": "wedo_athropleura_63.jpg",
+    "image": "wedo_athropleura_63.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 62,
+        "confidence": 96.028839,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "fd34def209db2e0f8626bbcf671ab33893ce8c2051fd6f5090bb6913ac6141c0"
+  },
+  {
+    "sourcePage": 64,
+    "source": "wedo_athropleura_64.jpg",
+    "image": "wedo_athropleura_64.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 63,
+        "confidence": 96.858406,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "3c4e02134962e2e229579cda7b998b7401c62f2492ebb1dde16a7b3dcc3ee07d"
+  },
+  {
+    "sourcePage": 65,
+    "source": "wedo_athropleura_65.jpg",
+    "image": "wedo_athropleura_65.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 64,
+        "confidence": 96.941368,
+        "x": 22,
+        "y": 159,
+        "height": 48
+      }
+    ],
+    "sha256": "3762a89027d2a786b890a83b51883735dd6fa6bb7c7ec6b5f5f1a44c07b8adcf"
+  },
+  {
+    "sourcePage": 66,
+    "source": "wedo_athropleura_66.jpg",
+    "image": "wedo_athropleura_66.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "94cddc87abdf576e522fcdb397211e6c63c520eef5b1ccd11017134e6bca0022"
+  },
+  {
+    "sourcePage": 67,
+    "source": "wedo_athropleura_67.jpg",
+    "image": "wedo_athropleura_67.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 66,
+        "confidence": 96.928139,
+        "x": 22,
+        "y": 305,
+        "height": 48
+      }
+    ],
+    "sha256": "3fa7087deebe59889e6a813205c41b07486c99673856a849856d826ce18ee464"
+  },
+  {
+    "sourcePage": 68,
+    "source": "wedo_athropleura_68.jpg",
+    "image": "wedo_athropleura_68.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 67,
+        "confidence": 96.949905,
+        "x": 22,
+        "y": 274,
+        "height": 48
+      }
+    ],
+    "sha256": "065ac010d42ae1ec879927ebdea03bf13b7f2d5f0b8c3cba2315957df05ca044"
+  },
+  {
+    "sourcePage": 69,
+    "source": "wedo_athropleura_69.jpg",
+    "image": "wedo_athropleura_69.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 68,
+        "confidence": 96.827309,
+        "x": 22,
+        "y": 285,
+        "height": 48
+      }
+    ],
+    "sha256": "6d6ecd3f17d70cf635449c0f8635dfda9cf92fef74029d5b8daa1649c3b13522"
+  },
+  {
+    "sourcePage": 70,
+    "source": "wedo_athropleura_70.jpg",
+    "image": "wedo_athropleura_70.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 69,
+        "confidence": 96.966492,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "2d888039ef88fd495b245b703353a3a2b1e5ca1fb5ba6d934af209e6d19f4562"
+  },
+  {
+    "sourcePage": 71,
+    "source": "wedo_athropleura_71.jpg",
+    "image": "wedo_athropleura_71.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 70,
+        "confidence": 96.459892,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "2c01560a3bde50b81dcf0a43194e754aded4a8751678f3ed7b81a10f664de305"
+  },
+  {
+    "sourcePage": 72,
+    "source": "wedo_athropleura_72.jpg",
+    "image": "wedo_athropleura_72.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 71,
+        "confidence": 68.19976,
+        "x": 22,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "6f287d67f3c342bdcbdf6829694fbf1723aa9c78ec8ddfb5f96279f4a5778699"
+  },
+  {
+    "sourcePage": 73,
+    "source": "wedo_athropleura_73.jpg",
+    "image": "wedo_athropleura_73.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "6abf6d8e21b49ff2afa87ed18e9d12f03b3ab2eaf3f14db6510e86bf4bf1cfb8"
+  },
+  {
+    "sourcePage": 74,
+    "source": "wedo_athropleura_74.jpg",
+    "image": "wedo_athropleura_74.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "78c803d67c94d091ab53668eb1efed40418a671127f0757abbc8a120e462bc4a"
+  },
+  {
+    "sourcePage": 75,
+    "source": "wedo_athropleura_75.jpg",
+    "image": "wedo_athropleura_75.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "866647dfd624a88ce90750e0eb731d58605daee0a4e5c5b5e8733e9f364a50b3"
+  },
+  {
+    "sourcePage": 76,
+    "source": "wedo_athropleura_76.jpg",
+    "image": "wedo_athropleura_76.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 69,
+        "confidence": 71.79583,
+        "x": 90,
+        "y": 173,
+        "height": 33
+      },
+      {
+        "n": 74,
+        "confidence": 88.848892,
+        "x": 21,
+        "y": 327,
+        "height": 46
+      }
+    ],
+    "sha256": "7e9288d4f0b573883be40a74bef071dfbbd9bf153cf1ccd950e057ced7f4acec"
+  },
+  {
+    "sourcePage": 77,
+    "source": "wedo_athropleura_77.jpg",
+    "image": "wedo_athropleura_77.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 75,
+        "confidence": 92.05574,
+        "x": 21,
+        "y": 277,
+        "height": 47
+      }
+    ],
+    "sha256": "25f7e5c09e654aaa0a024223376494281d7489777873733584b8dcb4fc9bf574"
+  },
+  {
+    "sourcePage": 78,
+    "source": "wedo_athropleura_78.jpg",
+    "image": "wedo_athropleura_78.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 76,
+        "confidence": 96.598274,
+        "x": 21,
+        "y": 276,
+        "height": 48
+      }
+    ],
+    "sha256": "5110928dbccf7596462f44f5cba3ead28444e4d039f2a4c3541faca932dc1118"
+  },
+  {
+    "sourcePage": 79,
+    "source": "wedo_athropleura_79.jpg",
+    "image": "wedo_athropleura_79.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "5d7726ff7e9121e921002d8583e4f0cac23b8443877d9c08aba1ce29d42f213b"
+  },
+  {
+    "sourcePage": 80,
+    "source": "wedo_athropleura_80.jpg",
+    "image": "wedo_athropleura_80.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "a837ed0ebee3d87889b24951ca1364f635d667edcf2a10af5d5dfbd8794ef785"
+  },
+  {
+    "sourcePage": 81,
+    "source": "wedo_athropleura_81.jpg",
+    "image": "wedo_athropleura_81.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "1196c99ae8c020091bf38c9044af8e713afbb313c64d99f003a2c1a958b900bb"
+  },
+  {
+    "sourcePage": 82,
+    "source": "wedo_athropleura_82.jpg",
+    "image": "wedo_athropleura_82.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 80,
+        "confidence": 91.968346,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "204d04c9581e04ec9f8c666a31f2d7f63f9fadb1c54c6b633d2949a3957fdc0c"
+  },
+  {
+    "sourcePage": 83,
+    "source": "wedo_athropleura_83.jpg",
+    "image": "wedo_athropleura_83.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 81,
+        "confidence": 94.656921,
+        "x": 21,
+        "y": 307,
+        "height": 48
+      }
+    ],
+    "sha256": "06ba1d6e8431fa1907251e4cff9c6a720e8b71f64cee9afdfa905cd297172ce1"
+  },
+  {
+    "sourcePage": 84,
+    "source": "wedo_athropleura_84.jpg",
+    "image": "wedo_athropleura_84.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 82,
+        "confidence": 77.438866,
+        "x": 21,
+        "y": 269,
+        "height": 48
+      }
+    ],
+    "sha256": "c2888da29c1666db48d9f9f8004e594a9458b40eff27998d98f7fba7c7548951"
+  },
+  {
+    "sourcePage": 85,
+    "source": "wedo_athropleura_85.jpg",
+    "image": "wedo_athropleura_85.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 83,
+        "confidence": 94.648163,
+        "x": 21,
+        "y": 269,
+        "height": 48
+      }
+    ],
+    "sha256": "5c4c0ee671f7565b2622c0b18e5f8b4bc97b1698d647385937df3b043557f5a2"
+  },
+  {
+    "sourcePage": 86,
+    "source": "wedo_athropleura_86.jpg",
+    "image": "wedo_athropleura_86.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "47fb76902df761134853cddb9f84b9421ef7df9ca4f146eb696d0ae0b0b7ae37"
+  },
+  {
+    "sourcePage": 87,
+    "source": "wedo_athropleura_87.jpg",
+    "image": "wedo_athropleura_87.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "c0e9505a547de43c8b60a9c4016ab546f27e3edbdfe5fc7f5c8661127c754fa2"
+  },
+  {
+    "sourcePage": 88,
+    "source": "wedo_athropleura_88.jpg",
+    "image": "wedo_athropleura_88.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "5297447a44857be8c536652d6724a0c3b40a7b1015e23e06aa9d662a0cc00c8a"
+  },
+  {
+    "sourcePage": 89,
+    "source": "wedo_athropleura_89.jpg",
+    "image": "wedo_athropleura_89.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "b9e8055a18e8832a2e237fc64bf2a3b9369ebb2180f938543617f4fe936e51be"
+  },
+  {
+    "sourcePage": 90,
+    "source": "wedo_athropleura_90.jpg",
+    "image": "wedo_athropleura_90.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "45d8fd9ece40bdfca8d02ca649019a688fd8ac5df3af11d47a735db5d1c327f1"
+  },
+  {
+    "sourcePage": 91,
+    "source": "wedo_athropleura_91.jpg",
+    "image": "wedo_athropleura_91.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 88,
+        "confidence": 95.190926,
+        "x": 21,
+        "y": 302,
+        "height": 48
+      }
+    ],
+    "sha256": "c0003eea0b46c52e4f3eac957192018cf195c18108794040404caf4a310ca74a"
+  },
+  {
+    "sourcePage": 92,
+    "source": "wedo_athropleura_92.jpg",
+    "image": "wedo_athropleura_92.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 89,
+        "confidence": 94.226051,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "dff47861b2f9f227f8b6b9bc551e36c75b2831e78b06f55f0cf47e9a3a52dbad"
+  },
+  {
+    "sourcePage": 93,
+    "source": "wedo_athropleura_93.jpg",
+    "image": "wedo_athropleura_93.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "e9b584f8cb9d94b99ab9e2d697b822511f50f096a8ed853c31a27290d3d3bba5"
+  },
+  {
+    "sourcePage": 94,
+    "source": "wedo_athropleura_94.jpg",
+    "image": "wedo_athropleura_94.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4f3d44ade3c56d0c2f614250e85ad13b4a08ffc9b21eb604337c9f25eda0c4fc"
+  },
+  {
+    "sourcePage": 95,
+    "source": "wedo_athropleura_95.jpg",
+    "image": "wedo_athropleura_95.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 92,
+        "confidence": 96.672768,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "99f8365c155c0abd05fe36f6e4e2f4adf1e06e4c007bc2fe782c097593fe1958"
+  },
+  {
+    "sourcePage": 96,
+    "source": "wedo_athropleura_96.jpg",
+    "image": "wedo_athropleura_96.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 93,
+        "confidence": 96.904732,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "438b8d66ae5c712808844ac2e1756d9853dd22dcf1143c9fc3af0a0e6c8f465f"
+  },
+  {
+    "sourcePage": 97,
+    "source": "wedo_athropleura_97.jpg",
+    "image": "wedo_athropleura_97.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 94,
+        "confidence": 96.9142,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "7650cba568896b61f058739686c156e4e4db64d03279ff186a5887e293bbb0b4"
+  },
+  {
+    "sourcePage": 98,
+    "source": "wedo_athropleura_98.jpg",
+    "image": "wedo_athropleura_98.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 95,
+        "confidence": 96.544884,
+        "x": 21,
+        "y": 298,
+        "height": 48
+      }
+    ],
+    "sha256": "16789dcfea7e61e097d260f72cd310eba540a9a9531d3e538804040dbe4c088a"
+  },
+  {
+    "sourcePage": 99,
+    "source": "wedo_athropleura_99.jpg",
+    "image": "wedo_athropleura_99.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 96,
+        "confidence": 96.909157,
+        "x": 21,
+        "y": 285,
+        "height": 48
+      }
+    ],
+    "sha256": "470f7eff82cb3c674c4f30ffba8c31519e4b0106cf8ee7ef9f304c234b23ec94"
+  },
+  {
+    "sourcePage": 100,
+    "source": "wedo_athropleura_100.jpg",
+    "image": "wedo_athropleura_100.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 97,
+        "confidence": 96.517097,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "a016b200b2f2535ac2c5cb69a508e38e1c6e0b050ad4c64b76c2cc2489213cb8"
+  },
+  {
+    "sourcePage": 101,
+    "source": "wedo_athropleura_101.jpg",
+    "image": "wedo_athropleura_101.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 98,
+        "confidence": 95.697449,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "54c9de7012dc0e1753a33417c5a78e789e733f8ae8e50494064cf8e12adb3626"
+  }
+]

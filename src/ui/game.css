@@ -1,0 +1,1132 @@
+/*
+ * Игровая мастерская: ребёнок делает свою игру словами.
+ *
+ * Оформление — «Вершина» (docs/DESIGN-SYSTEM.md). Токены и общие контролы
+ * (`.btn`, `.icon-btn`, `.card`, `.bar`, `.pill`, навигация) берутся из
+ * theme.css — здесь только то, чего на других страницах нет: витрина с
+ * плитками игр, рабочий стол из двух карточек, лента-разговор, сцена.
+ *
+ * Страница стоит на небе (`body.sky`), и всё лежит на нём карточками:
+ * витрина — плитки, стол — две белые панели. Белый — цвет карточки, не
+ * экрана: на белом во весь экран ребёнок читает «сайт», а не «игра».
+ *
+ * Одно решение задаёт всю раскладку рабочего стола: слева узкая колонка про
+ * ход работы, справа игра во всё остальное место. Игра — то, ради чего
+ * ребёнок пришёл, поэтому она крупнее всего на экране; колонка слева отвечает
+ * на единственный вопрос, который у него возникает, пока он ждёт, — «а что
+ * сейчас происходит».
+ *
+ * Порядок в разметке при этом обратный тому, что видно на телефоне: там
+ * колонки складываются в столбик, и наверх выходит игра, а не список шагов.
+ * Сделано через `order`, а не второй разметкой — см. «телефон» внизу.
+ *
+ * Этот же файл подключают каталог (catalog.css) и площадка друга (play.css):
+ * карточка игры, сцена, ожидание, заставка и Бип на пустом экране у них те
+ * же. Что общее — здесь, что своё — у них.
+ */
+
+#game {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/*
+ * Витрина и «что сделать» прокручиваются, рабочий стол — нет.
+ * У готовой игры своя прокрутка внутри айфрейма, и вторая, наша, поверх неё
+ * дала бы две полосы рядом. Поэтому скроллом заведует секция, а не главный
+ * блок.
+ */
+#game > section {
+  flex: 1;
+  min-height: 0;
+  width: min(980px, 100%);
+  margin: 0 auto;
+  padding: 12px 16px calc(28px + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* Заголовок 24/900 и текст 17/700 — размеры из шкалы шрифта «Вершины». */
+#game h2 { font-size: var(--fs-xl); margin: 0; }
+#game .lead { color: var(--muted); font-size: var(--fs-md); font-weight: 700; margin: 0; }
+
+/* ─────────────────────────────────────────────────────────────── витрина */
+
+/*
+ * Порядок сверху вниз: одна зелёная кнопка «сделать игру», под ней две белые
+ * двери (код от друга, чужие игры), потом свои игры, потом идеи. Зелёная на
+ * витрине ровно одна — это и есть главное действие.
+ */
+#shelf > .btn.huge { width: 100%; }
+
+.shelf-row { display: flex; gap: 12px; margin-top: 12px; }
+/* Подписи у дверей длинные, а ширины у половины ряда мало: даём переносить
+   строку, а не резать её — обрезанная кнопка выглядит сломанной. */
+.shelf-row .btn { flex: 1; min-width: 0; white-space: normal; text-align: center; padding: 0 20px; }
+
+#shelf > h2 { margin-top: 24px; }
+#shelf > .lead { margin-top: 4px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+/*
+ * Карточка игры — плитка, как у урока на карте: рамка 3px, ступенька 6px,
+ * скругление плитки, обложка сверху, подпись снизу. Нажатие проваливает её
+ * «в бумагу» на высоту ступеньки, как любую кнопку в приложении.
+ *
+ * Обложка — крупная эмодзи или первая буква названия на цветном поле, а не
+ * скриншот. Снять скриншот с айфрейма чужого origin нельзя в принципе (см.
+ * `sandbox.ts`), а серая рамка «превью недоступно» выглядит поломкой. Буква
+ * на цвете читается с полутора метров и не врёт. Эмодзи здесь — содержимое
+ * (её придумала модель для игры ребёнка), а не хром.
+ */
+.game-card {
+  --tile-line: var(--line);
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: 0;
+  overflow: hidden;
+  border: var(--bw) solid var(--tile-line);
+  border-radius: var(--r-tile);
+  background: var(--panel);
+  box-shadow: 0 var(--lift-big) 0 var(--tile-line);
+  color: var(--text);
+  min-height: 180px;
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, border-color 0.15s;
+}
+.game-card:hover { --tile-line: var(--line-strong); }
+.game-card:active { transform: translateY(var(--lift-big)); box-shadow: 0 0 0 var(--tile-line); }
+
+.game-cover {
+  position: relative;
+  height: 110px;
+  display: grid;
+  place-items: center;
+  font-size: 46px;
+  font-weight: 900;
+  line-height: 1;
+  /* Буква — белым, потому что поле под ней всегда насыщенное: цвет приходит
+     инлайном из game-main.ts, он выведен из id, поэтому у карточки он всегда
+     один и тот же, а у соседних — разный. */
+  color: #fff;
+}
+
+/*
+ * Идея — та же карточка, но обложка на цвете места «Игры» и с пластилиновой
+ * картинкой из `public/art/game-<id>.png`. Картинка может ещё не быть
+ * нарисована: тогда game-main.ts снимает `<img>` и показывает эмодзи идеи —
+ * поэтому у обложки есть и то и другое, а решает `onerror`.
+ */
+.idea-cover { background: var(--place-game-soft); color: var(--text); }
+.game-cover .cover-art { width: 96px; height: 96px; object-fit: contain; pointer-events: none; }
+
+/*
+ * «Сделать такую игру?» — окошко поверх витрины. Картинка идеи крупно, чтобы
+ * нечитающий узнал плитку, на которую нажал; «да» зелёное и справа, «другую»
+ * обычное. На узком экране кнопки встают столбиком, «да» сверху.
+ */
+#idea-sheet { position: fixed; inset: 0; z-index: 800; display: grid; place-items: center; padding: 16px; }
+#idea-sheet .idea-veil { position: absolute; inset: 0; background: var(--scrim); }
+#idea-sheet .idea-box {
+  position: relative;
+  width: min(480px, calc(100vw - 32px));
+  box-sizing: border-box;
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  padding: 24px;
+  text-align: center;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-sheet);
+  box-shadow: var(--shadow-lift);
+}
+#idea-close { position: absolute; right: 12px; top: 12px; }
+#idea-sheet .idea-art {
+  display: grid;
+  place-items: center;
+  height: 150px;
+  margin: 8px 48px 12px;
+  border-radius: var(--r-tile);
+  background: var(--place-game-soft);
+  font-size: 72px;
+  line-height: 1;
+}
+#idea-img { width: 128px; height: 128px; object-fit: contain; pointer-events: none; }
+#idea-sheet h2 { margin: 0; }
+#idea-sheet .lead { margin: 4px 0 20px; font-size: 22px; font-weight: 900; color: var(--text); }
+#idea-sheet .idea-row { display: flex; gap: 12px; }
+#idea-sheet .idea-row .btn { flex: 1; min-width: 0; }
+@media (max-width: 480px) {
+  #idea-sheet .idea-row { flex-direction: column-reverse; }
+}
+
+/*
+ * Значки в углах обложки: два человечка — «в это можно играть вдвоём»,
+ * решётка — «выложена в каталог». Живут здесь, а не в party.css, вместе с
+ * самой карточкой: карточку рисуют две страницы — своя витрина и каталог
+ * чужих игр, — а party.css нужен только той, где есть лобби. Значки не
+ * нажимаются, поэтому меньше 56 — можно.
+ */
+.game-cover .shape,
+.game-cover .out {
+  position: absolute;
+  top: 8px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  color: var(--text);
+  display: grid;
+  place-items: center;
+}
+.game-cover .shape { right: 8px; }
+.game-cover .out { left: 8px; }
+.game-cover .shape svg, .game-cover .out svg { width: 18px; height: 18px; }
+
+.game-meta {
+  padding: 10px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.game-meta b {
+  font-size: var(--fs-md);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.game-meta i {
+  font-style: normal;
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  color: var(--muted);
+}
+
+/* ─────────────────────────────────────────────────────── заставка и Бип */
+
+/*
+ * Пустой экран, вход, ожидание — везде крупный пластилиновый Бип
+ * (`bipArt`), а не иконка: персонаж один, и он должен быть узнаваем с
+ * первого экрана. Коробка под него общая для всех трёх страниц.
+ */
+.mascot-box,
+#gate-mascot { width: 160px; height: 160px; flex-shrink: 0; }
+
+/* Крутилка на заставке: единственное, что здесь двигается само. */
+.spinner {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 5px solid var(--line);
+  border-top-color: var(--act);
+  animation: spin 0.9s linear infinite;
+}
+
+/* ── без входа ── */
+
+#gate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+}
+#gate .lead { max-width: 38ch; }
+#gate .btn { margin-top: 14px; }
+
+/* ──────────────────────────────────────────────────────── что сделать */
+
+#ask { position: relative; }
+/* «Назад» — крестик в углу экрана, а не в строке: экран один, и уйти с него
+   можно только сюда. Прибит к секции, а не к карточке, чтобы не уезжать с
+   прокруткой длинного текста. */
+#ask > .icon-btn.back { position: absolute; right: 16px; top: 12px; }
+#ask > h2 { margin-top: 8px; padding-right: 72px; }
+#ask > .lead { margin-top: 4px; }
+
+/* Поле и кнопки — в одной карточке: так видно, что это одно действие. */
+#ask-box {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: 0 5px 0 var(--line);
+}
+
+/*
+ * Поля ввода: те же рамка 3px и скругление кнопки, что у всего нажимаемого,
+ * и не ниже 56 — палец восьмилетки должен попасть. В фокусе — небесно-синее
+ * кольцо, как у клавиатурного фокуса в theme.css: «тут пишешь», а не «жми».
+ * Зелёная рамка на поле обещала бы действие, которого у поля нет.
+ */
+#ask-text,
+#say-text {
+  width: 100%;
+  min-height: 56px;
+  font: inherit;
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text);
+  background: var(--panel);
+  border: var(--bw) solid var(--line-strong);
+  border-radius: var(--r-btn);
+  padding: 14px 18px;
+  resize: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+#ask-text:focus,
+#say-text:focus { outline: none; border-color: var(--place-path); box-shadow: 0 0 0 4px var(--place-path-soft); }
+#ask-text::placeholder,
+#say-text::placeholder { color: var(--muted); font-weight: 700; }
+
+.ask-row { display: flex; gap: 12px; align-items: stretch; }
+.ask-row .btn.huge { flex: 1; min-width: 0; }
+
+/*
+ * Микрофон слушает — светится и пульсирует. Мягкий зелёный «включено», как у
+ * `.icon-btn.on`, а не сплошной: сплошной зелёный на экране один, и это
+ * «Сделай!» рядом.
+ */
+.icon-btn.listening {
+  --btn-bg: var(--act-soft);
+  --btn-line: var(--act);
+  --btn-fg: var(--act-deep);
+  animation: hear 1.1s ease-in-out infinite;
+}
+@keyframes hear {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+/* ────────────────────────────────────────────────────────── рабочий стол */
+
+/*
+ * Здесь секция не прокручивается: она сама раскладка на всю высоту.
+ * Две карточки на небе с зазором между ними, и ширина левой задана в
+ * пикселях, а не в долях: список шагов и фразы модели — это текст, и ему
+ * нужна одна и та же комфортная строка что на ноутбуке, что на большом
+ * мониторе. Всё, что шире, достаётся игре.
+ *
+ * Селектор с родителем — чтобы перебить отступы и ширину общего правила
+ * `#game > section`: у стола ни полей секции, ни ограничения в 980.
+ */
+#game > #desk {
+  display: flex;
+  gap: 14px;
+  padding: 0 14px calc(14px + env(safe-area-inset-bottom));
+  overflow: hidden;
+  width: 100%;
+  max-width: none;
+}
+
+#side {
+  width: 400px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: 0 5px 0 var(--line);
+  /* Скругление должно резать и ленту, и строку правок внутри. */
+  overflow: hidden;
+}
+
+#side-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: var(--bw) solid var(--line);
+  flex-shrink: 0;
+}
+#side-top .spacer { flex: 1; }
+/* Название — нажимаемое (переименовать на месте), поэтому не ниже 56.
+   Селектор с родителем — чтобы перебить размер общего `#game h2`. */
+#side-top #side-title {
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: 900;
+  cursor: text;
+  padding: 0 12px;
+  border-radius: var(--r-btn);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#side-title:hover { background: var(--panel-2); }
+/* Пока игры нет, название — это заглушка, и трогать её нечего. */
+#side-title.blank { color: var(--muted); cursor: default; }
+#side-title.blank:hover { background: none; }
+
+/* ─────────────────────────────────────────────────────── лента-разговор */
+
+/*
+ * Лента — это разговор, а не журнал.
+ *
+ * Справа ребёнок: его просьба в жёлтом пузыре от лица его собственного героя
+ * с карты пути. Слева Бип: что он делает и что вышло. Ребёнок, который ещё
+ * не читает, понимает картинку сразу — «я попросил, он отвечает», — а тот,
+ * кто читает, видит из чего сложилась его игра.
+ *
+ * Жёлтый у пузыря ребёнка — токены наград (`--star-soft`/`--star`): это
+ * второй и последний акцент приложения, и он здесь не «жми», а «это твоё»,
+ * как звезда за урок. Цветом героя пузырь больше не красится: героев шесть,
+ * цвета у них разные, и половина из них спорила с зелёным и красным ленты.
+ *
+ * У ответа, который делается прямо сейчас, внутри четыре круглых шага-
+ * наклейки и замысел игры: он приезжает через пять секунд, а код — через
+ * сорок, и всё это время ребёнку есть что читать.
+ */
+#feed {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.msg { display: flex; align-items: flex-end; gap: 8px; flex-shrink: 0; }
+.msg.kid { justify-content: flex-end; }
+.msg.bip { align-items: flex-start; }
+
+.msg-face { width: 40px; height: 40px; flex-shrink: 0; }
+.msg-face svg, .msg-face img { width: 100%; height: 100%; display: block; overflow: visible; }
+
+.bubble-kid {
+  max-width: 80%;
+  border: var(--bw) solid var(--star);
+  background: var(--star-soft);
+  color: var(--text);
+  border-radius: var(--r-btn);
+  padding: 12px 16px;
+  font-size: var(--fs-md);
+  font-weight: 800;
+  line-height: 1.35;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.bubble-bip {
+  flex: 1;
+  min-width: 0;
+  border: var(--bw) solid var(--line);
+  background: var(--panel-2);
+  border-radius: var(--r-btn);
+  padding: 12px 14px;
+}
+/* Тот ответ, что делается прямо сейчас, — единственный выделенный. */
+.msg.now .bubble-bip { border-color: var(--act); background: var(--act-soft); }
+.msg.bad .bubble-bip { border-color: var(--danger); background: var(--danger-soft); }
+
+.bubble-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: var(--fs-md);
+  font-weight: 900;
+}
+
+/*
+ * Наклейка: «Готово!», «шаг 2 из 4», «Ой». Это `.pill` из theme.css (класс
+ * ставит game-main.ts); здесь только цвета по умолчанию — зелёные, «сделано».
+ * `.pill.gold` и `.pill.bad` приходят из theme.css как есть.
+ */
+.sticker { background: var(--act-soft); border-color: var(--act); color: var(--act-deep); }
+.stickers { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+
+/*
+ * Фраза модели о том, что получилось.
+ *
+ * Нажатие — озвучить: это единственный текст на экране, который ребёнок
+ * обязан понять, а часть детей читает по слогам. Раз нажимается — не ниже 56.
+ */
+.note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 4px 0;
+  font-size: var(--fs-md);
+  line-height: 1.35;
+  cursor: pointer;
+}
+.note svg { width: 24px; height: 24px; flex-shrink: 0; color: var(--act); }
+.msg.bad .note svg { color: var(--danger); }
+
+.retry { margin-top: 8px; }
+
+/*
+ * Пауза, а не поломка.
+ *
+ * Кончились деньги на модель, не настроен ключ, исчерпана дневная квота —
+ * ребёнок в этом не виноват и починить это не может. Красная рамка и кнопка
+ * «Попробовать ещё» тут врут дважды: пугают и обещают. Поэтому спокойный
+ * тёплый цвет паузы, наклейка «Не из-за тебя» и никакой кнопки.
+ */
+.msg.hold .bubble-bip { border-color: var(--hold-line); background: var(--hold-soft); }
+.msg.hold .sticker { border-color: var(--hold-line); background: var(--hold-soft); color: var(--hold); }
+.msg.hold .note svg { color: var(--hold); }
+
+/* ── шаги-наклейки ── */
+
+/*
+ * Четыре круга в ряд, соединённые ниткой: сделано — залит зелёным с
+ * галочкой и ступенькой, делается — крутится кольцо, впереди — пустой. Это
+ * ровно то правило, по которому построено всё приложение: состояние
+ * показывает цвет и форма, подпись — для тех, кто уже читает. Круги не
+ * нажимаются, поэтому меньше 56.
+ */
+.steps {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2px;
+  margin-top: 8px;
+}
+.steps .thread {
+  flex: 1;
+  height: 4px;
+  margin-top: 22px;
+  border-radius: var(--r-pill);
+  background: var(--line);
+}
+.steps .thread.done { background: var(--act); }
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 62px;
+}
+.step-dot {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: var(--bw) solid var(--line-strong);
+  background: var(--panel);
+  display: grid;
+  place-items: center;
+  color: var(--line-strong);
+}
+.step-dot svg { width: 22px; height: 22px; }
+/* Подпись чуть шире круга: «Придумала» в 62 пикселя не влезает, а
+   переносить слово по буквам нельзя — оно перестанет читаться. */
+.step-text {
+  width: 72px;
+  margin: 0 -5px;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.15;
+}
+
+.step.done .step-dot { border-color: var(--act); background: var(--act); color: var(--on-act); box-shadow: 0 4px 0 var(--act-deep); }
+.step.done .step-text { color: var(--text); }
+
+.step.now .step-dot { border-color: transparent; background: var(--act-soft); color: var(--act-deep); }
+.step.now .step-dot::before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: var(--bw) solid var(--act);
+  border-top-color: transparent;
+  animation: spin 0.9s linear infinite;
+}
+.step.now .step-dot svg { animation: bob 1.2s ease-in-out infinite; }
+.step.now .step-text { color: var(--text); }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+.bubble-bip .bar { height: 10px; margin-top: 10px; }
+
+/* ── замысел ── */
+
+/*
+ * Карточка замысла: что дизайнер придумал по пяти словам ребёнка.
+ * Показывается, как только приехала, — код ещё пишется. Эмодзи и название
+ * крупно, цель под ними, три «сочных» штуки наклейками: ребёнок читает это
+ * как обещание и потом сверяет с игрой. Эмодзи здесь — содержимое замысла,
+ * а не хром: её выбрала модель под игру ребёнка.
+ */
+.design {
+  margin-top: 10px;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-btn);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.design-head { display: flex; align-items: center; gap: 12px; }
+.design-emoji {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--place-game-soft);
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  line-height: 1;
+}
+.design-title { font-size: var(--fs-md); font-weight: 900; letter-spacing: -0.02em; }
+.design-goal { display: flex; align-items: flex-start; gap: 6px; font-size: var(--fs-sm); font-weight: 700; color: var(--muted); }
+.design-goal svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 2px; }
+.design-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.design-chips i {
+  font-style: normal;
+  padding: 5px 12px;
+  border-radius: var(--r-pill);
+  background: var(--panel-2);
+  border: 2px solid var(--line);
+  font-size: var(--fs-xs);
+  font-weight: 800;
+}
+
+/* Правка руками: не разговор, а пометка между репликами. */
+.sys { display: flex; justify-content: center; flex-shrink: 0; }
+.sys span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--r-pill);
+  background: var(--panel-2);
+  border: 2px solid var(--line);
+  color: var(--muted);
+  font-size: var(--fs-xs);
+  font-weight: 800;
+}
+.sys svg { width: 16px; height: 16px; }
+
+/* ───────────────────────────────────────────────────────── строка правок */
+
+/*
+ * Главное действие стола: поле 56 и две круглые кнопки по 76, из них
+ * зелёная одна — «поменять». Микрофон рядом такой же большой, но белый.
+ */
+#say {
+  flex-shrink: 0;
+  border-top: var(--bw) solid var(--line);
+  padding: 12px;
+  background: var(--panel);
+}
+/* На время партии вместо строки — одна фраза той же высоты, чтобы низ
+   колонки не прыгал. */
+#say-note {
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--muted);
+  font-weight: 800;
+}
+
+.say-row { display: flex; gap: 10px; align-items: center; }
+.say-row #say-text { flex: 1; min-width: 0; }
+
+/* ────────────────────────────────────────────────────────────────── сцена */
+
+#stage {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: 0 5px 0 var(--line);
+  overflow: hidden;
+  /* Полоса действий считает себя по ширине сцены — см. ниже. */
+  container-type: inline-size;
+}
+
+/*
+ * Тесная полоса действий: переносим строку, но не срезаем подписи.
+ *
+ * Наверху сцены стоят вкладки и до трёх действий — позвать друга, показать
+ * всем, начать заново. Подписями наружу они помещаются не всегда.
+ *
+ * Сначала здесь подписи прятались, оставляя значки: компактно и по правилу
+ * «действие показывает иконка». Правило работает, когда значок ребёнок уже
+ * знает; три незнакомых серых кружка подряд он не различает вовсе, а
+ * различать их надо — за одним из них живая партия с другом, за другим
+ * каталог. Поэтому подписи остаются всегда, а полоса переносится: лишние
+ * сорок пикселей высоты дешевле, чем неопознанная кнопка.
+ */
+#stage-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-bottom: var(--bw) solid var(--line);
+  flex-shrink: 0;
+  background: var(--panel);
+}
+#stage-top .spacer { flex: 1; }
+
+/*
+ * Переключатель «игра / код» (в каталоге — «новые / любимые»): две вкладки в
+ * одном корытце, поэтому не выпадающий список. Каждая — не ниже 56: жмёт
+ * ребёнок пальцем. Выбранная — мягко-зелёная, как всё «включено» в theme.css
+ * (`.btn.soft`, `.icon-btn.on`): это состояние, а не призыв нажать.
+ */
+#tabs {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  background: var(--panel-2);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-card);
+}
+.tab {
+  min-height: 56px;
+  padding: 0 22px;
+  border: var(--bw) solid transparent;
+  border-radius: var(--r-btn);
+  background: transparent;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--muted);
+  transition: background 0.15s, color 0.15s, transform 0.08s;
+}
+.tab:active { transform: scale(0.97); }
+.tab.on { background: var(--act-soft); border-color: var(--act); color: var(--act-deep); }
+
+/*
+ * Игра в каталоге — это состояние, а не только действие.
+ *
+ * Подпись и значок меняются («Показать всем» с решёткой каталога на
+ * «Спрятать» с замком), но значок ребёнок ловит раньше подписи. Поэтому у
+ * выложенной игры кнопка ещё и подсвечена — тем же мягким «включено», что у
+ * выбранной вкладки. Не сплошная зелёная: та на столе одна, и это «поменять».
+ */
+#share.on { --btn-bg: var(--act-soft); --btn-line: var(--act-soft-2); --btn-fg: var(--act-deep); }
+
+/*
+ * Кнопка удаления, взведённая первым нажатием.
+ *
+ * Красная и с галочкой: цвет говорит «осторожно», галочка — «подтверди».
+ * Красный на детском экране — только здесь, и он единственный. Белая иконка
+ * на красном — как у `.icon-btn.danger` в theme.css; своё правило нужно,
+ * потому что класс `.on` там зелёный и перебил бы `.danger`.
+ */
+#side-drop.on { --btn-bg: var(--danger); --btn-line: var(--danger-deep); --btn-fg: #fff; }
+
+#stage-body {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  background: var(--stage);
+}
+
+/*
+ * Слои сцены лежат друг на друге. Селектор с родителем нарочно: у площадки
+ * друга (play.html) есть своя секция `#code` — экран кода от друга, — и без
+ * `#stage-body >` она уехала бы в абсолютное позиционирование поверх шапки.
+ *
+ * Про `hidden`: браузер прячет по `[hidden] { display: none }` со
+ * специфичностью тега, а у `#stage-body > #code { display: flex }` — двух
+ * идентификаторов. Спасает `[hidden] { display: none !important }` в
+ * theme.css, одно на все страницы; без него спрятанная панель кода лежала бы
+ * поверх игры, и «вкладка Игра не работает» — см. docs/GAME-MODULE.md.
+ */
+#stage-body > #frame,
+#stage-body > #code,
+#stage-body > #wait,
+#stage-body > #blank { position: absolute; inset: 0; }
+
+/*
+ * Пустая сцена.
+ *
+ * Раньше на её месте был белый прямоугольник во весь экран: песочницы нет —
+ * показывать нечего. Ребёнок читает это однозначно: игра сломалась совсем, и
+ * дальше уже ничего не будет. Хуже того, кнопка «Попробовать ещё» в это время
+ * лежит в ленте слева, куда он не смотрит — он смотрит на белое.
+ *
+ * Теперь здесь крупный Бип, одна строка словами и та же кнопка — на том
+ * самом месте, куда направлен взгляд.
+ */
+#stage-body > #blank {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+  text-align: center;
+  background: var(--panel);
+}
+#blank-mascot { width: 160px; height: 160px; flex-shrink: 0; }
+#blank-title { font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; }
+#blank-text { font-style: normal; font-size: var(--fs-md); color: var(--muted); max-width: 36ch; line-height: 1.4; }
+#blank-go { margin-top: 8px; }
+
+/* «Не из-за тебя»: спокойный тёплый цвет паузы вместо тревоги, как и в ленте. */
+#stage-body > #blank.hold { background: var(--hold-soft); }
+#blank.hold #blank-title { color: var(--hold); }
+
+/* Игра сама рисует свою страницу; сцена под ней — всегда белая, как и у
+   инструкций (`--stage` в theme.css одинаков в обеих темах). */
+.sandbox-frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  background: var(--stage);
+}
+
+/* ─────────────────────────────────────────────────────────────────── код */
+
+/*
+ * Код — не главный экран, но и не витрина «посмотрите, как сложно».
+ * Ребёнок, который уже читает, должен увидеть здесь свою игру словами и
+ * узнать в ней то, что просил: «пусть прыгает выше» — и вот число прыжка.
+ * Поэтому файл открыт сразу, без дерева папок: дерево — это про проект,
+ * а у него игра.
+ */
+#stage-body > #code { display: flex; flex-direction: column; background: var(--panel); }
+
+#code-files {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px 14px;
+  overflow-x: auto;
+  border-bottom: var(--bw) solid var(--line);
+  flex-shrink: 0;
+  scrollbar-width: none;
+}
+#code-files::-webkit-scrollbar { display: none; }
+
+/* Файлы — кнопки, как всё нажимаемое: рамка, ступенька, 56 в высоту. */
+.file-tab {
+  min-height: 56px;
+  padding: 0 18px;
+  border: var(--bw) solid var(--line-strong);
+  border-radius: var(--r-btn);
+  background: var(--panel);
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 4px 0 var(--line-strong);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+}
+.file-tab:active { transform: translateY(4px); box-shadow: none; }
+.file-tab.on { border-color: var(--act); color: var(--act-deep); background: var(--act-soft); box-shadow: 0 4px 0 var(--act); }
+
+#code-editor { flex: 1; min-height: 0; overflow: hidden; }
+#code-editor .cm-editor { height: 100%; font-size: 15px; }
+#code-editor .cm-scroller { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+/* ──────────────────────────────────────────────── ожидание и Дино */
+
+/*
+ * Пока модель пишет, правую половину занимает игра на время ожидания.
+ *
+ * Двадцать секунд для восьмилетки — это очень долго, и полосы ему мало:
+ * он уже нажал кнопку и ждёт. Поэтому здесь не «загрузка», а Дино во всю
+ * площадь, а слова о ходе работы сжаты в одну строку сверху — они всё равно
+ * подробно расписаны слева. Бип здесь пластилиновый и крупный: это он
+ * «делает игру», и ждать рядом с ним, а не рядом с полосой.
+ */
+#stage-body > #wait {
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  z-index: 2;
+}
+
+#wait-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 16px 0;
+  flex-shrink: 0;
+}
+#wait-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+#wait-mascot { width: 96px; height: 96px; flex-shrink: 0; }
+#wait-words { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+#wait-title { font-size: var(--fs-lg); font-weight: 900; letter-spacing: -0.02em; }
+#wait-text { font-style: normal; font-size: var(--fs-md); color: var(--muted); }
+
+#wait-play-btn { align-self: center; }
+#wait-play { flex: 1; min-height: 0; margin: 12px 16px 16px; }
+
+/*
+ * Правка: игра ребёнка остаётся на экране, поверх неё — плёнка и карточка.
+ *
+ * Прятать игру полностью нельзя: тогда непонятно, что меняют именно её, и
+ * ожидание ощущается как переход на другой экран. Динозавр в этом режиме не
+ * запускается сама — только по кнопке: подменять ребёнку его игру без спроса
+ * мы не вправе. Карточка, а не белые буквы по плёнке: у текста своя
+ * поверхность, и он одинаково читается в обеих темах.
+ */
+#stage-body > #wait.peek {
+  background: var(--scrim);
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+#wait.peek #wait-card {
+  width: min(480px, calc(100vw - 32px));
+  box-sizing: border-box;
+  padding: 20px;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-sheet);
+  box-shadow: var(--shadow-lift);
+  animation: pop-in 0.26s cubic-bezier(0.23, 1, 0.32, 1) backwards;
+}
+#wait.peek #wait-play { display: none; }
+
+/*
+ * Готовую игру только открыли, идёт сборка. Тут ждать пару секунд, и полоса,
+ * которая едва успевает появиться, только дёргает экран: остаются Бип и одно
+ * слово о том, что происходит.
+ */
+#wait.plain #wait-card > .bar { display: none; }
+
+/* ── сам динозавр ── */
+
+/*
+ * Игра занимает свой прямоугольник целиком и ловит нажатия по всей площади:
+ * ребёнок тычет куда попало, а не строго в динозавра. Небо под холстом — на
+ * первый кадр, пока three.js не нарисовал своё.
+ */
+.dino {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--r-card);
+  overflow: hidden;
+  background: var(--sky-1);
+  touch-action: none;
+  cursor: pointer;
+}
+.dino canvas { display: block; width: 100%; height: 100%; }
+
+/*
+ * Счёт крупно и по центру сверху: смотреть на него нужно, не отрываясь от
+ * игры. Наклейкой на своей поверхности, а не белыми буквами по холсту:
+ * холст всегда голубой, а текст красится темой.
+ */
+.dino-hud {
+  position: absolute;
+  top: 12px;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+}
+.dino-hud b {
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  padding: 6px 22px;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-pill);
+}
+.dino-hud i {
+  font-style: normal;
+  font-size: var(--fs-sm);
+  font-weight: 800;
+  color: var(--text);
+  padding: 4px 12px;
+  background: var(--panel);
+  border-radius: var(--r-pill);
+}
+.dino-hud i:empty { display: none; }
+
+/*
+ * Приглашение и «попробуй ещё»: одна карточка, два текста.
+ *
+ * Стоит внизу, а не по центру: динозавр бежит в середине поля, и карточка по
+ * центру закрывала бы собой ровно то, на что ребёнок должен смотреть.
+ */
+.dino-card {
+  position: absolute;
+  left: 50%;
+  bottom: 6%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 14px 24px;
+  border-radius: var(--r-card);
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  color: var(--text);
+  box-shadow: var(--shadow-lift);
+  pointer-events: none;
+  text-align: center;
+}
+.dino-card b { font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; }
+.dino-card i { font-style: normal; font-size: var(--fs-md); color: var(--muted); }
+
+/* ────────────────────────────────────────────────────────────── телефон */
+
+/*
+ * На узком экране колонки складываются в столбик, и наверх выходит игра.
+ *
+ * Порядок в разметке обратный, и меняется он `order`, а не второй копией
+ * разметки: раскладок две, а поведение одно, и разъехаться они не должны.
+ * Лента при этом ужимается до трети экрана и прокручивается — читать её
+ * целиком на телефоне никто не будет, а последняя запись видна всегда.
+ * Карточки остаются карточками, только зазор и поля уже.
+ */
+@media (max-width: 860px) {
+  #game > #desk { flex-direction: column; gap: 10px; padding: 0 10px calc(10px + env(safe-area-inset-bottom)); }
+
+  /* Игре гарантированы почти половина экрана: в неё играют, а ленту читают
+     краем глаза. Меньше — и на поле не помещается ни герой, ни счёт. */
+  #stage { order: 1; flex: 1; min-height: 46vh; }
+
+  #side {
+    order: 2;
+    width: 100%;
+    flex: 0 1 auto;
+    max-height: 46vh;
+  }
+}
+
+@media (max-width: 700px) {
+  .shelf-row { flex-direction: column; }
+}
+
+/*
+ * Телефон: игра во весь экран, разговор — под ней в один ряд.
+ *
+ * Складывать колонки в столбик, как на планшете, здесь уже нельзя: после
+ * шапки, полосы вкладок и строки правок на ленту оставалось сто пикселей,
+ * в которые не влезал даже один шаг, а игра ужималась до почтовой марки.
+ * Читать ленту и играть одновременно на телефоне всё равно некому — экран
+ * один и палец один.
+ *
+ * Поэтому в колонке остаётся только то, что нужно всегда: строка правок
+ * (главное действие стола) и полоска над ней — Бип и его последняя фраза.
+ * Нажал полоску — лента выезжает листом поверх затемнённой игры, со своей
+ * шапкой (название, удалить, свернуть) и той же строкой правок внизу.
+ * «Назад» к играм в этом режиме — в шапке страницы, своя стрелка колонки
+ * там лишняя.
+ */
+#feed-peek { display: none; }
+#side-close { display: none; }
+
+@media (max-width: 600px) {
+  #game > #desk { position: relative; gap: 8px; padding: 0 8px calc(8px + env(safe-area-inset-bottom)); }
+  #stage { min-height: 0; }
+  #side { max-height: none; flex: 0 0 auto; }
+  #side-top, #feed { display: none; }
+  #side-back { display: none; }
+
+  #feed-peek {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 56px;
+    padding: 6px 12px 6px 10px;
+    border: 0;
+    border-bottom: var(--bw) solid var(--line);
+    background: var(--panel-2);
+    color: var(--text);
+    font: inherit;
+    font-size: var(--fs-sm);
+    font-weight: 800;
+    text-align: left;
+    cursor: pointer;
+  }
+  #feed-peek .msg-face { width: 36px; height: 36px; }
+  #peek-text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #peek-arrow { width: 24px; height: 24px; flex-shrink: 0; color: var(--muted); }
+  #peek-arrow svg { width: 100%; height: 100%; display: block; }
+
+  /* Лист открыт: колонка выходит из потока и ложится поверх игры. */
+  #desk.chat::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--scrim);
+    z-index: 4;
+  }
+  #desk.chat #side {
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    bottom: calc(8px + env(safe-area-inset-bottom));
+    top: 12%;
+    z-index: 5;
+    box-shadow: var(--shadow-lift);
+    animation: pop-in 0.26s cubic-bezier(0.23, 1, 0.32, 1) backwards;
+  }
+  #desk.chat #side-top { display: flex; }
+  #desk.chat #side-close { display: inline-grid; }
+  #desk.chat #feed { display: flex; }
+  #desk.chat #feed-peek { display: none; }
+}
+
+@media (max-width: 560px) {
+  .tab { padding: 0 14px; font-size: 16px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 10px; }
+  .game-cover { height: 100px; }
+  .game-cover .cover-art { width: 84px; height: 84px; }
+  .dino-hud b { font-size: 34px; }
+  #wait-mascot { width: 72px; height: 72px; }
+  #blank-mascot, .mascot-box, #gate-mascot { width: 128px; height: 128px; }
+}

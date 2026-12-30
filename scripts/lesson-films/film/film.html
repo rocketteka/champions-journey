@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>CJ · film compositor</title>
+<link rel="stylesheet" href="/fonts/nunito.css">
+<style>
+  body { margin: 0; background: #15372e; color: #f7ecd6; font-family: Nunito, system-ui, sans-serif; }
+  main { max-width: 1200px; margin: auto; padding: 18px; }
+  canvas { display: block; width: 100%; height: auto; border-radius: 10px; background: #000; }
+  #status { font-weight: 700; line-height: 1.5; min-height: 1.5em; }
+  .warm { position: absolute; left: -9999px; font-family: Nunito; font-weight: 900; }
+</style>
+</head>
+<body>
+<main>
+  <p id="status">Loading timeline…</p>
+  <canvas id="film" width="1920" height="1080"></canvas>
+  <span class="warm">ЗАУРОПОД Abc 0123 ×</span>
+</main>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

@@ -1,0 +1,366 @@
+{
+  "bucket": "champions-journey-97f98.firebasestorage.app",
+  "prefix": "lessons/sauropod/versions/44fa5be9254bddcd5aca/",
+  "files": [
+    {
+      "file": "img/wedo_long_neck_01.png",
+      "sha256": "7f9605e25fd92c74834315fc5352c90050dabf9bd6892b68b2b98b7922b53e0d",
+      "bytes": 293798
+    },
+    {
+      "file": "img/wedo_long_neck_02.png",
+      "sha256": "29d898084ea8bf86b346959969896a020e961f8616014d2590b14be00a35befd",
+      "bytes": 207143
+    },
+    {
+      "file": "img/wedo_long_neck_03.png",
+      "sha256": "05a36dfb51aff4a6804a990e05ad7877f689818955187f1fd2cad4a35f661148",
+      "bytes": 335222
+    },
+    {
+      "file": "img/wedo_long_neck_04.png",
+      "sha256": "40216fadccb5cda6582bda02cf6009c6698a2df9f36d51c62253be394d41e1b1",
+      "bytes": 242885
+    },
+    {
+      "file": "img/wedo_long_neck_05.png",
+      "sha256": "a4efe04422b02c2b05c15fac5cd2a250695445d65d060f57dee7cb416509ee3f",
+      "bytes": 274485
+    },
+    {
+      "file": "img/wedo_long_neck_06.png",
+      "sha256": "f857d91f1ccd17b94255477ca1bedbf661f39bc4b5fbaa640a766ec965f287b7",
+      "bytes": 413332
+    },
+    {
+      "file": "img/wedo_long_neck_07.png",
+      "sha256": "d098e8eb56560149a6656d12753db3128af8d4d3f00c10fa8711c69a328ff237",
+      "bytes": 349623
+    },
+    {
+      "file": "img/wedo_long_neck_08.png",
+      "sha256": "4956c17fd5a0ee12849f78ba3bb373eadf8d4066259c4b6dc95bf10f2bd0f852",
+      "bytes": 328917
+    },
+    {
+      "file": "img/wedo_long_neck_09.png",
+      "sha256": "9abd4368cd6569feef86cff885ccc35b763169cea4d4c5fd8c49d2c4fb00d0ca",
+      "bytes": 554627
+    },
+    {
+      "file": "img/wedo_long_neck_10.png",
+      "sha256": "a0f1045dbf3c333002b4fa45656c9654cb28da500465b6bc7ef5bd0945264b82",
+      "bytes": 409181
+    },
+    {
+      "file": "img/wedo_long_neck_11.png",
+      "sha256": "85b435b4224df8dd5f61f9fbfec37d9dcc548467ae81c6d2f9b04345ba4917ef",
+      "bytes": 321986
+    },
+    {
+      "file": "img/wedo_long_neck_12.png",
+      "sha256": "629dfc48625b7bfe21ed5e541736c3fddad11d4c75f6e88d1ddab4d593c8478e",
+      "bytes": 397123
+    },
+    {
+      "file": "img/wedo_long_neck_13.png",
+      "sha256": "da2bb05537dfca588638d9816616af5e5154514cb5ac0c59e3e3f736d61abf11",
+      "bytes": 308779
+    },
+    {
+      "file": "img/wedo_long_neck_14.png",
+      "sha256": "9796d648bd98bc900e9899690ab87832a3ff2ee6d240f2d92a35f4188426d6e7",
+      "bytes": 361254
+    },
+    {
+      "file": "img/wedo_long_neck_15.png",
+      "sha256": "561fef870b5a16eece79c688ccff910123256bd39f568d37da5cfa70c987203d",
+      "bytes": 401318
+    },
+    {
+      "file": "img/wedo_long_neck_16.png",
+      "sha256": "39c4d4b3f3071e2cbb398f10005cb1067a214c457ed0eaae276fb25f4b0d0887",
+      "bytes": 329835
+    },
+    {
+      "file": "img/wedo_long_neck_17.png",
+      "sha256": "ce09402e4e80c305154354e6107840c070930dbb00ea426cf8578bce9467e34b",
+      "bytes": 341830
+    },
+    {
+      "file": "img/wedo_long_neck_18.png",
+      "sha256": "cc8ec7b7cd15b5c0900208280fcd9a2a30bcf136e35ad8a6597643ba6b34124b",
+      "bytes": 345931
+    },
+    {
+      "file": "img/wedo_long_neck_19.png",
+      "sha256": "ee207f4d06df699d557baed741c080f5674b660590452d42e024029ccc7c8d38",
+      "bytes": 410259
+    },
+    {
+      "file": "img/wedo_long_neck_20.png",
+      "sha256": "0591496e55fee2db79e2b98fd8ce76dba8b5a904fc5b09e7b5a8c11d5ef1fcd3",
+      "bytes": 614317
+    },
+    {
+      "file": "img/wedo_long_neck_21.png",
+      "sha256": "dff39d552c00d000a1e4ccfc1cc7b6992a1a0fe07e977e5c6aff636df066c056",
+      "bytes": 432438
+    },
+    {
+      "file": "img/wedo_long_neck_22.png",
+      "sha256": "5b0be2edcd19cc8c745eb5f4348a81d46fe6631a94ea75b0520fcf9cbd30cd7f",
+      "bytes": 466707
+    },
+    {
+      "file": "img/wedo_long_neck_23.png",
+      "sha256": "e346477273d09029be1cb03482c48149c57e3665dea4bf01e632cf4ff7793ce4",
+      "bytes": 514557
+    },
+    {
+      "file": "img/wedo_long_neck_24.png",
+      "sha256": "4ae8378e4f81e5caa6e4ecfb4153064c0817e3bf7eee61e33d42698cdc38e272",
+      "bytes": 444973
+    },
+    {
+      "file": "img/wedo_long_neck_25.png",
+      "sha256": "f2e4b22e2a80ab2e2044bea2a0ed495fa73563acb8f972bf712ec260f57f64b4",
+      "bytes": 454575
+    },
+    {
+      "file": "img/wedo_long_neck_26.png",
+      "sha256": "eeed9a9d56ec515fb7f506ec9a6c3b3d1060ca3bb7b1d436d0e71d5174e0ce04",
+      "bytes": 267239
+    },
+    {
+      "file": "img/wedo_long_neck_27.png",
+      "sha256": "b9df7c1b6651e6d10cb86d38f43bc4ead6211c55e2e6cb4f9b1b180410b46f98",
+      "bytes": 540856
+    },
+    {
+      "file": "img/wedo_long_neck_28.png",
+      "sha256": "12459e1e56598fcf857a6ff1f7e37c6c5e95ea1f8ece3cc31eceaa7e8605157d",
+      "bytes": 497197
+    },
+    {
+      "file": "img/wedo_long_neck_29.png",
+      "sha256": "c52b6bddc7b03ee884afbc23e75e0b62e88ac3bb42e64b681eea7850e7336374",
+      "bytes": 625861
+    },
+    {
+      "file": "img/wedo_long_neck_30.png",
+      "sha256": "6d2e2f2bc2b6baa4eaa91215e885f9299c0e87f0f8ecfece5877f8050102d2cb",
+      "bytes": 454261
+    },
+    {
+      "file": "img/wedo_long_neck_31.png",
+      "sha256": "f51a02eeeed5d06074de228846db6e677adb855a0b064a7667923a7d6eccf68e",
+      "bytes": 695574
+    },
+    {
+      "file": "img/wedo_long_neck_32.png",
+      "sha256": "e5034cbc9d6d936287d353282314b9d75f6e9560846bcd475ac66b788939c597",
+      "bytes": 625708
+    },
+    {
+      "file": "img/wedo_long_neck_33.png",
+      "sha256": "74333de001a092c993060f210b882b9ede13bc042fbf3fc81144ada9ebafb4d5",
+      "bytes": 714389
+    },
+    {
+      "file": "img/wedo_long_neck_34.png",
+      "sha256": "b4e26550eec51f9c7a17ec75b694bdc2dce7dab599172d604ac1fa7ccc39cfda",
+      "bytes": 598165
+    },
+    {
+      "file": "img/wedo_long_neck_35.png",
+      "sha256": "a3c5ae66991c40eecfb0ba056777424b7581a40323536d5bd0f056386c794797",
+      "bytes": 519066
+    },
+    {
+      "file": "img/wedo_long_neck_36.png",
+      "sha256": "3ff7b31510f1357df16d3e915e03388e08f1df3213cee047e3e329d433657c32",
+      "bytes": 458628
+    },
+    {
+      "file": "img/wedo_long_neck_37.png",
+      "sha256": "edb53effdb669b4c0334c47a39ad38bd4f38864737a646e57cea1336903334e8",
+      "bytes": 272303
+    },
+    {
+      "file": "img/wedo_long_neck_38.png",
+      "sha256": "f5bbcff78960712a623b026afc76cf801cf507ede37c91b4f6cca5443b31cf93",
+      "bytes": 617985
+    },
+    {
+      "file": "img/wedo_long_neck_39.png",
+      "sha256": "4fac6e6dfcdc1846a5774111dc37dea74977d79033e6a5c25dfbdfabf6732143",
+      "bytes": 591212
+    },
+    {
+      "file": "img/wedo_long_neck_40.png",
+      "sha256": "08bf4682af8b7dc83dac7774e8ab5b8ab3f6d34dc67679b2a8520f4bf3a0fd40",
+      "bytes": 757985
+    },
+    {
+      "file": "img/wedo_long_neck_41.png",
+      "sha256": "4afcec611893c05311be06c6df67e7001a1862ddb14a387b7081757786573e3c",
+      "bytes": 459869
+    },
+    {
+      "file": "img/wedo_long_neck_42.png",
+      "sha256": "b96548217fbb8160da094a659dfb67e5b3f7cbc68960fb320389277dcbd27e74",
+      "bytes": 799943
+    },
+    {
+      "file": "img/wedo_long_neck_43.png",
+      "sha256": "218567db8a70fd1a4597c890605e5ac2b31068ee0dfb8f6197c5f93d75e6150b",
+      "bytes": 690064
+    },
+    {
+      "file": "img/wedo_long_neck_44.png",
+      "sha256": "69db05ce0a887fbb6bb9305c5c1e03cdc68df7cbd78f7762badc594982e41b99",
+      "bytes": 819101
+    },
+    {
+      "file": "img/wedo_long_neck_45.png",
+      "sha256": "2601f3cf591eac4ba103076cf45a61a5a2bece4b2019d376f8354186868dc5bc",
+      "bytes": 349181
+    },
+    {
+      "file": "img/wedo_long_neck_46.png",
+      "sha256": "c6a83743f4c217500e6fb1e1b61b5d1dd79b35065f61ca602edc1633f9078e2d",
+      "bytes": 156832
+    },
+    {
+      "file": "img/wedo_long_neck_47.png",
+      "sha256": "64bf4055762dbd2bb892cbc4d74b0029c6a84da467e0418f2f54e98054c1f44e",
+      "bytes": 127160
+    },
+    {
+      "file": "img/wedo_long_neck_48.png",
+      "sha256": "26781b1a63b78f6bda3df3e08898a76e897e75e432549d1b4ba02626d0ee2a5a",
+      "bytes": 279065
+    },
+    {
+      "file": "img/wedo_long_neck_49.png",
+      "sha256": "b9439ebfc60c2e74df9ccc77bc769ac34a40a3d76435d89183cab7842fa195d4",
+      "bytes": 362728
+    },
+    {
+      "file": "img/wedo_long_neck_50.png",
+      "sha256": "cc549ec0d370011bfb8c552a65a36b6b03617014187c019640baa5d139cc9ae8",
+      "bytes": 229816
+    },
+    {
+      "file": "img/wedo_long_neck_51.png",
+      "sha256": "e1cf955ee33e04667dead4e47e21403688f12f8d3262c084cb5bbbc0bbfd4aed",
+      "bytes": 255013
+    },
+    {
+      "file": "img/wedo_long_neck_52.png",
+      "sha256": "36c4aa9e55b1fb9ef267b99ccbaa7121fbab2d64785ce890b8e3dcdbb99f8125",
+      "bytes": 224745
+    },
+    {
+      "file": "img/wedo_long_neck_53.png",
+      "sha256": "58833dc2e3c9c495b3877fb01ec977166f3cbdce8e2f9d2cdb87f46fc7156aa1",
+      "bytes": 773947
+    },
+    {
+      "file": "img/wedo_long_neck_54.png",
+      "sha256": "2c35efce39ff5f6bf4fce985bfd79261edfe58d2514a8e66fc6a7b6eca7dc37a",
+      "bytes": 670719
+    },
+    {
+      "file": "img/wedo_long_neck_55.png",
+      "sha256": "bf588614fc848b16caea7bef71bf65df32c23d5acc83958ecd4e46adc6a9d633",
+      "bytes": 706691
+    },
+    {
+      "file": "img/wedo_long_neck_56.png",
+      "sha256": "72095b01817a525352c986cd0c340e74b90bd2a565f1fe77d4085d72c58b18f4",
+      "bytes": 669389
+    },
+    {
+      "file": "img/wedo_long_neck_57.png",
+      "sha256": "8763714b568b58f610e1426eedd301ee2d3ac67c285dc925bb9278cf6cafcc71",
+      "bytes": 710248
+    },
+    {
+      "file": "img/wedo_long_neck_58.png",
+      "sha256": "f6e1a1a86052fe7656bdac9b67cb1f31264520c96fc92805117c72dc3a3ec4f2",
+      "bytes": 346039
+    },
+    {
+      "file": "img/wedo_long_neck_59.png",
+      "sha256": "fc50e52519b18d5f4cddf97753991fd294b669562d0c747e2fd70c226090c090",
+      "bytes": 747189
+    },
+    {
+      "file": "img/wedo_long_neck_60.png",
+      "sha256": "615e00a79ca99f22d5921a9fe61db8c281f48977eb453a5232af1e1887c23275",
+      "bytes": 730465
+    },
+    {
+      "file": "img/wedo_long_neck_61.png",
+      "sha256": "759e4fa87758149865bc48e2c0f5a7da16a3ac6f010eb9dd4fda803681ab48c7",
+      "bytes": 218537
+    },
+    {
+      "file": "img/wedo_long_neck_62.png",
+      "sha256": "19e4570fb459e47c35a6d3cd565559e26cd2921afb3f09f0ac0ab2a1d904b227",
+      "bytes": 816305
+    },
+    {
+      "file": "img/wedo_long_neck_63.png",
+      "sha256": "4c5259c59d3b0c2f44fbe10a0bdfa279c744ada19afb39dc03100655f126982d",
+      "bytes": 755428
+    },
+    {
+      "file": "img/wedo_long_neck_64.png",
+      "sha256": "bdd768aa2cecba29021285717f79085872848404a47e1676b6d00dc4b2671c92",
+      "bytes": 844686
+    },
+    {
+      "file": "img/wedo_long_neck_65.png",
+      "sha256": "6004413d2254b360a45028ecc89ff212e8ae6d8e754c7e5283b469404536370d",
+      "bytes": 894688
+    },
+    {
+      "file": "img/wedo_long_neck_66.png",
+      "sha256": "a80263725ba2350d5da9eaac8d47ab2618b5a53f67a31d722dadbf9b4d5fa575",
+      "bytes": 865703
+    },
+    {
+      "file": "img/wedo_long_neck_67.png",
+      "sha256": "d0b57f5e1f82bb74e97325f60d94a0ec5af8322ca15ce0d4b4acc0a4434a051f",
+      "bytes": 179983
+    },
+    {
+      "file": "img/wedo_long_neck_68.png",
+      "sha256": "0ec0284a6469273707348c76323d0dae936def823169a9c6fac075bd5a40a065",
+      "bytes": 791533
+    },
+    {
+      "file": "sauropod.mpd",
+      "sha256": "40e22c53ca9890a850d5c6767273dd11bc233c718e3b842bda6dbedf78ea2692",
+      "bytes": 799399
+    },
+    {
+      "file": "sauropod.parts.json",
+      "sha256": "eda75bf6f30e24fdb525b3a5be86d0b24671d6b07119e5fd049b39fd3eebdbc9",
+      "bytes": 3234
+    },
+    {
+      "file": "lesson.json",
+      "sha256": "436995e8324f39e977d79333185638103f36ec5117f79c2697e646b5f66b1982",
+      "bytes": 23801
+    },
+    {
+      "file": "thumb.png",
+      "sha256": "216a37fc16337c9f53938a38b1735a501d15cfa8c38301869d0fc39e1fc654b7",
+      "bytes": 168656
+    }
+  ]
+}

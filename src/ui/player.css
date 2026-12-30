@@ -1,0 +1,890 @@
+/*
+ * Урок целиком: ролик → сборка → программа.
+ *
+ * Три части — три экрана, и переключатель между ними всегда на одном месте
+ * сверху. Ребёнок в любой момент видит, где он сейчас и сколько осталось;
+ * это же и обещание, что урок конечен.
+ *
+ * Это экран полного внимания: навигации между местами тут нет, выход один —
+ * «назад» слева в шапке. Всё, что ребёнок нажимает, описано в theme.css;
+ * здесь — только раскладка урока и то, чего в общем наборе нет (плеер,
+ * выноска деталей, сетка шагов, ящик с заданием).
+ *
+ * Фон — небо (`body.sky`), но только у ролика: сцена сборки всегда белая,
+ * потому что картинки инструкции нарисованы на белом, а холст с блоками
+ * красит сам Blockly.
+ */
+
+#stage-host { flex: 1; position: relative; min-height: 0; }
+.stage { position: absolute; inset: 0; display: flex; flex-direction: column; min-height: 0; }
+.stage[hidden] { display: none; }
+/* Сборка и программа лежат на небе листом: сверху у них линия, как у карточки. */
+#stage-build, #stage-code { border-top: var(--bw) solid var(--line); }
+#stage-build { background: var(--stage); }
+
+/* ─── переключатель частей ───────────────────────────────────────────────── */
+
+/*
+ * Три части — три толстые пилюли, соединённые верёвкой. Пройденная — мягкая
+ * зелёная с галочкой, текущая — зелёная целиком, будущая — белая с серой
+ * подписью. Тот же язык, что у плиток на карте: зелёное — пройдено или
+ * «ты здесь», серое — «пока нет».
+ */
+.rail { display: flex; align-items: center; gap: 0; min-width: 0; }
+.rail-step {
+  --btn-bg: var(--panel);
+  --btn-line: var(--line-strong);
+  --btn-fg: var(--muted);
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 56px; padding: 0 18px;
+  border: var(--bw) solid var(--btn-line);
+  border-radius: var(--r-pill);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-weight: 900; font-size: var(--fs-md); letter-spacing: -0.01em;
+  white-space: nowrap;
+  box-shadow: 0 4px 0 var(--btn-line);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, background 0.16s, color 0.16s, border-color 0.16s;
+}
+.rail-step svg { width: 26px; height: 26px; flex-shrink: 0; }
+.rail-step:active { transform: translateY(4px); box-shadow: none; }
+.rail-step.done { --btn-bg: var(--act-soft); --btn-line: var(--act); --btn-fg: var(--act-deep); }
+.rail-step.on { --btn-bg: var(--act); --btn-line: var(--act-deep); --btn-fg: var(--on-act); }
+/*
+ * Будущую часть не гасим: погашенная кнопка выглядит сломанной. Она остаётся
+ * серой и живой — нажал, и она сама скажет, что сначала надо закончить
+ * предыдущую (см. `goTo` в lesson-main.ts).
+ */
+.rail-step[aria-disabled="true"] { --btn-fg: var(--muted); }
+/* Верёвка между частями: толстая и скруглённая, пройденный отрезок зелёный. */
+.rail-link { width: 22px; height: 6px; border-radius: var(--r-pill); background: var(--line-strong); flex-shrink: 0; }
+.rail-link.done { background: var(--act); }
+@media (max-width: 900px) { .rail-step .label { display: none; } .rail-step { padding: 0 16px; } }
+
+.lesson-name {
+  font-weight: 900; font-size: var(--fs-lg); letter-spacing: -0.02em;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px;
+}
+@media (max-width: 1100px) { .lesson-name { display: none; } }
+
+/* ─── часть 1: ролик ─────────────────────────────────────────────────────── */
+
+.watch { align-items: center; justify-content: center; gap: 22px; padding: 22px; overflow-y: auto; }
+
+/*
+ * Плеер — карточка на небе, а не чёрный прямоугольник: ролика пока нет, и
+ * пустая чернота читалась бы как «сломано». Пока обложка пластилиновая,
+ * внутри — светлое небо; настоящий кадр из ролика (`.poster`) кладётся
+ * поверх и затемняется, чтобы белый текст на нём читался.
+ */
+.player {
+  position: relative;
+  width: min(900px, 100%);
+  aspect-ratio: 16 / 9;
+  border-radius: var(--r-card);
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--place-path-soft) 0%, var(--panel) 100%);
+  border: var(--bw) solid var(--line);
+  box-shadow: 0 5px 0 var(--line), var(--shadow);
+  flex-shrink: 0;
+}
+/* Настоящий ролик — всегда 16:9, даже там, где заглушке дали больше высоты. */
+.player:has(video) { aspect-ratio: 16 / 9; }
+.player video, .player .poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* Кадр появляется, только когда действительно загрузился (video.ts ставит
+   `has-poster` по событию load): сломанной картинки на экране не бывает. */
+.player .poster { opacity: 0; filter: brightness(0.55); transition: opacity 0.3s; }
+.player.has-poster .poster { opacity: 1; }
+.player .veil { display: none; position: absolute; inset: 0; background: radial-gradient(circle at 50% 45%, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.62)); }
+.player.has-poster .veil { display: block; }
+
+/*
+ * Заглушка вместо ролика: пока его не сняли, ребёнок всё равно должен
+ * увидеть, что его ждёт. Обложка модели, название и одна фраза о том, что
+ * она будет делать, — это уже половина ролика. Кнопка «играть» стоит между
+ * обложкой и названием, в потоке: так она не наезжает ни на что, каким бы
+ * узким ни был экран.
+ */
+.mock {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  color: var(--text); text-align: center; padding: 24px;
+}
+.player.has-poster .mock { color: #fff; }
+/* Кадр из ролика уже показывает модель — обложка рядом с ним лишняя. */
+.player.has-poster .big-art { display: none; }
+.mock .big-art { width: 140px; height: 140px; object-fit: contain; flex-shrink: 0; animation: mock-float 3.4s ease-in-out infinite; }
+@keyframes mock-float { 50% { transform: translateY(-8px) rotate(-3deg); } }
+.mock h3 { margin: 0; font-size: var(--fs-2xl); font-weight: 900; letter-spacing: -0.02em; }
+.mock p { margin: 0; font-size: 18px; font-weight: 700; max-width: 34ch; }
+.player.has-poster .mock p { opacity: 0.9; }
+.mock-badge { position: absolute; left: 14px; top: 14px; z-index: 2; }
+
+/* Единственная зелёная кнопка этого экрана: большой круг с пульсирующим
+   кольцом, чтобы даже не читающий понял, что жать сюда. */
+.player-play {
+  --btn-line: var(--act-deep);
+  position: relative; z-index: 2;
+  width: 118px; height: 118px; border-radius: 50%; padding: 0;
+  border: var(--bw) solid var(--btn-line);
+  background: var(--act); color: var(--on-act);
+  display: grid; place-items: center;
+  box-shadow: 0 var(--lift-big) 0 var(--btn-line), var(--shadow);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+}
+.player-play svg { width: 54px; height: 54px; margin-left: 6px; }
+.player-play:hover { filter: brightness(1.04); }
+.player-play:active { transform: translateY(var(--lift-big)); box-shadow: 0 0 0 var(--btn-line); }
+.player-play::after {
+  content: ''; position: absolute; inset: -12px; border-radius: 50%;
+  border: 5px solid var(--act); opacity: 0;
+  animation: play-ring 1.9s ease-out infinite; pointer-events: none;
+}
+@keyframes play-ring {
+  0% { transform: scale(0.92); opacity: 0.75; }
+  100% { transform: scale(1.14); opacity: 0; }
+}
+
+.player-track { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: var(--line); z-index: 2; }
+.player-track > i { display: block; height: 100%; width: 0; background: var(--act); border-radius: 0 var(--r-pill) var(--r-pill) 0; }
+.watch-actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+
+/* ─── часть 2: сборка ────────────────────────────────────────────────────── */
+
+.build-stage {
+  flex: 1; position: relative; min-height: 0;
+  background: var(--stage);
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+#step-img { width: 100%; height: 100%; display: block; object-fit: contain; }
+
+/* Сборка из модели LDraw. Canvas занимает ту же площадь, что и картинка шага. */
+#model-view { position: absolute; inset: 0; }
+/*
+ * touch-action: none обязателен. Без него WKWebView сам решает, что палец по
+ * холсту — это прокрутка страницы, и до OrbitControls события не доходят:
+ * модель не вращается, а урок дёргается по вертикали.
+ */
+#model-view canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+
+.build-stage.zoom { overflow: auto; }
+.build-stage.zoom #step-img { width: 190%; height: auto; object-fit: none; }
+
+/* Выноска с деталями шага — как в оригинальном приложении, слева сверху.
+   Карточка, а не серая плашка: на белой сцене её видно только по рамке. */
+#callout {
+  position: absolute; top: 16px; left: 16px; z-index: 2;
+  background: var(--panel-2);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: 0 5px 0 var(--line);
+  padding: 10px;
+  display: flex; flex-wrap: wrap; gap: 8px; max-width: 42%;
+}
+#callout .item {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  min-width: 78px; min-height: 52px; padding: 18px 10px 6px 30px;
+}
+#callout img { max-width: 132px; max-height: 84px; display: block; }
+#callout .qty { position: absolute; left: 4px; bottom: 6px; font-size: 18px; font-weight: 900; color: var(--text); font-variant-numeric: tabular-nums; }
+#callout .pname { position: absolute; right: 8px; top: 4px; font-size: var(--fs-xs); font-weight: 800; color: var(--muted); }
+
+/*
+ * Выноска у модели без картинки детали: количество крупно, название мелко и
+ * вторым планом. Название английское и приходит из библиотеки LDraw, читать
+ * его ребёнок не обязан — число важнее, и его же произносит кнопка «вслух».
+ */
+#callout .item.text {
+  flex-direction: column; align-items: flex-start; justify-content: center;
+  padding: 8px 12px; min-width: 96px;
+}
+#callout .item.text .qty { position: static; font-size: var(--fs-xl); line-height: 1.1; }
+#callout .item.text .pname { position: static; font-size: var(--fs-xs); max-width: 160px; }
+
+/*
+ * Выноска у живой модели: карточка на каждую деталь — картинка детали из
+ * самой модели, крупное «2×» и детское название под ней. Так, как показывает
+ * деталь учитель: «возьми вот такую, две штуки».
+ */
+#callout .item.part {
+  flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px;
+  width: 132px; min-width: 0; padding: 6px 8px 8px;
+  border-radius: 16px; background: color-mix(in srgb, var(--text) 5%, transparent);
+}
+#callout .item.part img { width: 96px; height: 96px; max-width: none; max-height: none; object-fit: contain; }
+#callout .item.part .qty {
+  position: absolute; left: 8px; top: 6px; bottom: auto;
+  padding: 2px 8px; border-radius: var(--r-pill);
+  background: var(--act); color: var(--on-act); font-size: 18px; line-height: 1.2;
+}
+#callout .item.part .pname {
+  position: static; max-width: 100%; text-align: center;
+  font-size: 15px; font-weight: 900; line-height: 1.15; color: var(--text);
+}
+@media (max-width: 700px), (max-height: 560px) {
+  #callout .item.part { width: 104px; }
+  #callout .item.part img { width: 68px; height: 68px; }
+  #callout .item.part .pname { font-size: 13px; }
+}
+
+/*
+ * Кнопки вида в углу сцены — круги из общего набора (`.icon-btn.big`, 76px).
+ * Две зелёные — «врозь / вместе» и «другой ракурс» — так было в оригинальном
+ * приложении, и дети, у которых оно было, их узнают. Служебная («модель /
+ * картинки», `.alt`) серая: третий зелёный круг рядом с двумя настоящими
+ * размывал бы правило «зелёный — жми сюда», а серый читается как «настройка».
+ */
+#tools { position: absolute; right: 18px; bottom: 18px; display: flex; gap: 14px; z-index: 3; }
+/* Значок из самого урока — готовый зелёный диск; занимает весь круг кнопки. */
+.tool img { width: 100%; height: 100%; display: block; border-radius: 50%; pointer-events: none; }
+.tool svg { pointer-events: none; }
+/* Нажатое состояние: кнопка «утоплена» — ступеньки нет, вокруг мягкое кольцо. */
+.tool[aria-pressed="true"] {
+  transform: translateY(var(--lift-big));
+  box-shadow: 0 0 0 4px var(--act-soft-2);
+}
+.tool[hidden] { display: none; }
+
+/* Нижняя панель сборки: две огромные кнопки и полоса между ними. */
+.build-nav {
+  display: flex; align-items: center; gap: 16px;
+  padding: 12px 18px calc(12px + env(safe-area-inset-bottom));
+  border-top: var(--bw) solid var(--line);
+  background: var(--panel);
+  flex-shrink: 0;
+}
+/*
+ * По полосе можно перескочить на нужный шаг, а сама она 18px — палец в неё не
+ * попадёт. Невидимая накладка расширяет зону нажатия до 56px по вертикали;
+ * ширину полосы она не меняет, и расчёт «куда ткнули» в build.ts остаётся
+ * верным.
+ */
+.build-nav .bar { flex: 1; cursor: pointer; overflow: visible; }
+.build-nav .bar::after { content: ''; position: absolute; left: 0; right: 0; top: -19px; bottom: -19px; }
+
+/*
+ * «Дальше» всегда прижата к правому краю.
+ *
+ * В режиме модели кнопки «все шаги» нет — превьюшек у модели не существует, —
+ * и без этого правила «дальше» съезжала влево вслед за исчезнувшей соседкой.
+ * Одна и та же кнопка оказывалась в двух разных местах в двух режимах одного
+ * урока, а её место ребёнок запоминает пальцем, а не глазами.
+ *
+ * В широкой раскладке полосу растягивает `flex: 1`, и правило ничего не меняет;
+ * работает оно на узком экране, где полоса уехала на свою строку.
+ */
+.build-nav #next { margin-left: auto; }
+.build-count { font-size: var(--fs-lg); font-weight: 900; min-width: 96px; text-align: center; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.build-count small { display: block; font-size: var(--fs-xs); font-weight: 800; color: var(--muted); }
+
+/* Сетка всех шагов поверх сцены: плитки-карточки, текущая обведена зелёным. */
+#grid { position: absolute; inset: 0; background: var(--bg); overflow-y: auto; padding: 16px; z-index: 5; }
+.thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+.thumb {
+  --tile-line: var(--line);
+  padding: 0; overflow: hidden; position: relative;
+  border-radius: var(--r-card);
+  background: var(--stage);
+  border: var(--bw) solid var(--tile-line);
+  box-shadow: 0 5px 0 var(--tile-line);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, border-color 0.15s;
+}
+.thumb img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; display: block; }
+.thumb:active { transform: translateY(5px); box-shadow: none; }
+.thumb.active { --tile-line: var(--act); }
+.thumb .n {
+  position: absolute; left: 8px; top: 8px;
+  padding: 4px 10px; border-radius: var(--r-pill);
+  background: var(--panel); border: 2px solid var(--line); color: var(--text);
+  font-size: 14px; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums;
+}
+.thumb.active .n { background: var(--act); border-color: var(--act-deep); color: var(--on-act); }
+/* Точка на шагах, где надо взять новые детали. */
+.thumb .has-parts { position: absolute; right: 8px; top: 8px; width: 16px; height: 16px; border-radius: 50%; background: var(--act); border: 2px solid var(--panel); }
+
+/* ─── часть 3: программа ─────────────────────────────────────────────────── */
+
+.code { flex-direction: row; }
+.code-main { position: relative; flex: 1; min-width: 0; }
+#blockly { position: absolute; inset: 0; }
+/* Пуск и стоп — круги 76px из общего набора, поверх холста, в углу. */
+.code-run { position: absolute; right: 22px; bottom: 22px; display: flex; gap: 14px; z-index: 4; }
+
+/*
+ * Ящик с заданием. Открыт по умолчанию — прочитать задание надо, — но
+ * убирается вбок, когда ребёнок уже понял, что делать, и ему нужен холст.
+ */
+.code.tucked .code-side {
+  width: 0; padding-left: 0; padding-right: 0;
+  border-left-width: 0; opacity: 0; overflow: hidden;
+}
+.drawer-tab {
+  position: absolute; right: 12px; top: 50%; z-index: 4;
+  transform: translateY(-50%);
+}
+/* Нажатие «в бумагу» из общей темы сбрасывало бы центровку по вертикали. */
+.drawer-tab:active:not(:disabled) { transform: translateY(-50%) translateY(4px); box-shadow: none; }
+
+/* Панель — стопка карточек на фоне: задание, проверка, что происходит. */
+.code-side {
+  width: 400px; flex-shrink: 0;
+  border-left: var(--bw) solid var(--line);
+  background: var(--bg);
+  overflow-y: auto;
+  padding: 16px;
+  display: grid; gap: 14px; align-content: start;
+  transition: width 0.24s ease, opacity 0.16s ease, padding 0.24s ease;
+}
+.code-side > .card { padding: 16px; }
+.code-side h3 { margin: 0 0 10px; font-size: var(--fs-md); font-weight: 900; letter-spacing: -0.01em; }
+
+/* Задание: Бип говорит, что должно получиться. Нажал на него — прочитает вслух. */
+.mission-row { display: flex; gap: 12px; align-items: flex-start; }
+.mission-face {
+  width: 64px; height: 64px; flex-shrink: 0;
+  padding: 0; border: none; background: none; border-radius: 50%;
+  transition: transform 0.08s;
+}
+.mission-face:active { transform: scale(0.94); }
+.mission p { margin: 4px 0 0; font-size: 18px; font-weight: 800; line-height: 1.35; }
+.mission .btn { margin-top: 14px; width: 100%; white-space: normal; line-height: 1.25; }
+.mission .btn span, .mission-row p { min-width: 0; }
+
+/*
+ * Задание — картинкой. Робот урока, Бип и динамик в одной большой кнопке:
+ * нажал — Бип рассказал. Текста на карточке нет: ребёнок 4–7 лет не читает.
+ */
+.mission-row {
+  display: flex; align-items: center; gap: 10px; width: 100%;
+  padding: 6px; border: none; background: var(--panel-2); border-radius: var(--r-tile);
+  transition: transform 0.08s;
+}
+.mission-row:active { transform: scale(0.98); }
+.mission-bip { width: 64px; height: 64px; flex-shrink: 0; display: block; }
+.mission-bip svg { width: 100%; height: 100%; }
+/* Обложка нарисована с большими полями: увеличиваем, чтобы робот занял место. */
+.mission-row { overflow: hidden; }
+.mission-art { flex: 1; min-width: 0; height: 150px; object-fit: contain; transform: scale(1.9); transform-origin: 50% 55%; }
+.mission-speaker {
+  width: 52px; height: 52px; flex-shrink: 0; border-radius: 50%;
+  background: var(--act-soft); border: var(--bw) solid var(--act);
+  display: grid; place-items: center; color: var(--act-deep);
+}
+.mission-speaker svg { width: 28px; height: 28px; }
+.mission .peek { margin-top: 12px; width: 100%; }
+/* Дверь в школу кода — белая, второстепенная: зелёный в уроке значит «дальше». */
+.mission .school-link { margin-top: 10px; width: 100%; }
+.mission .school-link svg { color: var(--place-path); }
+
+/*
+ * Лесенка: всегда одна ступенька, нарисованная, а не написанная.
+ * Камешки — сколько шагов и где мы; ступенька — плитка блока (та же
+ * картинка и цвет, что в палитре) на схеме «куда»: серые призраки — блоки,
+ * которые уже стоят. Бип рядом говорит вслух и повторяет по нажатию.
+ */
+.guide { margin-top: 14px; display: grid; gap: 12px; }
+.stones { display: flex; gap: 8px; justify-content: center; align-items: center; min-height: 36px; }
+.stone {
+  width: 22px; height: 22px; border-radius: 50%; padding: 0;
+  border: var(--bw) solid var(--line-strong); background: var(--panel-2);
+  display: grid; place-items: center; color: var(--on-act);
+  transition: transform 0.15s, background 0.15s, border-color 0.15s;
+}
+.stone svg { width: 14px; height: 14px; }
+.stone.done { background: var(--act); border-color: var(--act-deep); }
+.stone.now { width: 34px; height: 34px; border-color: var(--act); background: var(--act-soft); animation: stone-breathe 1.6s ease-in-out infinite; }
+@keyframes stone-breathe { 50% { transform: scale(1.12); } }
+
+.step { display: flex; align-items: center; gap: 12px; }
+.step-face {
+  width: 76px; height: 76px; flex-shrink: 0; padding: 0;
+  border: none; background: none; border-radius: 50%; transition: transform 0.08s;
+}
+.step-face:active { transform: scale(0.94); }
+.step-face svg { width: 100%; height: 100%; }
+.step-what {
+  flex: 1; min-width: 0; min-height: 150px; padding: 14px;
+  border: var(--bw) solid var(--line); border-radius: var(--r-tile);
+  background: var(--panel-2); box-shadow: 0 var(--lift) 0 var(--line);
+  display: grid; place-items: center;
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+}
+.step-what:active { transform: translateY(var(--lift)); box-shadow: none; }
+.step.finished .step-what { border-color: var(--act); background: var(--act-soft); box-shadow: 0 var(--lift) 0 var(--act); }
+
+/*
+ * Схема «куда»: настоящие блоки. Тот, что уже стоит, — приглушённая плитка,
+ * новый — в цвете. Скобка (`.cbox`) — контейнер: его плитка сверху, корешок
+ * слева, ножка снизу, а внутри то, что кладём.
+ */
+.schema { display: grid; gap: 6px; justify-items: start; }
+.tile.ghost { opacity: 0.45; filter: saturate(0.4); }
+.tile.ghost b { font-size: var(--fs-md); }
+.cbox { display: grid; justify-items: start; }
+.cbox .cbody { display: block; margin-left: 16px; padding: 6px 0 6px 14px; border-left: 14px solid var(--line-strong); opacity: 1; }
+.cbox.ghosted .cbody { border-left-color: var(--line); }
+.cbox .cfoot { display: block; width: 90px; height: 16px; margin-left: 16px; border-radius: 0 8px 8px 8px; background: var(--line-strong); opacity: 0.6; }
+.cbox.ghosted .cfoot, .cbox .cbody { border-color: var(--line-strong); }
+.dots { display: block; width: 40px; height: 10px; border-radius: 5px; background: var(--line-strong); opacity: 0.6; }
+.tile {
+  --tile: var(--place-path);
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 64px; padding: 8px 14px 8px 10px; border-radius: 16px;
+  background: var(--tile); color: #fff;
+  font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.01em;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.18);
+}
+.tile img { width: 56px; height: 56px; display: block; }
+.tile.play { background: var(--act); padding: 12px 20px; }
+.tile.play svg { width: 40px; height: 40px; }
+
+/*
+ * Знакомство с кубиками (`player/intro.ts`): карточка поверх редактора.
+ * Сверху одно слово, посередине сценка с роботом урока, ниже кубик крупно,
+ * внизу Бип, точки и две круглые кнопки. Сценки — CSS-анимации по
+ * `data-scene`: робот идёт, встаёт перед ладонью, поёт.
+ */
+.intro {
+  position: absolute; inset: 0; z-index: 30;
+  display: grid; place-items: center; padding: 20px;
+  background: rgba(15, 37, 64, 0.45);
+}
+.intro-card {
+  width: min(560px, 100%); padding: 18px 22px 20px;
+  display: grid; gap: 14px;
+}
+.intro-top { display: flex; align-items: center; justify-content: space-between; }
+.intro-title { font-size: var(--fs-2xl); font-weight: 900; letter-spacing: -0.02em; }
+.intro-scene {
+  position: relative; height: 200px; overflow: hidden;
+  border-radius: var(--r-tile); background: var(--panel-2);
+  display: flex; align-items: center; justify-content: center; gap: 14px;
+}
+.intro-block { display: flex; justify-content: center; }
+.intro-block .tile { min-height: 72px; font-size: var(--fs-2xl); }
+.intro-block .tile img { width: 64px; height: 64px; }
+.intro-bottom { display: flex; align-items: center; gap: 12px; }
+.intro-bip { width: 76px; height: 76px; padding: 0; border: none; background: none; border-radius: 50%; flex-shrink: 0; }
+.intro-bip svg { width: 100%; height: 100%; }
+.intro-dots { flex: 1; display: flex; gap: 7px; justify-content: center; }
+.intro-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line-strong); }
+.intro-dots i.on { background: var(--act); transform: scale(1.3); }
+
+/* Сценки. Робот — обложка урока; она с полями, поэтому крупнее коробки. */
+.intro-scene .robot { width: 190px; height: 190px; object-fit: contain; transform: scale(1.6); transform-origin: 50% 60%; }
+.intro-scene .stack { display: grid; gap: 6px; justify-items: start; }
+.intro-scene .stack .tile { min-height: 52px; padding: 6px 12px 6px 8px; font-size: var(--fs-lg); }
+.intro-scene .stack .tile img { width: 40px; height: 40px; }
+.intro-scene .stack .tile { animation: pop-in 0.4s ease-out both; }
+.intro-scene .stack .tile:nth-child(2) { animation-delay: 0.5s; }
+.intro-scene .stack .tile:nth-child(3) { animation-delay: 1s; }
+.intro-scene .go-btn {
+  width: 76px; height: 76px; border-radius: 50%; flex-shrink: 0;
+  background: var(--act); color: var(--on-act); border: var(--bw) solid var(--act-deep);
+  display: grid; place-items: center; box-shadow: 0 var(--lift-big) 0 var(--act-deep);
+  animation: intro-pulse 1.4s ease-in-out infinite;
+}
+.intro-scene .go-btn svg { width: 36px; height: 36px; margin-left: 4px; }
+@keyframes intro-pulse { 50% { transform: scale(1.08); } }
+
+[data-scene="walk"] .robot { animation: intro-walk 2.4s ease-in-out infinite; }
+[data-scene="speed"] .robot { animation: intro-walk 0.9s ease-in-out infinite; }
+@keyframes intro-walk {
+  0% { transform: scale(1.6) translateX(-70px); }
+  50% { transform: scale(1.6) translateX(-70px) translateY(-6px); }
+  100% { transform: scale(1.6) translateX(70px); }
+}
+[data-scene="timer"] .robot { animation: intro-walk 3s linear infinite; }
+[data-scene="timer"].stopped .robot { animation-play-state: paused; }
+.intro-scene .count {
+  position: absolute; right: 18px; top: 14px;
+  width: 64px; height: 64px; border-radius: 50%;
+  background: var(--panel); border: var(--bw) solid var(--line-strong);
+  display: grid; place-items: center; font-size: var(--fs-3xl); font-weight: 900;
+}
+[data-scene="loop"] .loop-ring {
+  position: absolute; left: 22px; top: 50%; transform: translateY(-50%);
+  width: 64px; height: 64px; color: var(--place-game);
+  animation: intro-spin 2s linear infinite;
+}
+[data-scene="loop"] .loop-ring svg { width: 100%; height: 100%; }
+@keyframes intro-spin { to { transform: translateY(-50%) rotate(360deg); } }
+[data-scene="loop"] .robot { animation: intro-walk 2.4s ease-in-out infinite; }
+
+[data-scene="sensor"] .robot { animation: intro-approach 4s ease-in-out infinite; }
+@keyframes intro-approach {
+  0% { transform: scale(1.6) translateX(-90px); }
+  45%, 100% { transform: scale(1.6) translateX(0); }
+}
+.intro-scene .hand {
+  position: absolute; right: 26px; bottom: 6px; width: 74px; height: 92px;
+  animation: intro-hand 4s ease-in-out infinite;
+}
+@keyframes intro-hand {
+  0%, 30% { transform: translateX(120px); }
+  45%, 100% { transform: translateX(0); }
+}
+.intro-scene .bang {
+  position: absolute; right: 118px; top: 26px;
+  font-size: 44px; font-weight: 900; color: var(--danger); opacity: 0;
+  animation: intro-bang 4s ease-in-out infinite;
+}
+@keyframes intro-bang { 0%, 45% { opacity: 0; } 55%, 100% { opacity: 1; } }
+
+[data-scene="sound"] .robot { transform: scale(1.5) translateX(-40px); }
+.intro-scene .notes { position: absolute; left: 44%; top: 20px; display: flex; gap: 8px; color: var(--place-arena); }
+.intro-scene .notes svg { width: 26px; height: 34px; animation: intro-note 1.8s ease-in-out infinite; }
+.intro-scene .notes svg:nth-child(2) { animation-delay: 0.6s; }
+.intro-scene .notes svg:nth-child(3) { animation-delay: 1.2s; }
+@keyframes intro-note { 0% { transform: translateY(14px); opacity: 0; } 30%, 70% { opacity: 1; } 100% { transform: translateY(-16px); opacity: 0; } }
+.intro-scene .led-box { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); display: grid; gap: 8px; justify-items: center; }
+.intro-scene .led-box .tile { min-height: 44px; padding: 4px 10px 4px 6px; font-size: var(--fs-md); }
+.intro-scene .led-box .tile img { width: 32px; height: 32px; }
+.intro-scene .led {
+  display: grid; grid-template-columns: repeat(5, 12px); gap: 4px;
+  padding: 12px; border-radius: 14px; background: #1b2a44;
+}
+.intro-scene .led i { width: 12px; height: 12px; border-radius: 3px; background: #2a3d5e; }
+.intro-scene .led i.on { background: #ffd23f; box-shadow: 0 0 8px #ffd23f; }
+
+@media (max-width: 700px) {
+  .intro { padding: 10px; }
+  .intro-card { padding: 12px 14px 14px; gap: 10px; }
+  .intro-scene { height: 150px; }
+  .intro-scene .robot { width: 140px; height: 140px; }
+}
+
+/* Проверка: крупные строки с номером и большим кружком; нажал — Бип прочитал. */
+.check-item .num {
+  width: 30px; flex-shrink: 0; text-align: center;
+  font-size: var(--fs-lg); font-weight: 900; color: var(--muted);
+}
+.check-item.on .num { color: var(--act-deep); }
+.check-item .box { width: 44px; height: 44px; }
+.check-item .box svg { width: 24px; height: 24px; }
+.check-item .text { font-size: var(--fs-sm); }
+
+/* Служебный лог — не для ребёнка. Ошибки Бип говорит вслух. */
+.code-side .card.log { display: none; }
+
+/* Домашка: карточка общая с вкладкой «Домашка» — `homework.css`. */
+
+/*
+ * Хаб переехал в шапку, к голосу и теме.
+ *
+ * Он был чипом с подписью и стоял первым в панели задания, занимая её верх
+ * ради сообщения, которое нужно ровно один раз за урок. Теперь это такой же
+ * круг, как соседние: не подключён — зелёный, «жми сюда»; ищет — мигает; на
+ * связи — подсвечен мягким. Подпись осталась в подсказке, для взрослого.
+ */
+.hub-btn.wait { animation: pulse-dot 1s infinite; }
+@keyframes pulse-dot { 50% { opacity: 0.35; } }
+
+/*
+ * Домашка в шапке — рядом с хабом, на части «программируем». Пока задание
+ * ждёт, кнопка обведена цветом места «Домашка» и на ней точка: это «там есть
+ * что сделать», а не «жми сюда», поэтому не зелёный.
+ */
+.homework-btn { position: relative; }
+.homework-btn.waits { --btn-line: var(--place-home) !important; box-shadow: 0 4px 0 var(--place-home) !important; }
+.homework-btn.waits svg { color: var(--place-home); }
+.homework-btn .dot {
+  position: absolute; top: 6px; right: 6px; width: 12px; height: 12px; border-radius: 50%;
+  background: var(--place-home); border: 2px solid var(--panel);
+}
+
+/* Проверка на модели: толстые строки-кнопки с кружком, который зеленеет. */
+.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.checks li { margin: 0; }
+.check-item {
+  --btn-line: var(--line-strong);
+  display: flex; align-items: center; gap: 12px; width: 100%;
+  min-height: 60px; padding: 10px 14px;
+  border-radius: var(--r-btn);
+  border: var(--bw) solid var(--btn-line);
+  background: var(--panel);
+  box-shadow: 0 4px 0 var(--btn-line);
+  font-size: var(--fs-md); font-weight: 800; text-align: left; line-height: 1.3;
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, background 0.15s, border-color 0.15s;
+}
+.check-item:active { transform: translateY(4px); box-shadow: none; }
+.check-item .box {
+  width: 30px; height: 30px; border-radius: 50%; flex-shrink: 0;
+  border: var(--bw) solid var(--line-strong); background: var(--panel-2);
+  display: grid; place-items: center; color: transparent;
+  transition: background 0.15s, border-color 0.15s;
+}
+.check-item .box svg { width: 18px; height: 18px; }
+.check-item.on { --btn-line: var(--act); background: var(--act-soft); color: var(--act-deep); }
+.check-item.on .box { background: var(--act); border-color: var(--act-deep); color: var(--on-act); }
+
+.code-log {
+  font-size: var(--fs-sm); font-weight: 700; line-height: 1.45; color: var(--muted);
+  max-height: 120px; overflow-y: auto; white-space: pre-wrap;
+}
+.code-log .err { color: var(--danger); }
+
+/*
+ * Стоймя: холст сверху, задание снизу. Раскладка сеткой, а не флексом,
+ * — у флекса нижняя панель считает свою высоту по содержимому, и на длинном
+ * списке проверок между панелями оставался незакрашенный кусок экрана.
+ * Доли фиксированные: ребёнку важно, чтобы холст не прыгал по высоте от того,
+ * сколько пунктов в проверке.
+ *
+ * Условие про ориентацию тут не для красоты. Раньше правило звучало как
+ * «уже 860px», и айфон лёжа (852px) попадал в него вместе с планшетом
+ * стоймя: холст с блоками складывался в столбик на экране высотой 393px и
+ * получал полосу в полтора блока. Столбик уместен, когда мало ширины,
+ * а не когда мало высоты, — а это разные вещи, и различает их поворот.
+ */
+@media (orientation: portrait) and (max-width: 900px) {
+  .code { display: grid; grid-template-rows: minmax(0, 1fr) minmax(0, 44%); }
+  .code.tucked { grid-template-rows: minmax(0, 1fr) 0; }
+  .code.tucked .code-side { border-top-width: 0; padding-top: 0; padding-bottom: 0; }
+  .code-main { min-height: 0; }
+  .code-side {
+    width: auto; min-height: 0;
+    border-left: none; border-top: var(--bw) solid var(--line);
+  }
+}
+
+/* ─── телефон ────────────────────────────────────────────────────────────────
+ *
+ * Телефон отличается от планшета не «маленькой шириной», а тем, что одной
+ * стороны у него мало, а другой много, и какой именно — решает поворот.
+ * Поэтому дальше два правила по ориентации, а не одно по ширине.
+ */
+
+/*
+ * Телефон стоймя. В строку шапка не помещается физически: кнопка, три части
+ * пути и ещё три кнопки — это больше 500px при экране в 393. Раньше лишнее
+ * просто уезжало за край (кнопка «?» пропадала целиком), а круглые кнопки
+ * плющились в овалы. Разносим на две строки: сверху выход и служебные кнопки,
+ * снизу путь урока во всю ширину — заодно части становятся крупнее, а не мельче.
+ */
+@media (orientation: portrait) and (max-width: 700px) {
+  .topbar { flex-wrap: wrap; row-gap: 10px; }
+  .rail { order: 1; flex-basis: 100%; }
+  /* Три части делят ширину поровну: попасть пальцем становится проще, чем
+     было в одну строку, хотя места на экране стало меньше. */
+  .rail-step { flex: 1; min-width: 0; justify-content: center; padding: 0 8px; }
+  .rail-link { flex-shrink: 0; }
+
+  /* Палитра блоков тут лежит лентой сверху (см. `player/code.ts`), поэтому
+     холсту достаётся вся ширина и отдавать ему больше половины высоты уже
+     осмысленно: программа — это столбик блоков, ему нужна высота. */
+  .code { grid-template-rows: minmax(0, 1fr) minmax(0, 40%); }
+  .code-run { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); gap: 10px; }
+  .code-side { padding: 12px; gap: 10px; padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+  .code-side > .card { padding: 12px 14px; }
+  .mission p { font-size: var(--fs-md); }
+  .mission-face { width: 56px; height: 56px; float: left; margin: 0 8px 4px 0; }
+  .mission-row { display: block; }
+  .mission-row::after { content: ""; display: block; clear: both; }
+  .code-log { max-height: 84px; }
+
+  /*
+   * Шесть управляющих элементов в одну строку на 393px не помещаются: полоса
+   * шагов схлопывалась в ноль, а «дальше» вылезала за край. Полоса уходит на
+   * свою строку — заодно по ней становится легче попасть пальцем, а она ещё и
+   * перескакивает на нужный шаг.
+   */
+  .build-nav { flex-wrap: wrap; gap: 8px; padding-left: 12px; padding-right: 12px; }
+  .build-nav .bar { order: -1; flex-basis: 100%; }
+  .build-count { min-width: 56px; font-size: var(--fs-md); }
+  .watch { padding: 14px; gap: 14px; }
+
+  /* Стоймя высоты много, а ширины мало: заглушке даём 4:3, чтобы обложка,
+     кнопка и название встали столбиком и не наезжали друг на друга. */
+  .player { aspect-ratio: 4 / 3; }
+  .mock { padding: 16px; gap: 8px; }
+  .mock .big-art { width: 96px; height: 96px; }
+  .mock h3 { font-size: var(--fs-xl); }
+  .mock p { font-size: var(--fs-sm); }
+  .player-play { width: 84px; height: 84px; }
+  .player-play svg { width: 38px; height: 38px; }
+}
+
+/*
+ * Телефон лёжа. Высоты 393px хватает ровно на одно: холст во весь экран,
+ * задание рядом справа. Всё, что можно, ужимается по вертикали — шапка,
+ * отступы панели, — потому что каждый десяток пикселей высоты здесь виден.
+ */
+@media (orientation: landscape) and (max-height: 560px) {
+  .topbar {
+    gap: 8px;
+    min-height: 0;
+    padding-top: calc(6px + env(safe-area-inset-top));
+    padding-bottom: 6px;
+  }
+
+  .code-side {
+    width: clamp(240px, 32vw, 330px);
+    padding: 12px;
+    gap: 10px;
+  }
+  .code-side > .card { padding: 11px 12px; }
+  .code-side h3 { margin-bottom: 6px; }
+  .mission p { font-size: var(--fs-sm); }
+  .mission-face { width: 56px; height: 56px; float: left; margin: 0 8px 4px 0; }
+  .mission-row { display: block; }
+  .mission-row::after { content: ""; display: block; clear: both; }
+  .mission .btn { margin-top: 10px; padding: 10px 8px; gap: 6px; font-size: 14px; }
+  .check-item { padding: 8px 11px; font-size: var(--fs-sm); }
+  .code-log { max-height: 72px; }
+  .code-run { right: 14px; bottom: 14px; gap: 10px; }
+
+  /* Ролик по высоте, а не по ширине: лёжа ограничение — высота экрана. */
+  .watch { padding: 12px; gap: 12px; }
+  .player { width: min(900px, 100%, calc((100svh - 150px) * 16 / 9)); border-radius: var(--r-btn); }
+  .mock { padding: 14px; gap: 6px; }
+  .mock .big-art { width: 72px; height: 72px; }
+  .mock h3 { font-size: var(--fs-xl); }
+  .mock p { font-size: var(--fs-sm); }
+  .player-play { width: 76px; height: 76px; }
+  .player-play svg { width: 36px; height: 36px; }
+
+  .build-nav { padding-top: 8px; padding-bottom: 8px; gap: 12px; }
+  /* Кнопки вида — второстепенные, им хватает 64px; главные «дальше» и
+     «назад» внизу остаются полного размера. */
+  .tool.icon-btn.big { width: 64px; height: 64px; }
+  .tool.icon-btn.big svg { width: 30px; height: 30px; }
+}
+
+/* Телефон в любом повороте: панель узкая, содержимому нельзя её распирать. */
+@media (orientation: portrait) and (max-width: 700px),
+       (orientation: landscape) and (max-height: 560px) {
+  .code-side > * { min-width: 0; }
+}
+
+/*
+ * Вырез и «шторка» айфона лёжа съедают по краю экрана, и съедают именно то,
+ * что прижато к краю: палитру блоков слева и список проверок справа.
+ */
+@media (orientation: landscape) {
+  .code-main { margin-left: env(safe-area-inset-left); }
+  .code-side { padding-right: calc(16px + env(safe-area-inset-right)); }
+  .watch { padding-left: calc(22px + env(safe-area-inset-left)); padding-right: calc(22px + env(safe-area-inset-right)); }
+  .build-stage { margin-left: env(safe-area-inset-left); margin-right: env(safe-area-inset-right); }
+  .build-nav {
+    padding-left: calc(18px + env(safe-area-inset-left));
+    padding-right: calc(18px + env(safe-area-inset-right));
+  }
+}
+
+/* ─── общее ──────────────────────────────────────────────────────────────── */
+
+/*
+ * Под нативной оболочкой угол занят крестиком выхода (`LessonView.swift`).
+ *
+ * Кнопка «домой» не убирается совсем, а становится невидимой: её место в
+ * шапке — ровно то место, куда оболочка кладёт крестик. Отступом всей шапки
+ * этого было не добиться, стоймя он уводил вправо ещё и путь урока, который
+ * лежит второй строкой и ни с каким крестиком не пересекается.
+ */
+.in-app #back { visibility: hidden; }
+
+/*
+ * «Поверни телефон». Стоймя блочный редактор не работает, и честнее сказать
+ * это прямо, чем показать холст шириной в половину блока.
+ *
+ * Внутри приложения экран поворачивается сам, и просьба мелькает разве что на
+ * миг. В браузере повернуть его нечем — Safari на iOS не умеет
+ * `screen.orientation.lock`, — и просьба остаётся единственным способом.
+ */
+#turn-phone {
+  position: fixed; inset: 0; z-index: 60;
+  background: linear-gradient(180deg, var(--sky-1) 0%, var(--sky-2) 42%, var(--bg) 100%);
+  display: grid; place-content: center; justify-items: center; gap: 18px;
+  padding: 28px calc(28px + env(safe-area-inset-right)) 28px calc(28px + env(safe-area-inset-left));
+  text-align: center;
+}
+#turn-phone p { margin: 0; font-size: 22px; font-weight: 900; line-height: 1.3; max-width: 17ch; letter-spacing: -0.01em; }
+/* Пластилиновый Бип: он просит, а не система. */
+.turn-art { width: 150px; height: 150px; }
+/* Прямоугольник телефона, который сам ложится набок: это понятно и тому,
+   кто ещё не читает, а читающему подпись только подтвердит догадку. */
+.turn-phone-icon {
+  width: 56px; height: 96px;
+  border: 5px solid var(--act); border-radius: var(--r-btn);
+  background: var(--panel);
+  animation: turn-hint 2.6s ease-in-out infinite;
+}
+@keyframes turn-hint {
+  0%, 30% { transform: rotate(0deg); }
+  55%, 100% { transform: rotate(-90deg); }
+}
+/* Пока просьба на экране, редактор под ней не мельтешит. */
+.behind-turn { visibility: hidden; }
+
+/*
+ * Урок не открылся. Тёплая рамка — «пауза, не из-за тебя»: красный тут был
+ * бы обвинением. Техническая причина на экран не попадает (lesson-main.ts
+ * пишет её в консоль), ребёнку — Бип, две фразы и дорога назад на карту.
+ */
+#lesson-error {
+  margin: 28px auto; width: min(520px, calc(100% - 32px));
+  padding: 26px 22px 22px; text-align: center;
+  background: var(--panel);
+  border: var(--bw) solid var(--hold-line);
+  border-radius: var(--r-sheet);
+  box-shadow: 0 5px 0 var(--line), var(--shadow);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+#lesson-error[hidden] { display: none; }
+#lesson-error .error-face { width: 150px; height: 150px; }
+#lesson-error h2 { font-size: var(--fs-xl); }
+#lesson-error p { font-size: var(--fs-md); font-weight: 700; color: var(--muted); max-width: 30ch; }
+#lesson-error .btn { margin-top: 12px; width: 100%; }
+
+#btn-mode { flex-direction: column; gap: 0; }
+#btn-mode svg { width: 30px; height: 30px; }
+#btn-mode span { font-size: 14px; font-weight: 900; line-height: 16px; }
+
+.build-image-status { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; padding:24px; text-align:center; pointer-events:none; color:#243b64; }
+.build-image-status[hidden] { display:none; }
+.build-image-status button { pointer-events:auto; min-height:48px; }
+
+/*
+ * «Как встанет» живой моделью поверх картинки шага (`player/peek3d.ts`).
+ * Лист на всю сцену, в углу одна большая зелёная галочка — закрыть. Кнопки
+ * вида под ним не нужны: модель и есть «другой ракурс».
+ */
+.model-peek { position: absolute; inset: 0; z-index: 6; background: var(--stage); animation: fade-in 0.2s; }
+.model-peek-view { position: absolute; inset: 0; }
+.model-peek-view canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.model-peek-status {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  padding: 12px 18px; border-radius: var(--r-card);
+  background: var(--panel); border: var(--bw) solid var(--line);
+  font-weight: 800; color: var(--muted);
+}
+.model-peek-status[hidden] { display: none; }
+.model-peek-close { position: absolute; right: 18px; bottom: 18px; }
+
+/* Бип на сборке: слева внизу картинки — справа внизу стоят кнопки вида
+   (`#tools`), а слева сверху выноска с деталями. */
+.build-stage .assist-fab { left: 18px; right: auto; bottom: 18px; }
+.build-stage .assist-panel { left: 18px; right: auto; bottom: 112px; max-height: calc(100% - 128px); }
+@media (max-width: 700px), (max-height: 560px) {
+  .build-stage .assist-fab { left: 12px; right: auto; bottom: 12px; }
+  .build-stage .assist-panel { left: 12px; right: auto; bottom: 88px; max-height: calc(100% - 100px); }
+}
+
+/* Бип урока — на частях без своего помощника (ролик, слайды, история Димы,
+   программа пилота). Справа сверху: снизу у слайдов и истории стрелки, а
+   углом выше сцена обычно пустая. Панель раскрывается вниз под лицом. */
+#stage-host > .assist-fab { top: 14px; right: 14px; bottom: auto; }
+#stage-host > .assist-panel { top: 108px; right: 14px; bottom: auto; max-height: calc(100% - 124px); }
+@media (max-width: 700px), (max-height: 560px) {
+  #stage-host > .assist-fab { top: 8px; right: 8px; width: 64px; height: 64px; padding: 6px; }
+  #stage-host > .assist-panel { top: 82px; right: 8px; max-height: calc(100% - 92px); width: min(440px, calc(100% - 16px)); }
+}
+
+/* «Оживим Диму!»: справа сверху стоит Бип урока (`#stage-host > .assist-fab`),
+   и плашка «WeDo 2.0» пряталась у него под лицом. Шапке — место под Бипа. */
+#stage-host .dima-control-head { padding-right: 96px; min-height: 76px; }
+@media (max-width: 700px), (max-height: 560px) {
+  #stage-host .dima-control-head { padding-right: 72px; min-height: 64px; }
+}

@@ -1,0 +1,1370 @@
+[
+  {
+    "sourcePage": 1,
+    "source": "wedo_pterobot_01.jpg",
+    "image": "wedo_pterobot_01.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "92c2adb1d59c7b3399cbd1d27811e046b294c8d6344d9f58748f33fd2d224e1e"
+  },
+  {
+    "sourcePage": 2,
+    "source": "wedo_pterobot_02.jpg",
+    "image": "wedo_pterobot_02.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "429440517c85b902bda79ce022070a557a624991d2479d87f911e2d9f23567ab"
+  },
+  {
+    "sourcePage": 3,
+    "source": "wedo_pterobot_03.jpg",
+    "image": "wedo_pterobot_03.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "0f59b8fdc766d7f29b37c8826785e9386f6fb8436c3c4b33a85f693426fea88b"
+  },
+  {
+    "sourcePage": 4,
+    "source": "wedo_pterobot_04.jpg",
+    "image": "wedo_pterobot_04.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "9696afbca5d11562584b94fa92090ea0694975b71e23db7161ceac9a127d954b"
+  },
+  {
+    "sourcePage": 5,
+    "source": "wedo_pterobot_05.jpg",
+    "image": "wedo_pterobot_05.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "7d2914c77bc692693d7d92b2ba6bb637b5da5e7e09fb5dd0ac87838fcfb2d647"
+  },
+  {
+    "sourcePage": 6,
+    "source": "wedo_pterobot_06.jpg",
+    "image": "wedo_pterobot_06.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4b6f866bb31107abf01d0ff3d4efa558a6b3c184600dca08f7263a29f79b0f81"
+  },
+  {
+    "sourcePage": 7,
+    "source": "wedo_pterobot_07.jpg",
+    "image": "wedo_pterobot_07.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "688ba4ad29af9c349810c57b19ced507cd9ac15433e45507382c4e36efa732c4"
+  },
+  {
+    "sourcePage": 8,
+    "source": "wedo_pterobot_08.jpg",
+    "image": "wedo_pterobot_08.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "6dba274f7a861757070026152b55297277fe3c9fae08eed8e479734b12878884"
+  },
+  {
+    "sourcePage": 9,
+    "source": "wedo_pterobot_09.jpg",
+    "image": "wedo_pterobot_09.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "9e6c4c05a9ab4c8cebfe53fb4738fb357fa0c0e8455e1e524b4e5109c2889d9f"
+  },
+  {
+    "sourcePage": 10,
+    "source": "wedo_pterobot_10.jpg",
+    "image": "wedo_pterobot_10.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 10,
+        "confidence": 97.016754,
+        "x": 26,
+        "y": 329,
+        "height": 48
+      }
+    ],
+    "sha256": "7ae3db722a7d9a4ad16e4ab2e4bb095b863d0cb37485929128f93f3e9d6e8463"
+  },
+  {
+    "sourcePage": 11,
+    "source": "wedo_pterobot_11.jpg",
+    "image": "wedo_pterobot_11.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 11,
+        "confidence": 96.461235,
+        "x": 26,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "828b40444688117687b1c2e1c33931701f0e0ad76e33dec1fc9933926047afbe"
+  },
+  {
+    "sourcePage": 12,
+    "source": "wedo_pterobot_12.jpg",
+    "image": "wedo_pterobot_12.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "144428df6a2ff4138898e75de1765562c56d270593ed8a4610e2dc37ffbcb5a4"
+  },
+  {
+    "sourcePage": 13,
+    "source": "wedo_pterobot_13.jpg",
+    "image": "wedo_pterobot_13.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 13,
+        "confidence": 96.921089,
+        "x": 26,
+        "y": 297,
+        "height": 48
+      }
+    ],
+    "sha256": "7acac6037cd2997fd8aa37e302251d4ad3d1bcda4069dfbeb36b8892f3a2cfbc"
+  },
+  {
+    "sourcePage": 14,
+    "source": "wedo_pterobot_14.jpg",
+    "image": "wedo_pterobot_14.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "34d8c4f792d10ba9eb7545a0f7bc032eb571adee49652c2a8d5873eac93ab17b"
+  },
+  {
+    "sourcePage": 15,
+    "source": "wedo_pterobot_15.jpg",
+    "image": "wedo_pterobot_15.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 15,
+        "confidence": 95.481979,
+        "x": 26,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "2da1555f831aca3a07fe87be78a6d24d3dbcc2fc39b5b4f925790a8d6f175e9b"
+  },
+  {
+    "sourcePage": 16,
+    "source": "wedo_pterobot_16.jpg",
+    "image": "wedo_pterobot_16.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 16,
+        "confidence": 97.007111,
+        "x": 26,
+        "y": 324,
+        "height": 48
+      }
+    ],
+    "sha256": "f51f55150f597454e7065b4d840e8ef948db711a1b6bfc95ec65af1fbcdded30"
+  },
+  {
+    "sourcePage": 17,
+    "source": "wedo_pterobot_17.jpg",
+    "image": "wedo_pterobot_17.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 17,
+        "confidence": 95.681419,
+        "x": 26,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "f8cad37055f2bddc0a87f09e52b7ea5cbea32d26ea3afd800a43cad3f6a7a4da"
+  },
+  {
+    "sourcePage": 18,
+    "source": "wedo_pterobot_18.jpg",
+    "image": "wedo_pterobot_18.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 18,
+        "confidence": 96.083046,
+        "x": 26,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "4b0da70ac95c59ee5cfffdf26b328a6839f5abc5681b675a05486c19d75daa48"
+  },
+  {
+    "sourcePage": 19,
+    "source": "wedo_pterobot_19.jpg",
+    "image": "wedo_pterobot_19.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 19,
+        "confidence": 97.01165,
+        "x": 26,
+        "y": 329,
+        "height": 49
+      }
+    ],
+    "sha256": "20b49f512a3bcd925855e971a9bf1a4daeccbddc26edd9a12a09edc7b9fb7b4e"
+  },
+  {
+    "sourcePage": 20,
+    "source": "wedo_pterobot_20.jpg",
+    "image": "wedo_pterobot_20.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 20,
+        "confidence": 96.891243,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "fa6ee0934c7f2ad51b81114aea0c4ad6583071ca7e21759088934afa2d0c7bba"
+  },
+  {
+    "sourcePage": 21,
+    "source": "wedo_pterobot_21.jpg",
+    "image": "wedo_pterobot_21.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "77fb123095b02cec88a488383cd5438254b713e765fdd7c8b8d67c4fda9fc5ee"
+  },
+  {
+    "sourcePage": 22,
+    "source": "wedo_pterobot_22.jpg",
+    "image": "wedo_pterobot_22.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 22,
+        "confidence": 96.754883,
+        "x": 21,
+        "y": 307,
+        "height": 48
+      }
+    ],
+    "sha256": "07e0aee617210c323e013bee3bceef64cfa5a5a9ff2164eadcdac68a50733b69"
+  },
+  {
+    "sourcePage": 23,
+    "source": "wedo_pterobot_23.jpg",
+    "image": "wedo_pterobot_23.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 23,
+        "confidence": 96.597672,
+        "x": 21,
+        "y": 430,
+        "height": 48
+      }
+    ],
+    "sha256": "962c28eec890567e71d37f0662fa608e2a92227f555646ecef429cc8ae3c4400"
+  },
+  {
+    "sourcePage": 24,
+    "source": "wedo_pterobot_24.jpg",
+    "image": "wedo_pterobot_24.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 24,
+        "confidence": 96.619049,
+        "x": 22,
+        "y": 338,
+        "height": 47
+      }
+    ],
+    "sha256": "9430c7d680557f30836aa807cf6bd48d6bed694338acf760242e10cefa3004a2"
+  },
+  {
+    "sourcePage": 25,
+    "source": "wedo_pterobot_25.jpg",
+    "image": "wedo_pterobot_25.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 25,
+        "confidence": 96.978905,
+        "x": 21,
+        "y": 447,
+        "height": 49
+      }
+    ],
+    "sha256": "28bc4a9729a4bf7ba41b154f5ed35e3611fb64c72d1d844eee672776e38f4d79"
+  },
+  {
+    "sourcePage": 26,
+    "source": "wedo_pterobot_26.jpg",
+    "image": "wedo_pterobot_26.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 26,
+        "confidence": 96.51268,
+        "x": 22,
+        "y": 330,
+        "height": 48
+      }
+    ],
+    "sha256": "9a1e7042cb32a92797dce3044b9c1c5bc8884b86cf190d341135b6f6c7d2da92"
+  },
+  {
+    "sourcePage": 27,
+    "source": "wedo_pterobot_27.jpg",
+    "image": "wedo_pterobot_27.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 27,
+        "confidence": 96.363098,
+        "x": 22,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "aa2dbd2f210218ab6fd01aa158c4508ad30f913cdb39f6e4a5245826cda38eb2"
+  },
+  {
+    "sourcePage": 28,
+    "source": "wedo_pterobot_28.jpg",
+    "image": "wedo_pterobot_28.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 28,
+        "confidence": 96.61573,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "53c9eb368a3d82c5e181aa92c3a03740411eb7f3fe5e78cfbbc90467053392f8"
+  },
+  {
+    "sourcePage": 29,
+    "source": "wedo_pterobot_29.jpg",
+    "image": "wedo_pterobot_29.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 29,
+        "confidence": 96.989655,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "9caef9b34329d6e01954a410a6fad029947028e77f2d98570bdc099cfb499665"
+  },
+  {
+    "sourcePage": 30,
+    "source": "wedo_pterobot_30.jpg",
+    "image": "wedo_pterobot_30.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "9a40602cfdf0ea3084f49ef097af095c431a836fb9e03eb8d2630702066b3777"
+  },
+  {
+    "sourcePage": 31,
+    "source": "wedo_pterobot_31.jpg",
+    "image": "wedo_pterobot_31.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 31,
+        "confidence": 93.920631,
+        "x": 21,
+        "y": 464,
+        "height": 48
+      }
+    ],
+    "sha256": "8eef8adb88bc74e7d14794b838aa944aae2fd35430a80fe8c9623c05fd59d140"
+  },
+  {
+    "sourcePage": 32,
+    "source": "wedo_pterobot_32.jpg",
+    "image": "wedo_pterobot_32.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 32,
+        "confidence": 96.649071,
+        "x": 21,
+        "y": 391,
+        "height": 48
+      }
+    ],
+    "sha256": "01d608647a9fd2e269d87d342e057afe3e6b4cf9bdaff09b1a645cf48629ba65"
+  },
+  {
+    "sourcePage": 33,
+    "source": "wedo_pterobot_33.jpg",
+    "image": "wedo_pterobot_33.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 33,
+        "confidence": 96.850822,
+        "x": 21,
+        "y": 323,
+        "height": 49
+      }
+    ],
+    "sha256": "062b7d865e290767541cbc9280835b689470fc1d69967b24192b3df99fcbdf7c"
+  },
+  {
+    "sourcePage": 34,
+    "source": "wedo_pterobot_34.jpg",
+    "image": "wedo_pterobot_34.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 34,
+        "confidence": 96.268806,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "fe9da4019785d2869062ef7de38098eee5cafa8971a3fc1ac16618bb6a8c92f9"
+  },
+  {
+    "sourcePage": 35,
+    "source": "wedo_pterobot_35.jpg",
+    "image": "wedo_pterobot_35.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 35,
+        "confidence": 96.948425,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "c0b082f0be6ebb6ac1e9a393db9d997f1107369cf07f6914d4fb1625d48af79c"
+  },
+  {
+    "sourcePage": 36,
+    "source": "wedo_pterobot_36.jpg",
+    "image": "wedo_pterobot_36.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 36,
+        "confidence": 96.843643,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "8e4a9c049dae7ec1c0803a67f08437ce538cb9ddee81d80229c3d9049a8f02a7"
+  },
+  {
+    "sourcePage": 37,
+    "source": "wedo_pterobot_37.jpg",
+    "image": "wedo_pterobot_37.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "dc7657f18cf4ea264071d88c1e59f40f6770d8089df698a02cb76880b6103f02"
+  },
+  {
+    "sourcePage": 38,
+    "source": "wedo_pterobot_38.jpg",
+    "image": "wedo_pterobot_38.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 38,
+        "confidence": 96.939484,
+        "x": 21,
+        "y": 462,
+        "height": 48
+      }
+    ],
+    "sha256": "1b1eb4c25ac43961986c63a1bce6824e3512f3774f990f666e1c787d2edf7542"
+  },
+  {
+    "sourcePage": 39,
+    "source": "wedo_pterobot_39.jpg",
+    "image": "wedo_pterobot_39.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 39,
+        "confidence": 96.898697,
+        "x": 21,
+        "y": 394,
+        "height": 48
+      }
+    ],
+    "sha256": "7e257b1d9c9c19578e33368be319fb9bb8cf3be185a357760f79c96f3d673f89"
+  },
+  {
+    "sourcePage": 40,
+    "source": "wedo_pterobot_40.jpg",
+    "image": "wedo_pterobot_40.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 40,
+        "confidence": 95.923294,
+        "x": 21,
+        "y": 322,
+        "height": 48
+      }
+    ],
+    "sha256": "231ffa936f07417f9a82c150650525d2670bbc48439de82507fd9b77a05476cd"
+  },
+  {
+    "sourcePage": 41,
+    "source": "wedo_pterobot_41.jpg",
+    "image": "wedo_pterobot_41.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 41,
+        "confidence": 96.709145,
+        "x": 21,
+        "y": 161,
+        "height": 45
+      }
+    ],
+    "sha256": "4d227639e14eaa8b4e4afccd611cd02e692fce8a7597d7ee27a71639c3bfe549"
+  },
+  {
+    "sourcePage": 42,
+    "source": "wedo_pterobot_42.jpg",
+    "image": "wedo_pterobot_42.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 42,
+        "confidence": 96.488747,
+        "x": 21,
+        "y": 160,
+        "height": 46
+      }
+    ],
+    "sha256": "fd374f45a40bd8cf206822de3a8daeaa649094df7ae05775e8c8edf433f89867"
+  },
+  {
+    "sourcePage": 43,
+    "source": "wedo_pterobot_43.jpg",
+    "image": "wedo_pterobot_43.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 43,
+        "confidence": 96.958504,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "f1b404e1f65157657f36959b61fc19d98e7efcf83359f95b3bd925df1c39e6bc"
+  },
+  {
+    "sourcePage": 44,
+    "source": "wedo_pterobot_44.jpg",
+    "image": "wedo_pterobot_44.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "b92a43437d991e887c71dde7d8191a71619f3936c693b3b32b94e16ff8679600"
+  },
+  {
+    "sourcePage": 45,
+    "source": "wedo_pterobot_45.jpg",
+    "image": "wedo_pterobot_45.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "2e89fd5c3914c2a68ed1ac7a367616e28927dbb37b032a22d24a4850b70edbc3"
+  },
+  {
+    "sourcePage": 46,
+    "source": "wedo_pterobot_46.jpg",
+    "image": "wedo_pterobot_46.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 46,
+        "confidence": 96.944008,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "84633ad184408a4deadb46164798aa487551cee24896878c6a244ec97cd8421a"
+  },
+  {
+    "sourcePage": 47,
+    "source": "wedo_pterobot_47.jpg",
+    "image": "wedo_pterobot_47.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "ec165cebb1ee4c2745deefb4a7be15948cd908ad8df87735e4a8943ebf09d778"
+  },
+  {
+    "sourcePage": 48,
+    "source": "wedo_pterobot_48.jpg",
+    "image": "wedo_pterobot_48.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 48,
+        "confidence": 95.769958,
+        "x": 21,
+        "y": 279,
+        "height": 48
+      }
+    ],
+    "sha256": "a48d2f8f96059a66c0fd48377ba0c0181245e5db628e618e382928c3dfec6dae"
+  },
+  {
+    "sourcePage": 49,
+    "source": "wedo_pterobot_49.jpg",
+    "image": "wedo_pterobot_49.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 49,
+        "confidence": 96.902435,
+        "x": 21,
+        "y": 291,
+        "height": 48
+      }
+    ],
+    "sha256": "ccf853b569723256c1df2ef7c8be5358db584ae3c7afc25f99d2b6e25a4c782c"
+  },
+  {
+    "sourcePage": 50,
+    "source": "wedo_pterobot_50.jpg",
+    "image": "wedo_pterobot_50.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 50,
+        "confidence": 96.817299,
+        "x": 21,
+        "y": 313,
+        "height": 48
+      }
+    ],
+    "sha256": "de31eac670da7b9425608370f520703695c8c8291325deb247feffa85ac00b97"
+  },
+  {
+    "sourcePage": 51,
+    "source": "wedo_pterobot_51.jpg",
+    "image": "wedo_pterobot_51.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 51,
+        "confidence": 96.119278,
+        "x": 21,
+        "y": 331,
+        "height": 47
+      }
+    ],
+    "sha256": "4ae20e1f2a7a1b5bdafea6210b56cda81706cae0123b09cb1bb2579e82aff8bb"
+  },
+  {
+    "sourcePage": 52,
+    "source": "wedo_pterobot_52.jpg",
+    "image": "wedo_pterobot_52.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 52,
+        "confidence": 96.749077,
+        "x": 21,
+        "y": 275,
+        "height": 48
+      }
+    ],
+    "sha256": "ed8215f843757735e8bfc3baa418cce1559c6c670de94c1379a6bc022d022ab5"
+  },
+  {
+    "sourcePage": 53,
+    "source": "wedo_pterobot_53.jpg",
+    "image": "wedo_pterobot_53.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 53,
+        "confidence": 96.627632,
+        "x": 21,
+        "y": 308,
+        "height": 48
+      }
+    ],
+    "sha256": "ef14aad5dc30eb7b83fab6e603afec4738a9ce586125996eb501a7fc02bc8a71"
+  },
+  {
+    "sourcePage": 54,
+    "source": "wedo_pterobot_54.jpg",
+    "image": "wedo_pterobot_54.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 54,
+        "confidence": 96.081635,
+        "x": 21,
+        "y": 314,
+        "height": 47
+      }
+    ],
+    "sha256": "406b3c1c6ae4aae604861f987d965e41f6530abc3b4ad49cf28fae9e96536fb1"
+  },
+  {
+    "sourcePage": 55,
+    "source": "wedo_pterobot_55.jpg",
+    "image": "wedo_pterobot_55.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 55,
+        "confidence": 96.027054,
+        "x": 21,
+        "y": 287,
+        "height": 47
+      }
+    ],
+    "sha256": "97159ca3d2fa43bbc20fb380134d67565757ee35171effcef5b269e383e391d6"
+  },
+  {
+    "sourcePage": 56,
+    "source": "wedo_pterobot_56.jpg",
+    "image": "wedo_pterobot_56.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 56,
+        "confidence": 96.792557,
+        "x": 21,
+        "y": 275,
+        "height": 48
+      }
+    ],
+    "sha256": "307715435a7e38945f8bf04b29f7be80039196d9378093d1e3b48f467fc237e9"
+  },
+  {
+    "sourcePage": 57,
+    "source": "wedo_pterobot_57.jpg",
+    "image": "wedo_pterobot_57.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 57,
+        "confidence": 94.94062,
+        "x": 21,
+        "y": 161,
+        "height": 46
+      }
+    ],
+    "sha256": "19e4180a94190a08e65f32d48f57a7f6ac05f700139763bd30d3385e6cc45f93"
+  },
+  {
+    "sourcePage": 58,
+    "source": "wedo_pterobot_58.jpg",
+    "image": "wedo_pterobot_58.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 58,
+        "confidence": 96.650696,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "69da4526279e1c06cc6955b9427dcce6c6dc1dd93d2a5000e3aaf5183f5111ac"
+  },
+  {
+    "sourcePage": 59,
+    "source": "wedo_pterobot_59.jpg",
+    "image": "wedo_pterobot_59.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 59,
+        "confidence": 96.661942,
+        "x": 21,
+        "y": 331,
+        "height": 48
+      }
+    ],
+    "sha256": "9445b001e3f1ffcf28b929180ced815a3edc9a88676062c19fe9b1cfeba17999"
+  },
+  {
+    "sourcePage": 60,
+    "source": "wedo_pterobot_60.jpg",
+    "image": "wedo_pterobot_60.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 60,
+        "confidence": 96.461472,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "e059e8416fd8a8aeed88045791f60c498c94b33a1750f23a42b103c46f31ecc2"
+  },
+  {
+    "sourcePage": 61,
+    "source": "wedo_pterobot_61.jpg",
+    "image": "wedo_pterobot_61.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 61,
+        "confidence": 95.983452,
+        "x": 22,
+        "y": 269,
+        "height": 48
+      }
+    ],
+    "sha256": "781387444f74cafc25e09c10bbbbdb6240bd6be256d8e17b807fb1029748f43f"
+  },
+  {
+    "sourcePage": 62,
+    "source": "wedo_pterobot_62.jpg",
+    "image": "wedo_pterobot_62.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 62,
+        "confidence": 96.230797,
+        "x": 22,
+        "y": 364,
+        "height": 48
+      }
+    ],
+    "sha256": "f6629d2e21d401578dd7c136025960196665d922b636dc1ceb0e20637fbc825f"
+  },
+  {
+    "sourcePage": 63,
+    "source": "wedo_pterobot_63.jpg",
+    "image": "wedo_pterobot_63.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "177eae4fb83a44c42d3539c5c68571506783e4c0b6f9121465b86e6fea1af804"
+  },
+  {
+    "sourcePage": 64,
+    "source": "wedo_pterobot_64.jpg",
+    "image": "wedo_pterobot_64.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 64,
+        "confidence": 96.927193,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "78aeb5537afa0b64e7745df75dc156a2819d742a4783a89143ab59a8c61fba32"
+  },
+  {
+    "sourcePage": 65,
+    "source": "wedo_pterobot_65.jpg",
+    "image": "wedo_pterobot_65.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "44993facf37af8ad00b3bbdda57df48409a63af96cb848fa092aba49703b1df5"
+  },
+  {
+    "sourcePage": 66,
+    "source": "wedo_pterobot_66.jpg",
+    "image": "wedo_pterobot_66.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 66,
+        "confidence": 96.948792,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "e06ecf39e71dd3a77dd14959f07b65ce978d9e78c00d0bec9413673614a86e4c"
+  },
+  {
+    "sourcePage": 67,
+    "source": "wedo_pterobot_67.jpg",
+    "image": "wedo_pterobot_67.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "484de9f89ca94f5431005dbbf056bb5330167d3cbe7dce6b0947bf41deb7d212"
+  },
+  {
+    "sourcePage": 68,
+    "source": "wedo_pterobot_68.jpg",
+    "image": "wedo_pterobot_68.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "7b6090bd81c7237209791740e3116d471c23f03067d72a6b1611810d4fa0b006"
+  },
+  {
+    "sourcePage": 69,
+    "source": "wedo_pterobot_69.jpg",
+    "image": "wedo_pterobot_69.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "4bebcb6e4a0a3d2ba0c59f3b767aff29fef2bfd1aa966a229e04f50d6560e168"
+  },
+  {
+    "sourcePage": 70,
+    "source": "wedo_pterobot_70.jpg",
+    "image": "wedo_pterobot_70.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 69,
+        "confidence": 96.945503,
+        "x": 22,
+        "y": 297,
+        "height": 48
+      }
+    ],
+    "sha256": "be28dc2e6fa10c58dc3a18efeae9e3dfb0eadf5ab8a9324936fb805af4305679"
+  },
+  {
+    "sourcePage": 71,
+    "source": "wedo_pterobot_71.jpg",
+    "image": "wedo_pterobot_71.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "3ae45eea26508e9584c76aee88840434bea463ef347c328f78de4f1919339b75"
+  },
+  {
+    "sourcePage": 72,
+    "source": "wedo_pterobot_72.jpg",
+    "image": "wedo_pterobot_72.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "378f990afd5fc8d8ba1ec06cc2a16b7802a285fb47a194a701c54fbc0a5d921c"
+  },
+  {
+    "sourcePage": 73,
+    "source": "wedo_pterobot_73.jpg",
+    "image": "wedo_pterobot_73.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 72,
+        "confidence": 96.183762,
+        "x": 21,
+        "y": 296,
+        "height": 47
+      }
+    ],
+    "sha256": "3a753b5c0daa09f19dd5157d679fa3227bc2a1b8ec53a66aa98c7662988fac38"
+  },
+  {
+    "sourcePage": 74,
+    "source": "wedo_pterobot_74.jpg",
+    "image": "wedo_pterobot_74.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "2820a3b04616ce3e62cca121114487382d6d6943762464060bd378191775553d"
+  },
+  {
+    "sourcePage": 75,
+    "source": "wedo_pterobot_75.jpg",
+    "image": "wedo_pterobot_75.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "415122e17f124609e6b9477992721d137bf65fe0c46cc8d5ae46cc82363107f5"
+  },
+  {
+    "sourcePage": 76,
+    "source": "wedo_pterobot_76.jpg",
+    "image": "wedo_pterobot_76.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 15,
+        "confidence": 78.551338,
+        "x": 21,
+        "y": 285,
+        "height": 47
+      }
+    ],
+    "sha256": "50d88f09974b2e47861d1c79106519f2c3e7f93995c210229bb864d31c2e6852"
+  },
+  {
+    "sourcePage": 77,
+    "source": "wedo_pterobot_77.jpg",
+    "image": "wedo_pterobot_77.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 76,
+        "confidence": 96.649269,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "96b7ceb5e683e38bcbd20fb25916891bd7d8c00d90affa53fe2b1be33ea740b6"
+  },
+  {
+    "sourcePage": 78,
+    "source": "wedo_pterobot_78.jpg",
+    "image": "wedo_pterobot_78.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "92ac102a162582938b747e6033f69ca83f67a4208a94185d365c632972d5cf09"
+  },
+  {
+    "sourcePage": 79,
+    "source": "wedo_pterobot_79.jpg",
+    "image": "wedo_pterobot_79.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "593df115fd47dc30e5e873efcd28a8feb6da1a8f9ad652270dba857200d9e9a6"
+  },
+  {
+    "sourcePage": 80,
+    "source": "wedo_pterobot_80.jpg",
+    "image": "wedo_pterobot_80.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f9f34ad161678fb7676243870c573b0f90a55e195751e09c01b8c7a01a64d9a9"
+  },
+  {
+    "sourcePage": 81,
+    "source": "wedo_pterobot_81.jpg",
+    "image": "wedo_pterobot_81.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "f35ebb61d88d4bd53a1d7354980de24b117d730b9326c46beedf486162a31f14"
+  },
+  {
+    "sourcePage": 82,
+    "source": "wedo_pterobot_82.jpg",
+    "image": "wedo_pterobot_82.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 81,
+        "confidence": 96.207909,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "8a5c091a57faa672060ed0f37f1c28692aa56d15529ae86f09b682399b2b9a24"
+  },
+  {
+    "sourcePage": 83,
+    "source": "wedo_pterobot_83.jpg",
+    "image": "wedo_pterobot_83.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "60e1eb7fcaa94cddb54eea2c90157df24d4240930c3741f5fac5c4c3f2b74d13"
+  },
+  {
+    "sourcePage": 84,
+    "source": "wedo_pterobot_84.jpg",
+    "image": "wedo_pterobot_84.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 82,
+        "confidence": 86.101265,
+        "x": 21,
+        "y": 289,
+        "height": 48
+      }
+    ],
+    "sha256": "51959aacbcc82dcbe203a29f3d64b7661ec7f5c6f53461cf19d79bc705183b67"
+  },
+  {
+    "sourcePage": 85,
+    "source": "wedo_pterobot_85.jpg",
+    "image": "wedo_pterobot_85.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 2,
+        "confidence": 63.624336,
+        "x": 23,
+        "y": 131,
+        "height": 224
+      }
+    ],
+    "sha256": "5fef4248f876488aa76d857cde4d826339d32fbb4c89a245b50f24cb2ff0a973"
+  },
+  {
+    "sourcePage": 86,
+    "source": "wedo_pterobot_86.jpg",
+    "image": "wedo_pterobot_86.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "bae8184112ee7df50ed56c8e3382613396d7a42f4d3b3cbd332b9845d620b265"
+  },
+  {
+    "sourcePage": 87,
+    "source": "wedo_pterobot_87.jpg",
+    "image": "wedo_pterobot_87.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 85,
+        "confidence": 91.650322,
+        "x": 22,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "bd23c2eb3ce22cb869394b76ae811a3588bfedbf61464f14089f28faad97511d"
+  },
+  {
+    "sourcePage": 88,
+    "source": "wedo_pterobot_88.jpg",
+    "image": "wedo_pterobot_88.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [],
+    "sha256": "eb99e6c2309c7841f9ebaafb49753f038ae3b58016a10977824ae718bb51c93a"
+  },
+  {
+    "sourcePage": 89,
+    "source": "wedo_pterobot_89.jpg",
+    "image": "wedo_pterobot_89.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 87,
+        "confidence": 95.323425,
+        "x": 21,
+        "y": 277,
+        "height": 49
+      }
+    ],
+    "sha256": "23ae7c662a0c14f0943a0f898eab147cf82c0bcf4dec3acaa88e3f2408ec8f89"
+  },
+  {
+    "sourcePage": 90,
+    "source": "wedo_pterobot_90.jpg",
+    "image": "wedo_pterobot_90.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 88,
+        "confidence": 95.924698,
+        "x": 21,
+        "y": 327,
+        "height": 48
+      }
+    ],
+    "sha256": "1a985bf1b99d213c0e84cdabff5884bc0374e8940a7c8ecdb161e679c43f9356"
+  },
+  {
+    "sourcePage": 91,
+    "source": "wedo_pterobot_91.jpg",
+    "image": "wedo_pterobot_91.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 89,
+        "confidence": 96.089752,
+        "x": 21,
+        "y": 310,
+        "height": 48
+      }
+    ],
+    "sha256": "19bacbc1d36e8cabc87036cf35b0fa65aa3820e64e9e6cb7793d89732d67afe5"
+  },
+  {
+    "sourcePage": 92,
+    "source": "wedo_pterobot_92.jpg",
+    "image": "wedo_pterobot_92.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 90,
+        "confidence": 96.14476,
+        "x": 21,
+        "y": 288,
+        "height": 48
+      }
+    ],
+    "sha256": "70646d263dba3104197ba8e2d667bd40fbaed861b21d0aa946e8412d027698ea"
+  },
+  {
+    "sourcePage": 93,
+    "source": "wedo_pterobot_93.jpg",
+    "image": "wedo_pterobot_93.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 91,
+        "confidence": 96.144447,
+        "x": 21,
+        "y": 316,
+        "height": 48
+      }
+    ],
+    "sha256": "b81cfa4dfbb75964fd3fd2a05b5b592b1952045b88ffed060de32be076b845cb"
+  },
+  {
+    "sourcePage": 94,
+    "source": "wedo_pterobot_94.jpg",
+    "image": "wedo_pterobot_94.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 92,
+        "confidence": 96.647316,
+        "x": 21,
+        "y": 299,
+        "height": 48
+      }
+    ],
+    "sha256": "4d2b6aa082f046c5728de0ac1836312751bdc0e549e6e56a3a216363773388a6"
+  },
+  {
+    "sourcePage": 95,
+    "source": "wedo_pterobot_95.jpg",
+    "image": "wedo_pterobot_95.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 93,
+        "confidence": 96.927101,
+        "x": 22,
+        "y": 261,
+        "height": 48
+      }
+    ],
+    "sha256": "3998d36dd64be9d3411eb33e2ade507ab3eb1942065d8a955f5e115784ecedce"
+  },
+  {
+    "sourcePage": 96,
+    "source": "wedo_pterobot_96.jpg",
+    "image": "wedo_pterobot_96.png",
+    "w": 1920,
+    "h": 1080,
+    "numberCandidates": [
+      {
+        "n": 94,
+        "confidence": 96.9142,
+        "x": 21,
+        "y": 160,
+        "height": 47
+      }
+    ],
+    "sha256": "53315d27395311348531b6de506755fa30ea3a68112c36d7750b2ce32ca05371"
+  }
+]

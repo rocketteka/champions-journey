@@ -1,0 +1,227 @@
+{
+  "id": "dinosaur-world",
+  "n": 2,
+  "title": "Мир динозавров",
+  "lessons": [
+    {
+      "n": 1,
+      "id": "dimetrodon",
+      "title": "Диметродон",
+      "about": "Собери шагающего диметродона с парусом из набора WeDo 2.0.",
+      "emoji": "🦕",
+      "model": "dimetrodon",
+      "synchronizedBuild": true,
+      "stages": [
+        "watch",
+        "build",
+        "code"
+      ],
+      "video": {
+        "seconds": 108
+      },
+      "ready": true,
+      "hardware": "wedo",
+      "deck": "dimetrodon"
+    },
+    {
+      "n": 2,
+      "id": "sauropod",
+      "title": "Зауропод",
+      "about": "Собери шагающего зауропода с длинной шеей из набора WeDo 2.0.",
+      "emoji": "🦕",
+      "model": "sauropod",
+      "synchronizedBuild": true,
+      "stages": [
+        "watch",
+        "build",
+        "code"
+      ],
+      "video": {
+        "seconds": 0
+      },
+      "ready": true,
+      "hardware": "wedo",
+      "deck": "dinosaur:sauropod"
+    },
+    {
+      "n": 3,
+      "id": "plesiosaurus",
+      "title": "Плезиозавр",
+      "about": "Собери плезиозавра с подвижными ластами из набора WeDo 2.0.",
+      "emoji": "🦕",
+      "model": "plesiosaurus",
+      "synchronizedBuild": true,
+      "stages": [
+        "watch",
+        "build",
+        "code"
+      ],
+      "video": {
+        "seconds": 0
+      },
+      "ready": true,
+      "hardware": "wedo",
+      "deck": "dinosaur:plesiosaurus"
+    },
+    {
+      "n": 4,
+      "id": "stegosaurus",
+      "title": "Стегозавр",
+      "about": "Собери стегозавра с шипастым хвостом: увидит хищника — даст задний ход.",
+      "emoji": "🦕",
+      "model": "stegosaurus",
+      "synchronizedBuild": true,
+      "stages": [
+        "watch",
+        "build",
+        "code"
+      ],
+      "video": {
+        "seconds": 0
+      },
+      "ready": true,
+      "hardware": "wedo",
+      "deck": "dinosaur:stegosaurus"
+    },
+    {
+      "n": 5,
+      "id": "pteranodon",
+      "title": "Птеранодон",
+      "about": "Собери птеранодона: машет крыльями и кричит, когда видит рыбу.",
+      "emoji": "🦕",
+      "model": "pteranodon",
+      "synchronizedBuild": true,
+      "stages": [
+        "watch",
+        "build",
+        "code"
+      ],
+      "video": {
+        "seconds": 0
+      },
+      "ready": true,
+      "hardware": "wedo",
+      "deck": "dinosaur:pteranodon"
+    },
+    {
+      "n": 6,
+      "id": "parasaurolophus",
+      "title": "Паразауролоф",
+      "about": "Собери паразауролофа-трубача: гуляет по столу и не падает с края.",
+      "emoji": "🦕",
+      "model": "parasaurolophus",
+      "synchronizedBuild": true,
+      "stages": [
+        "watch",
+        "build",
+        "code"
+      ],
+      "video": {
+        "seconds": 0
+      },
+      "ready": true,
+      "hardware": "wedo",
+      "deck": "dinosaur:parasaurolophus"
+    },
+    {
+      "n": 7,
+      "id": "meganeura",
+      "title": "Меганевра",
+      "about": "Собери стрекозу-меганевру: наклони — замашет крыльями.",
+      "emoji": "🦕",
+      "model": "meganeura",
+      "synchronizedBuild": true,
+      "stages": [
+        "watch",
+        "build",
+        "code"
+      ],
+      "video": {
+        "seconds": 0
+      },
+      "ready": true,
+      "hardware": "wedo",
+      "deck": "dinosaur:meganeura"
+    },
+    {
+      "n": 8,
+      "id": "triceratops",
+      "title": "Трицератопс",
+      "about": "Собери трицератопса: подними хвост — побежит бодаться.",
+      "emoji": "🦕",
+      "model": "triceratops",
+      "synchronizedBuild": true,
+      "stages": [
+        "watch",
+        "build",
+        "code"
+      ],
+      "video": {
+        "seconds": 0
+      },
+      "ready": true,
+      "hardware": "wedo",
+      "deck": "dinosaur:triceratops"
+    },
+    {
+      "n": 9,
+      "id": "meiolania",
+      "title": "Мейолания",
+      "about": "Собери черепаху-мейоланию: увидит опасность — замрёт.",
+      "emoji": "🦕",
+      "model": "meiolania",
+      "synchronizedBuild": true,
+      "stages": [
+        "watch",
+        "build",
+        "code"
+      ],
+      "video": {
+        "seconds": 0
+      },
+      "ready": true,
+      "hardware": "wedo",
+      "deck": "dinosaur:meiolania"
+    },
+    {
+      "n": 10,
+      "id": "t-rex",
+      "title": "Тираннозавр",
+      "about": "Собери тираннозавра: крадётся, а увидит добычу — рванёт.",
+      "emoji": "🦕",
+      "model": "t-rex",
+      "synchronizedBuild": true,
+      "stages": [
+        "watch",
+        "build",
+        "code"
+      ],
+      "video": {
+        "seconds": 0
+      },
+      "ready": true,
+      "hardware": "wedo",
+      "deck": "dinosaur:t-rex"
+    },
+    {
+      "n": 11,
+      "id": "dino-x",
+      "title": "Дино-X",
+      "about": "Собери Дино-X — робота-загадку без головы — и научи его танцевать.",
+      "emoji": "🦕",
+      "model": "dino-x",
+      "synchronizedBuild": true,
+      "stages": [
+        "watch",
+        "build",
+        "code"
+      ],
+      "video": {
+        "seconds": 0
+      },
+      "ready": true,
+      "hardware": "wedo",
+      "deck": "dinosaur:dino-x"
+    }
+  ]
+}

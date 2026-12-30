@@ -1,0 +1,363 @@
+/*
+ * Карта пути — первый экран.
+ *
+ * Одна задача: ребёнок открывает приложение и без единого слова понимает,
+ * куда нажать. Отсюда всё: подъём снизу вверх на небе, крупная светящаяся
+ * плитка текущего урока с героем рядом, и одна зелёная кнопка внизу, которая
+ * ведёт туда же.
+ *
+ * Раскладка: на широком экране подъём слева, герой и двери справа; на узком —
+ * только подъём, герой в шапке, двери — полоса навигации снизу.
+ */
+
+#home {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: 0;
+}
+
+#trail-col {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+}
+
+#side { display: none; }
+
+@media (min-width: 1000px) {
+  #side {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 360px;
+    flex-shrink: 0;
+    padding: 8px 20px 20px 4px;
+    overflow-y: auto;
+  }
+  .hero-chip { display: none !important; }
+}
+
+/* ─── герой ──────────────────────────────────────────────────────────────── */
+
+/* Чип в шапке: аватар, имя, звёзды. Нажатие — сменить героя. */
+.hero-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 4px 16px 4px 6px;
+  border-radius: var(--r-pill);
+  border: var(--bw) solid var(--line-strong);
+  background: var(--panel);
+  box-shadow: 0 4px 0 var(--line-strong);
+  color: var(--text);
+  transition: transform 0.08s, box-shadow 0.08s;
+}
+.hero-chip:active { transform: translateY(4px); box-shadow: none; }
+.hero-chip .chip-face { width: 46px; height: 46px; border-radius: 50%; background: var(--place-path-soft); display: grid; place-items: center; overflow: visible; }
+.hero-chip .chip-face svg, .hero-chip .chip-face img { width: 42px; height: 42px; }
+.hero-chip b { font-size: var(--fs-md); font-weight: 900; }
+.hero-chip .stars-count { font-size: var(--fs-md); }
+.hero-chip .stars-count svg { width: 22px; height: 22px; }
+@media (max-width: 620px) { .hero-chip b { display: none; } .hero-chip { padding-right: 12px; } }
+
+/* Карточка героя справа. */
+.hero { padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+.hero-top { display: flex; align-items: center; gap: 14px; }
+.avatar-box {
+  width: 104px;
+  height: 104px;
+  flex-shrink: 0;
+  border-radius: var(--r-tile);
+  background: var(--place-path-soft);
+  display: grid;
+  place-items: center;
+  overflow: visible;
+}
+.avatar-box svg, .avatar-box img { width: 92px; height: 92px; }
+.hero-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.hero-name { font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; }
+.hero-rank { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.hero-meter { display: flex; flex-direction: column; gap: 6px; }
+.hero-meter .bar { height: 14px; }
+.hero-meter small { font-size: var(--fs-xs); font-weight: 800; color: var(--muted); }
+.hero-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.hero-foot .stars-count { font-size: var(--fs-lg); }
+.hero-foot .btn { min-height: 48px; padding: 0 16px; font-size: var(--fs-sm); }
+.hero-foot .btn svg { width: 20px; height: 20px; }
+
+/* ─── двери ──────────────────────────────────────────────────────────────── */
+
+.doors { display: flex; flex-direction: column; gap: 12px; }
+.door {
+  --place: var(--place-path);
+  --place-soft: var(--place-path-soft);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 92px;
+  padding: 10px 14px 10px 10px;
+  border-radius: var(--r-card);
+  border: var(--bw) solid var(--line);
+  background: var(--panel);
+  box-shadow: 0 5px 0 var(--line);
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 0.08s, box-shadow 0.08s, border-color 0.15s;
+}
+.door[data-place="make"] { --place: var(--place-make); --place-soft: var(--place-make-soft); }
+.door[data-place="game"] { --place: var(--place-game); --place-soft: var(--place-game-soft); }
+.door[data-place="arena"] { --place: var(--place-arena); --place-soft: var(--place-arena-soft); }
+.door[data-place="path"] { --place: var(--place-path); --place-soft: var(--place-path-soft); }
+.door:hover { border-color: var(--place); }
+.door:active { transform: translateY(5px); box-shadow: none; }
+.door img {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  padding: 6px;
+  border-radius: 22px;
+  background: var(--place-soft);
+  object-fit: contain;
+}
+.door-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.door-text b { font-size: var(--fs-lg); font-weight: 900; letter-spacing: -0.02em; }
+.door-text i { font-style: normal; font-size: var(--fs-sm); font-weight: 700; color: var(--muted); }
+
+/* ─── подъём ─────────────────────────────────────────────────────────────── */
+
+#trail {
+  position: relative;
+  width: min(620px, 100%);
+  margin: 0 auto;
+  padding: 24px 0 8px;
+  flex-shrink: 0;
+}
+#trail-mountain, #trail-line {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+#trail-mountain { z-index: 0; }
+#trail-line { z-index: 1; }
+#nodes { position: relative; z-index: 2; display: flex; flex-direction: column; }
+
+/* Тропа: толстая верёвка из точек, пройденная часть зелёная. */
+.path-bg { fill: none; stroke: var(--line-strong); stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 0.1 20; opacity: 0.9; }
+.path-done { fill: none; stroke: var(--act); stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 0.1 20; }
+
+/* Вершина: пластилиновая гора с флагом, над ней подпись. */
+.summit { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0 0 18px; }
+.summit img { width: 150px; height: 150px; object-fit: contain; filter: drop-shadow(0 8px 0 rgba(15, 37, 64, 0.08)); }
+.summit .pill { font-size: var(--fs-sm); }
+
+/* Узел урока: строка высотой в один шаг подъёма, плитка стоит в своей полосе. */
+.node-row { position: relative; height: 196px; }
+.node {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 168px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  text-align: center;
+  -webkit-tap-highlight-color: transparent;
+}
+.node-tile {
+  --tile-line: var(--line-strong);
+  position: relative;
+  width: 112px;
+  height: 112px;
+  border-radius: var(--r-tile);
+  border: 4px solid var(--tile-line);
+  background: var(--panel);
+  box-shadow: 0 8px 0 var(--tile-line);
+  display: grid;
+  place-items: center;
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+}
+.node:active .node-tile { transform: translateY(8px); box-shadow: 0 0 0 var(--tile-line); }
+.node-art { width: 86px; height: 86px; object-fit: contain; pointer-events: none; }
+.node-num {
+  position: absolute;
+  left: -10px;
+  top: -10px;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 8px;
+  border-radius: var(--r-pill);
+  border: 3px solid var(--panel);
+  background: var(--place-path);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 900;
+  display: grid;
+  place-items: center;
+  line-height: 1;
+}
+/* Значок состояния в правом нижнем углу плитки: замок, часы, галочка. */
+.node-mark {
+  position: absolute;
+  right: -12px;
+  bottom: -12px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 3px solid var(--panel);
+  background: var(--line-strong);
+  color: #fff;
+  display: grid;
+  place-items: center;
+}
+.node-mark svg { width: 20px; height: 20px; }
+.node-caption {
+  font-size: var(--fs-sm);
+  font-weight: 800;
+  line-height: 1.2;
+  max-width: 160px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--panel) 78%, transparent);
+}
+
+/* Пройденный урок: зелёная рамка и галочка. */
+.node.done .node-tile { --tile-line: var(--act); }
+.node.done .node-mark { background: var(--act); }
+.node.done .node-num { background: var(--act); }
+
+/* Текущий урок: крупнее, светится кольцом, рядом стоит герой. */
+.node.current .node-tile, .node.open .node-tile {
+  --tile-line: var(--act);
+  width: 132px;
+  height: 132px;
+  background: var(--panel);
+}
+.node.current .node-art, .node.open .node-art { width: 104px; height: 104px; }
+.node.current .node-tile::before {
+  content: '';
+  position: absolute;
+  inset: -12px;
+  border-radius: 38px;
+  border: 5px solid var(--act);
+  opacity: 0;
+  animation: node-ring 1.9s ease-out infinite;
+  pointer-events: none;
+}
+@keyframes node-ring {
+  0% { transform: scale(0.92); opacity: 0.75; }
+  100% { transform: scale(1.12); opacity: 0; }
+}
+.node.current .node-caption { background: var(--act); color: var(--on-act); font-weight: 900; }
+
+/* Заперто и «скоро»: серо, картинка выцвела, значок говорит почему. */
+.node.locked .node-tile, .node.soon .node-tile { background: var(--panel-2); --tile-line: var(--line); }
+.node.locked .node-art, .node.soon .node-art { filter: grayscale(1); opacity: 0.45; }
+.node.locked .node-num, .node.soon .node-num { background: var(--line-strong); }
+.node.soon .node-mark { background: var(--hold-line); }
+.node.locked .node-caption, .node.soon .node-caption { color: var(--muted); }
+
+/* Герой стоит у плитки текущего урока. */
+.node-me {
+  position: absolute;
+  left: -64px;
+  bottom: -14px;
+  width: 78px;
+  height: 82px;
+  filter: drop-shadow(0 6px 0 rgba(15, 37, 64, 0.12));
+  animation: me-bob 2.6s ease-in-out infinite;
+  pointer-events: none;
+}
+.node-me svg, .node-me img { width: 100%; height: 100%; overflow: visible; }
+.node.lane-left .node-me { left: auto; right: -64px; }
+@keyframes me-bob { 50% { transform: translateY(-5px); } }
+
+.node .stars { margin-top: 2px; }
+
+/* ─── зелёная кнопка ─────────────────────────────────────────────────────── */
+
+#continue-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  margin-top: auto;
+  padding: 18px 16px calc(16px + env(safe-area-inset-bottom));
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(180deg, transparent, var(--bg) 45%);
+  pointer-events: none;
+}
+#continue { pointer-events: auto; width: min(560px, 100%); }
+#continue .cont-art { width: 44px; height: 44px; object-fit: contain; margin: -6px 0; }
+#continue .cont-text { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.05; }
+#continue .cont-text small { font-size: var(--fs-sm); font-weight: 800; opacity: 0.85; }
+
+/* ─── выбор героя ────────────────────────────────────────────────────────── */
+
+#pick {
+  position: fixed;
+  inset: 0;
+  z-index: 950;
+  background: var(--scrim);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  animation: fade-in 0.2s;
+}
+@keyframes fade-in { from { opacity: 0; } }
+.pick-card {
+  width: min(680px, 100%);
+  max-height: 100%;
+  overflow-y: auto;
+  padding: 26px 22px 22px;
+  text-align: center;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-sheet);
+  box-shadow: var(--shadow-lift);
+  animation: pop-in 0.3s cubic-bezier(0.2, 1.3, 0.5, 1);
+}
+.pick-card h2 { font-size: var(--fs-2xl); }
+.pick-card .sub { margin: 6px 0 18px; color: var(--muted); font-size: var(--fs-md); }
+.pick-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.pick-one {
+  --tile-line: var(--line);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 8px 12px;
+  border-radius: var(--r-tile);
+  border: 4px solid var(--tile-line);
+  background: var(--panel-2);
+  box-shadow: 0 6px 0 var(--tile-line);
+  transition: transform 0.08s, box-shadow 0.08s, border-color 0.15s, background 0.15s;
+}
+.pick-one svg, .pick-one img.avatar { width: 96px; height: 96px; }
+.pick-one span { font-size: var(--fs-lg); font-weight: 900; }
+.pick-one:active { transform: translateY(6px); box-shadow: none; }
+.pick-one.on { --tile-line: var(--act); background: var(--act-soft); }
+.pick-one.on span { color: var(--act-deep); }
+.pick-one.soon { opacity: 0.6; box-shadow: none; border-style: dashed; }
+.pick-one.soon img { width: 72px; height: 72px; object-fit: contain; }
+.pick-card .btn.huge { margin-top: 20px; width: 100%; }
+@media (max-width: 560px) { .pick-grid { grid-template-columns: repeat(2, 1fr); } .pick-one svg, .pick-one img.avatar { width: 80px; height: 80px; } }
+
+/* Course choice stays reachable while the lesson path scrolls. */
+#courses { position: sticky; top: 0; z-index: 4; display: flex; gap: 8px; padding: 10px 16px; background: var(--bg); }
+.course-button { min-height: 56px; padding: 10px 18px; border: 2px solid var(--line-strong); border-radius: var(--r-pill); background: var(--panel); color: var(--text); font: inherit; font-weight: 800; cursor: pointer; }
+.course-button[aria-pressed="true"] { background: var(--place-path-soft); border-color: var(--place-path); }

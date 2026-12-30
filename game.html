@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#cfeaff" />
+    <title>CJ — Моя игра</title>
+  </head>
+  <body class="sky" data-nav="game">
+    <header class="topbar">
+      <!-- «Назад» в шапке — на столе с игрой и на экране просьбы. Рейла там
+           нет, а своя стрелка в колонке на iPad стоя уезжает под игру. -->
+      <button class="icon-btn" id="back" hidden title="К моим играм" aria-label="Назад к моим играм"></button>
+      <a class="brand" href="/index.html" aria-label="Назад на карту пути">
+        <span id="logo"></span>
+        <span class="brand-text">
+          <b>Мои игры</b>
+          <i>Расскажи — и я сделаю</i>
+        </span>
+      </a>
+      <div class="spacer"></div>
+      <button class="icon-btn" id="voice" title="Голос подсказок" aria-label="Голос подсказок"></button>
+      <span id="theme-slot"></span>
+      <button class="icon-btn" id="help" title="Как здесь всё устроено" aria-label="Помощь"></button>
+    </header>
+
+    <main id="game">
+      <!-- Витрина. Своя большая кнопка сверху, потом свои игры, потом идеи:
+           сделанное своими руками стоит выше чужих подсказок. -->
+      <section id="shelf">
+        <button class="btn primary huge" id="new"></button>
+        <!-- Две второстепенные двери в один ряд. Не зелёные: главное действие
+             на витрине одно, и это «сделать игру». -->
+        <div class="shelf-row">
+          <!-- Друг сказал код — сюда. -->
+          <a class="btn huge" id="join" href="/play.html"></a>
+          <!-- Каталог: игры, которые выложили другие ребята. Ниже своей кнопки:
+               сделанное своими руками стоит выше. -->
+          <a class="btn huge" id="to-catalog" href="/catalog.html"></a>
+        </div>
+
+        <h2 id="mine-title" hidden>Мои игры</h2>
+        <div class="grid" id="mine" hidden></div>
+
+        <h2>Идеи</h2>
+        <p class="lead">Нажми — и я сделаю такую игру</p>
+        <div class="grid" id="ideas"></div>
+      </section>
+
+      <!-- Без входа мастерская не работает: игра живёт в облаке, и класть её
+           некуда. Дверь называется дверью: «нужен вход», а не «позови
+           взрослого» — за ребёнка здесь никто ничего не делает, он просто
+           открывает вход. -->
+      <section id="gate" hidden>
+        <div id="gate-mascot"></div>
+        <h2>Здесь нужен вход</h2>
+        <p class="lead">После него твои игры будут ждать тебя и на планшете, и на ноутбуке</p>
+        <a class="btn primary huge" id="gate-go" href="/account.html">Войти</a>
+      </section>
+
+      <!-- Что сделать. Поле и голос — рядом и одинаково большие: половина
+           детей быстрее скажет, чем напечатает. -->
+      <section id="ask" hidden>
+        <button class="icon-btn back" id="ask-back" aria-label="Назад"></button>
+        <h2>Какую игру сделать?</h2>
+        <p class="lead">Скажи или напиши своими словами</p>
+
+        <div id="ask-box">
+          <textarea id="ask-text" rows="3" placeholder="Например: игра про кота, который прыгает по крышам"></textarea>
+          <div class="ask-row">
+            <button class="icon-btn big" id="ask-mic" title="Сказать голосом" aria-label="Сказать голосом"></button>
+            <button class="btn primary huge" id="ask-go"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Рабочий стол: слева ход работы, справа игра.
+           Ребёнок попадает сюда сразу после просьбы и больше отсюда не уходит:
+           и ожидание, и готовая игра, и каждая следующая правка живут в одной
+           раскладке, поэтому «где я» не приходится понимать заново.
+           Экран полного внимания: навигация между местами спрятана
+           (`body.focus`), выход один — «назад» в левой колонке. -->
+      <section id="desk" hidden>
+        <!-- Левая колонка: что просили, что происходит, что получилось. -->
+        <aside id="side">
+          <div id="side-top">
+            <button class="icon-btn back" id="side-back" aria-label="Назад"></button>
+            <h2 id="side-title" title="Нажми, чтобы переименовать"></h2>
+            <div class="spacer"></div>
+            <button class="icon-btn" id="side-drop" title="Удалить игру" aria-label="Удалить игру"></button>
+            <!-- Только на телефоне: лента там — лист поверх игры, и у листа
+                 свой «свернуть». «Назад» к играм в шапке страницы. -->
+            <button class="icon-btn" id="side-close" title="Свернуть" aria-label="Свернуть разговор"></button>
+          </div>
+
+          <!-- Лента-разговор: справа просьбы ребёнка от лица его героя, слева
+               ответы Бипа. У той просьбы, что делается прямо сейчас, в ответе
+               четыре шага-наклейки и замысел игры, который приезжает раньше
+               кода. -->
+          <div id="feed"></div>
+
+          <!-- Только на телефоне: полоска с Бипом и его последней фразой.
+               Лента целиком туда не помещается, а последняя запись — это
+               всё, что нужно видеть краем глаза; нажал — лента выезжает. -->
+          <button id="feed-peek" type="button" aria-label="Открыть разговор">
+            <span class="msg-face" id="peek-face"></span>
+            <span id="peek-text"></span>
+            <span id="peek-arrow"></span>
+          </button>
+
+          <!-- Строка правок. Внизу и всегда на виду: это главное действие
+               экрана, ради него ребёнок сюда и пришёл во второй раз. -->
+          <div id="say">
+            <p id="say-note" hidden>Пока играете вдвоём — правки подождут</p>
+            <div class="say-row" id="say-row">
+              <input id="say-text" type="text" placeholder="Что поменять? Например: сделай кота быстрее" />
+              <button class="icon-btn big" id="say-mic" title="Сказать голосом" aria-label="Сказать голосом"></button>
+              <button class="icon-btn big primary" id="say-go" title="Поменять" aria-label="Поменять"></button>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Правая колонка: сама игра во всё оставшееся место. -->
+        <div id="stage">
+          <div id="stage-top">
+            <div id="tabs">
+              <button class="tab on" id="tab-play">Игра</button>
+              <button class="tab" id="tab-code">Код</button>
+            </div>
+            <div class="spacer"></div>
+            <!-- Позвать друга: ребёнок делится игрой по ссылке или кодом, и
+                 друг играет вместе с ним. См. docs/MULTIPLAYER.md.
+
+                 Не зелёная: зелёная на экране одна, и на рабочем столе это
+                 строка правок внизу — ради неё ребёнок сюда и вернулся. Две
+                 зелёные кнопки на одном экране отменяют само правило. -->
+            <button class="btn" id="invite" hidden></button>
+            <!-- «Показать всем» и «Спрятать» — одна кнопка на два состояния: она
+                 отвечает на один вопрос («моя игра в каталоге?») и меняет
+                 ровно его. Две кнопки рядом заставляли бы выбирать из двух
+                 слов, одно из которых всегда лишнее. -->
+            <button class="btn" id="share" hidden></button>
+            <button class="icon-btn" id="restart" title="Начать игру заново" aria-label="Начать игру заново"></button>
+          </div>
+
+          <!-- Полоса партии: кто играет и с каким счётом. Пустая, пока нет комнаты. -->
+          <div id="party" hidden></div>
+
+          <div id="stage-body">
+            <!-- Лобби ложится поверх сцены: код, ссылка, кто пришёл. -->
+            <div id="lobby" hidden></div>
+
+            <!-- Песочница живёт здесь. Айфрейм создаёт src/game/sandbox.ts. -->
+            <div id="frame"></div>
+
+            <div id="code" hidden>
+              <div id="code-files"></div>
+              <div id="code-editor"></div>
+            </div>
+
+            <!-- Пусто. Игры на сцене нет: ещё не сделали или не получилось.
+                 Белый прямоугольник во весь экран ребёнок читает как «всё
+                 сломалось»; здесь вместо него Бип, слова и кнопка. -->
+            <div id="blank" hidden>
+              <div id="blank-mascot"></div>
+              <b id="blank-title"></b>
+              <i id="blank-text"></i>
+              <button class="btn" id="blank-go" hidden></button>
+            </div>
+
+            <!-- Ожидание. Пока модель пишет, здесь бегает Дино: двадцать
+                 секунд без дела для восьмилетки — это очень долго. При правке
+                 сначала показывается только карточка поверх его собственной
+                 игры (`.peek`), а Дино запускается по кнопке: подменять
+                 ребёнку его игру без спроса нельзя.
+
+                 Слова, полоса и кнопка собраны в `#wait-card`: над Дино это
+                 просто верхняя полоса, а поверх затемнённой игры — карточка.
+                 Так текст всегда лежит на своей поверхности и красится
+                 токенами темы, а не белым по плёнке. -->
+            <div id="wait" hidden>
+              <div id="wait-card">
+                <div id="wait-head">
+                  <div id="wait-mascot"></div>
+                  <div id="wait-words">
+                    <b id="wait-title">Пока я делаю игру — поиграй!</b>
+                    <i id="wait-text">Придумываю игру</i>
+                  </div>
+                </div>
+                <div class="bar"><i id="wait-bar"></i></div>
+                <button class="btn" id="wait-play-btn"></button>
+              </div>
+              <div id="wait-play"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- «Сделать такую игру?» — между нажатием на идею и запуском модели.
+         Без него случайное касание плитки при прокрутке сразу уводило на
+         рабочий стол и тратило генерацию. Это не подсказка coach.ts: там
+         «да» закрывается и по затемнению, а здесь затемнение значит «нет». -->
+    <div id="idea-sheet" hidden>
+      <div class="idea-veil"></div>
+      <div class="idea-box" role="dialog" aria-modal="true" aria-labelledby="idea-q">
+        <button class="icon-btn" id="idea-close" aria-label="Не надо"></button>
+        <div class="idea-art"><img id="idea-img" alt="" draggable="false" /><span id="idea-face" hidden></span></div>
+        <h2 id="idea-q">Сделать такую игру?</h2>
+        <p class="lead" id="idea-title"></p>
+        <div class="idea-row">
+          <button class="btn huge" id="idea-no"></button>
+          <button class="btn primary huge" id="idea-yes"></button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/game-main.ts"></script>
+  </body>
+</html>

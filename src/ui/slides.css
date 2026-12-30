@@ -1,0 +1,225 @@
+/*
+ * Слайды — первая часть урока (`src/player/slides.ts`).
+ *
+ * Книжка с картинками на небе: один слайд во весь экран, внутри белая
+ * карточка-лист, снизу те же стрелки, что потом на сборке. Всё нажимаемое —
+ * из theme.css; здесь только раскладка слайда и то, чего в общем наборе нет:
+ * дорожка со свайпом, плитки вопроса, окно модели, опыт с солнышком.
+ *
+ * Дорожка листается родным скроллом с привязкой (`scroll-snap`): свайп,
+ * инерцию и отскок делает браузер. Полоса прокрутки спрятана — ребёнку она
+ * ни о чём, полоса прогресса снизу говорит то же самое крупнее.
+ */
+
+.deck-stage { display: flex; flex-direction: column; }
+
+.deck-track {
+  flex: 1; min-height: 0;
+  display: flex;
+  overflow-x: auto; overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.deck-track::-webkit-scrollbar { display: none; }
+
+.slide {
+  flex: 0 0 100%; width: 100%; min-height: 0;
+  scroll-snap-align: start; scroll-snap-stop: always;
+  display: flex; justify-content: center; align-items: stretch;
+  padding: 14px 18px 12px;
+}
+
+/* Лист: картинка сверху, Бип с двумя строками снизу. */
+.slide-card {
+  width: min(1040px, 100%); min-height: 0;
+  display: flex; flex-direction: column;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-sheet);
+  box-shadow: 0 5px 0 var(--line);
+  overflow: hidden;
+}
+.slide-media {
+  flex: 1; min-height: 0; position: relative;
+  display: grid; place-items: center;
+  padding: 18px;
+  background: linear-gradient(180deg, var(--place-path-soft) 0%, var(--panel) 100%);
+}
+.slide-text {
+  display: flex; align-items: center; gap: 16px;
+  padding: 14px 22px 16px;
+  border-top: var(--bw) solid var(--line);
+  flex-shrink: 0;
+}
+.slide-face { width: 72px; height: 72px; flex-shrink: 0; }
+.slide-words { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.slide-words h2 { font-size: var(--fs-xl); }
+.slide-words p { font-size: var(--fs-lg); font-weight: 800; color: var(--muted); }
+.slide-words .btn { margin-top: 12px; align-self: flex-start; }
+
+/* Планшет лёжа: картинка слева, Бип рассказывает справа. */
+@media (min-width: 900px) and (orientation: landscape) {
+  .slide-card { flex-direction: row; }
+  .slide-media { flex: 1.5; }
+  .slide-text {
+    flex: 1; flex-direction: column; align-items: flex-start; justify-content: center;
+    gap: 18px; padding: 28px;
+    border-top: 0; border-left: var(--bw) solid var(--line);
+  }
+  .slide-face { width: 104px; height: 104px; }
+  .slide-words h2 { font-size: var(--fs-2xl); }
+}
+
+/* ─── картинка ───────────────────────────────────────────────────────────── */
+
+.slide-art {
+  max-width: 100%; max-height: 100%;
+  height: min(440px, 100%); width: auto;
+  object-fit: contain;
+}
+.slide-art.float { animation: slide-float 3.6s ease-in-out infinite; }
+@keyframes slide-float { 50% { transform: translateY(-8px) rotate(-2deg); } }
+/* Обложка: картинка занимает всё, что осталось над зелёным кругом. */
+.kind-cover .slide-media { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; }
+.kind-cover .slide-art { flex: 1 1 0; min-height: 0; height: auto; max-height: 420px; }
+.kind-cover .player-play { flex-shrink: 0; }
+
+.slide-pics { display: flex; gap: 18px; justify-content: center; width: 100%; }
+.slide-pics figure { margin: 0; flex: 1; max-width: 260px; text-align: center; }
+.slide-pics img { width: 100%; aspect-ratio: 1; object-fit: contain; }
+.slide-pics figcaption { font-size: var(--fs-lg); font-weight: 900; margin-top: 6px; }
+
+/*
+ * Фотография — во весь лист, без полей и без пластилинового парения: это
+ * окно в настоящий мир, а не наклейка. Пока файла нет, на месте фото стоит
+ * рисунок (`data-fallback`), и лист снова получает поля.
+ */
+.slide-media > img.photo { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; object-fit: cover; animation: none; }
+.slide-media:has(> img.photo) { padding: 0; }
+.quiz-opt img.photo { object-fit: cover; border-radius: var(--r-btn); }
+.quiz-opt.right img.photo { outline: var(--bw) solid var(--act); outline-offset: -3px; }
+
+/* Бип крупно на последнем слайде. */
+.slide-bip { width: min(300px, 100%); aspect-ratio: 1; }
+
+/* ─── ролик ──────────────────────────────────────────────────────────────── */
+
+.slide-media.video { padding: 0; background: #000; }
+.slide-media.video video { width: 100%; height: 100%; object-fit: contain; display: block; }
+.slide-video-cover {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+  background: linear-gradient(180deg, var(--place-path-soft) 0%, var(--panel) 100%);
+  padding: 18px;
+}
+.slide-video-cover .slide-art { height: min(280px, 60%); }
+.slide-video-cover .pill { position: absolute; left: 14px; top: 14px; }
+
+/* ─── модель ─────────────────────────────────────────────────────────────── */
+
+.slide-media.model { padding: 0; }
+.slide-3d { position: absolute; inset: 0; }
+.slide-3d canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.slide-hint { position: absolute; left: 14px; top: 14px; pointer-events: none; }
+.slide-3d-reset { position: absolute; right: 14px; bottom: 14px; }
+/* Пока модель едет — крутится контур кубика, а не пустота. */
+.slide-3d-wait { width: 96px; height: 96px; color: var(--place-path); animation: slide-spin 2.4s linear infinite; }
+.slide-3d-wait svg { width: 100%; height: 100%; }
+.slide-3d-wait .bip-art { animation: none; }
+@keyframes slide-spin { to { transform: rotate(360deg); } }
+
+/* ─── вопрос ─────────────────────────────────────────────────────────────── */
+
+.quiz {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+  width: min(760px, 100%);
+}
+.quiz-opt {
+  --tile-line: var(--line-strong);
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 14px 10px 12px; min-height: 56px;
+  background: var(--panel);
+  border: var(--bw) solid var(--tile-line);
+  border-radius: var(--r-tile);
+  box-shadow: 0 5px 0 var(--tile-line);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, border-color 0.15s, opacity 0.2s;
+}
+.quiz-opt img { width: 100%; max-width: 170px; aspect-ratio: 1; object-fit: contain; }
+.quiz-opt span { font-size: var(--fs-lg); font-weight: 900; letter-spacing: -0.01em; }
+.quiz-opt:active { transform: translateY(5px); box-shadow: none; }
+.quiz-opt.right { --tile-line: var(--act); background: var(--act-soft); color: var(--act-deep); }
+.quiz-opt.right::after {
+  content: ''; position: absolute; right: 10px; top: 10px;
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--act) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 12.5l5 5 10-11'/%3E%3C/svg%3E") center / 20px no-repeat;
+}
+.quiz-opt { position: relative; }
+.quiz-opt.dim { opacity: 0.45; }
+.quiz-opt.wrong { --tile-line: var(--danger); animation: quiz-shake 0.34s; }
+@keyframes quiz-shake {
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+@media (max-width: 560px) {
+  .quiz { gap: 10px; }
+  .quiz-opt { padding: 10px 6px 8px; }
+  .quiz-opt span { font-size: var(--fs-md); }
+}
+
+/* ─── опыт «согрей диметродона» ──────────────────────────────────────────── */
+
+/* Зверь занимает то, что осталось от солнышка и столбика, — на телефоне
+   стоймя тоже: иначе он выталкивал кнопку за край карточки. */
+.warm { display: flex; align-items: center; justify-content: center; gap: 22px; width: 100%; height: 100%; }
+.warm-dino { position: relative; flex: 1 1 0; min-width: 0; max-width: 400px; max-height: 100%; aspect-ratio: 1; }
+.warm-side { flex-shrink: 0; }
+.warm-dino img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s; }
+.warm-dino img.hot { opacity: 0; }
+.warm-side { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+/* Столбик тепла: та же полоса, что везде, только стоймя. */
+.warm-bar { width: 24px; height: min(220px, 40vh); display: flex; align-items: flex-end; }
+.warm-bar > i { width: 100%; height: 0; transition: height 0.3s ease-out; }
+
+/* ─── стрелки и полоса ───────────────────────────────────────────────────── */
+
+.deck-nav {
+  display: flex; align-items: center; gap: 16px;
+  padding: 12px 18px calc(12px + env(safe-area-inset-bottom));
+  border-top: var(--bw) solid var(--line);
+  background: var(--panel);
+  flex-shrink: 0;
+}
+.deck-nav .bar { flex: 1; }
+.deck-nav #deck-next { margin-left: auto; }
+.deck-count { font-size: var(--fs-lg); font-weight: 900; min-width: 96px; text-align: center; line-height: 1.1; }
+.deck-count small { display: block; font-size: var(--fs-xs); font-weight: 800; color: var(--muted); }
+/* Пульс на «дальше», когда Бип договорил или ответ верный: «а теперь листай». */
+.icon-btn.pulse { position: relative; }
+.icon-btn.pulse::after {
+  content: ''; position: absolute; inset: -10px; border-radius: 50%;
+  border: 5px solid var(--act); opacity: 0;
+  animation: play-ring 1.9s ease-out infinite; pointer-events: none;
+}
+@media (max-width: 620px) {
+  .slide { padding: 10px 10px 8px; }
+  .deck-nav { gap: 10px; padding-left: 12px; padding-right: 12px; }
+  .deck-count { min-width: 72px; font-size: var(--fs-md); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .slide-art.float, .slide-3d-wait, .icon-btn.pulse::after, .quiz-opt.wrong { animation: none; }
+}
+
+/* The long imported models need a wide cover, with the empty image margins cropped. */
+[data-deck^="dinosaur:"] .slide-media {
+  background: radial-gradient(ellipse at 50% 70%, color-mix(in srgb, var(--act) 16%, transparent), transparent 65%),
+    linear-gradient(155deg, var(--place-path-soft), var(--panel));
+}
+[data-deck^="dinosaur:"] .kind-cover .slide-art { max-height: none; }
+[data-deck="dinosaur:plesiosaurus"] .kind-cover .slide-art {
+  width: 100%; object-fit: cover;
+}
+[data-deck^="dinosaur:"] .kind-cover .player-play { position: relative; z-index: 1; }

@@ -1,0 +1,476 @@
+{
+  "bucket": "champions-journey-97f98.firebasestorage.app",
+  "prefix": "lessons/t-rex/versions/7be83a417ff09a0687bc/",
+  "files": [
+    {
+      "file": "img/wedo_T-Bot_01.png",
+      "sha256": "0ce0e9c27e0a16cda7adc042ae51b146dba35594ba515f9a87405bc6f385e6df",
+      "bytes": 147560
+    },
+    {
+      "file": "img/wedo_T-Bot_02.png",
+      "sha256": "64690d4541aef3c449dfe3cf4ffc8381f040e385077fe91b13a644a200202d21",
+      "bytes": 157435
+    },
+    {
+      "file": "img/wedo_T-Bot_03.png",
+      "sha256": "e970d2c9fdf608dc415fa6bfa5b898bcde3b9e044af4991b7b9c424f43664da5",
+      "bytes": 118507
+    },
+    {
+      "file": "img/wedo_T-Bot_04.png",
+      "sha256": "8bd12229a3d57cbdf4abc36afeeb8ed0b4ff6a09b79b242e601ad8c7281111ab",
+      "bytes": 493071
+    },
+    {
+      "file": "img/wedo_T-Bot_05.png",
+      "sha256": "e5d7d5a1f0934ff85d0ca8f720db0c81cf94ea1791ff48220ab3e8476263e7f5",
+      "bytes": 250365
+    },
+    {
+      "file": "img/wedo_T-Bot_06.png",
+      "sha256": "47b79a125f3a6c38a905f21a3b1a1e453191737b530ba7ef1c4f2954d2ceccd8",
+      "bytes": 216154
+    },
+    {
+      "file": "img/wedo_T-Bot_07.png",
+      "sha256": "f85ba0425aea402aa0f794cff86623e564d005bfcd9010070e5204e1b9b66b80",
+      "bytes": 496757
+    },
+    {
+      "file": "img/wedo_T-Bot_08.png",
+      "sha256": "baa19c83a1dea74285fd09a15564003d906c2bcce2002b3f54f27e1f3ea82485",
+      "bytes": 375296
+    },
+    {
+      "file": "img/wedo_T-Bot_09.png",
+      "sha256": "8d0912c7018e725825fc33fc70fcdab477c702213c9e4f8b7f55e494af99f115",
+      "bytes": 306542
+    },
+    {
+      "file": "img/wedo_T-Bot_10.png",
+      "sha256": "799ae4b1e4e805267c5e5c2a5a6ed30f577e70cc5b7f7b611f6b3c09ef811f7b",
+      "bytes": 381015
+    },
+    {
+      "file": "img/wedo_T-Bot_11.png",
+      "sha256": "87ec36bca8ed72c9a83dae30e70a5406060beb79db7eeaff7ed321b6f8d98641",
+      "bytes": 381265
+    },
+    {
+      "file": "img/wedo_T-Bot_12.png",
+      "sha256": "dcec0359ec2238448a3ed54217fdc795f627c49da8e09d275e72b691f079829c",
+      "bytes": 414815
+    },
+    {
+      "file": "img/wedo_T-Bot_13.png",
+      "sha256": "08480278caf550ee88cc963bbcce4d705619b98d26f36a965f989cd8610b4a40",
+      "bytes": 567203
+    },
+    {
+      "file": "img/wedo_T-Bot_14.png",
+      "sha256": "8debc05e66ae5952811d14804290bb92639f49001795eee24ebbf3d6230485c0",
+      "bytes": 480644
+    },
+    {
+      "file": "img/wedo_T-Bot_15.png",
+      "sha256": "56d1aa18f16ec3078c1eec95df799f39a473290a10df4bc6d95c5042fccaf98e",
+      "bytes": 525237
+    },
+    {
+      "file": "img/wedo_T-Bot_16.png",
+      "sha256": "f91cfb535dfda8b9c1f1fde3ed96a1d74d64ae672e80ad064839d0ecdaf67fbf",
+      "bytes": 434578
+    },
+    {
+      "file": "img/wedo_T-Bot_17.png",
+      "sha256": "e09ca568e3ca9d0f0147be72c41e049235d6ae5352ed89b38913c718099948f3",
+      "bytes": 528709
+    },
+    {
+      "file": "img/wedo_T-Bot_18.png",
+      "sha256": "83d058f57f92c5c2ff7b50f2ab818fd97129b216a2588a9fb2044bd0e8fec730",
+      "bytes": 691297
+    },
+    {
+      "file": "img/wedo_T-Bot_19.png",
+      "sha256": "2f4acbd7b207735d5511e5b6560f73b71d88ce5b59aeee26c4ead10df6e3c283",
+      "bytes": 565908
+    },
+    {
+      "file": "img/wedo_T-Bot_20.png",
+      "sha256": "dcb6a151e6d92f19d539036c401a1f073d7157482f0979c8db27cdb2dba9ade9",
+      "bytes": 544070
+    },
+    {
+      "file": "img/wedo_T-Bot_21.png",
+      "sha256": "0ec30528433d2a123b4a7572bc3e950c717a66e9261753302a03208f22e436f2",
+      "bytes": 564710
+    },
+    {
+      "file": "img/wedo_T-Bot_22.png",
+      "sha256": "df20d39924cf1353f63b9ddf88278e624f912680bda9917abbd2ab658b606cd3",
+      "bytes": 550561
+    },
+    {
+      "file": "img/wedo_T-Bot_23.png",
+      "sha256": "cbf35dd4035ff708077b939b465451484b215733eefef8e8341c23d4aa785534",
+      "bytes": 546991
+    },
+    {
+      "file": "img/wedo_T-Bot_24.png",
+      "sha256": "475ce9a4fc043ec358b5ac8d7be71f0359699963b1c29e8df1ed97f62377e60a",
+      "bytes": 697504
+    },
+    {
+      "file": "img/wedo_T-Bot_25.png",
+      "sha256": "68d669788a4baddf0560851441a6364195442c1eb28c5b5b4b8297855e4bc5eb",
+      "bytes": 458305
+    },
+    {
+      "file": "img/wedo_T-Bot_26.png",
+      "sha256": "563403a45e7ada00037318440792152655a3bc8eab89932126493285deb277e0",
+      "bytes": 688678
+    },
+    {
+      "file": "img/wedo_T-Bot_27.png",
+      "sha256": "863fdf6ace4decfa4e368cef3e461ff8d1ea4c60b2a3f02cb6dda3c3fd496696",
+      "bytes": 627832
+    },
+    {
+      "file": "img/wedo_T-Bot_28.png",
+      "sha256": "6304a096a8d759e13e1e02b9f29c615e9b4b1a9530847c105384c81292dd0d20",
+      "bytes": 663798
+    },
+    {
+      "file": "img/wedo_T-Bot_29.png",
+      "sha256": "b4beea2f2018b81d85fbe99d41e586a3f0a960c79026aea83afcf740cb222419",
+      "bytes": 644306
+    },
+    {
+      "file": "img/wedo_T-Bot_30.png",
+      "sha256": "9e002c64c266fd1b15f70565a07e092d6c4aed189ff0454c5678a69290059aea",
+      "bytes": 701852
+    },
+    {
+      "file": "img/wedo_T-Bot_31.png",
+      "sha256": "14aad75ebaf7511a0ba1ad882d95bedb73cf7f97af82433cfd900e4617b55ca5",
+      "bytes": 821664
+    },
+    {
+      "file": "img/wedo_T-Bot_32.png",
+      "sha256": "a8654d5be631aa1d81cdfbcbe186b67bb25d0c5138f6c05a15a4e4820864cee3",
+      "bytes": 695570
+    },
+    {
+      "file": "img/wedo_T-Bot_33.png",
+      "sha256": "fa77860c1271ff8e1ac8e4380c5240db18a9fdcdba20ee237d7f228dfeec4c66",
+      "bytes": 627399
+    },
+    {
+      "file": "img/wedo_T-Bot_34.png",
+      "sha256": "a2794586d2ba93607d6e2e990e39dad6e22f15c2d43bb4d017f52c7daa223f59",
+      "bytes": 252289
+    },
+    {
+      "file": "img/wedo_T-Bot_35.png",
+      "sha256": "397c876fdefe2d079ea1c14d6eebf0fbb4bd9023a7cca9d44b25956a6cff00fc",
+      "bytes": 602033
+    },
+    {
+      "file": "img/wedo_T-Bot_36.png",
+      "sha256": "f7146c44a2a5fc93a4a80dedcd1888a7a85097ab61c71a2d2d87352816b110f5",
+      "bytes": 222575
+    },
+    {
+      "file": "img/wedo_T-Bot_37.png",
+      "sha256": "c44bb9ca5239f173cfbae8f0e10f2175ec05a3acfa21852b19ebf77bb68c38e8",
+      "bytes": 641888
+    },
+    {
+      "file": "img/wedo_T-Bot_38.png",
+      "sha256": "fc8687cfd5911411167e0268fc8f962f7192e9cfff706984dfe92c7fc0bbd154",
+      "bytes": 733337
+    },
+    {
+      "file": "img/wedo_T-Bot_39.png",
+      "sha256": "dfb4d8d781c1fd7b7cbfd887f91f04198ca8e51aa4e7066840fd0c030dfcd319",
+      "bytes": 255237
+    },
+    {
+      "file": "img/wedo_T-Bot_40.png",
+      "sha256": "fa97b1629ab9c0cfe89c7e74053e596d0d995b2223dd8b8c312aa35f07c00e56",
+      "bytes": 616245
+    },
+    {
+      "file": "img/wedo_T-Bot_41.png",
+      "sha256": "4ca4377f8274a492e6497648f485f628d08cd6115e0637d0c572ad7d20378860",
+      "bytes": 224381
+    },
+    {
+      "file": "img/wedo_T-Bot_42.png",
+      "sha256": "0321f73c6a50f90c4146dd8c1d4be500d24fd3aaf1aa8653a8eecb23a90baac1",
+      "bytes": 661572
+    },
+    {
+      "file": "img/wedo_T-Bot_43.png",
+      "sha256": "2462defcc1784d7f5bab576cd23aeeed9a2a331e58131631af85fcc997951930",
+      "bytes": 755537
+    },
+    {
+      "file": "img/wedo_T-Bot_44.png",
+      "sha256": "e2587fbe71e162eaf5756e266e78ba7852b19f0f51c59958be7637d45e2db4b1",
+      "bytes": 453117
+    },
+    {
+      "file": "img/wedo_T-Bot_45.png",
+      "sha256": "76ceea904efa9c2f1afc7503543f4a1603fabdcbeb0d131b8e39ab0b22636388",
+      "bytes": 125926
+    },
+    {
+      "file": "img/wedo_T-Bot_46.png",
+      "sha256": "dff5e103d6ba8e051019c7ce31e1e6d70110d8a3c5569ed141808797553fc038",
+      "bytes": 111578
+    },
+    {
+      "file": "img/wedo_T-Bot_47.png",
+      "sha256": "18e59fd98b4194e24f70b540dc708d508e8cd713dbc4d13b00961ad86815c5e3",
+      "bytes": 207906
+    },
+    {
+      "file": "img/wedo_T-Bot_48.png",
+      "sha256": "fc2f213dd93c19397d220ee4d43631e845e84f82157698b064c2831428c2b7e5",
+      "bytes": 127482
+    },
+    {
+      "file": "img/wedo_T-Bot_49.png",
+      "sha256": "543d8e98cbc4e5fd8c07ba36dfec22374ad8ac82eba0a2e9c6640a06d9d7e15a",
+      "bytes": 116971
+    },
+    {
+      "file": "img/wedo_T-Bot_50.png",
+      "sha256": "4c2f6c52bca1bd4420cdcf5367a9169bdc8a67fc500f63deb5812fe8ae732316",
+      "bytes": 286518
+    },
+    {
+      "file": "img/wedo_T-Bot_51.png",
+      "sha256": "6b78b60bdd12e5a43b58423def747f454b034f98185684b75f4c345fc7f3f541",
+      "bytes": 180803
+    },
+    {
+      "file": "img/wedo_T-Bot_52.png",
+      "sha256": "1650b4021c4e5fd389211ffc065ec76444f402ba86c052eff2c366c871682a88",
+      "bytes": 112894
+    },
+    {
+      "file": "img/wedo_T-Bot_53.png",
+      "sha256": "3b8721beb03607a79245cc66e6ae10fafa546884bd743a0084f5939e8b9f1e90",
+      "bytes": 146324
+    },
+    {
+      "file": "img/wedo_T-Bot_54.png",
+      "sha256": "015b8ad81e5fe094e727b79d1a62a007bd1bd08495cb357100787d18d3463899",
+      "bytes": 124529
+    },
+    {
+      "file": "img/wedo_T-Bot_55.png",
+      "sha256": "ac04c95497827f4ddd5aebd344ef6118ebe92c61b3f38a9c366192ee51b9e3d9",
+      "bytes": 198599
+    },
+    {
+      "file": "img/wedo_T-Bot_56.png",
+      "sha256": "b782688cfecd0f4b3bf1a80f5d0d9bf56da986505fb75044fa49ecf3112beead",
+      "bytes": 160863
+    },
+    {
+      "file": "img/wedo_T-Bot_57.png",
+      "sha256": "c3168da34db17b73dec435980156f9663b15a99e3dbe0e216afdc10e725bf76c",
+      "bytes": 166282
+    },
+    {
+      "file": "img/wedo_T-Bot_58.png",
+      "sha256": "7ce5cfdf2d9392f0b6682e6cc47b97ec1d7b9813cead3a3422c6fffd090e498f",
+      "bytes": 185246
+    },
+    {
+      "file": "img/wedo_T-Bot_59.png",
+      "sha256": "1ad37919762f735b019ccbd27daf6955a92a81809f93430025f89560448f93b3",
+      "bytes": 205138
+    },
+    {
+      "file": "img/wedo_T-Bot_60.png",
+      "sha256": "68486cdd8506f715dbe1ac6ff18d7ff59a51352d7dc18d857d1c67607802c58f",
+      "bytes": 181623
+    },
+    {
+      "file": "img/wedo_T-Bot_61.png",
+      "sha256": "163e40da0ce649c6c6bd6748e89bf45b3da048b6a107c2f17e304748772164d8",
+      "bytes": 147171
+    },
+    {
+      "file": "img/wedo_T-Bot_62.png",
+      "sha256": "b9a95c6450375be580ef2f68536aa5eec57ed34a48732d70a1691a967ac1bce8",
+      "bytes": 247860
+    },
+    {
+      "file": "img/wedo_T-Bot_63.png",
+      "sha256": "bab912247efd88a05b664870442067ebb6527357351d526c59827e2ba224593b",
+      "bytes": 183006
+    },
+    {
+      "file": "img/wedo_T-Bot_64.png",
+      "sha256": "ceae80ec36e43e93f72dd70d5db20e86f16be71053e0b0d685131c1396f06a2d",
+      "bytes": 375951
+    },
+    {
+      "file": "img/wedo_T-Bot_65.png",
+      "sha256": "8584f8a1110cc83563b190731e95cc6fc5435b866b10ae957f7c6bd766717c6e",
+      "bytes": 331105
+    },
+    {
+      "file": "img/wedo_T-Bot_66.png",
+      "sha256": "20c275ec06034408f2421fcbbf1636f7e743ed5ef0538c68f36283230364ca7f",
+      "bytes": 312593
+    },
+    {
+      "file": "img/wedo_T-Bot_67.png",
+      "sha256": "5d7563f6356c9a7f2cb9595042c74f6e8ce8a0222c4f8bec26a27cb56d4434c3",
+      "bytes": 289482
+    },
+    {
+      "file": "img/wedo_T-Bot_68.png",
+      "sha256": "2fd7add3622d6705ff720f38c7bd9af46bd27b3fcb46f9fe46745a3273e6c4ff",
+      "bytes": 780766
+    },
+    {
+      "file": "img/wedo_T-Bot_69.png",
+      "sha256": "955ded10428f6c6401df65721edc9ad9a3c5a1d266efd2dfff92611dedc6033f",
+      "bytes": 700844
+    },
+    {
+      "file": "img/wedo_T-Bot_70.png",
+      "sha256": "fa317f1451c7881db45bcd5267ac4bdffb395735be60cd3eee348fed7b28f797",
+      "bytes": 696471
+    },
+    {
+      "file": "img/wedo_T-Bot_71.png",
+      "sha256": "395f95a32cca13f68cb5f3cb4e8e2ac3d0f1c6cb3975f942a5c09ed66917d1dc",
+      "bytes": 814669
+    },
+    {
+      "file": "img/wedo_T-Bot_72.png",
+      "sha256": "7d9efab6924e733ea2d983f930f3cd5fa90d88b90b941c8126d14d6c78befdda",
+      "bytes": 767128
+    },
+    {
+      "file": "img/wedo_T-Bot_73.png",
+      "sha256": "8426c41716c85cd2ed9f99ae8f1c5d73d98b3e3388ac3e6e7f721396b0f2483b",
+      "bytes": 727886
+    },
+    {
+      "file": "img/wedo_T-Bot_74.png",
+      "sha256": "de3d2651cd1715e04ef33b4cc31286eecfcdb6373d8fa75e5fba4fb764b2ce53",
+      "bytes": 722115
+    },
+    {
+      "file": "img/wedo_T-Bot_75.png",
+      "sha256": "99c6902b6838625367af9eb95d48c427049eeb156b721dbc0d47ff11452eb4c6",
+      "bytes": 733702
+    },
+    {
+      "file": "img/wedo_T-Bot_76.png",
+      "sha256": "2d9bc2e1736341f0e9eee038945a5e1412ed2255d02676150f14e58bd3d8cdde",
+      "bytes": 280458
+    },
+    {
+      "file": "img/wedo_T-Bot_77.png",
+      "sha256": "06d917d7b579cdc482d34b2e4175120f7a89c029869ce4f33820abda376190ca",
+      "bytes": 780244
+    },
+    {
+      "file": "img/wedo_T-Bot_78.png",
+      "sha256": "f9942dec7d2a581c3a3e99a7e67e9b145ad24b4f3a1447a873995b44c148d8a0",
+      "bytes": 736270
+    },
+    {
+      "file": "img/wedo_T-Bot_79.png",
+      "sha256": "64983a94880fd0e9c6193b8fe24286f8f13648d38c00ed2ca88fb23510f6d055",
+      "bytes": 278531
+    },
+    {
+      "file": "img/wedo_T-Bot_80.png",
+      "sha256": "7ab24c787922f2059647a6616587864926a70dadc97016daf999204545843490",
+      "bytes": 876049
+    },
+    {
+      "file": "img/wedo_T-Bot_81.png",
+      "sha256": "9ed9dde81ea99ecd0cdf4ac525bc1e80ed88ee3fd7193fd72c8601ecea96686e",
+      "bytes": 272871
+    },
+    {
+      "file": "img/wedo_T-Bot_82.png",
+      "sha256": "28ae4f6a0e771f59e93c44f82f28b148d30bebaa02c2bfbdf5a04b9a7c9ce9b9",
+      "bytes": 908305
+    },
+    {
+      "file": "img/wedo_T-Bot_83.png",
+      "sha256": "aa9a6608c1fd42f32320b147b61993d9b42ddc454dcfd50d890037a73f13703b",
+      "bytes": 799021
+    },
+    {
+      "file": "img/wedo_T-Bot_84.png",
+      "sha256": "811f82b77eaed2bf8bec6d7cd19bcdf798fbc8e3afcf195ef405b42432eea21b",
+      "bytes": 393553
+    },
+    {
+      "file": "img/wedo_T-Bot_85.png",
+      "sha256": "6822a3c1646d3e5262d23a0eeb6467e110b66ef96aaf99cefd0a774df85fe532",
+      "bytes": 233741
+    },
+    {
+      "file": "img/wedo_T-Bot_86.png",
+      "sha256": "222e684edff2aa9e062b75fd65e8a52ca30c6836f53eaccec745a15860ea22b4",
+      "bytes": 839988
+    },
+    {
+      "file": "img/wedo_T-Bot_87.png",
+      "sha256": "e8dec330c3a53e477631398c907923efbdf92eda31aeb353cb16949a9bc1a3cc",
+      "bytes": 920506
+    },
+    {
+      "file": "img/wedo_T-Bot_88.png",
+      "sha256": "0745d0b671a0ce8a07400f933bca809188fbbdba5b273253c3fbf80e46504657",
+      "bytes": 869623
+    },
+    {
+      "file": "img/wedo_T-Bot_89.png",
+      "sha256": "7ed38cfd2806440d0ccd8edea01d2d43942c399e83ce6ca6838806b513769c47",
+      "bytes": 914116
+    },
+    {
+      "file": "img/wedo_T-Bot_90.png",
+      "sha256": "dce92c3966f320e271df5778d574951584ee43c2efc73d60af616241b09fddfe",
+      "bytes": 839486
+    },
+    {
+      "file": "t-rex.mpd",
+      "sha256": "e65c11888c7835189f1867aa580c50f1d43b68b9c21ac9a87293ed9b06fca4d3",
+      "bytes": 866604
+    },
+    {
+      "file": "t-rex.parts.json",
+      "sha256": "d740ce236790f442c262ba1ea0d4d3c8ca92fca5cb881938198fe26a6cd1847b",
+      "bytes": 3541
+    },
+    {
+      "file": "lesson.json",
+      "sha256": "d09eee001d6150e29d16de4b72854981dc0a9d03661e12de16212bb9f718b3a8",
+      "bytes": 30599
+    },
+    {
+      "file": "thumb.png",
+      "sha256": "e56f3637287c7b4ad1fa52f2ed83402368c44cfb3859d4e1975d54c36061cc6d",
+      "bytes": 208354
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "id": "stegosaurus",
+  "title": "STEGOSAURUS",
+  "sourceLessonId": 472,
+  "archiveBytes": 74080524,
+  "files": [
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_01.jpg",
+      "file": "source/wedo_stegosaur_01.jpg",
+      "bytes": 74835,
+      "sha256": "5fbbc17eb40b25acb20258b31356c6e3e57230534830cef7a6b9b99f6b08493a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_02.jpg",
+      "file": "source/wedo_stegosaur_02.jpg",
+      "bytes": 112744,
+      "sha256": "18e544eb9af9ff3d07ecd605e714becd90d7cdd9ba3e0f60cc53d8d6259109d3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_03.jpg",
+      "file": "source/wedo_stegosaur_03.jpg",
+      "bytes": 75675,
+      "sha256": "01d27a9be20f2fa817b8523751c2906d5d5467a563673fead8f04066d95b04b9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_04.jpg",
+      "file": "source/wedo_stegosaur_04.jpg",
+      "bytes": 100892,
+      "sha256": "2417933c0fb08f30be0ac94cb6aa227008a4e849be3227107e4a1941788b6a5e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_05.jpg",
+      "file": "source/wedo_stegosaur_05.jpg",
+      "bytes": 98709,
+      "sha256": "ef146beddd914909f59cd80c36efa2ffc3c53a94536286d36eb2fa394216e6a6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_06.jpg",
+      "file": "source/wedo_stegosaur_06.jpg",
+      "bytes": 96809,
+      "sha256": "faa5737bfc5ad75a6ef5f0a2a577e82a0744bf7c6e0c3939c85498248e37c7c7"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_07.jpg",
+      "file": "source/wedo_stegosaur_07.jpg",
+      "bytes": 101941,
+      "sha256": "25dc46f12ef58d91cb197fa05e54168be38988467c77e58ae3e70df8fca33202"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_08.jpg",
+      "file": "source/wedo_stegosaur_08.jpg",
+      "bytes": 109720,
+      "sha256": "62f5a4ab11f786fea059cccd8fe9f8aa6e9923304d78627e214874a7de224c41"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_09.jpg",
+      "file": "source/wedo_stegosaur_09.jpg",
+      "bytes": 141178,
+      "sha256": "680460ab48d5760199b12cb6a99e34aa463dfd67b3d5c28064009eda40493778"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_10.jpg",
+      "file": "source/wedo_stegosaur_10.jpg",
+      "bytes": 113848,
+      "sha256": "5c3fe903ec8c55711603e2830447f4cdf11604661e90bd210892ca42daf75b2a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_11.jpg",
+      "file": "source/wedo_stegosaur_11.jpg",
+      "bytes": 100045,
+      "sha256": "21351362de60d91e9286be69f4371d403a4e6a854e428b7f3e3d7b996dff251d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_12.jpg",
+      "file": "source/wedo_stegosaur_12.jpg",
+      "bytes": 101884,
+      "sha256": "16a0d52a2b0dc4cc6d5635059b6d0789234e43cf1e318ecfde9c3ad1dfcc8c1b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_13.jpg",
+      "file": "source/wedo_stegosaur_13.jpg",
+      "bytes": 111676,
+      "sha256": "2ced91cf6ee5a51a52a746e4f6949297d9e244253435129cd60667071c2f1b78"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_14.jpg",
+      "file": "source/wedo_stegosaur_14.jpg",
+      "bytes": 119682,
+      "sha256": "a4bb5c73ecd4395364080b7f6a469d24aef81d3916a26277c4814908e7bb4f5c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_15.jpg",
+      "file": "source/wedo_stegosaur_15.jpg",
+      "bytes": 122874,
+      "sha256": "eec6ad4bf70dea29bf7a7bc3df183a4d0d2f2ae9fb87d46eafa877664e59268d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_16.jpg",
+      "file": "source/wedo_stegosaur_16.jpg",
+      "bytes": 164348,
+      "sha256": "d35536d164cd548ad1515ce06d46880e1e269c48aa1d19600b8052d6b1525a8d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_17.jpg",
+      "file": "source/wedo_stegosaur_17.jpg",
+      "bytes": 137207,
+      "sha256": "b252eebe59a3eebd242601095a49760aa85f88eff094de6e48c205fe3969da8a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_18.jpg",
+      "file": "source/wedo_stegosaur_18.jpg",
+      "bytes": 87303,
+      "sha256": "c8a3a582c2c5d415e4c9a5c0c8c4b7905ff7cbbdb55d211e6a6d51d512dd4451"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_19.jpg",
+      "file": "source/wedo_stegosaur_19.jpg",
+      "bytes": 110211,
+      "sha256": "dc557fbe42ae439d9c7b69fa3a30446f206da5ee40037e8b4caceef1de9c6236"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_20.jpg",
+      "file": "source/wedo_stegosaur_20.jpg",
+      "bytes": 83245,
+      "sha256": "c6fb1bc1ea540b0af09f23fc66c04de9756b9f886fc931158341af30a27ef40e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_21.jpg",
+      "file": "source/wedo_stegosaur_21.jpg",
+      "bytes": 56526,
+      "sha256": "95b2ebcf33a08989afe807a2e55c6cdb2347389a5c6c87322dae4ecf105e1759"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_22.jpg",
+      "file": "source/wedo_stegosaur_22.jpg",
+      "bytes": 111518,
+      "sha256": "7ba8561d37d5183b8e2ae9126534c4bd24333ebbd15109c90e574d7c53427509"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_23.jpg",
+      "file": "source/wedo_stegosaur_23.jpg",
+      "bytes": 89180,
+      "sha256": "70df50ea2fdf73e778561e3eba69a8789750a4569a3a7d45b027f64022e6e17a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_24.jpg",
+      "file": "source/wedo_stegosaur_24.jpg",
+      "bytes": 85211,
+      "sha256": "858f0f321f67537502aa0357cec6b7c3a2a2e021546ca6c195acd314258081ff"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_25.jpg",
+      "file": "source/wedo_stegosaur_25.jpg",
+      "bytes": 82830,
+      "sha256": "5d15006d2cc684f06ab361efa4fb9a9b707b6408a4c8237129ea243cb025489c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_26.jpg",
+      "file": "source/wedo_stegosaur_26.jpg",
+      "bytes": 88535,
+      "sha256": "e7a9a46bc2ef4e1b79278a9f27a16a70983ef6001b299866e940efd736a3b2bb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_27.jpg",
+      "file": "source/wedo_stegosaur_27.jpg",
+      "bytes": 81668,
+      "sha256": "1148463a76e51c83bcf8ade1f45ecae34eebc1ff9090e6faae4232b8ee0394f5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_28.jpg",
+      "file": "source/wedo_stegosaur_28.jpg",
+      "bytes": 73092,
+      "sha256": "5ca27b3332cb0854246124e52ee0e4a1e6aaab65bae2fc52c34b4a2c356e9daf"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_29.jpg",
+      "file": "source/wedo_stegosaur_29.jpg",
+      "bytes": 152846,
+      "sha256": "2eb75d8e671e0e6349720036be467016d75a5f384574c57c3e7936b86f72305d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_30.jpg",
+      "file": "source/wedo_stegosaur_30.jpg",
+      "bytes": 120486,
+      "sha256": "ecc1d4610312ea3e2881cb7c8f887084df7ccb7de026587efdb4df3276a41e3f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_31.jpg",
+      "file": "source/wedo_stegosaur_31.jpg",
+      "bytes": 121887,
+      "sha256": "83c8ecc2c3603609a1a94451aac676288a6283a405e2db28e74c241bb798894c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_32.jpg",
+      "file": "source/wedo_stegosaur_32.jpg",
+      "bytes": 140469,
+      "sha256": "70a58f185977711903b718db7c8f8a6bbd459f64932fe500e9cacb35d9905eaa"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_33.jpg",
+      "file": "source/wedo_stegosaur_33.jpg",
+      "bytes": 147012,
+      "sha256": "0b0a8c18bfbd37690289b1889ed6838bc689b3ba26383e03e89eb8dd5b88c12c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_34.jpg",
+      "file": "source/wedo_stegosaur_34.jpg",
+      "bytes": 148510,
+      "sha256": "94749d9bbc426c2d09f051d2dba640f6ef942cc8db1e08d676f9e1983ac3b49c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_35.jpg",
+      "file": "source/wedo_stegosaur_35.jpg",
+      "bytes": 86859,
+      "sha256": "968df27499d60f811c5e7d1d2c2e4cdbd4adf22ea65238be46d5696e3ce4d725"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_36.jpg",
+      "file": "source/wedo_stegosaur_36.jpg",
+      "bytes": 178201,
+      "sha256": "73e12b1ef0feca76f6f2b84fb775a53089c97d7f35fe7941c7e689af16c010b6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_37.jpg",
+      "file": "source/wedo_stegosaur_37.jpg",
+      "bytes": 171361,
+      "sha256": "3a24d2037446ada030cc799da501105e5b9d96e6d9dc082bc35a4803fefeab43"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_38.jpg",
+      "file": "source/wedo_stegosaur_38.jpg",
+      "bytes": 134830,
+      "sha256": "62ed21210fe4d7837b3e9dcad8277043ec88a5664d92e98d47dcacc42b272edf"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_39.jpg",
+      "file": "source/wedo_stegosaur_39.jpg",
+      "bytes": 147497,
+      "sha256": "6feaaa03921d8456a7ade8045d8fb6646c1a7bca16e1535ad05ce9a09ad8e83d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_40.jpg",
+      "file": "source/wedo_stegosaur_40.jpg",
+      "bytes": 149983,
+      "sha256": "585bf830dfc66825028943997a83ec8efa6716f6463398ff53ae9890a3676dfb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_41.jpg",
+      "file": "source/wedo_stegosaur_41.jpg",
+      "bytes": 154190,
+      "sha256": "2c4dabd80498dea9b93ec7f3b6c0ba504b1a59aed331cf8929dc79aa4d20232b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_42.jpg",
+      "file": "source/wedo_stegosaur_42.jpg",
+      "bytes": 197707,
+      "sha256": "4b56e7579b0cbca01d778ca40f6f7fcf537ad689b9b525d8d301722bac1be714"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_43.jpg",
+      "file": "source/wedo_stegosaur_43.jpg",
+      "bytes": 151242,
+      "sha256": "8af5458c3935478166d3d166a8cc254a26cddc07adf4eb84796abd30118bfc16"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_44.jpg",
+      "file": "source/wedo_stegosaur_44.jpg",
+      "bytes": 160495,
+      "sha256": "07089ac46e4735a6a57095bb26222b61e92f289711c5b6e1f6d65c7c1d97b031"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_45.jpg",
+      "file": "source/wedo_stegosaur_45.jpg",
+      "bytes": 147268,
+      "sha256": "6d4aa6e15a68177ed08943985f79a4e622661728595068727657327a1a98aa1e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_46.jpg",
+      "file": "source/wedo_stegosaur_46.jpg",
+      "bytes": 84852,
+      "sha256": "434ac7750e175988da8af8e50c607cd6ecffcc4667edcba86ebbd65cb377f9e1"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_47.jpg",
+      "file": "source/wedo_stegosaur_47.jpg",
+      "bytes": 184668,
+      "sha256": "b72a2c794bf883cf84d635326abdf888c1d0c3b3fdb77a8be95da0e5086cdfef"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_48.jpg",
+      "file": "source/wedo_stegosaur_48.jpg",
+      "bytes": 192454,
+      "sha256": "33f2ec7846e6808397bce5772d500fdb83fda9dde7d646b005b0e674a9f83b48"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_49.jpg",
+      "file": "source/wedo_stegosaur_49.jpg",
+      "bytes": 132470,
+      "sha256": "f433717a91506ad15213485b405b702acdb6a407fb3845054b4671b74d486909"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_50.jpg",
+      "file": "source/wedo_stegosaur_50.jpg",
+      "bytes": 145313,
+      "sha256": "96806fff1d2022f4510c6f7e0fe5a5f6252ad2f249d4f0d2e3a24a5e31fef514"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_51.jpg",
+      "file": "source/wedo_stegosaur_51.jpg",
+      "bytes": 158964,
+      "sha256": "a50c51ef0ece9935b6d9bf7c955e94e530b204b47dac9ade118da67bc54c318b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_52.jpg",
+      "file": "source/wedo_stegosaur_52.jpg",
+      "bytes": 164156,
+      "sha256": "70bfc3c83e7210ca822deeeab4ddcc2c6197d89825f7d57c4fc62e8c5aa98d40"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_53.jpg",
+      "file": "source/wedo_stegosaur_53.jpg",
+      "bytes": 201391,
+      "sha256": "f10605871265a2ba933948e7f0550d882f69a6db907312fe2c96e07d7ebda98b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_54.jpg",
+      "file": "source/wedo_stegosaur_54.jpg",
+      "bytes": 143701,
+      "sha256": "ff9edb46db071018e17b9edc6991eab13b994c100d58b95a1f1677058ac70f1c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_55.jpg",
+      "file": "source/wedo_stegosaur_55.jpg",
+      "bytes": 194639,
+      "sha256": "670f3563cd80c1a0163f4e60745f749fca62c1ed1bcf995c82e9f44fb88ef50e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_56.jpg",
+      "file": "source/wedo_stegosaur_56.jpg",
+      "bytes": 187036,
+      "sha256": "3f7e461e7dbcf5acd4e92ac89695aa992d922042f8b2d11aab8cb189aa965a42"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_57.jpg",
+      "file": "source/wedo_stegosaur_57.jpg",
+      "bytes": 166116,
+      "sha256": "dfc96d7859dde123fcd9687750e244ef33c8b1943e4f774c8ce4ea4728859873"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_58.jpg",
+      "file": "source/wedo_stegosaur_58.jpg",
+      "bytes": 167347,
+      "sha256": "91ca0328b6399d03c2a834bd2805eef3f42fd30a9c0d41216fcc7442d5d61a04"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_59.jpg",
+      "file": "source/wedo_stegosaur_59.jpg",
+      "bytes": 102593,
+      "sha256": "d2da3ef0c0bb02dfa5d09fb1e441699192240e6eb65105bee406a35595aeb319"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_60.jpg",
+      "file": "source/wedo_stegosaur_60.jpg",
+      "bytes": 122096,
+      "sha256": "1b658bcde600ba1db0c0da2769de4d86903f2fa0a2016d9441b47cd9a7904cec"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_61.jpg",
+      "file": "source/wedo_stegosaur_61.jpg",
+      "bytes": 203988,
+      "sha256": "107600838141327c7896fbebffec81218e6602fa4b668f765a05fb47b7767df9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_62.jpg",
+      "file": "source/wedo_stegosaur_62.jpg",
+      "bytes": 220193,
+      "sha256": "704da02af822ca854135d7bd328ce2af941c60ff27b59a51efb2f2b6f3f57519"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_63.jpg",
+      "file": "source/wedo_stegosaur_63.jpg",
+      "bytes": 186156,
+      "sha256": "f2eb525705e25f565b47ab55254a5081b0eb52a012f4c99a14736adfa64c2192"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_64.jpg",
+      "file": "source/wedo_stegosaur_64.jpg",
+      "bytes": 180358,
+      "sha256": "b074668b9d5a74449cbe8bb7331ad12306777c2cc05356df476357133f414db8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_65.jpg",
+      "file": "source/wedo_stegosaur_65.jpg",
+      "bytes": 98417,
+      "sha256": "dafd3f91f6157ac1ef3c96b2c310b7e98f0ee96127bafef99ab2e346cb0e6c95"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_66.jpg",
+      "file": "source/wedo_stegosaur_66.jpg",
+      "bytes": 208621,
+      "sha256": "be0279b3f7b2ef96f39b5d5d4ec95b8cf39c82777a4fc022bc394976aefa8f2b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_67.jpg",
+      "file": "source/wedo_stegosaur_67.jpg",
+      "bytes": 205869,
+      "sha256": "336f3c75faba769003416aa7766e57f8d9822df73943ce4ed42eee6ee9d89b5c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_68.jpg",
+      "file": "source/wedo_stegosaur_68.jpg",
+      "bytes": 198054,
+      "sha256": "db395aa06dc0a93362487fecf7cae0bf03548ea616380a167581cd97f48b9e09"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_69.jpg",
+      "file": "source/wedo_stegosaur_69.jpg",
+      "bytes": 93974,
+      "sha256": "d78908df13dd2db1a8ed42aff4e838a8789f7445b39bcd05a0a65e4181ce7556"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_70.jpg",
+      "file": "source/wedo_stegosaur_70.jpg",
+      "bytes": 218380,
+      "sha256": "e7a5dfc0f6805e4caf5e0a0a2b9fabec709a5074d2d1018e1fa223a5146c6d88"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_71.jpg",
+      "file": "source/wedo_stegosaur_71.jpg",
+      "bytes": 208506,
+      "sha256": "49c581e1290fdc3eae202e969e8b9c28c89cdcbd15b6772961faafc2c1aade16"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_72.jpg",
+      "file": "source/wedo_stegosaur_72.jpg",
+      "bytes": 86905,
+      "sha256": "3eece6588d214fa3d0702d599fc64e30c3f57829c2880071e77d0bcda1eda79f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_73.jpg",
+      "file": "source/wedo_stegosaur_73.jpg",
+      "bytes": 39037,
+      "sha256": "c45da60694480a984cad72c73b906ced113c477de01a6fc23eae3de4733d8ad7"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_74.jpg",
+      "file": "source/wedo_stegosaur_74.jpg",
+      "bytes": 223294,
+      "sha256": "f648f4367765886a91673218117c449fa7fbd2ca13775005abf5ee89d158dc20"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_75.jpg",
+      "file": "source/wedo_stegosaur_75.jpg",
+      "bytes": 209635,
+      "sha256": "2153ffcac190f2725486e5ff98f8783a4606f946015f218f67e32a1f03208dda"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_76.jpg",
+      "file": "source/wedo_stegosaur_76.jpg",
+      "bytes": 110579,
+      "sha256": "44d5980762e58343e53d1d0ef2c9cdcebd1ff2efc94121fdbdcd88055f20c80f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_77.jpg",
+      "file": "source/wedo_stegosaur_77.jpg",
+      "bytes": 37765,
+      "sha256": "13a4cfe2e8a96517ac3fcdab92e20040ca176de25427e1b6a37e540f2338b995"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_78.jpg",
+      "file": "source/wedo_stegosaur_78.jpg",
+      "bytes": 226906,
+      "sha256": "0902533cc3a791aac239c86ebb7e4865e368a72b3b215e3ed797dfdc4636e6b7"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_79.jpg",
+      "file": "source/wedo_stegosaur_79.jpg",
+      "bytes": 213513,
+      "sha256": "e7399fd63dbae9394f2cba975d4ed7f96349cbb0222e9ddd1bd3ff42f6700883"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_80.jpg",
+      "file": "source/wedo_stegosaur_80.jpg",
+      "bytes": 80445,
+      "sha256": "26efe5e32915043f9bbbfdbd4e3ea1c5fabaa67a85ddb552c3915861b93ccb76"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_81.jpg",
+      "file": "source/wedo_stegosaur_81.jpg",
+      "bytes": 240084,
+      "sha256": "48e94db70881389865e213a8931b0b1494be01f640367d1dc5a6fefb15193238"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_82.jpg",
+      "file": "source/wedo_stegosaur_82.jpg",
+      "bytes": 217735,
+      "sha256": "ee3fecd5d954d648cfebe642d00d4c485587f5a79c91bb138415075c816580cb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_83.jpg",
+      "file": "source/wedo_stegosaur_83.jpg",
+      "bytes": 112539,
+      "sha256": "a45a97b246d770cb8b86aa34fdc3d5d93d4d0526ef24d87fcfcb4b6390f42a37"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_84.jpg",
+      "file": "source/wedo_stegosaur_84.jpg",
+      "bytes": 38951,
+      "sha256": "d9e3694d38c508a10509556080d833d0cead31b16ee48493296035dc25abaa88"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_85.jpg",
+      "file": "source/wedo_stegosaur_85.jpg",
+      "bytes": 235488,
+      "sha256": "dd62ee5f7673295bc0981bbea6156d8f269e916670b721926738ba924efddbdd"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_86.jpg",
+      "file": "source/wedo_stegosaur_86.jpg",
+      "bytes": 231111,
+      "sha256": "199db7b50bfceb4f1ef0d83bef5473835b6e1932e1e562689e6854b3559ccc19"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_stegosaur_87.jpg",
+      "file": "source/wedo_stegosaur_87.jpg",
+      "bytes": 215176,
+      "sha256": "8fa84169bf678e700d1784b1c4fd6a1c2195730ceb1a67f997ea91db2e2e6820"
+    },
+    {
+      "source": "index.html",
+      "file": "source-index/index.html",
+      "bytes": 27300,
+      "sha256": "716bd393e25b14f5de5f9893fa401fc839e48eefd35898671f25fb7c69fd1030"
+    }
+  ]
+}

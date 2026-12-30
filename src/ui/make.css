@@ -1,0 +1,422 @@
+/**
+ * Мастерская. Витрина, «что слепить», ожидание, подтверждение и стол с
+ * моделью.
+ *
+ * Оформление — «Вершина» (docs/DESIGN-SYSTEM.md): токены и общие контролы
+ * (`.btn`, `.icon-btn`, `.card`, `.bar`, `.pill`) берутся из theme.css, здесь
+ * только раскладка и то, чего на других страницах нет — плитки витрины, три
+ * способа придумать, ползунок размера и лесенка печати.
+ *
+ * Правила детских экранов те же, что на карте пути: ничего интерактивного
+ * меньше 56px, главное действие — от 76px, зелёный значит «жми сюда» и больше
+ * ничего. Поэтому зелёная здесь ровно одна кнопка на экран: на витрине
+ * «Придумать своё», на столе — верхняя ступень лесенки печати. Оранжевый —
+ * цвет места «Мастерская»: он подкладывается под картинки идей и в шапку,
+ * и ни одной кнопки им не красят.
+ */
+
+/**
+ * Прокрутка своя, и это не прихоть.
+ *
+ * `body` во всём приложении — колоночный флекс с `overflow: hidden`: страницы
+ * тут не прокручиваются целиком, каждая заводит контейнер под своё содержимое
+ * (см. `#trail-col` в home.css). Без него низ страницы просто недосягаем — на
+ * настольном экране это незаметно, потому что всё влезает, а на планшете
+ * кнопки печати оказываются за краем и достать их нечем.
+ */
+#make {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px 16px calc(28px + env(safe-area-inset-bottom));
+}
+
+/*
+ * Ширину держат секции, а не сам контейнер: прокручиваться он должен во всю
+ * ширину экрана, иначе полоса прокрутки и инерция живут в узком столбце
+ * посреди пустого поля.
+ */
+#make > section {
+  width: min(980px, 100%);
+  margin: 0 auto;
+}
+
+#make h2 { margin: 28px 0 4px; }
+#make .lead { color: var(--muted); font-size: var(--fs-md); margin: 0 0 12px; }
+
+/* Шапка: место называется словом с оранжевой точкой, а «назад» появляется
+   только на столе — там навигации нет, и это единственный выход. */
+.topbar .place { --place: var(--place-make); }
+
+/* ─────────────────────────────────────────────────────────────── витрина */
+
+/* Главное действие витрины — одно, зелёное, по центру, не во всю ширину:
+   растянутая на 980px кнопка перестаёт быть кнопкой и становится полосой. */
+#shelf > .btn.huge {
+  display: flex;
+  width: min(560px, 100%);
+  margin: 8px auto 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+/*
+ * Плитка витрины — как плитка урока на карте: картинка на цветной подложке,
+ * подпись под ней, толстая рамка и ступенька. Картинка говорит, что будет,
+ * до чтения подписи; подпись — для тех, кто уже читает.
+ */
+.tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  /* 150 в ширину и не меньше 172 в высоту: палец ребёнка попадает мимо
+     мелкого, а промах по карточке читается как «не работает». */
+  min-height: 172px;
+  padding: 14px 10px 12px;
+  border-radius: var(--r-tile);
+  border: var(--bw) solid var(--line);
+  background: var(--panel);
+  box-shadow: 0 var(--lift-big) 0 var(--line);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, border-color 0.15s;
+}
+.tile:hover { border-color: var(--line-strong); box-shadow: 0 var(--lift-big) 0 var(--line-strong); }
+.tile:active { transform: translateY(var(--lift-big)); box-shadow: 0 0 0 var(--line); }
+
+/* Подложка под картинку — мягкий оранжевый мастерской. Пластилин нарисован
+   на прозрачном и на любом фоне лежит, но на белом теряет край. */
+.tile .shot {
+  width: 96px;
+  height: 96px;
+  border-radius: var(--r-btn);
+  background: var(--place-make-soft);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.tile .shot img { width: 84px; height: 84px; object-fit: contain; pointer-events: none; }
+/* Снимок своей модели — фотография, а не наклейка: заполняет квадрат. */
+.tile .shot.photo img { width: 100%; height: 100%; object-fit: cover; }
+.tile .shot svg { width: 44px; height: 44px; color: var(--place-make); }
+/* Запасной знак на случай, если картинка идеи ещё не нарисована. */
+.tile .shot .shot-fallback { font-size: 44px; line-height: 1; }
+
+.tile b { font-size: var(--fs-sm); font-weight: 800; text-align: center; line-height: 1.2; }
+.tile i { font-size: var(--fs-xs); font-weight: 800; color: var(--muted); font-style: normal; text-align: center; }
+
+/* Готовая деталь уже нарезана — про это стоит сказать сразу: это самый
+   короткий путь до печати, какой на витрине вообще есть. Не зелёным:
+   зелёный на витрине один — «Придумать своё». */
+.tile .ready {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  color: var(--muted);
+}
+.tile .ready svg { width: 16px; height: 16px; }
+
+/* ──────────────────────────────────────────────────────── как придумать */
+
+#ask { position: relative; padding-top: 8px; }
+
+.icon-btn.back { position: absolute; right: 0; top: 0; }
+
+#ways { display: grid; gap: 12px; margin-top: 12px; }
+
+/* Три способа — три одинаковые карточки-кнопки: иконка на оранжевой подложке
+   слева, подпись справа. Одинаковые нарочно: ни один способ не «главный». */
+.way {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 92px;
+  padding: 12px 18px 12px 12px;
+  border-radius: var(--r-card);
+  border: var(--bw) solid var(--line);
+  background: var(--panel);
+  box-shadow: 0 var(--lift) 0 var(--line);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out, border-color 0.15s;
+}
+.way:hover { border-color: var(--line-strong); box-shadow: 0 var(--lift) 0 var(--line-strong); }
+.way:active { transform: translateY(var(--lift)); box-shadow: 0 0 0 var(--line); }
+
+.way-icon {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--r-btn);
+  background: var(--place-make-soft);
+  color: var(--place-make);
+  display: grid;
+  place-items: center;
+  transition: background 0.15s, color 0.15s;
+}
+.way-icon svg { width: 32px; height: 32px; }
+
+/*
+ * Пока слушаем — значок зеленеет и пульсирует. Ребёнку нужно видеть, что его
+ * слышат: подписи «Слушаю…» мало тому, кто ещё не читает, а тишина в ответ
+ * читается как «сломалось». Зелёный здесь — то же «сейчас», что и на кнопке.
+ */
+.way.listening .way-icon {
+  background: var(--act);
+  color: var(--on-act);
+  animation: hear 1.1s ease-in-out infinite;
+}
+@keyframes hear {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 var(--act-soft-2); }
+  50% { transform: scale(1.1); box-shadow: 0 0 0 10px var(--act-soft); }
+}
+
+.way-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.way-text b { font-size: var(--fs-lg); font-weight: 900; letter-spacing: -0.02em; }
+.way-text i { font-size: var(--fs-sm); font-weight: 700; color: var(--muted); font-style: normal; }
+
+#type-box { margin-top: 16px; display: grid; gap: 12px; }
+
+#type {
+  font: inherit;
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  padding: 14px 18px;
+  border-radius: var(--r-btn);
+  border: var(--bw) solid var(--line-strong);
+  background: var(--panel);
+  color: var(--text);
+  resize: vertical;
+  min-height: 96px;
+}
+/* Фокус — небесный, как кольцо фокуса у кнопок: зелёный занят кнопкой
+   «Слепить» под полем. */
+#type:focus { outline: none; border-color: var(--place-path); }
+
+/* ──────────────────────────────────────────────────────────── ожидание */
+
+#work { text-align: center; padding: 24px 0; }
+
+/* Ожидание — большой момент, и Бип здесь пластилиновый, а не векторный:
+   полторы минуты на трёхлинейного робота не насмотришься. */
+#work-mascot { width: 180px; height: 180px; margin: 0 auto; }
+#work-text { font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; margin-top: 8px; }
+
+#work .bar { max-width: 420px; margin: 18px auto 0; }
+
+/* Ракурсы появляются по одному, и это единственное доказательство, что
+   что-то происходит: полоса ползёт, а картинки видно. */
+#work-shots { display: flex; justify-content: center; gap: 12px; margin-top: 20px; flex-wrap: wrap; }
+#work-shots img {
+  width: 112px;
+  height: 112px;
+  object-fit: cover;
+  border-radius: var(--r-btn);
+  border: var(--bw) solid var(--line);
+  /* Ракурсы нарисованы на белом — подложка под них всегда белая. */
+  background: var(--stage);
+  animation: pop-in 0.26s cubic-bezier(0.23, 1, 0.32, 1) backwards;
+}
+
+#work-stop { margin-top: 24px; }
+
+/* ─────────────────────────────────────────────────────────── подтверждение */
+
+/*
+ * Лист с тремя видами. Показываем целиком и крупно: ребёнок решает, тот ли
+ * это герой, и разглядывать он будет именно спину и бок — то, чего на обычной
+ * картинке не видно.
+ */
+#sheet {
+  border-radius: var(--r-card);
+  border: var(--bw) solid var(--line);
+  box-shadow: 0 var(--lift) 0 var(--line);
+  /* Белый, а не фон темы: лист нарисован на белом, и на тёмной подложке
+     фигуры повисли бы в светлом прямоугольнике посреди экрана. */
+  background: var(--stage);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+#sheet img { display: block; width: 100%; }
+
+/* Пока рисуется — место занято, чтобы страница не прыгала при появлении. */
+#sheet.waiting { aspect-ratio: 16 / 9; display: grid; place-items: center; }
+
+.approve-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.approve-row .btn.huge { flex: 2 1 240px; }
+.approve-row .btn:not(.huge) { flex: 1 1 160px; min-height: 76px; }
+
+/* «Придумать заново» — самое неприметное на экране: это отказ, а не действие. */
+#approve-back { width: 100%; margin-top: 12px; color: var(--muted); }
+
+/* ────────────────────────────────────────────────────────── стол с моделью */
+
+/*
+ * Стол — экран полного внимания: страница ставит `body.focus`, навигация
+ * уходит, и остаётся модель, ползунок и лесенка печати. Выход один — «назад»
+ * слева в шапке.
+ */
+#stage {
+  position: relative;
+  height: min(52vh, 440px);
+  border-radius: var(--r-card);
+  border: var(--bw) solid var(--line);
+  box-shadow: 0 var(--lift) 0 var(--line);
+  background: var(--panel-2);
+  overflow: hidden;
+}
+#view { position: absolute; inset: 0; }
+
+/**
+ * Вертикальный свайп отдаём странице, а не модели.
+ *
+ * Под сценой лежат ползунок размера и кнопки печати, и на планшете палец
+ * попадает в сцену раньше, чем доедет до них: без этой строки страница
+ * перестаёт прокручиваться, стоит начать движение с модели, и половина экрана
+ * становится недостижимой. `pan-y` оставляет вращение горизонтальному
+ * движению — тому самому, которым модель и крутят.
+ */
+#view canvas { display: block; touch-action: pan-y; }
+
+#hud {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--panel) 82%, transparent);
+  padding: 6px 12px;
+  border-radius: var(--r-pill);
+  pointer-events: none;
+}
+
+#tools { display: grid; gap: 16px; margin-top: 16px; }
+.tool label { display: block; font-size: var(--fs-sm); font-weight: 800; color: var(--muted); margin-bottom: 8px; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+.row .btn { flex: 1; min-width: 120px; }
+
+.size-row { display: flex; align-items: center; gap: 16px; }
+
+/*
+ * Ползунок ловится пальцем, а не ногтем: дорожка как полоса прогресса,
+ * ручка — белый круг с рамкой и ступенькой, как всякая второстепенная кнопка.
+ * Свой, а не системный: системный красится `accent-color`, а зелёный на
+ * столе уже занят верхней ступенью лесенки.
+ */
+#size {
+  -webkit-appearance: none;
+  appearance: none;
+  flex: 1;
+  height: 56px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+#size::-webkit-slider-runnable-track { height: 18px; border-radius: var(--r-pill); background: var(--line); }
+#size::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 44px;
+  height: 44px;
+  margin-top: -13px;
+  border-radius: 50%;
+  background: var(--panel);
+  border: var(--bw) solid var(--line-strong);
+  box-shadow: 0 4px 0 var(--line-strong);
+}
+#size::-moz-range-track { height: 18px; border-radius: var(--r-pill); background: var(--line); }
+#size::-moz-range-thumb {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--panel);
+  border: var(--bw) solid var(--line-strong);
+  box-shadow: 0 4px 0 var(--line-strong);
+}
+#size:focus-visible { outline: 4px solid var(--place-path); outline-offset: 3px; border-radius: var(--r-pill); }
+
+#size-out {
+  min-width: 96px;
+  text-align: right;
+  font-size: var(--fs-xl);
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+/* Цифры про модель: не кнопка, поэтому без ступеньки — плоская карточка. */
+#facts {
+  display: grid;
+  gap: 6px;
+  padding: 14px 18px;
+  border-radius: var(--r-btn);
+  background: var(--panel-2);
+  border: var(--bw) solid var(--line);
+  font-size: var(--fs-sm);
+}
+#facts .line { display: flex; justify-content: space-between; gap: 12px; }
+#facts .line span:first-child { color: var(--muted); }
+#facts .line span:last-child { font-variant-numeric: tabular-nums; font-weight: 800; }
+#facts .bad { color: var(--danger); font-weight: 800; }
+
+#ladder { display: grid; gap: 12px; }
+
+/* Ступень лесенки: подпись крупно, объяснение мелко под ней. Верхняя —
+   зелёная, остальные нет: «жми сюда» на экране может быть только одно. */
+.step {
+  --step-line: var(--line);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-height: 68px;
+  padding: 12px 20px;
+  border-radius: var(--r-card);
+  border: var(--bw) solid var(--step-line);
+  background: var(--panel);
+  box-shadow: 0 var(--lift) 0 var(--step-line);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+}
+.step:hover:not(:disabled) { --step-line: var(--line-strong); }
+.step:active:not(:disabled) { transform: translateY(var(--lift)); box-shadow: 0 0 0 var(--step-line); }
+.step b { font-size: var(--fs-md); font-weight: 900; letter-spacing: -0.01em; }
+.step i { font-size: var(--fs-xs); font-weight: 700; color: var(--muted); font-style: normal; line-height: 1.35; }
+/* Нарезка идёт: кнопка занята делом, а не сломана — поэтому не серая,
+   а чуть тише, и курсор говорит «жди». */
+.step:disabled { opacity: 0.7; cursor: progress; }
+
+.step.first {
+  --step-line: var(--act-deep);
+  min-height: 76px;
+  background: var(--act);
+  color: var(--on-act);
+  box-shadow: 0 var(--lift-big) 0 var(--step-line);
+}
+.step.first:hover:not(:disabled) { --step-line: var(--act-deep); background: var(--act-hi); }
+.step.first:active:not(:disabled) { transform: translateY(var(--lift-big)); }
+.step.first b { font-size: var(--fs-lg); }
+.step.first i { color: var(--on-act); opacity: 0.85; }
+
+@media (max-width: 560px) {
+  .grid { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 12px; }
+  .tile .shot { width: 88px; height: 88px; }
+  .tile .shot img { width: 76px; height: 76px; }
+  #work-mascot { width: 140px; height: 140px; }
+}

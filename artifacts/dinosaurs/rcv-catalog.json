@@ -1,0 +1,95 @@
+{
+  "tree": [
+    {
+      "id": "49",
+      "title": "WeDo_DinoPark_EN",
+      "coursetype": "2",
+      "childs": [
+        {
+          "id": "468",
+          "title": "DIMETRODON",
+          "file_size": "56157496"
+        },
+        {
+          "id": "469",
+          "title": "ARTHROPLEURA",
+          "file_size": "67029903"
+        },
+        {
+          "id": "470",
+          "title": "SAUROPOD",
+          "file_size": "69888842"
+        },
+        {
+          "id": "471",
+          "title": "PLESIOSAURUS",
+          "file_size": "65936334"
+        },
+        {
+          "id": "472",
+          "title": "STEGOSAURUS",
+          "file_size": "74080524"
+        },
+        {
+          "id": "473",
+          "title": "PTERANODON",
+          "file_size": "73974744"
+        },
+        {
+          "id": "474",
+          "title": "PARASAUROLOPHUS",
+          "file_size": "69463987"
+        },
+        {
+          "id": "475",
+          "title": "MEGANEURA",
+          "file_size": "88807109"
+        },
+        {
+          "id": "476",
+          "title": "TRICERATOPS",
+          "file_size": "92495547"
+        },
+        {
+          "id": "477",
+          "title": "MEIOLANIA",
+          "file_size": "66402034"
+        },
+        {
+          "id": "478",
+          "title": "T-REX",
+          "file_size": "59948842"
+        },
+        {
+          "id": "479",
+          "title": "DINO-X",
+          "file_size": "48125178"
+        }
+      ]
+    },
+    {
+      "id": "231",
+      "title": "Roboriseit_DEMO_RU",
+      "coursetype": "2",
+      "childs": [
+        {
+          "id": "1306",
+          "title": "WeDo 2.0",
+          "file_size": "78526428"
+        },
+        {
+          "id": "1307",
+          "title": "EV3",
+          "file_size": "48257962"
+        },
+        {
+          "id": "2519",
+          "title": "SPIKE PRIME",
+          "file_size": "45284927"
+        }
+      ]
+    }
+  ],
+  "result": "ok",
+  "message": "success"
+}

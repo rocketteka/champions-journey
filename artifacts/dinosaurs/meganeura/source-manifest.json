@@ -1,0 +1,608 @@
+{
+  "id": "meganeura",
+  "title": "MEGANEURA",
+  "sourceLessonId": 475,
+  "archiveBytes": 88807109,
+  "files": [
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_01.jpg",
+      "file": "source/wedo_meganevra_01.jpg",
+      "bytes": 141170,
+      "sha256": "0f5d808ba25e33bfc24b32c9add3dd906002f500078d0a13cbb40bbcb8c2b4ab"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_02.jpg",
+      "file": "source/wedo_meganevra_02.jpg",
+      "bytes": 69472,
+      "sha256": "53ae44a49eed28b7bebdecc4b554ec88b747fd26dc02d87afed99717235afee0"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_03.jpg",
+      "file": "source/wedo_meganevra_03.jpg",
+      "bytes": 103891,
+      "sha256": "bd165395cd5e39e399cb99421ee3379edcdecebc0ce8c0f63f12303398bc8f2b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_04.jpg",
+      "file": "source/wedo_meganevra_04.jpg",
+      "bytes": 108835,
+      "sha256": "18a1fa0d72387844c11425262725c0a3b1e20ea82a765218c4179719dd0eeb66"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_05.jpg",
+      "file": "source/wedo_meganevra_05.jpg",
+      "bytes": 96133,
+      "sha256": "f1066ba86c7221702b7942c7c7d2555e487543acf0d1b40a5fba2870dac18bdb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_06.jpg",
+      "file": "source/wedo_meganevra_06.jpg",
+      "bytes": 88100,
+      "sha256": "91fcdf1932cf173b477cc9d4247d12ab43c942695bcbc6cfe03aff839645390a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_07.jpg",
+      "file": "source/wedo_meganevra_07.jpg",
+      "bytes": 109162,
+      "sha256": "46f751788529da955f19e3a9bda7eed06c35818bcade4ff66358d7ac23ebf8c4"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_08.jpg",
+      "file": "source/wedo_meganevra_08.jpg",
+      "bytes": 48407,
+      "sha256": "9b5d0eb2f8f2601906815cc47cd0b96a22a8ba134367690ae7c653cee7aff26c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_09.jpg",
+      "file": "source/wedo_meganevra_09.jpg",
+      "bytes": 82094,
+      "sha256": "00a927824514e2eae50738016a21968565edef6d470996d5fc6d22003d11c52e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_10.jpg",
+      "file": "source/wedo_meganevra_10.jpg",
+      "bytes": 67269,
+      "sha256": "0e2c37e7f22a9307b01125df5d6383dc4cf82f8f5dcf43ccb279ee0a29642d06"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_11.jpg",
+      "file": "source/wedo_meganevra_11.jpg",
+      "bytes": 74396,
+      "sha256": "d747b9704d9c59b67355e0e5a549ce93e74e87ba47226a08f04c18c34608d3ec"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_12.jpg",
+      "file": "source/wedo_meganevra_12.jpg",
+      "bytes": 60571,
+      "sha256": "50633914de3a9370156e892a67de2a31b525412911488ec0fadcdbe68bdd1ea8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_13.jpg",
+      "file": "source/wedo_meganevra_13.jpg",
+      "bytes": 128622,
+      "sha256": "27cd454163b2f94cf67b177bfd6dc2d87b0c5376ec91848a8b78e85f110f81cc"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_14.jpg",
+      "file": "source/wedo_meganevra_14.jpg",
+      "bytes": 110862,
+      "sha256": "5a00538e62e0cd792d5313414811950f3be42fd9d0008579fb74eb5e7aaaaa1c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_15.jpg",
+      "file": "source/wedo_meganevra_15.jpg",
+      "bytes": 128255,
+      "sha256": "b782c9dcb69f6cc22d3f02f8b39d732d66f9bfbc64fd3311a185268b462645c2"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_16.jpg",
+      "file": "source/wedo_meganevra_16.jpg",
+      "bytes": 101918,
+      "sha256": "625be3b6c17ed227badbe75715d8768a15e359f2bf691744a680ac9820173a07"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_17.jpg",
+      "file": "source/wedo_meganevra_17.jpg",
+      "bytes": 66546,
+      "sha256": "4d9f454b07140af215ac89582342922172e64d0be924ec53766400fbbbd829b9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_18.jpg",
+      "file": "source/wedo_meganevra_18.jpg",
+      "bytes": 65306,
+      "sha256": "4021c523a66feb9bb20e91262d55349bb9a9254f2c107fb3bb0b4ec35aa4476d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_19.jpg",
+      "file": "source/wedo_meganevra_19.jpg",
+      "bytes": 102636,
+      "sha256": "3ed5dfaf8408182fcc4eca05fed7668cb5739721dcc6beecc281aab22e5e2073"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_20.jpg",
+      "file": "source/wedo_meganevra_20.jpg",
+      "bytes": 109289,
+      "sha256": "05ff0adf7ced028f338ec74951d016398221168f1b2691c13e93500bc972ad94"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_21.jpg",
+      "file": "source/wedo_meganevra_21.jpg",
+      "bytes": 77387,
+      "sha256": "4fa34854da36c276295518253907b17e3c614bc45edef6f420e47c47cd4b0894"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_22.jpg",
+      "file": "source/wedo_meganevra_22.jpg",
+      "bytes": 163804,
+      "sha256": "697eb0fef67f3fea50c8943b721968f421db16f6ad80d56e27927b73671d7375"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_23.jpg",
+      "file": "source/wedo_meganevra_23.jpg",
+      "bytes": 79772,
+      "sha256": "290bf807f88c843ae0b3a5666d1aed0c41e48ac184dc359328ec0c948c830965"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_24.jpg",
+      "file": "source/wedo_meganevra_24.jpg",
+      "bytes": 146681,
+      "sha256": "13877668654845e9a017b25e413985abf9ef79f6531bfbbfa00c6d4450830184"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_25.jpg",
+      "file": "source/wedo_meganevra_25.jpg",
+      "bytes": 113828,
+      "sha256": "1d268edff2cb582c604e09e3dfacf1dc12d90fa64d8a9dd173450443468210dc"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_26.jpg",
+      "file": "source/wedo_meganevra_26.jpg",
+      "bytes": 201853,
+      "sha256": "dc51c94a5fcd22e88a7ffcada5604990c74385ab34cf0f48962458279468d16a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_27.jpg",
+      "file": "source/wedo_meganevra_27.jpg",
+      "bytes": 187433,
+      "sha256": "0620d027a1ebd1b296742db4774ae81c60f6b2389c8d614855110ab2683b1972"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_28.jpg",
+      "file": "source/wedo_meganevra_28.jpg",
+      "bytes": 215520,
+      "sha256": "afb44b25cb98dfcb1608b5fc4ad5d09dd22e9e34918426122e41591606de60df"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_29.jpg",
+      "file": "source/wedo_meganevra_29.jpg",
+      "bytes": 208357,
+      "sha256": "603f3d1c5090b28cbcd840df3b85ef7888e7cf23dbf9b1952fd43ec1ae22fe0f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_30.jpg",
+      "file": "source/wedo_meganevra_30.jpg",
+      "bytes": 221418,
+      "sha256": "22f8471d17b726b44684c62c91b857ea647ca27f436732a892c2e7d1dbec2856"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_31.jpg",
+      "file": "source/wedo_meganevra_31.jpg",
+      "bytes": 184049,
+      "sha256": "8263f69ad4ca37d193a43a3524f1376b56255bcd38c4872cc31966c6b6f01bcc"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_32.jpg",
+      "file": "source/wedo_meganevra_32.jpg",
+      "bytes": 107250,
+      "sha256": "efc6ae69634450f87d2630feafa6e2f690a17bba4d5a828762aa9f2509a8d573"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_33.jpg",
+      "file": "source/wedo_meganevra_33.jpg",
+      "bytes": 115980,
+      "sha256": "47c76f2bca2e19ff98cd354aca58d8f76aa409f85794cc113eaa7516cb2d54f4"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_34.jpg",
+      "file": "source/wedo_meganevra_34.jpg",
+      "bytes": 94363,
+      "sha256": "bd846afc739de88530de72a8bcece9ef2dff79bacc50d7f024d174f8c741f356"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_35.jpg",
+      "file": "source/wedo_meganevra_35.jpg",
+      "bytes": 92004,
+      "sha256": "af7b9b6320c2e803a80abcbe840f3cf6d91647b677ef6d8bc1990c5ef30f055a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_36.jpg",
+      "file": "source/wedo_meganevra_36.jpg",
+      "bytes": 124905,
+      "sha256": "bc86e584ee5933128c0e24ac946bd52d3e3d8f2f0a76745162d4e5a9450c8154"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_37.jpg",
+      "file": "source/wedo_meganevra_37.jpg",
+      "bytes": 146045,
+      "sha256": "e78a946c9d75204b4cfbc217646888bab0df48210eee51ed0b3de040422aef03"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_38.jpg",
+      "file": "source/wedo_meganevra_38.jpg",
+      "bytes": 93851,
+      "sha256": "0a66b55be0f51cbf00ecee0ab82fa7097b0677b9b3e085e91faeeab8c7422551"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_39.jpg",
+      "file": "source/wedo_meganevra_39.jpg",
+      "bytes": 96399,
+      "sha256": "724c097bca041781e9c8edd73bd066045d650902d869602aa8b33bc3c71e2452"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_40.jpg",
+      "file": "source/wedo_meganevra_40.jpg",
+      "bytes": 195243,
+      "sha256": "0dc5b2d232bcb97389ef2e0d86d51050785f19bd3ff669eaff414bea57ada4f1"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_41.jpg",
+      "file": "source/wedo_meganevra_41.jpg",
+      "bytes": 170638,
+      "sha256": "fe08dabfef49f451dcdebf916ab198ec1fe20ec92b6ff0999b3bce319f93694c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_42.jpg",
+      "file": "source/wedo_meganevra_42.jpg",
+      "bytes": 220312,
+      "sha256": "7c123f5411a8dfa92abfc71cc542d010ce539336cd8b4752c443b957c5e0a941"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_43.jpg",
+      "file": "source/wedo_meganevra_43.jpg",
+      "bytes": 205947,
+      "sha256": "735704505b46e196d175309a2423ef8245f303409626b3fc6e959a3c18fd5812"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_44.jpg",
+      "file": "source/wedo_meganevra_44.jpg",
+      "bytes": 198238,
+      "sha256": "6ad7ee0278ee5fc072fa3f372cbfce1ba1db3dc71808cddbd0e552c261c38784"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_45.jpg",
+      "file": "source/wedo_meganevra_45.jpg",
+      "bytes": 220402,
+      "sha256": "87ec410a41a30b489429c8ebb3e481e06d903676c30fe7b32ff1b6594542c474"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_46.jpg",
+      "file": "source/wedo_meganevra_46.jpg",
+      "bytes": 220718,
+      "sha256": "6e6440abd408c74f4993070f0309c4348ce448b46cfbfc752149bfbc28356472"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_47.jpg",
+      "file": "source/wedo_meganevra_47.jpg",
+      "bytes": 238213,
+      "sha256": "65fa8027575a1d0d215b411946d675a791d926a5c6a8e9ad9a4fef13873d0814"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_48.jpg",
+      "file": "source/wedo_meganevra_48.jpg",
+      "bytes": 213578,
+      "sha256": "d4fb518437223cc8757e9f2c9fca9fb988e80fd8352fea7b10294c7a5ffd4463"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_49.jpg",
+      "file": "source/wedo_meganevra_49.jpg",
+      "bytes": 115518,
+      "sha256": "4ad39f643ee63cdcaa0770f0141794d7f977b6c4079982e558f258f3bb6e63e4"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_50.jpg",
+      "file": "source/wedo_meganevra_50.jpg",
+      "bytes": 137341,
+      "sha256": "f23b91d6060803202ecc04be02261ae7cbb6a6d10433f23cf51a4145005a2a5e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_51.jpg",
+      "file": "source/wedo_meganevra_51.jpg",
+      "bytes": 74846,
+      "sha256": "408ceac1fb28a5bc542627c29833d69dd8e0eda90fc2f4626bc3557dbaadf1b1"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_52.jpg",
+      "file": "source/wedo_meganevra_52.jpg",
+      "bytes": 65914,
+      "sha256": "910c876f2edc195f23d11d5849a143c289d2f95f9fd44992a169f42ce708b9d0"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_53.jpg",
+      "file": "source/wedo_meganevra_53.jpg",
+      "bytes": 70775,
+      "sha256": "b0fa9fbf9a91277f9805f31cefed895571bed925a3394ec6a4dbe75041293755"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_54.jpg",
+      "file": "source/wedo_meganevra_54.jpg",
+      "bytes": 66622,
+      "sha256": "c3ce2549a0d7d5814bfb8971630273f96880e18891808a4519cc3a2d95f10e11"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_55.jpg",
+      "file": "source/wedo_meganevra_55.jpg",
+      "bytes": 134145,
+      "sha256": "9301ac2b1544202f1d2bd41f295fd9ab678b044caf7139cfebd6cee25c7ad8dc"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_56.jpg",
+      "file": "source/wedo_meganevra_56.jpg",
+      "bytes": 98729,
+      "sha256": "6400169fe40ac23745cf629a22cbd6eb3793b2d6fd60eb8e361077cc060fa108"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_57.jpg",
+      "file": "source/wedo_meganevra_57.jpg",
+      "bytes": 75294,
+      "sha256": "6b9838f5b831f15be313d0510e2b8503e9cd580a55d4b5954f662f43cbf1f97f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_58.jpg",
+      "file": "source/wedo_meganevra_58.jpg",
+      "bytes": 266061,
+      "sha256": "594aa9c094fdad3d32bf772de7868571720f0a9ce420343c8e14153c71e0e9af"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_59.jpg",
+      "file": "source/wedo_meganevra_59.jpg",
+      "bytes": 248927,
+      "sha256": "b2847351fa6343152f0db388d34f600ec1da544607c28f0659f8cc809543c994"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_60.jpg",
+      "file": "source/wedo_meganevra_60.jpg",
+      "bytes": 109087,
+      "sha256": "4d80597f8db759839548f83b2c4e0796c30fe2855c27675d8bbea8f7ebd7bacb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_61.jpg",
+      "file": "source/wedo_meganevra_61.jpg",
+      "bytes": 269902,
+      "sha256": "84be62ffa4fe57918cfeade60d5573cab5023d9587e8eeca6bfe522ed448447e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_62.jpg",
+      "file": "source/wedo_meganevra_62.jpg",
+      "bytes": 248277,
+      "sha256": "9573a580db14dcd511bffe62a92bb59985168a5a0f18391987bc56f6e6175424"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_63.jpg",
+      "file": "source/wedo_meganevra_63.jpg",
+      "bytes": 87166,
+      "sha256": "ab7e96f97188a049101807429bbb7a80d496bbde78218fab8d732cda57f9fafb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_64.jpg",
+      "file": "source/wedo_meganevra_64.jpg",
+      "bytes": 265597,
+      "sha256": "d0fb6c6cddffb5031e145971d578922c5d2a21598977d1430e7ff68ddfce8d9a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_65.jpg",
+      "file": "source/wedo_meganevra_65.jpg",
+      "bytes": 304835,
+      "sha256": "085f8cae71a7b8ea748350527b5d7ce72fb696fd7a73bf3fa3610d9514b563bc"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_66.jpg",
+      "file": "source/wedo_meganevra_66.jpg",
+      "bytes": 280573,
+      "sha256": "49ead0d8a74893d80c2edd78f8b0a9943447ef2a380cd36a5467d4ec7a4e7c44"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_67.jpg",
+      "file": "source/wedo_meganevra_67.jpg",
+      "bytes": 208183,
+      "sha256": "44f7d3eafadab669f1dfe983401393a582990870ae1c9bd96c44dbb4fd5a6ef6"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_68.jpg",
+      "file": "source/wedo_meganevra_68.jpg",
+      "bytes": 278458,
+      "sha256": "700eb8cae5b55cc208916834efa864553a262631a17f238e1efa806f8e0ccf02"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_69.jpg",
+      "file": "source/wedo_meganevra_69.jpg",
+      "bytes": 287496,
+      "sha256": "4d51ae2a510ef0c7139eebee35e04bd4bcd933faebe4e755a26b3761f96ad2bd"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_70.jpg",
+      "file": "source/wedo_meganevra_70.jpg",
+      "bytes": 292039,
+      "sha256": "042ecfb1ef11671d306a3f4431156e609296614a5ea1341e8f735073154fb7f8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_71.jpg",
+      "file": "source/wedo_meganevra_71.jpg",
+      "bytes": 263068,
+      "sha256": "07b65f848089acbb5ff4818cd214e53d07ce5df3a439c3f64ce3cbc3caccbaf4"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_72.jpg",
+      "file": "source/wedo_meganevra_72.jpg",
+      "bytes": 96147,
+      "sha256": "261b7bf75d367e452cb0e20c82d66d382aa69875ff41cbf6060645bf263394c9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_73.jpg",
+      "file": "source/wedo_meganevra_73.jpg",
+      "bytes": 55203,
+      "sha256": "dada784bbd6975a18ca0ff8bcd4f6a0ad4b51e7e7297c2bc13d39ec5bbc600f5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_74.jpg",
+      "file": "source/wedo_meganevra_74.jpg",
+      "bytes": 58190,
+      "sha256": "fab9453780bbfd025248f34865bb2fea1bebae7473c743b1b730b538a4b5e3b3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_75.jpg",
+      "file": "source/wedo_meganevra_75.jpg",
+      "bytes": 55216,
+      "sha256": "d4571e859086cd61d761d1b13474d840ad4aea0258ff59f75038ef7cd108d156"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_76.jpg",
+      "file": "source/wedo_meganevra_76.jpg",
+      "bytes": 65256,
+      "sha256": "c322ec7c3f71b6064b3cf16ef34fdbe1594a4f21c5c6d81c9843124a28004c26"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_77.jpg",
+      "file": "source/wedo_meganevra_77.jpg",
+      "bytes": 59641,
+      "sha256": "0097e58352f01cc92dcb7fecc939cce71e7849c0ea2512c8b2181534aaba7190"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_78.jpg",
+      "file": "source/wedo_meganevra_78.jpg",
+      "bytes": 262402,
+      "sha256": "267b9936499240551843682685818e8fe6ba11172008f6d6cfb4ff501a005be8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_79.jpg",
+      "file": "source/wedo_meganevra_79.jpg",
+      "bytes": 235579,
+      "sha256": "e3784228d8dec056c1955d7390ab7b7511398fe02f9d4f2820f705ba825208df"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_80.jpg",
+      "file": "source/wedo_meganevra_80.jpg",
+      "bytes": 92514,
+      "sha256": "9cb71d6c43f5f6cd616272eb82008cc0fe1a882c600eaca2434621c4b3443356"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_81.jpg",
+      "file": "source/wedo_meganevra_81.jpg",
+      "bytes": 56840,
+      "sha256": "eacf810c09f491ee82bbc09bd5f58035d62aff34dd903ded14e49cc1705d1643"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_82.jpg",
+      "file": "source/wedo_meganevra_82.jpg",
+      "bytes": 57266,
+      "sha256": "c8749f289be715e63b6272782a81beba1fd9d64f0531e9435b8f9a219f9f66ee"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_83.jpg",
+      "file": "source/wedo_meganevra_83.jpg",
+      "bytes": 57000,
+      "sha256": "443ecbc5a077460a2b28b4ccd347e6f280546f4b0c2a7dd9eeb872fc85a7e4f7"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_84.jpg",
+      "file": "source/wedo_meganevra_84.jpg",
+      "bytes": 63136,
+      "sha256": "cf1f338467b21e020f3b8c11d00cdc9247d3087951c33eb039b8bb66005730b8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_85.jpg",
+      "file": "source/wedo_meganevra_85.jpg",
+      "bytes": 57712,
+      "sha256": "3068b73ae8dc147b56d994cb55b8f9e2fbe573a1dbce015d958fa22435cbd56b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_86.jpg",
+      "file": "source/wedo_meganevra_86.jpg",
+      "bytes": 59004,
+      "sha256": "08a019c54951464287f826ca003d1893951a7eae928807534392da2fbcaaa191"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_87.jpg",
+      "file": "source/wedo_meganevra_87.jpg",
+      "bytes": 49912,
+      "sha256": "b5c927a09c588aa6d2247d8b69955338747cc63e3e2d64555f4f95a0b5f338ea"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_88.jpg",
+      "file": "source/wedo_meganevra_88.jpg",
+      "bytes": 246118,
+      "sha256": "e290a201e991254abce1ce45d2394550821a6b39215d6938394fe164c5c60617"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_89.jpg",
+      "file": "source/wedo_meganevra_89.jpg",
+      "bytes": 322504,
+      "sha256": "8110e9a98df2f04db494a121a8e4f2c3c3b58676631d4b3b63f7cf9c8f55b01d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_90.jpg",
+      "file": "source/wedo_meganevra_90.jpg",
+      "bytes": 318164,
+      "sha256": "542093c8dd11e41c045ae0046f62c8c20ea893b705854755bd38cd2f652eabfa"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_91.jpg",
+      "file": "source/wedo_meganevra_91.jpg",
+      "bytes": 173757,
+      "sha256": "f764b2ebaa8c99f23c4dfc295337c30012277186dcf6325383a83e2a6d14e87c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_92.jpg",
+      "file": "source/wedo_meganevra_92.jpg",
+      "bytes": 340805,
+      "sha256": "878b5e60174603b8e261eb0ea63c64e2e31819f1bdb78e8cd59d6137723a7e96"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_93.jpg",
+      "file": "source/wedo_meganevra_93.jpg",
+      "bytes": 312755,
+      "sha256": "cfec8ca0f2b6589d20b8e255ed8795e4c10e8f2a4c949bb2278a05f995fd6fc4"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_94.jpg",
+      "file": "source/wedo_meganevra_94.jpg",
+      "bytes": 313620,
+      "sha256": "d0542fb110249773674bd7701d63162fc75dcc126e35fc5b88a8cc9649e6fdcc"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_95.jpg",
+      "file": "source/wedo_meganevra_95.jpg",
+      "bytes": 172271,
+      "sha256": "8928a7742e3a8e51c7bbeb5edb7055443c06c7d8a7dc080dc4161f847cbb6388"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_96.jpg",
+      "file": "source/wedo_meganevra_96.jpg",
+      "bytes": 316728,
+      "sha256": "00652e14d03a5e45fa3329b30189d29aeafe8f11bed75f9ee5f89ab85191a25f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_97.jpg",
+      "file": "source/wedo_meganevra_97.jpg",
+      "bytes": 345485,
+      "sha256": "dccc0703c02418eb3b87442f67327bf687fc0420e4b5539a2fa2707c6eda5266"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_98.jpg",
+      "file": "source/wedo_meganevra_98.jpg",
+      "bytes": 313822,
+      "sha256": "f6dfe0db2af9637f3f4c2556e4d47562dc3fbfa4c2fb08ae70371243a196e4eb"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_meganevra_99.jpg",
+      "file": "source/wedo_meganevra_99.jpg",
+      "bytes": 312279,
+      "sha256": "662e1a1ea5ec84da8e7dbcdd8fab68ed43b89ce4ab31034d05e7b091728549ec"
+    },
+    {
+      "source": "index.html",
+      "file": "source-index/index.html",
+      "bytes": 29382,
+      "sha256": "3eed2371baa5db067291cae31f1d7cb1881f89079ab5fe02e1286766e6aa152c"
+    }
+  ]
+}

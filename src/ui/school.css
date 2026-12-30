@@ -1,0 +1,129 @@
+/*
+ * Автошкола: та же арена (arena.css — колонки, мозг, сцена, табло, пульт,
+ * разбор, лист), только над мозгом лежит карточка задания, а вместо трасс и
+ * лиги — занятия. Всё, что ребёнок нажимает, выглядит как на арене нарочно:
+ * выучил здесь — узнал там.
+ *
+ * Две вещи свои:
+ * 1. Карточка задания — Бип и одна фраза, что сделать сейчас. Она не
+ *    всплывает и не закрывается: пока задание не сделано, фраза стоит на
+ *    месте, и к ней можно вернуться глазами, когда кольцо уже нашёл.
+ * 2. Кольцо «смотри сюда» (то же, что у Бипа-помощника, `src/assist/ring.ts`):
+ *    не гасит экран и не ловит нажатия — ребёнок тянет блок прямо сквозь него.
+ */
+
+/* ───────────────────────────────────────────────────────────────── задание */
+
+.task {
+  flex-shrink: 0;
+  margin: 12px 12px 0;
+  padding: 12px 14px;
+  border-radius: var(--r-card);
+  border: var(--bw) solid var(--line);
+  background: var(--panel-2);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+/* Ждём действия: рамка зелёная, как у правила, которое рулит роботом. */
+.task.hot { border-color: var(--act); box-shadow: 0 0 0 4px var(--act-soft); }
+
+.task-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.task-head .bar { flex: 1; min-width: 60px; }
+.task-title { color: var(--text); text-transform: none; letter-spacing: -0.01em; font-size: var(--fs-sm); overflow: hidden; text-overflow: ellipsis; }
+
+.task-body { display: flex; align-items: flex-start; gap: 12px; }
+.task-face { width: 64px; height: 64px; flex-shrink: 0; }
+/* Крупнее обычного текста: фразу читают по слогам, как пузырь Бипа. */
+.task-text { flex: 1; min-width: 0; margin: 2px 0 0; font-size: var(--fs-lg); font-weight: 800; line-height: 1.32; letter-spacing: -0.01em; }
+.task-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.task-actions .btn { padding: 0 16px; font-size: var(--fs-sm); }
+.task-actions .btn svg { width: 22px; height: 22px; }
+
+/* ─────────────────────────────────────────────────────────────────── кольцо */
+
+.assist-ring {
+  position: fixed;
+  z-index: 800;
+  pointer-events: none;
+  border-radius: var(--r-btn);
+  outline: 4px solid var(--act);
+  outline-offset: 2px;
+  transition: top 0.2s, left 0.2s, width 0.2s, height 0.2s;
+}
+.assist-ring::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  outline: 4px solid var(--act);
+  animation: assist-ring 1.5s ease-out infinite;
+}
+@keyframes assist-ring {
+  0% { transform: scale(1); opacity: 0.85; }
+  100% { transform: scale(1.14); opacity: 0; }
+}
+
+/* ────────────────────────────────────────────────────────── список занятий */
+
+.lesson-list { display: grid; gap: 10px; }
+.lesson-row {
+  --btn-bg: var(--panel);
+  --btn-line: var(--line-strong);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 76px;
+  padding: 10px 18px;
+  text-align: left;
+  border-radius: var(--r-card);
+  border: var(--bw) solid var(--btn-line);
+  background: var(--btn-bg);
+  color: var(--text);
+  box-shadow: 0 var(--lift-big) 0 var(--btn-line);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+}
+.lesson-row:active { transform: translateY(var(--lift-big)); box-shadow: 0 0 0 var(--btn-line); }
+.lesson-row.on { --btn-bg: var(--act-soft); --btn-line: var(--act); }
+.lesson-no {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--panel-2);
+  border: var(--bw) solid var(--line);
+  font-size: var(--fs-lg);
+  font-weight: 900;
+}
+/* Пройдено — галочка зелёная: пройденное в системе всегда зелёное. */
+.lesson-row.done .lesson-no { background: var(--act); border-color: var(--act-deep); color: var(--on-act); }
+.lesson-row.done .lesson-no svg { width: 26px; height: 26px; }
+.lesson-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; line-height: 1.2; }
+.lesson-text b { font-size: var(--fs-md); font-weight: 900; letter-spacing: -0.01em; }
+.lesson-text i { font-style: normal; font-size: var(--fs-sm); font-weight: 700; color: var(--muted); }
+
+/* ──────────────────────────────────────────────────────────────── телефон */
+
+@media (max-width: 860px) {
+  .task { margin: 10px 10px 0; }
+  .task-body { flex-wrap: wrap; }
+  .task-actions { width: 100%; justify-content: flex-end; }
+}
+@media (max-width: 560px) {
+  .task-face { width: 52px; height: 52px; }
+  .task-text { font-size: var(--fs-md); }
+}

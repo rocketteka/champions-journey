@@ -1,0 +1,554 @@
+{
+  "id": "t-rex",
+  "title": "T-REX",
+  "sourceLessonId": 478,
+  "archiveBytes": 59948842,
+  "files": [
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_01.jpg",
+      "file": "source/wedo_T-Bot_01.jpg",
+      "bytes": 61562,
+      "sha256": "cdcd7cd74f6e0efb88852c1b606d66e16fbeafef93ba15dae596f8f8d5be29c3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_02.jpg",
+      "file": "source/wedo_T-Bot_02.jpg",
+      "bytes": 65616,
+      "sha256": "ba0dcb17f8b4cbe10c7f034ac0c239fa3dcb50e277e6090203983a5aeab37fa5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_03.jpg",
+      "file": "source/wedo_T-Bot_03.jpg",
+      "bytes": 50845,
+      "sha256": "813f8e915d74f47b29b87cdb0bd1838f15bdc8b2fb8574cdcde6c1d4da209dfa"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_04.jpg",
+      "file": "source/wedo_T-Bot_04.jpg",
+      "bytes": 182900,
+      "sha256": "593b675133dac05e4650d866708a0f6ba802f7b03e6044d53c5d487ce9bd03f3"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_05.jpg",
+      "file": "source/wedo_T-Bot_05.jpg",
+      "bytes": 90503,
+      "sha256": "3fd16efa7bc8b5b9aac02176f06b720c83c70cd63611fbba370f3c0063815fd7"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_06.jpg",
+      "file": "source/wedo_T-Bot_06.jpg",
+      "bytes": 78677,
+      "sha256": "5620abb3297e3d5bd8b62dec5c365fa6e228ad4e0d920e7bbc681419a55a9d2a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_07.jpg",
+      "file": "source/wedo_T-Bot_07.jpg",
+      "bytes": 183164,
+      "sha256": "24053209d7a5b90f4a0ca44dd0b1f1a859fe1bae10cb0ff58f9330e4c43d7632"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_08.jpg",
+      "file": "source/wedo_T-Bot_08.jpg",
+      "bytes": 127310,
+      "sha256": "ee0fde2fb6ab8d2d79130e05dc7968eb8c414483b633429ead39ccd8899a262f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_09.jpg",
+      "file": "source/wedo_T-Bot_09.jpg",
+      "bytes": 105707,
+      "sha256": "f0adfd6349cf8a10dd798d4c20eb5f2c4d9969eca2329112c0b55f8e0d4f136a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_10.jpg",
+      "file": "source/wedo_T-Bot_10.jpg",
+      "bytes": 150185,
+      "sha256": "50edbcb17f9e2b5da7bbbffaa3fa715bb8328adcd67fd96d0ced0e2ccd1d5252"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_11.jpg",
+      "file": "source/wedo_T-Bot_11.jpg",
+      "bytes": 133286,
+      "sha256": "8203bba52e7239d19a20660a3684e5d484a34304016e870e610cb9f5cb0d8bf5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_12.jpg",
+      "file": "source/wedo_T-Bot_12.jpg",
+      "bytes": 131132,
+      "sha256": "45bdd611f013fd1fa7758d32200e33bec8191bdb262e736695a138372e494442"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_13.jpg",
+      "file": "source/wedo_T-Bot_13.jpg",
+      "bytes": 156183,
+      "sha256": "16140fcf4fe68c1dc25a8741939933c9560d915330bd533077cbecde32a5c555"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_14.jpg",
+      "file": "source/wedo_T-Bot_14.jpg",
+      "bytes": 136872,
+      "sha256": "7db4bcde3415078af3e5b7f275a246dcaec4972a8699a1cfdda7fcba60baae41"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_15.jpg",
+      "file": "source/wedo_T-Bot_15.jpg",
+      "bytes": 151973,
+      "sha256": "f9e5d0d7baa0a2bbaa2dc0021f9832539c079366322abf133a2358747d0dfb9d"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_16.jpg",
+      "file": "source/wedo_T-Bot_16.jpg",
+      "bytes": 125108,
+      "sha256": "7a88010bdcbf7968ac35b024c9533f88007ecf28daaa01581659dbe9847f0d6b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_17.jpg",
+      "file": "source/wedo_T-Bot_17.jpg",
+      "bytes": 148627,
+      "sha256": "7ec6596610ac60b6dd3587cac2fa84ade104630ed95ec6da4b36b6c16e526453"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_18.jpg",
+      "file": "source/wedo_T-Bot_18.jpg",
+      "bytes": 200523,
+      "sha256": "f9467be0bcc49538c815133630e020f4b37693354ae1667c27d0a05d5f125aff"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_19.jpg",
+      "file": "source/wedo_T-Bot_19.jpg",
+      "bytes": 168252,
+      "sha256": "558f9f8d14179e87687e00847703b1de84a5bc9bcd2783473f00231fff5199d5"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_20.jpg",
+      "file": "source/wedo_T-Bot_20.jpg",
+      "bytes": 160408,
+      "sha256": "c4d05d2aa5af2bce2429b07318e4843f7dcf5791e0a4f70cae7b4231c55d20e9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_21.jpg",
+      "file": "source/wedo_T-Bot_21.jpg",
+      "bytes": 167645,
+      "sha256": "8d2522e27946c343955959c5ed0acb0e7453436e9dc358df1da983899e2f7e42"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_22.jpg",
+      "file": "source/wedo_T-Bot_22.jpg",
+      "bytes": 157316,
+      "sha256": "71116dd8ae1d059ea8a925db7ab3d6ed28ea9fb553b4069f98de42d4e604aa26"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_23.jpg",
+      "file": "source/wedo_T-Bot_23.jpg",
+      "bytes": 158835,
+      "sha256": "ad93f909a13c9e766c9b75363a41c65058c2364939933df342c4f7c908d5d074"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_24.jpg",
+      "file": "source/wedo_T-Bot_24.jpg",
+      "bytes": 194674,
+      "sha256": "f33d31c88007e5220556b0f6b816e62e92e79c3eda22ab93d44ca0daa07a4d74"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_25.jpg",
+      "file": "source/wedo_T-Bot_25.jpg",
+      "bytes": 132774,
+      "sha256": "e5c4bb75038058ed63d5296f6619fb07fe317140fd597a707c236c1d89baa96c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_26.jpg",
+      "file": "source/wedo_T-Bot_26.jpg",
+      "bytes": 203000,
+      "sha256": "f24c27cb4912701513875014985fe5dcc032f30072cc21419e58c214620ae981"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_27.jpg",
+      "file": "source/wedo_T-Bot_27.jpg",
+      "bytes": 187817,
+      "sha256": "5b1722b8827819f280a62f765f95742be561f92092f14a3e111170c9d60084ec"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_28.jpg",
+      "file": "source/wedo_T-Bot_28.jpg",
+      "bytes": 194631,
+      "sha256": "682ab2d644fb793d857a146aa788dd1ab95a7077b9dd23f89c5f9f16ab36ccad"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_29.jpg",
+      "file": "source/wedo_T-Bot_29.jpg",
+      "bytes": 182430,
+      "sha256": "b9195975fee58c9082f0e0ae77940f0c73f25c0791d61986b9c5186780cdd2c8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_30.jpg",
+      "file": "source/wedo_T-Bot_30.jpg",
+      "bytes": 205533,
+      "sha256": "8d99b7c679d1c74f9ab4a033df3238a5cc016fbdb0fa4dcb125de51d0a1fec1c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_31.jpg",
+      "file": "source/wedo_T-Bot_31.jpg",
+      "bytes": 231753,
+      "sha256": "551261feb2d8c1ad1505f4c895324874ed23b217e6926a57dd84562ae8bc84ef"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_32.jpg",
+      "file": "source/wedo_T-Bot_32.jpg",
+      "bytes": 200895,
+      "sha256": "608a2f117a0959319f721f88bb248decd1d31fa980fd9dca89952981ce2b1a4b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_33.jpg",
+      "file": "source/wedo_T-Bot_33.jpg",
+      "bytes": 177154,
+      "sha256": "d498c2755f12c67a99b2af18acefea6a7949de0ed9529ba7714b61e758f6bb18"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_34.jpg",
+      "file": "source/wedo_T-Bot_34.jpg",
+      "bytes": 107918,
+      "sha256": "dd29576153d4c380653962761e66275c8d81a11721293475e58af7e06294ccce"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_35.jpg",
+      "file": "source/wedo_T-Bot_35.jpg",
+      "bytes": 171139,
+      "sha256": "56a7fed8d273e7727fade6c337b8ab66fcbe5df47cd89a42307c9e314f5f9714"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_36.jpg",
+      "file": "source/wedo_T-Bot_36.jpg",
+      "bytes": 108235,
+      "sha256": "0f357772db2a406afe1456f32d31106b1ba96b2b06258f9e1b4969b198b50222"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_37.jpg",
+      "file": "source/wedo_T-Bot_37.jpg",
+      "bytes": 186501,
+      "sha256": "31f0deadb66471552fa092db28bd37ddcbfbfb0ba0c09729db9f675cb8cb719e"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_38.jpg",
+      "file": "source/wedo_T-Bot_38.jpg",
+      "bytes": 202970,
+      "sha256": "79b9e8d8e0a61c691a520b7dba7500c0c4ebb8b8a01933d2669a1d3305701c05"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_39.jpg",
+      "file": "source/wedo_T-Bot_39.jpg",
+      "bytes": 108198,
+      "sha256": "514e3e49c45e715356c549fbc0c1b7f4b8e5be8204ad385e079f0041f0db74b9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_40.jpg",
+      "file": "source/wedo_T-Bot_40.jpg",
+      "bytes": 170073,
+      "sha256": "9ab5dfe1300fa227872f061da336c995d0eecd3ff8ab71542e01ccc7fbeb7dca"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_41.jpg",
+      "file": "source/wedo_T-Bot_41.jpg",
+      "bytes": 108026,
+      "sha256": "336f7a554b9badb30c178ffa013cec872ba6b65089fc2cf9ef28d4cc410ad46c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_42.jpg",
+      "file": "source/wedo_T-Bot_42.jpg",
+      "bytes": 189437,
+      "sha256": "cfc19a476c784d8845ac64f3615e72c0a510a128dac5fc804812b9624470b4ca"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_43.jpg",
+      "file": "source/wedo_T-Bot_43.jpg",
+      "bytes": 205156,
+      "sha256": "3b78eab4422ca160785be9f5abab6eeeb9309985b27cc75f7b936d9aa7485898"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_44.jpg",
+      "file": "source/wedo_T-Bot_44.jpg",
+      "bytes": 135257,
+      "sha256": "474691074cbdf12381efc122a13cd0a69ebe77022aea38e4548810955db789db"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_45.jpg",
+      "file": "source/wedo_T-Bot_45.jpg",
+      "bytes": 49161,
+      "sha256": "443a638d35481307d6d2338e93f748f70c454b5b3e70de2303b6bd1b01f1e496"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_46.jpg",
+      "file": "source/wedo_T-Bot_46.jpg",
+      "bytes": 44812,
+      "sha256": "bab33700bbcafcdc7af52a86434a28a6d3064adcd1251c1810c4aef06670b9e1"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_47.jpg",
+      "file": "source/wedo_T-Bot_47.jpg",
+      "bytes": 92814,
+      "sha256": "2ae1ad94a9d572843d90975de31fbdf47c9c87a0d712f39409e35a37df2efca9"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_48.jpg",
+      "file": "source/wedo_T-Bot_48.jpg",
+      "bytes": 50391,
+      "sha256": "3b91267508e358cd832a9bea0f9ee05ca0f79aae6c705ea18565e66f829f6f9a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_49.jpg",
+      "file": "source/wedo_T-Bot_49.jpg",
+      "bytes": 45354,
+      "sha256": "c7d3f46ac12abdef6a3903aecc7803b2b8f87e94a8d3e8542a71b0a8e0161daa"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_50.jpg",
+      "file": "source/wedo_T-Bot_50.jpg",
+      "bytes": 108359,
+      "sha256": "460bab0db6b692b26c3159102b0ebcb613bb47d3ecc5aa0a8a133bcd8193a53c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_51.jpg",
+      "file": "source/wedo_T-Bot_51.jpg",
+      "bytes": 71257,
+      "sha256": "94835ebf9ced6658be1eaa67af31a64af9a1c9427d2c6f0d8b4502597bc20ff2"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_52.jpg",
+      "file": "source/wedo_T-Bot_52.jpg",
+      "bytes": 50839,
+      "sha256": "5c1317f8466bf8e07521678e5c5d6298e80ec25db33ff07496efcfbe71b77942"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_53.jpg",
+      "file": "source/wedo_T-Bot_53.jpg",
+      "bytes": 61715,
+      "sha256": "fb9b5ab2f68f04e2ee43f3e6a1de2781fe813293c0c3f16b6f4a31c382b77ab7"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_54.jpg",
+      "file": "source/wedo_T-Bot_54.jpg",
+      "bytes": 55199,
+      "sha256": "20d8e7262b3e50a36970f6e2f3784846cbece3e2672e06c41a3ad4198af29c69"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_55.jpg",
+      "file": "source/wedo_T-Bot_55.jpg",
+      "bytes": 90110,
+      "sha256": "58db3f9daeca6f7e90c86304136b4867781cc77da950b954295824477833441b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_56.jpg",
+      "file": "source/wedo_T-Bot_56.jpg",
+      "bytes": 64338,
+      "sha256": "3c239f62fef82f4bd33100c3afe5b61ab05a4247f089f640e07f4b1c577ba792"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_57.jpg",
+      "file": "source/wedo_T-Bot_57.jpg",
+      "bytes": 64235,
+      "sha256": "a758f33d7d09d6bc961bd9eb402447e8bbd3d0132c99e2a8a233c12dbac6c2dc"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_58.jpg",
+      "file": "source/wedo_T-Bot_58.jpg",
+      "bytes": 70371,
+      "sha256": "d7a9a59e3d98168c7156eb6e2745179efa073581be72a58a8b0322991ce64997"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_59.jpg",
+      "file": "source/wedo_T-Bot_59.jpg",
+      "bytes": 76889,
+      "sha256": "3dc9f5ce4c18a82437344e8897465f900777d91754959b27442aa7bce5484282"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_60.jpg",
+      "file": "source/wedo_T-Bot_60.jpg",
+      "bytes": 70157,
+      "sha256": "b652b9aae677cf109ff200dfc5c7f6ebd3f59cf783d32d45677931cffedb0338"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_61.jpg",
+      "file": "source/wedo_T-Bot_61.jpg",
+      "bytes": 61643,
+      "sha256": "841c4e231d92cb21582298bd48da5d30fc82071c14cf8ebe036238c42e3585da"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_62.jpg",
+      "file": "source/wedo_T-Bot_62.jpg",
+      "bytes": 83784,
+      "sha256": "63749a0136d2d2f6fc860d181b2ceb61a290b9e0d8698894478f2d4a1f76014f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_63.jpg",
+      "file": "source/wedo_T-Bot_63.jpg",
+      "bytes": 67202,
+      "sha256": "453599547f9f9e55a47bd86839a4b42b5f81069e5b1ef85351a986c956b6b033"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_64.jpg",
+      "file": "source/wedo_T-Bot_64.jpg",
+      "bytes": 108529,
+      "sha256": "e933062e8da681a1a06d3bfb57288320acb3eab413c30eecf365c27f9b5ede38"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_65.jpg",
+      "file": "source/wedo_T-Bot_65.jpg",
+      "bytes": 103333,
+      "sha256": "6ab7b8c12dd0150565989d42a8d57090904612d18c452111fafb3a6c576e4775"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_66.jpg",
+      "file": "source/wedo_T-Bot_66.jpg",
+      "bytes": 92580,
+      "sha256": "b8981a08a617cd33c0db5fa980669a75e65d2438d835528cecf4ee7e1bc2fc08"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_67.jpg",
+      "file": "source/wedo_T-Bot_67.jpg",
+      "bytes": 87991,
+      "sha256": "0eaf23e5da5c67dbe682ba026029bc27cc3501b0527aee5bfac4830a9cb6e267"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_68.jpg",
+      "file": "source/wedo_T-Bot_68.jpg",
+      "bytes": 205519,
+      "sha256": "eb933af863e0857f147b3787bedcbf7e0e337df0065ea766ff6f920c8b474ddf"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_69.jpg",
+      "file": "source/wedo_T-Bot_69.jpg",
+      "bytes": 188349,
+      "sha256": "d29c6e9202f2d54d000dfe639d0f6c27d885b28d2cc68ee659a1900da32d163f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_70.jpg",
+      "file": "source/wedo_T-Bot_70.jpg",
+      "bytes": 185861,
+      "sha256": "7e80a97c4f7ab4955f561a764e063b10d527f72cc479ef22f7e4bc82edcc0602"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_71.jpg",
+      "file": "source/wedo_T-Bot_71.jpg",
+      "bytes": 198259,
+      "sha256": "c81150b237ef6a617e0f99ae3abf26e644fdd77933973e44837b58598457fb98"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_72.jpg",
+      "file": "source/wedo_T-Bot_72.jpg",
+      "bytes": 206252,
+      "sha256": "49b541b77bef4e2e39e2f4fe9267c0d8831f2c0da656c59a620869079ddab81b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_73.jpg",
+      "file": "source/wedo_T-Bot_73.jpg",
+      "bytes": 193820,
+      "sha256": "0bc144877a2af3efb5270dda672ec830de829186701d87673cbe01dee469ad64"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_74.jpg",
+      "file": "source/wedo_T-Bot_74.jpg",
+      "bytes": 192973,
+      "sha256": "a259f04c295d58b50cdf45a7e945ccc9de58374b58c789d87c144631c9cbf255"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_75.jpg",
+      "file": "source/wedo_T-Bot_75.jpg",
+      "bytes": 196723,
+      "sha256": "5a5ba6bad125536b6aa734a1281f5e8cc65d292d467c064c8e7171a812b4b19f"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_76.jpg",
+      "file": "source/wedo_T-Bot_76.jpg",
+      "bytes": 118057,
+      "sha256": "6f061a101bb483419e2692f0ac4c6610df290b289aba051a45f1eea8810e5a89"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_77.jpg",
+      "file": "source/wedo_T-Bot_77.jpg",
+      "bytes": 215185,
+      "sha256": "aaba35f6a5fa732cb836c100e6110cdaf2b2fe25c8204a8b6d29101621135b97"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_78.jpg",
+      "file": "source/wedo_T-Bot_78.jpg",
+      "bytes": 196451,
+      "sha256": "cca2e145db33116683b1f4fac56c9586fe27b4b98f92de076b43ee04419712ad"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_79.jpg",
+      "file": "source/wedo_T-Bot_79.jpg",
+      "bytes": 116804,
+      "sha256": "954f0ad9252e1e9a3beecd24d38d46ea96b982468d941529bb81128439c7f5e8"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_80.jpg",
+      "file": "source/wedo_T-Bot_80.jpg",
+      "bytes": 248342,
+      "sha256": "0ca46a321a9c037e945a86ac10f0b1b7e81553bf05405d04ea2703779593e064"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_81.jpg",
+      "file": "source/wedo_T-Bot_81.jpg",
+      "bytes": 116840,
+      "sha256": "e2ded0ab146a9101409431bb8f2c4c2eec0a6643ef1067ee43de0a87337656fa"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_82.jpg",
+      "file": "source/wedo_T-Bot_82.jpg",
+      "bytes": 252000,
+      "sha256": "d247f42bdc1b0ccfdf3fa3d6f4e4a92c8e7b3d5b0887394774e2b63438b50292"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_83.jpg",
+      "file": "source/wedo_T-Bot_83.jpg",
+      "bytes": 211199,
+      "sha256": "f7c5393fbf0a0308a1dfbd438eeb858f59c40224c1033c3e8c71009075a84483"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_84.jpg",
+      "file": "source/wedo_T-Bot_84.jpg",
+      "bytes": 141866,
+      "sha256": "9ba8cd249a3180d930b0178a959872ea00d52f0c506fe9208ba383659fb9bb5a"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_85.jpg",
+      "file": "source/wedo_T-Bot_85.jpg",
+      "bytes": 96066,
+      "sha256": "a2204dff21b210dea479dff79d0022471f7050e7ad6f8da409c6aaf7a5a2533c"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_86.jpg",
+      "file": "source/wedo_T-Bot_86.jpg",
+      "bytes": 230791,
+      "sha256": "09f4a85ef1ad462cf6bdf502bcc2ccbd06bb506a4f449a9590712e27295ef432"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_87.jpg",
+      "file": "source/wedo_T-Bot_87.jpg",
+      "bytes": 249809,
+      "sha256": "178be908d48c520f991be321f74b89fb3cfb68de1002def4d65275c9da52749b"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_88.jpg",
+      "file": "source/wedo_T-Bot_88.jpg",
+      "bytes": 235433,
+      "sha256": "04505a0e92c48d6e7905291c378195254d5a6b72252ae2979d0a7be64249a1ed"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_89.jpg",
+      "file": "source/wedo_T-Bot_89.jpg",
+      "bytes": 238884,
+      "sha256": "33a6b949fd87ba5fbb27fa997ce2297bd72b77b8c86601aed0aaa3d66b0fc986"
+    },
+    {
+      "source": "RoboRISEit/WeDo2/BI/wedo_T-Bot_90.jpg",
+      "file": "source/wedo_T-Bot_90.jpg",
+      "bytes": 220251,
+      "sha256": "65389ad00bd938f7b986e1feabcbcf8a394a2ff6e4211d636df1702008e33f20"
+    },
+    {
+      "source": "index.html",
+      "file": "source-index/index.html",
+      "bytes": 26904,
+      "sha256": "512a74fc4c376a0718c45eb7a1364b8de5fe5a67636cfb6faa80fa62d0a05461"
+    }
+  ]
+}

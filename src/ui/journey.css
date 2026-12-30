@@ -1,0 +1,294 @@
+/*
+ * Остров — живая карта пути (three.js) с карточкой урока поверх.
+ *
+ * Сцена занимает весь экран под шапкой; интерфейс лежит поверх решёткой и
+ * не ловит нажатий, кроме самих карточек и кнопок, — остров под ними
+ * двигается пальцем. Три раскладки, как на iPad: планшет лёжа — карточка
+ * колонкой справа; телефон стоймя — карточка снизу; телефон лёжа —
+ * карточка справа снизу, кнопки слева.
+ */
+
+#journey { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+#jr-scene { position: absolute; inset: 0; outline: none; }
+#jr-scene canvas { display: block; width: 100%; height: 100%; }
+#jr-scene:focus-visible { box-shadow: inset 0 0 0 4px var(--place-path); }
+
+/* Шапка над островом: мягкий переход от неба к сцене, как на iPad. */
+#jr-veil { position: absolute; left: 0; right: 0; top: 0; height: 110px; background: linear-gradient(180deg, var(--sky-1), transparent); pointer-events: none; }
+
+/* Пока не отрисован первый кадр: «приземляемся». */
+#jr-landing {
+  position: absolute; inset: 0; z-index: 3;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  background: #85c9c8; color: #193f43; font-size: var(--fs-md); font-weight: 800;
+  transition: opacity 0.25s ease-out;
+}
+:root[data-theme="dark"] #jr-landing { background: #1e3352; color: #eaf2ff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #jr-landing { background: #1e3352; color: #eaf2ff; } }
+#jr-landing.gone { opacity: 0; pointer-events: none; }
+.jr-spin { width: 36px; height: 36px; border-radius: 50%; border: 5px solid currentColor; border-right-color: transparent; animation: jr-spin 0.9s linear infinite; }
+@keyframes jr-spin { to { transform: rotate(360deg); } }
+
+/* ─── решётка поверх сцены ───────────────────────────────────────────────── */
+
+#jr-ui {
+  position: absolute; inset: 0; z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto 1fr auto auto;
+  grid-template-areas: "head head" ". ." "bottom tools" "card card";
+  gap: 10px;
+  padding: 10px 12px calc(12px + env(safe-area-inset-bottom));
+  pointer-events: none;
+}
+#jr-ui .courses, .jr-card, .jr-tools > *, .jr-zoom { pointer-events: auto; }
+
+/* На узком экране шапка острова — одна переносимая строка: курсы, потом
+   глава слева и счётчик справа. На планшете — две строки (ниже). */
+.jr-head { grid-area: head; display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: flex-start; min-width: 0; }
+.jr-head-row { display: contents; }
+.jr-head .courses { display: flex; gap: 8px; flex-wrap: wrap; order: 1; }
+.jr-chapter { order: 2; }
+.jr-head .spacer { flex: 1; order: 3; }
+.jr-progress { order: 4; }
+
+.jr-progress {
+  display: flex; flex-direction: column; gap: 7px; align-items: flex-end;
+  min-height: 56px; padding: 8px 14px; border-radius: var(--r-btn);
+  background: color-mix(in srgb, var(--panel) 90%, transparent); color: var(--text);
+  font-size: var(--fs-sm); font-weight: 800; white-space: nowrap;
+}
+.jr-progress b { display: inline-flex; align-items: center; gap: 6px; }
+.jr-progress b svg { width: 20px; height: 20px; }
+.jr-ticks { display: flex; gap: 4px; }
+.jr-ticks i { width: 10px; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--text) 14%, transparent); }
+.jr-ticks i.on { background: var(--act); }
+.jr-progress .long { display: none; }
+@media (max-width: 599px) { .jr-ticks { display: none; } .jr-progress { min-height: 48px; } }
+
+.jr-chapter {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 10px 15px; border-radius: 18px;
+  background: color-mix(in srgb, var(--panel) 86%, transparent); color: var(--text);
+}
+.jr-chapter svg { width: 22px; height: 22px; color: var(--place-path); }
+.jr-chapter span { display: flex; flex-direction: column; gap: 2px; line-height: 1.1; }
+.jr-chapter small { font-size: var(--fs-xs); font-weight: 900; letter-spacing: 0.12em; color: var(--muted); }
+.jr-chapter b { font-size: var(--fs-sm); font-weight: 900; }
+
+/* ─── карточка урока ─────────────────────────────────────────────────────── */
+
+.jr-card {
+  grid-area: card;
+  justify-self: center;
+  width: min(580px, 100%);
+  display: flex; flex-direction: column; gap: 12px;
+  padding: 14px;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-sheet);
+  box-shadow: 0 5px 0 var(--line), var(--shadow);
+}
+.jr-card-row { display: flex; gap: 12px; align-items: stretch; min-width: 0; }
+.jr-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; justify-content: center; }
+.jr-kicker { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-xs); font-weight: 900; letter-spacing: 0.08em; color: var(--muted); }
+.jr-kicker.open { color: var(--act-deep); }
+.jr-kicker svg { width: 16px; height: 16px; }
+.jr-title { font-size: var(--fs-xl); line-height: 1.1; }
+.jr-meta { font-size: var(--fs-xs); font-weight: 800; color: var(--muted); }
+.jr-discovery { display: none; font-size: var(--fs-sm); font-weight: 700; color: var(--text); opacity: 0.85; line-height: 1.4; }
+.jr-stages { display: none; align-items: center; padding: 10px 6px; border-radius: 16px; background: color-mix(in srgb, var(--text) 4%, transparent); }
+.jr-stages span { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: var(--fs-xs); font-weight: 800; color: var(--muted); }
+.jr-stages span svg { width: 22px; height: 22px; }
+.jr-stages i { width: 10px; height: 10px; border-right: 3px solid var(--line-strong); border-bottom: 3px solid var(--line-strong); transform: rotate(-45deg); opacity: 0.6; flex-shrink: 0; }
+.jr-card #continue { width: 100%; justify-content: flex-start; }
+.jr-card #continue .spacer { flex: 1; }
+/* Домашка ждёт: полоса цвета места «Домашка» над кнопкой, ведёт на вкладку. */
+.jr-homework {
+  display: flex; align-items: center; gap: 10px; min-height: 60px; padding: 8px 14px;
+  border-radius: var(--r-btn); text-decoration: none; color: var(--text);
+  background: var(--place-home-soft); border: var(--bw) solid var(--place-home);
+  transition: transform 0.08s ease-out;
+}
+.jr-homework:active { transform: scale(0.98); }
+.jr-homework > svg { width: 28px; height: 28px; flex-shrink: 0; color: var(--place-home); }
+.jr-homework > svg:last-child { width: 22px; height: 22px; color: var(--muted); }
+.jr-homework span { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; line-height: 1.2; }
+.jr-homework b { font-size: var(--fs-sm); font-weight: 900; }
+.jr-homework i { font-style: normal; font-size: var(--fs-xs); font-weight: 800; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.jr-locked {
+  display: flex; align-items: center; gap: 10px; min-height: 76px; padding: 12px 16px;
+  border-radius: var(--r-btn); background: color-mix(in srgb, var(--text) 6%, transparent);
+  color: var(--muted); font-size: var(--fs-sm); font-weight: 800; line-height: 1.3;
+}
+.jr-locked svg { width: 24px; height: 24px; flex-shrink: 0; }
+
+/* Живая модель робота: тот же LDraw, что в уроке, в своём окошке. */
+.jr-preview {
+  position: relative; flex-shrink: 0;
+  width: 134px; height: 108px;
+  border-radius: 22px; overflow: hidden;
+  background: linear-gradient(135deg, #dbeee1, #f2f5e1);
+  color: #3a5a52;
+}
+:root[data-theme="dark"] .jr-preview { background: linear-gradient(135deg, #223a4a, #2b3c55); color: #cfe3e0; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .jr-preview { background: linear-gradient(135deg, #223a4a, #2b3c55); color: #cfe3e0; } }
+.jr-preview::before, .jr-preview::after {
+  content: ''; position: absolute; left: 50%; top: 50%; border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.55); transform: translate(-50%, -50%); pointer-events: none;
+}
+.jr-preview::before { width: 88%; height: 88%; aspect-ratio: 1; }
+.jr-preview::after { width: 122%; height: 122%; border-color: rgba(255, 255, 255, 0.35); }
+.jr-preview iframe { position: absolute; inset: 14% 0 12%; width: 100%; height: 74%; border: 0; background: transparent; display: block; }
+.jr-preview-tag {
+  position: absolute; left: 12px; right: 12px; top: 10px; display: flex; justify-content: space-between; align-items: center;
+  font-size: 11px; font-weight: 900; letter-spacing: 0.12em; pointer-events: none; white-space: nowrap; overflow: hidden;
+}
+.jr-preview-tag svg { width: 16px; height: 16px; flex-shrink: 0; }
+.jr-preview-hint { position: absolute; left: 12px; bottom: 9px; font-size: var(--fs-xs); font-weight: 800; opacity: 0; transition: opacity 0.2s; pointer-events: none; }
+.jr-preview[data-state="ready"] .jr-preview-hint { opacity: 0.75; }
+.jr-preview-q {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  font-size: 72px; font-weight: 900; color: #948ca3; text-shadow: 3px 4px 0 #5e576e; transform: rotate(-8deg); pointer-events: none;
+}
+.jr-preview-spin { position: absolute; left: 50%; top: 50%; width: 30px; height: 30px; margin: -15px 0 0 -15px; border-radius: 50%; border: 4px solid var(--act); border-right-color: transparent; animation: jr-spin 0.9s linear infinite; display: none; }
+.jr-preview[data-state="loading"] .jr-preview-spin { display: block; }
+.jr-preview .jr-preview-retry { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: none; }
+.jr-preview[data-state="error"] .jr-preview-retry { display: inline-flex; }
+.jr-preview[data-state="error"] iframe { visibility: hidden; }
+
+/* ─── кнопки острова ─────────────────────────────────────────────────────── */
+
+.jr-tools { grid-area: tools; display: flex; gap: 10px; align-items: flex-end; justify-content: flex-end; flex-wrap: wrap; }
+.jr-tools .btn { padding: 0 18px; font-size: var(--fs-md); }
+.jr-tools .btn svg { width: 24px; height: 24px; }
+#jr-school { --btn-line: var(--place-path); }
+
+.jr-bottom { grid-area: bottom; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.jr-legend {
+  display: none; flex-direction: column; gap: 8px;
+  padding: 14px 16px; border-radius: var(--r-btn);
+  background: color-mix(in srgb, var(--panel) 88%, transparent); color: var(--text);
+  font-size: var(--fs-xs); font-weight: 800;
+}
+.jr-legend-row { display: flex; gap: 16px; }
+.jr-legend-row span { display: inline-flex; align-items: center; gap: 5px; }
+.jr-legend-row svg { width: 18px; height: 18px; }
+.jr-legend-row .ok { color: var(--act-deep); }
+.jr-legend-row .no { color: var(--muted); }
+.jr-legend small { color: var(--muted); font-size: var(--fs-xs); font-weight: 700; }
+
+.jr-zoom {
+  display: inline-flex; align-items: center;
+  border-radius: var(--r-pill); background: var(--panel);
+  border: var(--bw) solid var(--line-strong); box-shadow: 0 4px 0 var(--line-strong);
+  overflow: hidden;
+}
+.jr-zoom .icon-btn { border: 0; box-shadow: none; border-radius: 0; background: transparent; }
+.jr-zoom .icon-btn:active:not(:disabled) { transform: none; background: var(--panel-2); }
+.jr-zoom-value { min-width: 64px; height: 56px; border: 0; background: transparent; color: var(--text); font-size: var(--fs-sm); font-weight: 900; font-variant-numeric: tabular-nums; }
+.jr-zoom-value:active { background: var(--panel-2); }
+
+/* ─── планшет лёжа: карточка колонкой справа ─────────────────────────────── */
+
+@media (min-width: 900px) and (orientation: landscape) and (min-height: 600px) {
+  #jr-ui {
+    grid-template-columns: minmax(0, 1fr) 330px;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    grid-template-areas: "head card" "tools card" "bottom card";
+    gap: 16px;
+    padding: 12px 28px 18px;
+  }
+  .jr-head { flex-direction: column; flex-wrap: nowrap; gap: 10px; }
+  .jr-head-row { display: flex; gap: 8px; align-items: flex-start; flex-wrap: wrap; width: 100%; }
+  /* Вбок карточка не ездит никогда: `overflow-y: auto` без `overflow-x`
+     делает прокручиваемой и ширину, и на iPad палец таскал всю карточку
+     влево-вправо, как только кнопке не хватало места. */
+  .jr-card { width: 330px; justify-self: end; align-self: start; max-height: 100%; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; gap: 16px; padding: 16px; }
+  .jr-card > * { min-width: 0; max-width: 100%; }
+  .jr-card #continue.huge { padding: 0 18px; font-size: 20px; gap: 10px; }
+  .jr-card #continue.huge svg { width: 28px; height: 28px; }
+  .jr-card #continue.huge > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  /* В колонке шириной 330 «Продолжить урок» и две стрелки не помещаются —
+     уходит правая: треугольник «играть» слева и так говорит «жми». */
+  .jr-card #continue.huge > svg:last-child { display: none; }
+  .jr-card-row { flex-direction: column; }
+  .jr-preview { width: 100%; height: 235px; }
+  .jr-preview iframe { inset: 26px 0 22px; height: calc(100% - 48px); }
+  .jr-title { font-size: var(--fs-2xl); }
+  .jr-discovery, .jr-stages { display: flex; }
+  .jr-tools { justify-content: flex-start; align-items: flex-start; align-self: end; }
+  .jr-legend { display: flex; }
+  .jr-progress .short { display: none; }
+  .jr-progress .long { display: inline; }
+}
+
+/* ─── телефон лёжа: кнопки слева, карточка справа ───────────────────────── */
+
+/* Места мало: курсы и глава уходят (они есть в портрете), карточка ниже,
+   главная кнопка — 56 вместо 76. */
+@media (orientation: landscape) and (max-height: 599px) {
+  #jr-ui {
+    grid-template-columns: auto auto 1fr 360px;
+    grid-template-rows: 1fr auto;
+    grid-template-areas: ". . . ." "tools bottom . card";
+    gap: 10px;
+    padding: 8px 16px 10px;
+  }
+  .jr-head { display: none; }
+  .jr-card { width: 360px; justify-self: end; align-self: end; padding: 10px; gap: 8px; }
+  .jr-tools { flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 8px; }
+  .jr-tools .btn { min-height: 52px; }
+  .jr-preview { width: 104px; height: 84px; }
+  .jr-preview-tag { display: none; }
+  .jr-meta { display: none; }
+  .jr-card #continue.huge { min-height: 56px; font-size: 18px; padding: 0 18px; }
+  .jr-card #continue.huge svg { width: 26px; height: 26px; }
+  .jr-locked { min-height: 56px; padding: 8px 14px; }
+}
+
+/* На телефоне карточку не растягиваем сверх ширины, а звёзды героя — в шапке. */
+body.journey .hero-chip { display: inline-flex !important; }
+body.journey #side, body.journey #trail-col { display: none !important; }
+body.journey #journey { display: block; }
+
+/*
+ * Ребёнок двигает карту — интерфейс уходит с экрана (`body.roam`, ставит
+ * home-main.ts по `onRoam` сцены).
+ *
+ * На телефоне шапка, карточка урока, кнопки и полоса мест закрывают
+ * половину острова, а тянет карту он именно чтобы разглядеть остров. Каждая
+ * часть уезжает в свою сторону — туда, где она и так стоит: шапка вверх,
+ * карточка и полоса мест вниз, кнопки вправо, — и возвращается той же
+ * дорогой. Только прозрачность выглядела бы как поломка: «всё пропало».
+ * Раскладка при этом не меняется — `transform` и `opacity`, ничего не
+ * прыгает, когда всё возвращается.
+ *
+ * Только телефон (та же граница, что у стола игр). На планшете и ноутбуке
+ * остров и так виден целиком между карточками, а прячущиеся кнопки там —
+ * не помощь, а сюрприз.
+ */
+@media (max-width: 600px) {
+  /* Жест с карточки ведёт карту (home-main.ts, `grab`): браузеру нельзя
+     отбирать указатель под свою прокрутку. */
+  .jr-card { touch-action: none; }
+
+  body.roam #jr-ui > *,
+  body.roam .topbar,
+  body.roam .nav {
+    opacity: 0;
+    pointer-events: none;
+  }
+  #jr-ui > *, .topbar, .nav {
+    transition: opacity 0.22s ease, transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  body.roam .topbar, body.roam .jr-head { transform: translateY(-24px); }
+  body.roam .jr-card, body.roam .jr-bottom { transform: translateY(24px); }
+  body.roam .jr-tools { transform: translateX(24px); }
+  body.roam .nav { transform: translateY(24px); }
+  /* Возвращаются чуть медленнее, чем уходят: конец жеста — не событие. */
+  body:not(.roam) #jr-ui > *, body:not(.roam) .topbar, body:not(.roam) .nav {
+    transition-duration: 0.32s, 0.4s;
+  }
+}

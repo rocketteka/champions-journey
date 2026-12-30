@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ru</string>
+	<key>CFBundleDisplayName</key>
+	<string>RoboLab</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Чтобы подключиться к хабу WeDo 2.0 и управлять мотором и датчиками.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>Чтобы подключиться к хабу WeDo 2.0 и управлять мотором и датчиками.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Чтобы ребёнок мог сказать голосом, что слепить в мастерской.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Чтобы разобрать, что ребёнок сказал, и слепить именно это.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Чтобы найти 3D-принтер в домашней сети и показать, что он печатает.</string>
+	<!-- Пустой словарь, и это нарочно: так заставка красится системным фоном
+	     и сама переключается между светлой и тёмной темой.
+
+	     Раньше здесь лежал UIColorName с пустой строкой. Пустая строка — это
+	     не «цвет по умолчанию», а ссылка на цвет с таким именем; такого цвета
+	     нет (каталога ассетов в проекте нет вовсе), и iOS красила заставку
+	     чёрным. Приложение при этом стартует мгновенно, но пока Xcode
+	     подключает отладчик, на экране висит именно она — отсюда и «чёрный
+	     экран на минуту» при запуске из Xcode. -->
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+</dict>
+</plist>

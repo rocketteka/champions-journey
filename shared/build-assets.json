@@ -1,0 +1,60 @@
+{
+  "bucket": "champions-journey-97f98.firebasestorage.app",
+  "builds": {
+    "dimetrodon": {
+      "version": "47f06947948a15319a4b",
+      "prefix": "lessons/dimetrodon/versions/47f06947948a15319a4b/",
+      "downloadToken": "ff3f203e-35c6-4b32-a13e-2a7f900127f9"
+    },
+    "sauropod": {
+      "version": "44fa5be9254bddcd5aca",
+      "prefix": "lessons/sauropod/versions/44fa5be9254bddcd5aca/",
+      "downloadToken": "31b21af1-df39-49cd-a095-1c212538f61c"
+    },
+    "plesiosaurus": {
+      "version": "2775634d98cccda040f7",
+      "prefix": "lessons/plesiosaurus/versions/2775634d98cccda040f7/",
+      "downloadToken": "c3467382-7ca4-423d-a86d-b17c8070b5fc"
+    },
+    "stegosaurus": {
+      "version": "b4f83fab3cc94031b567",
+      "prefix": "lessons/stegosaurus/versions/b4f83fab3cc94031b567/",
+      "downloadToken": "c098fd8d-638f-446c-8cb6-40b9a3451f21"
+    },
+    "dino-x": {
+      "version": "0a68edfcfed01f0f93bf",
+      "prefix": "lessons/dino-x/versions/0a68edfcfed01f0f93bf/",
+      "downloadToken": "1174f438-e902-4dc3-9417-c4fefb4ceb5f"
+    },
+    "meiolania": {
+      "version": "ca1b25fc0be022ce349a",
+      "prefix": "lessons/meiolania/versions/ca1b25fc0be022ce349a/",
+      "downloadToken": "bf20a47b-9f87-444b-a6ee-9f19ac8716f0"
+    },
+    "parasaurolophus": {
+      "version": "a5feb5aab537c0ca7eab",
+      "prefix": "lessons/parasaurolophus/versions/a5feb5aab537c0ca7eab/",
+      "downloadToken": "80908161-90f9-471a-b948-53ffd171300d"
+    },
+    "meganeura": {
+      "version": "50851bf240f45e237a6d",
+      "prefix": "lessons/meganeura/versions/50851bf240f45e237a6d/",
+      "downloadToken": "a27cde8c-0f2e-49a0-8421-181af08c7f15"
+    },
+    "triceratops": {
+      "version": "ad3c90d54209fdff73f9",
+      "prefix": "lessons/triceratops/versions/ad3c90d54209fdff73f9/",
+      "downloadToken": "b2c60030-952b-4d37-a8a4-eb1b770f3c7b"
+    },
+    "t-rex": {
+      "version": "7be83a417ff09a0687bc",
+      "prefix": "lessons/t-rex/versions/7be83a417ff09a0687bc/",
+      "downloadToken": "b7eda56f-81ff-42ce-bd1c-c4847a2f345e"
+    },
+    "pteranodon": {
+      "version": "8578445263d1ed6baa1c",
+      "prefix": "lessons/pteranodon/versions/8578445263d1ed6baa1c/",
+      "downloadToken": "98cf226d-c9ab-4be4-bd75-b42e2685978b"
+    }
+  }
+}

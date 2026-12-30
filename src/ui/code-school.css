@@ -1,0 +1,242 @@
+/*
+ * Школа кода: слева — задание, кубики и «Пуск», справа — живой динозавр.
+ *
+ * Раскладка та же, что у арены и автошколы (две карточки на небе), а холст
+ * с кубиками — тот же, что в части «программируем» урока: выучил здесь —
+ * узнал там. Карточка задания и кольцо «смотри сюда» — из school.css.
+ *
+ * Своё здесь: сцена с динозавром и её приборы (мотор, глаз, наклон — по
+ * плитке на каждый, картинкой того же кубика), экран хаба, кнопки ладони и
+ * наклона, картинка кубика в задании.
+ */
+
+/* ─────────────────────────────────────────────────────────────── раскладка */
+
+#school {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: 12px;
+  padding: 0 12px 12px;
+  overflow: hidden;
+}
+
+#left {
+  position: relative;
+  width: var(--left-w, 540px);
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--panel);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-tile);
+  box-shadow: 0 var(--lift) 0 var(--line);
+}
+@media (max-width: 1199px) {
+  #left { width: var(--left-w, 480px); }
+}
+
+#right {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  gap: 12px;
+  padding-bottom: 4px;
+}
+
+/* ─────────────────────────────────────────────────────────────────── холст */
+
+/*
+ * Коробка холста: Blockly меряет себя сам и в непроявленный флекс не
+ * помещается, поэтому коробка позиционированная, а холст растянут по ней.
+ * Свой контекст наложения — чтобы слои Blockly (палитра 20, её прокрутка 30)
+ * не вылезали поверх карточек страницы.
+ */
+#editor {
+  position: relative;
+  flex: 1;
+  min-height: 320px;
+  margin: 12px;
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-card);
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--bg);
+}
+.school-canvas { position: absolute; inset: 0; }
+.editor-wait { margin: 24px 12px; color: var(--muted); font-size: var(--fs-md); font-weight: 700; text-align: center; }
+
+/* Кубик в задании: та же картинка и тот же цвет, что в палитре. */
+.task-tile { display: flex; align-items: center; gap: 10px; }
+.tile {
+  --tile: var(--place-path);
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 56px; padding: 6px 14px 6px 8px; border-radius: 16px;
+  background: var(--tile); color: #fff;
+  font-size: var(--fs-lg); font-weight: 900; letter-spacing: -0.01em;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.18);
+}
+.tile img { width: 44px; height: 44px; display: block; }
+.tile.ghost { opacity: 0.45; filter: saturate(0.4); }
+
+/* ─────────────────────────────────────────────────────────────────── пуск */
+
+/* «Пуск» — единственная зелёная; пока программа идёт, её место занимает красный «Стоп». */
+#go-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  padding: 12px;
+  border-top: var(--bw) solid var(--line);
+  background: var(--panel);
+  flex-shrink: 0;
+}
+#run, #stop { min-width: 0; }
+
+/* ─────────────────────────────────────────────────────────────────── сцена */
+
+#stage {
+  position: relative;
+  flex: 1;
+  min-height: 320px;
+  border-radius: var(--r-tile);
+  overflow: hidden;
+  border: var(--bw) solid var(--line);
+  background: var(--bg-soft);
+  box-shadow: 0 var(--lift) 0 var(--line);
+}
+#stage canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.stage-wait {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  padding: 12px 18px; border-radius: var(--r-card);
+  background: var(--panel); border: var(--bw) solid var(--line);
+  font-weight: 800; color: var(--muted); white-space: nowrap;
+}
+
+/*
+ * Приборы: мотор, глаз, наклон. Плитка с картинкой того же кубика, что в
+ * палитре, и одним словом или полоской под ней. Живые: мотор заполняет
+ * полоску, глаз голубеет, когда видит, наклон говорит, куда.
+ */
+#hud {
+  position: absolute; left: 12px; top: 12px; z-index: 2;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.gauge {
+  display: flex; align-items: center; gap: 8px;
+  min-height: 56px; padding: 6px 12px 6px 8px;
+  border-radius: var(--r-btn);
+  background: color-mix(in srgb, var(--panel) 88%, transparent);
+  border: var(--bw) solid var(--line);
+  box-shadow: 0 4px 0 var(--line);
+  backdrop-filter: blur(6px);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.gauge img { width: 40px; height: 40px; flex-shrink: 0; }
+.gauge .bar { width: 76px; height: 14px; }
+.gauge .bar > i { transition: width 0.12s linear; background: var(--tile-motor-line); }
+.gauge b { min-width: 64px; font-size: var(--fs-sm); font-weight: 900; }
+.gauge svg { width: 24px; height: 24px; color: var(--muted); }
+.gauge.on { border-color: var(--tile-sense-line); box-shadow: 0 0 0 4px var(--tile-sense-bg); }
+.gauge.on svg { color: var(--tile-sense-line); }
+.gauge.back svg { transform: scaleX(-1); }
+.gauge.back .bar > i { background: var(--tile-always-line); }
+
+/* Экран хаба пять на пять — и ноты, пока звучит. */
+#hub {
+  position: absolute; right: 12px; top: 12px; z-index: 2;
+  display: flex; align-items: center; gap: 10px;
+}
+.notes { display: flex; gap: 4px; color: var(--place-arena); opacity: 0; transition: opacity 0.15s; }
+.notes svg { width: 22px; height: 30px; }
+#hub.singing .notes { opacity: 1; }
+#hub.singing .notes svg { animation: note-float 0.9s ease-in-out infinite; }
+#hub.singing .notes svg:nth-child(2) { animation-delay: 0.3s; }
+#hub.singing .notes svg:nth-child(3) { animation-delay: 0.6s; }
+@keyframes note-float { 0% { transform: translateY(8px); opacity: 0.3; } 50% { opacity: 1; } 100% { transform: translateY(-8px); opacity: 0.3; } }
+.led {
+  display: grid; grid-template-columns: repeat(5, 11px); gap: 3px;
+  padding: 10px; border-radius: 14px; background: #1b2a44;
+  border: var(--bw) solid var(--line);
+}
+.led i { width: 11px; height: 11px; border-radius: 3px; background: #2a3d5e; transition: background 0.1s, box-shadow 0.1s; }
+.led i.on { background: #ffd23f; box-shadow: 0 0 8px #ffd23f; }
+
+/* ─────────────────────────────────────────────────────────────── ладонь, наклон */
+
+/*
+ * Кнопки мира под сценой: ладонь перед носом и три наклона. Круги из темы;
+ * включённое состояние — `.on`, как у ×2 на арене. Зелёного среди них нет:
+ * зелёный на странице один — «Пуск».
+ */
+#controls {
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  flex-shrink: 0; min-height: 76px;
+}
+#controls[hidden] { display: none; }
+.ctl-group { display: flex; align-items: center; gap: 8px; padding: 6px; border-radius: var(--r-card); background: color-mix(in srgb, var(--panel) 70%, transparent); }
+.ctl-group .icon-btn svg { width: 34px; height: 34px; }
+.ctl-group.tilt .icon-btn:nth-child(1) svg { transform: rotate(-24deg); }
+.ctl-group.tilt .icon-btn:nth-child(3) svg { transform: rotate(24deg); }
+
+/* ──────────────────────────────────────────────────────────────────── лист */
+
+.sheet-root { position: fixed; inset: 0; z-index: 40; display: flex; align-items: flex-end; justify-content: center; }
+.sheet-veil { position: absolute; inset: 0; background: var(--scrim); opacity: 0; transition: opacity 0.18s; }
+.sheet {
+  position: relative; width: min(720px, 100%); max-height: min(86vh, 100% - 24px);
+  display: flex; flex-direction: column;
+  background: var(--panel); color: var(--text);
+  border: var(--bw) solid var(--line); border-bottom: 0;
+  border-radius: var(--r-sheet) var(--r-sheet) 0 0;
+  box-shadow: var(--shadow-lift);
+  transform: translateY(100%); transition: transform 0.2s ease-out;
+}
+.sheet-root.shown .sheet-veil { opacity: 1; }
+.sheet-root.shown .sheet { transform: none; }
+.sheet-root.closing .sheet-veil { opacity: 0; }
+.sheet-root.closing .sheet { transform: translateY(100%); }
+.sheet-handle { display: block; width: 56px; height: 6px; margin: 10px auto 0; border-radius: var(--r-pill); background: var(--line-strong); flex-shrink: 0; }
+.sheet-head { display: flex; align-items: center; gap: 10px; padding: 6px 12px 8px 20px; flex-shrink: 0; }
+.sheet-title { flex: 1; margin: 0; font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; }
+.sheet-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 16px calc(20px + env(safe-area-inset-bottom)); }
+
+/* Короткое сообщение внизу — для тех, у кого звук выключен. */
+.toast {
+  position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); z-index: 900;
+  transform: translate(-50%, 12px); opacity: 0;
+  max-width: min(520px, calc(100% - 32px));
+  padding: 12px 18px; border-radius: var(--r-card);
+  background: var(--panel); border: var(--bw) solid var(--line-strong);
+  box-shadow: var(--shadow); font-size: var(--fs-md); font-weight: 800; text-align: center;
+  transition: opacity 0.18s, transform 0.18s; pointer-events: none;
+}
+.toast.shown { opacity: 1; transform: translate(-50%, 0); }
+
+/* ──────────────────────────────────────────────────────────────── телефон */
+
+/* Столбик: динозавр наверху, кубики ниже — смотреть важнее, чем править. */
+@media (max-width: 860px) {
+  #school { flex-direction: column; overflow-y: auto; padding: 0 10px 10px; }
+  #left { width: auto; flex: none; overflow: visible; order: 2; }
+  #right { flex: none; order: 1; }
+  #stage { min-height: 260px; height: 46vh; }
+  #editor { min-height: 360px; margin: 10px; }
+  .gauge .bar { width: 56px; }
+  .gauge b { min-width: 0; }
+}
+
+/* Бип-помощник в школе кода: лицо над «Пуском», в углу холста, а не поверх
+   кнопки — «Пуск» здесь во всю ширину колонки, а не круг в углу, как в уроке. */
+#left .assist-fab { right: 14px; bottom: 110px; }
+#left .assist-panel { right: 14px; bottom: 200px; width: min(440px, calc(100% - 28px)); max-height: calc(100% - 216px); }
+@media (max-width: 700px), (max-height: 560px) {
+  #left .assist-fab { right: 10px; bottom: 96px; }
+  #left .assist-panel { right: 10px; bottom: 170px; width: min(440px, calc(100% - 20px)); max-height: calc(100% - 186px); }
+}

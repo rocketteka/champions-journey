@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#cfeaff" />
+    <title>CJ — Автошкола</title>
+  </head>
+  <!-- Автошкола — экран полного внимания: навигации между местами нет, выход
+       один — «назад» на арену. Раскладка и вид те же, что у арены (arena.css):
+       ребёнок учится на той самой странице, на которой потом будет гонять. -->
+  <body class="sky">
+    <header class="topbar">
+      <a class="icon-btn" id="back" href="/arena.html" title="На арену" aria-label="Назад на арену"></a>
+      <span class="place" style="--place: var(--place-arena)"><i></i><span>Автошкола</span></span>
+      <div class="spacer"></div>
+      <button class="icon-btn" id="lessons" title="Все занятия" aria-label="Все занятия"></button>
+      <button class="icon-btn" id="voice" title="Голос подсказок" aria-label="Голос подсказок"></button>
+      <span id="theme-slot"></span>
+      <button class="icon-btn" id="help" title="Повторить задание" aria-label="Повторить задание"></button>
+    </header>
+
+    <main id="arena" class="school">
+      <!-- Левая колонка: задание, мозг, «Поехали». Разбор ложится поверх. -->
+      <section id="left">
+        <!-- Карточка задания: Бип и одна фраза, что сделать сейчас. Заполняет src/arena-school-main.ts. -->
+        <div class="task" id="task">
+          <div class="task-head">
+            <span id="task-no"></span>
+            <span class="bar thin" id="task-bar"><i></i></span>
+            <span class="task-title" id="task-title"></span>
+          </div>
+          <div class="task-body">
+            <div class="task-face" id="task-face"></div>
+            <p class="task-text" id="task-text"></p>
+            <div class="task-actions">
+              <button class="btn" id="task-show" type="button" hidden></button>
+              <button class="icon-btn" id="task-say" type="button" title="Прочитать вслух" aria-label="Прочитать вслух"></button>
+            </div>
+          </div>
+        </div>
+
+        <div id="editor"><p class="editor-wait">Загружаю блоки…</p></div>
+
+        <div id="go-row">
+          <button class="btn primary huge" id="go"></button>
+        </div>
+
+        <div id="debrief" hidden></div>
+      </section>
+
+      <!-- Правая колонка: счёт, сцена, пульт показа — как на арене. -->
+      <section id="right">
+        <div id="score">
+          <span class="score-cell name"><i id="score-dot"></i><b id="score-name"></b></span>
+          <span class="score-cell" id="score-time" title="Время"><b>0,0 с</b></span>
+          <span class="score-cell" id="score-stars" title="Звёзды"><b>0/0</b></span>
+          <span class="score-cell" id="score-points" title="Очки"><b>—</b></span>
+        </div>
+
+        <div id="stage"></div>
+
+        <div id="playbar">
+          <button class="icon-btn" id="pb-rewind" title="В начало" aria-label="В начало"></button>
+          <button class="icon-btn big" id="pb-play" title="Смотреть" aria-label="Смотреть"></button>
+          <button class="icon-btn" id="pb-speed" title="Скорость показа" aria-label="Скорость показа">×1</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/arena-school-main.ts"></script>
+  </body>
+</html>

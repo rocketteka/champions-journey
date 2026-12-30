@@ -1,0 +1,51 @@
+{
+  "champions": [
+    {
+      "id": "bolt",
+      "name": "Болт",
+      "kind": "robot",
+      "color": "#7dd3fc",
+      "dark": "#0369a1",
+      "suit": "#1e3a8a"
+    },
+    {
+      "id": "murka",
+      "name": "Мурка",
+      "kind": "cat",
+      "color": "#fbbf24",
+      "dark": "#b45309",
+      "suit": "#7c2d12"
+    },
+    {
+      "id": "ryzhik",
+      "name": "Рыжик",
+      "kind": "fox",
+      "color": "#fb923c",
+      "dark": "#c2410c",
+      "suit": "#166534"
+    },
+    {
+      "id": "topa",
+      "name": "Топа",
+      "kind": "bear",
+      "color": "#c4b5fd",
+      "dark": "#6d28d9",
+      "suit": "#312e81"
+    },
+    {
+      "id": "dino",
+      "name": "Дино",
+      "kind": "dino",
+      "color": "#4ade80",
+      "dark": "#15803d",
+      "suit": "#0f766e"
+    }
+  ],
+  "stageNames": {
+    "1": "Новичок",
+    "2": "Ученик",
+    "3": "Мастер",
+    "4": "Герой",
+    "5": "Чемпион"
+  }
+}

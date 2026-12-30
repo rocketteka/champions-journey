@@ -1,0 +1,986 @@
+{
+  "id": "dimetrodon",
+  "title": "Диметродон",
+  "course": "Мир динозавров",
+  "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+  "tabs": [
+    {
+      "id": "build",
+      "title": "Собираем",
+      "kind": "build",
+      "steps": [
+        {
+          "n": 1,
+          "sourcePage": 1,
+          "image": {
+            "src": "wedo_dimetrodon_01.png",
+            "src2x": "wedo_dimetrodon_01.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 0,
+          "addsParts": true
+        },
+        {
+          "n": 2,
+          "sourcePage": 2,
+          "image": {
+            "src": "wedo_dimetrodon_02.png",
+            "src2x": "wedo_dimetrodon_02.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 1,
+          "addsParts": true
+        },
+        {
+          "n": 3,
+          "sourcePage": 3,
+          "image": {
+            "src": "wedo_dimetrodon_03.png",
+            "src2x": "wedo_dimetrodon_03.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 2,
+          "addsParts": true
+        },
+        {
+          "n": 4,
+          "sourcePage": 4,
+          "image": {
+            "src": "wedo_dimetrodon_04.png",
+            "src2x": "wedo_dimetrodon_04.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 3,
+          "addsParts": true
+        },
+        {
+          "n": 5,
+          "sourcePage": 5,
+          "image": {
+            "src": "wedo_dimetrodon_05.png",
+            "src2x": "wedo_dimetrodon_05.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 4,
+          "addsParts": true
+        },
+        {
+          "n": 6,
+          "sourcePage": 6,
+          "image": {
+            "src": "wedo_dimetrodon_06.png",
+            "src2x": "wedo_dimetrodon_06.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 5,
+          "addsParts": true
+        },
+        {
+          "n": 7,
+          "sourcePage": 7,
+          "image": {
+            "src": "wedo_dimetrodon_07.png",
+            "src2x": "wedo_dimetrodon_07.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 6,
+          "addsParts": true
+        },
+        {
+          "n": 8,
+          "sourcePage": 8,
+          "image": {
+            "src": "wedo_dimetrodon_08.png",
+            "src2x": "wedo_dimetrodon_08.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 7,
+          "addsParts": true
+        },
+        {
+          "n": 9,
+          "sourcePage": 9,
+          "image": {
+            "src": "wedo_dimetrodon_09.png",
+            "src2x": "wedo_dimetrodon_09.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 8,
+          "addsParts": true
+        },
+        {
+          "n": 10,
+          "sourcePage": 10,
+          "image": {
+            "src": "wedo_dimetrodon_10.png",
+            "src2x": "wedo_dimetrodon_10.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 9,
+          "addsParts": true
+        },
+        {
+          "n": 11,
+          "sourcePage": 11,
+          "image": {
+            "src": "wedo_dimetrodon_11.png",
+            "src2x": "wedo_dimetrodon_11.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 9,
+          "addsParts": false,
+          "hint": "Проверь переднюю часть корпуса."
+        },
+        {
+          "n": 12,
+          "sourcePage": 12,
+          "image": {
+            "src": "wedo_dimetrodon_12.png",
+            "src2x": "wedo_dimetrodon_12.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 10,
+          "addsParts": true
+        },
+        {
+          "n": 13,
+          "sourcePage": 13,
+          "image": {
+            "src": "wedo_dimetrodon_13.png",
+            "src2x": "wedo_dimetrodon_13.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 11,
+          "addsParts": true
+        },
+        {
+          "n": 14,
+          "sourcePage": 14,
+          "image": {
+            "src": "wedo_dimetrodon_14.png",
+            "src2x": "wedo_dimetrodon_14.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 11,
+          "addsParts": false,
+          "hint": "Проверь крепление мотора."
+        },
+        {
+          "n": 15,
+          "sourcePage": 15,
+          "image": {
+            "src": "wedo_dimetrodon_15.png",
+            "src2x": "wedo_dimetrodon_15.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 12,
+          "addsParts": true
+        },
+        {
+          "n": 16,
+          "sourcePage": 16,
+          "image": {
+            "src": "wedo_dimetrodon_16.png",
+            "src2x": "wedo_dimetrodon_16.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 13,
+          "addsParts": true
+        },
+        {
+          "n": 17,
+          "sourcePage": 17,
+          "image": {
+            "src": "wedo_dimetrodon_17.png",
+            "src2x": "wedo_dimetrodon_17.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 14,
+          "addsParts": true
+        },
+        {
+          "n": 18,
+          "sourcePage": 18,
+          "image": {
+            "src": "wedo_dimetrodon_18.png",
+            "src2x": "wedo_dimetrodon_18.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 14,
+          "addsParts": false,
+          "hint": "Проверь шестерёнки с обеих сторон."
+        },
+        {
+          "n": 19,
+          "sourcePage": 19,
+          "image": {
+            "src": "wedo_dimetrodon_19.png",
+            "src2x": "wedo_dimetrodon_19.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 15,
+          "addsParts": true
+        },
+        {
+          "n": 20,
+          "sourcePage": 20,
+          "image": {
+            "src": "wedo_dimetrodon_20.png",
+            "src2x": "wedo_dimetrodon_20.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 16,
+          "addsParts": true
+        },
+        {
+          "n": 21,
+          "sourcePage": 21,
+          "image": {
+            "src": "wedo_dimetrodon_21.png",
+            "src2x": "wedo_dimetrodon_21.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 17,
+          "addsParts": true
+        },
+        {
+          "n": 22,
+          "sourcePage": 22,
+          "image": {
+            "src": "wedo_dimetrodon_22.png",
+            "src2x": "wedo_dimetrodon_22.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 18,
+          "addsParts": true
+        },
+        {
+          "n": 23,
+          "sourcePage": 23,
+          "image": {
+            "src": "wedo_dimetrodon_23.png",
+            "src2x": "wedo_dimetrodon_23.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 19,
+          "addsParts": true
+        },
+        {
+          "n": 24,
+          "sourcePage": 24,
+          "image": {
+            "src": "wedo_dimetrodon_24.png",
+            "src2x": "wedo_dimetrodon_24.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 19,
+          "addsParts": false,
+          "hint": "Подключи провод мотора к хабу. Разъём показан в 2D."
+        },
+        {
+          "n": 25,
+          "sourcePage": 25,
+          "image": {
+            "src": "wedo_dimetrodon_25.png",
+            "src2x": "wedo_dimetrodon_25.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 20,
+          "addsParts": true
+        },
+        {
+          "n": 26,
+          "sourcePage": 26,
+          "image": {
+            "src": "wedo_dimetrodon_26.png",
+            "src2x": "wedo_dimetrodon_26.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 21,
+          "addsParts": true
+        },
+        {
+          "n": 27,
+          "sourcePage": 27,
+          "image": {
+            "src": "wedo_dimetrodon_27.png",
+            "src2x": "wedo_dimetrodon_27.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 22,
+          "addsParts": true
+        },
+        {
+          "n": 28,
+          "sourcePage": 28,
+          "image": {
+            "src": "wedo_dimetrodon_28.png",
+            "src2x": "wedo_dimetrodon_28.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 23,
+          "addsParts": true
+        },
+        {
+          "n": 29,
+          "sourcePage": 29,
+          "image": {
+            "src": "wedo_dimetrodon_29.png",
+            "src2x": "wedo_dimetrodon_29.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 24,
+          "addsParts": true
+        },
+        {
+          "n": 30,
+          "sourcePage": 30,
+          "image": {
+            "src": "wedo_dimetrodon_30.png",
+            "src2x": "wedo_dimetrodon_30.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 25,
+          "addsParts": true
+        },
+        {
+          "n": 31,
+          "sourcePage": 31,
+          "image": {
+            "src": "wedo_dimetrodon_31.png",
+            "src2x": "wedo_dimetrodon_31.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 26,
+          "addsParts": true
+        },
+        {
+          "n": 32,
+          "sourcePage": 32,
+          "image": {
+            "src": "wedo_dimetrodon_32.png",
+            "src2x": "wedo_dimetrodon_32.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 27,
+          "addsParts": true
+        },
+        {
+          "n": 33,
+          "sourcePage": 33,
+          "image": {
+            "src": "wedo_dimetrodon_33.png",
+            "src2x": "wedo_dimetrodon_33.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 27,
+          "addsParts": false,
+          "hint": "Проверь два соединения задней ноги."
+        },
+        {
+          "n": 34,
+          "sourcePage": 34,
+          "image": {
+            "src": "wedo_dimetrodon_34.png",
+            "src2x": "wedo_dimetrodon_34.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 28,
+          "addsParts": true
+        },
+        {
+          "n": 35,
+          "sourcePage": 35,
+          "image": {
+            "src": "wedo_dimetrodon_35.png",
+            "src2x": "wedo_dimetrodon_35.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 28,
+          "addsParts": false,
+          "hint": "Закрепи переднюю ногу на сером штифте."
+        },
+        {
+          "n": 36,
+          "sourcePage": 36,
+          "image": {
+            "src": "wedo_dimetrodon_36.png",
+            "src2x": "wedo_dimetrodon_36.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 29,
+          "addsParts": true
+        },
+        {
+          "n": 37,
+          "sourcePage": 37,
+          "image": {
+            "src": "wedo_dimetrodon_37.png",
+            "src2x": "wedo_dimetrodon_37.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 29,
+          "addsParts": false,
+          "hint": "Проверь соединения зелёной тяги."
+        },
+        {
+          "n": 38,
+          "sourcePage": 38,
+          "image": {
+            "src": "wedo_dimetrodon_38.png",
+            "src2x": "wedo_dimetrodon_38.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 30,
+          "addsParts": true
+        },
+        {
+          "n": 39,
+          "sourcePage": 39,
+          "image": {
+            "src": "wedo_dimetrodon_39.png",
+            "src2x": "wedo_dimetrodon_39.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 31,
+          "addsParts": true
+        },
+        {
+          "n": 40,
+          "sourcePage": 40,
+          "image": {
+            "src": "wedo_dimetrodon_40.png",
+            "src2x": "wedo_dimetrodon_40.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 31,
+          "addsParts": false,
+          "hint": "Проверь соединения второй задней ноги."
+        },
+        {
+          "n": 41,
+          "sourcePage": 41,
+          "image": {
+            "src": "wedo_dimetrodon_41.png",
+            "src2x": "wedo_dimetrodon_41.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 32,
+          "addsParts": true
+        },
+        {
+          "n": 42,
+          "sourcePage": 42,
+          "image": {
+            "src": "wedo_dimetrodon_42.png",
+            "src2x": "wedo_dimetrodon_42.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 32,
+          "addsParts": false,
+          "hint": "Закрепи вторую переднюю ногу."
+        },
+        {
+          "n": 43,
+          "sourcePage": 43,
+          "image": {
+            "src": "wedo_dimetrodon_43.png",
+            "src2x": "wedo_dimetrodon_43.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 33,
+          "addsParts": true
+        },
+        {
+          "n": 44,
+          "sourcePage": 44,
+          "image": {
+            "src": "wedo_dimetrodon_44.png",
+            "src2x": "wedo_dimetrodon_44.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 33,
+          "addsParts": false,
+          "hint": "Проверь все четыре ноги."
+        },
+        {
+          "n": 45,
+          "sourcePage": 45,
+          "image": {
+            "src": "wedo_dimetrodon_45.png",
+            "src2x": "wedo_dimetrodon_45.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 34,
+          "addsParts": true
+        },
+        {
+          "n": 46,
+          "sourcePage": 46,
+          "image": {
+            "src": "wedo_dimetrodon_46.png",
+            "src2x": "wedo_dimetrodon_46.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 35,
+          "addsParts": true
+        },
+        {
+          "n": 47,
+          "sourcePage": 47,
+          "image": {
+            "src": "wedo_dimetrodon_47.png",
+            "src2x": "wedo_dimetrodon_47.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 36,
+          "addsParts": true
+        },
+        {
+          "n": 48,
+          "sourcePage": 48,
+          "image": {
+            "src": "wedo_dimetrodon_48.png",
+            "src2x": "wedo_dimetrodon_48.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 37,
+          "addsParts": true
+        },
+        {
+          "n": 49,
+          "sourcePage": 49,
+          "image": {
+            "src": "wedo_dimetrodon_49.png",
+            "src2x": "wedo_dimetrodon_49.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 38,
+          "addsParts": true
+        },
+        {
+          "n": 50,
+          "sourcePage": 50,
+          "image": {
+            "src": "wedo_dimetrodon_50.png",
+            "src2x": "wedo_dimetrodon_50.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 39,
+          "addsParts": true
+        },
+        {
+          "n": 51,
+          "sourcePage": 51,
+          "image": {
+            "src": "wedo_dimetrodon_51.png",
+            "src2x": "wedo_dimetrodon_51.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 39,
+          "addsParts": false,
+          "hint": "Вставь шарнир головы в переднее гнездо."
+        },
+        {
+          "n": 52,
+          "sourcePage": 52,
+          "image": {
+            "src": "wedo_dimetrodon_52.png",
+            "src2x": "wedo_dimetrodon_52.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 39,
+          "addsParts": false,
+          "hint": "Проверь положение головы."
+        },
+        {
+          "n": 53,
+          "sourcePage": 53,
+          "image": {
+            "src": "wedo_dimetrodon_53.png",
+            "src2x": "wedo_dimetrodon_53.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 39,
+          "addsParts": false,
+          "hint": "Подключи датчик движения к хабу. Провод показан в 2D."
+        },
+        {
+          "n": 54,
+          "sourcePage": 54,
+          "image": {
+            "src": "wedo_dimetrodon_54.png",
+            "src2x": "wedo_dimetrodon_54.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 40,
+          "addsParts": true
+        },
+        {
+          "n": 55,
+          "sourcePage": 55,
+          "image": {
+            "src": "wedo_dimetrodon_55.png",
+            "src2x": "wedo_dimetrodon_55.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 40,
+          "addsParts": false,
+          "hint": "Вставь шарнир хвоста в заднее гнездо."
+        },
+        {
+          "n": 56,
+          "sourcePage": 56,
+          "image": {
+            "src": "wedo_dimetrodon_56.png",
+            "src2x": "wedo_dimetrodon_56.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 40,
+          "addsParts": false,
+          "hint": "Проверь корпус, ноги, голову и хвост."
+        },
+        {
+          "n": 57,
+          "sourcePage": 58,
+          "image": {
+            "src": "wedo_dimetrodon_58.png",
+            "src2x": "wedo_dimetrodon_58.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 41,
+          "addsParts": true
+        },
+        {
+          "n": 58,
+          "sourcePage": 59,
+          "image": {
+            "src": "wedo_dimetrodon_59.png",
+            "src2x": "wedo_dimetrodon_59.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 41,
+          "addsParts": false,
+          "hint": "Проверь положение голубой плитки."
+        },
+        {
+          "n": 59,
+          "sourcePage": 60,
+          "image": {
+            "src": "wedo_dimetrodon_60.png",
+            "src2x": "wedo_dimetrodon_60.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 42,
+          "addsParts": true
+        },
+        {
+          "n": 60,
+          "sourcePage": 61,
+          "image": {
+            "src": "wedo_dimetrodon_61.png",
+            "src2x": "wedo_dimetrodon_61.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 43,
+          "addsParts": true
+        },
+        {
+          "n": 61,
+          "sourcePage": 62,
+          "image": {
+            "src": "wedo_dimetrodon_62.png",
+            "src2x": "wedo_dimetrodon_62.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 44,
+          "addsParts": true
+        },
+        {
+          "n": 62,
+          "sourcePage": 63,
+          "image": {
+            "src": "wedo_dimetrodon_63.png",
+            "src2x": "wedo_dimetrodon_63.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 45,
+          "addsParts": true
+        },
+        {
+          "n": 63,
+          "sourcePage": 64,
+          "image": {
+            "src": "wedo_dimetrodon_64.png",
+            "src2x": "wedo_dimetrodon_64.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 45,
+          "addsParts": false,
+          "hint": "Проверь первую часть паруса."
+        },
+        {
+          "n": 64,
+          "sourcePage": 65,
+          "image": {
+            "src": "wedo_dimetrodon_65.png",
+            "src2x": "wedo_dimetrodon_65.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 46,
+          "addsParts": true
+        },
+        {
+          "n": 65,
+          "sourcePage": 66,
+          "image": {
+            "src": "wedo_dimetrodon_66.png",
+            "src2x": "wedo_dimetrodon_66.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 46,
+          "addsParts": false,
+          "hint": "Соедини части паруса."
+        },
+        {
+          "n": 66,
+          "sourcePage": 67,
+          "image": {
+            "src": "wedo_dimetrodon_67.png",
+            "src2x": "wedo_dimetrodon_67.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 47,
+          "addsParts": true
+        },
+        {
+          "n": 67,
+          "sourcePage": 68,
+          "image": {
+            "src": "wedo_dimetrodon_68.png",
+            "src2x": "wedo_dimetrodon_68.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 48,
+          "addsParts": true
+        },
+        {
+          "n": 68,
+          "sourcePage": 69,
+          "image": {
+            "src": "wedo_dimetrodon_69.png",
+            "src2x": "wedo_dimetrodon_69.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 49,
+          "addsParts": true
+        },
+        {
+          "n": 69,
+          "sourcePage": 70,
+          "image": {
+            "src": "wedo_dimetrodon_70.png",
+            "src2x": "wedo_dimetrodon_70.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 49,
+          "addsParts": false,
+          "hint": "Проверь переднюю часть паруса."
+        },
+        {
+          "n": 70,
+          "sourcePage": 71,
+          "image": {
+            "src": "wedo_dimetrodon_71.png",
+            "src2x": "wedo_dimetrodon_71.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 50,
+          "addsParts": true
+        },
+        {
+          "n": 71,
+          "sourcePage": 72,
+          "image": {
+            "src": "wedo_dimetrodon_72.png",
+            "src2x": "wedo_dimetrodon_72.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 50,
+          "addsParts": false,
+          "hint": "Парус собран. Проверь все соединения."
+        },
+        {
+          "n": 72,
+          "sourcePage": 73,
+          "image": {
+            "src": "wedo_dimetrodon_73.png",
+            "src2x": "wedo_dimetrodon_73.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 50,
+          "addsParts": false,
+          "hint": "Закрепи парус на хабе."
+        },
+        {
+          "n": 73,
+          "sourcePage": 74,
+          "image": {
+            "src": "wedo_dimetrodon_74.png",
+            "src2x": "wedo_dimetrodon_74.png",
+            "w": 1920,
+            "h": 1080
+          },
+          "parts": [],
+          "modelStep": 50,
+          "addsParts": false,
+          "hint": "Диметродон собран! Проверь его по картинке."
+        }
+      ]
+    }
+  ]
+}

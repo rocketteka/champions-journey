@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#eef5fc" />
+    <title>CJ — стенд: игра вдвоём</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/index.html" aria-label="На карту пути">
+        <span id="logo"></span>
+        <span class="brand-text">
+          <b>Стенд</b>
+          <i>Два игрока на одной странице</i>
+        </span>
+      </a>
+      <div class="spacer"></div>
+      <span id="theme-slot"></span>
+    </header>
+
+    <!-- Взрослая страница: слова вместо иконок, ручки вместо кнопок. Здесь
+         крутят задержку и потери и смотрят, как игра это переживает, — до
+         того, как написана хоть одна строчка настоящей сети. -->
+    <main id="stand">
+      <section id="panel">
+        <div class="knob">
+          <label for="demo">Игра</label>
+          <select id="demo"></select>
+        </div>
+        <div class="knob">
+          <label for="transport">Провод</label>
+          <select id="transport">
+            <option value="fake">память с задержкой</option>
+            <option value="rtc">настоящий WebRTC на месте</option>
+          </select>
+        </div>
+        <div class="knob" data-fake>
+          <label for="latency">Задержка <output id="latency-out">40</output> мс</label>
+          <input id="latency" type="range" min="0" max="400" step="10" value="40" />
+        </div>
+        <div class="knob" data-fake>
+          <label for="jitter">Разброс <output id="jitter-out">15</output> мс</label>
+          <input id="jitter" type="range" min="0" max="200" step="5" value="15" />
+        </div>
+        <div class="knob" data-fake>
+          <label for="loss">Потери <output id="loss-out">0</output>%</label>
+          <input id="loss" type="range" min="0" max="50" step="1" value="0" />
+        </div>
+        <div class="knob actions">
+          <button class="btn primary" id="go">Начать партию</button>
+          <button class="btn" id="cut" hidden>Оборвать гостя</button>
+          <button class="btn" id="back" hidden>Вернуть гостя</button>
+        </div>
+        <p class="hint" id="hint">Выбери игру и нажми «Начать партию». Слева ведущий, справа гость.</p>
+      </section>
+
+      <section id="panes">
+        <div class="pane" id="pane-host">
+          <div class="pane-top"><b>Ведущий · Лиса</b><span class="pane-state" id="state-host">—</span></div>
+          <div class="pane-frame" id="frame-host"></div>
+        </div>
+        <div class="pane" id="pane-guest">
+          <div class="pane-top"><b>Гость · Кот</b><span class="pane-state" id="state-guest">—</span></div>
+          <div class="pane-frame" id="frame-guest"></div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/stand-main.ts"></script>
+  </body>
+</html>

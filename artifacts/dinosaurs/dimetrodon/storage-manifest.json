@@ -1,0 +1,396 @@
+{
+  "bucket": "champions-journey-97f98.firebasestorage.app",
+  "prefix": "lessons/dimetrodon/versions/47f06947948a15319a4b/",
+  "files": [
+    {
+      "file": "img/wedo_dimetrodon_01.png",
+      "sha256": "daba2f7554fc2c2faa54a079a3b8ee25cc7c808461363367d0196338e5e49f1b",
+      "bytes": 336780
+    },
+    {
+      "file": "img/wedo_dimetrodon_02.png",
+      "sha256": "c7cde86d90d4230633e5001dbe33d0d1b8e3bcc12dd309a1fc3be363f9f4038a",
+      "bytes": 367579
+    },
+    {
+      "file": "img/wedo_dimetrodon_03.png",
+      "sha256": "4689dbcddf627003b6da51b338e871b8b24c47ceb4ef79edf0594a1728729c28",
+      "bytes": 309502
+    },
+    {
+      "file": "img/wedo_dimetrodon_04.png",
+      "sha256": "1170fdc6e2e50b87eaa6ab4aa9b0c01ec1a15e8d05a301eda6cda754ec8c465f",
+      "bytes": 414473
+    },
+    {
+      "file": "img/wedo_dimetrodon_05.png",
+      "sha256": "0bb809b5de746664ab2f17176647d85a042a27edeec4f467f684ef953ec409ed",
+      "bytes": 410407
+    },
+    {
+      "file": "img/wedo_dimetrodon_06.png",
+      "sha256": "2b97cf86bacdd81e827a686a6ff41d7412a01d26fa7787eb233528e5fa3a0cfe",
+      "bytes": 364481
+    },
+    {
+      "file": "img/wedo_dimetrodon_07.png",
+      "sha256": "cef26be293b25fccacf72faaf3dd44425eca3d10da9e068bc03760111299ef94",
+      "bytes": 388522
+    },
+    {
+      "file": "img/wedo_dimetrodon_08.png",
+      "sha256": "daf1c9fb7ed6f575eb5f02dab681e42e4bbbf4b6471bae5ab0a0266a7c6e0999",
+      "bytes": 322443
+    },
+    {
+      "file": "img/wedo_dimetrodon_09.png",
+      "sha256": "701d7b0206d1db51d429532075caf6cbacc0ba5cc5951a649e449f04832fa656",
+      "bytes": 353098
+    },
+    {
+      "file": "img/wedo_dimetrodon_10.png",
+      "sha256": "8c524229e0eaf348a6d65e3c2fe2f5c2adf2c21f1c32a0ec7547a40b64e1d1de",
+      "bytes": 342620
+    },
+    {
+      "file": "img/wedo_dimetrodon_11.png",
+      "sha256": "5514b7234cc90b88f0dc3c25b1f01302bf35ef403dfc061dcb6b508180aa9f4a",
+      "bytes": 289631
+    },
+    {
+      "file": "img/wedo_dimetrodon_12.png",
+      "sha256": "0ba4ab2354a4c3dab46b87814abdf9cebc716b0ed18dbab5c131627dfe8c53a9",
+      "bytes": 448849
+    },
+    {
+      "file": "img/wedo_dimetrodon_13.png",
+      "sha256": "b7c09f654e6116ffb84933c540b51736966abcd31cb75e3073feeafeace23719",
+      "bytes": 566627
+    },
+    {
+      "file": "img/wedo_dimetrodon_14.png",
+      "sha256": "fb5360fc783b33202ac93befe04d2c9a00379bd9600c3502abebc071f298f75a",
+      "bytes": 569285
+    },
+    {
+      "file": "img/wedo_dimetrodon_15.png",
+      "sha256": "069ab1d6dacda92f4437bdd199cb3d73c9921a46b434aeea3158d9a3cc891af1",
+      "bytes": 478798
+    },
+    {
+      "file": "img/wedo_dimetrodon_16.png",
+      "sha256": "75b59c7e2e758211af476232718887dfd7b0840a144af8a836110ec82f5569ac",
+      "bytes": 734655
+    },
+    {
+      "file": "img/wedo_dimetrodon_17.png",
+      "sha256": "7cd40be27bd6e9b688a3620d557df7d1f5f2d2861a345d87e6a9bf4a9f0bbffb",
+      "bytes": 649593
+    },
+    {
+      "file": "img/wedo_dimetrodon_18.png",
+      "sha256": "b75590a80cd0d578d0e24ea2079abc65b0546cc943a3035ebd1f33edf08d9fbd",
+      "bytes": 708112
+    },
+    {
+      "file": "img/wedo_dimetrodon_19.png",
+      "sha256": "c2968ddb11e0c1565cda9b5de99f54a7e3bc6f9f50e743f298390a95b699c185",
+      "bytes": 509486
+    },
+    {
+      "file": "img/wedo_dimetrodon_20.png",
+      "sha256": "8af7ac0b38dbc0790deefc7edce30f85e977e9e1dc0ed60c80f3bc17345537db",
+      "bytes": 515101
+    },
+    {
+      "file": "img/wedo_dimetrodon_21.png",
+      "sha256": "4aaa2791d3047e638fdb0b100aa99bd7aae0f4c640b745265e5a0b0c45d5e85b",
+      "bytes": 495778
+    },
+    {
+      "file": "img/wedo_dimetrodon_22.png",
+      "sha256": "925043fb9606c55e3463b87850582c53d5f4149db5263d78d0fcaaba93cdfd63",
+      "bytes": 533008
+    },
+    {
+      "file": "img/wedo_dimetrodon_23.png",
+      "sha256": "fb06658f27ef120a2feba7bdde5367b321bc1c90d7f09e8250b56522acf44b7f",
+      "bytes": 651743
+    },
+    {
+      "file": "img/wedo_dimetrodon_24.png",
+      "sha256": "51fed9124d7d39a01781056ec902798e8432a36e96a2192c1282542f8a23f0bc",
+      "bytes": 430436
+    },
+    {
+      "file": "img/wedo_dimetrodon_25.png",
+      "sha256": "5372e53ffb299eb474263c43d4ea12726091e1f93b76ff99745170be47f5dcea",
+      "bytes": 443084
+    },
+    {
+      "file": "img/wedo_dimetrodon_26.png",
+      "sha256": "cc7061dc2b3ff428d55c654a96f28115bfc9afcc45418511d733f42304200295",
+      "bytes": 454438
+    },
+    {
+      "file": "img/wedo_dimetrodon_27.png",
+      "sha256": "1829c057e49b5bfe9363f853bba8b3014c8934cd92ad26524a092e8f0705aca0",
+      "bytes": 448633
+    },
+    {
+      "file": "img/wedo_dimetrodon_28.png",
+      "sha256": "3511da589d29544da887d203f08e21e6c0dae9fae74413191b46d35f1ffba8b6",
+      "bytes": 505638
+    },
+    {
+      "file": "img/wedo_dimetrodon_29.png",
+      "sha256": "0bf9c99fe2b2e99c2bae67eedc9b5ea4991923fb9254f1403f0e57235acf7c42",
+      "bytes": 468896
+    },
+    {
+      "file": "img/wedo_dimetrodon_30.png",
+      "sha256": "f0b37caebe7ba407db5c047cd0f2b7a5679987c1e506a0185e8b808fb599a139",
+      "bytes": 563189
+    },
+    {
+      "file": "img/wedo_dimetrodon_31.png",
+      "sha256": "eba7553de51a2b82309d4743819beca821ecf172baf4f03dfc205031724d5ed4",
+      "bytes": 523530
+    },
+    {
+      "file": "img/wedo_dimetrodon_32.png",
+      "sha256": "e08bb9428778c773531b8ebe3fdb5ba87c80f9a155fca88d0e4f64341d737791",
+      "bytes": 569912
+    },
+    {
+      "file": "img/wedo_dimetrodon_33.png",
+      "sha256": "a5286286ad3886ecafa38d6463fcb868f764d57e85294234fb60501b63605094",
+      "bytes": 706000
+    },
+    {
+      "file": "img/wedo_dimetrodon_34.png",
+      "sha256": "81ae07c5efe184b8b1e8fe5c353b5c9afeb4f6a3696014e8c3a73cec4a51c856",
+      "bytes": 327044
+    },
+    {
+      "file": "img/wedo_dimetrodon_35.png",
+      "sha256": "a52ae5d04e758506746ed5643d17f21ba474efc34eb64f4445524492efe3160c",
+      "bytes": 545127
+    },
+    {
+      "file": "img/wedo_dimetrodon_36.png",
+      "sha256": "bb5d908f380cc1a72b24caeb4ac1916ab212bdaa3a57e792feb281079dbe29e1",
+      "bytes": 610422
+    },
+    {
+      "file": "img/wedo_dimetrodon_37.png",
+      "sha256": "459d15f868d0d2aebda4c76e017237735829561704db1777089e0c2de42c681b",
+      "bytes": 782033
+    },
+    {
+      "file": "img/wedo_dimetrodon_38.png",
+      "sha256": "86dda5f4be690fcc8640147a5a2386a160efa1eeea91d4ee52329027addf6a38",
+      "bytes": 582971
+    },
+    {
+      "file": "img/wedo_dimetrodon_39.png",
+      "sha256": "9f4b736f1c0dc9286df0b579ff9159ee1ea749ca1fd6d700ccfc6d63b489b418",
+      "bytes": 605331
+    },
+    {
+      "file": "img/wedo_dimetrodon_40.png",
+      "sha256": "fee89dbcc259e16a88a448782c1b70f4497c579116ffd7275107c777324f6d12",
+      "bytes": 728213
+    },
+    {
+      "file": "img/wedo_dimetrodon_41.png",
+      "sha256": "b72e69be871c04b63b2322c3198b6c53278fec6e904511a66fc33dbce2b4d2ff",
+      "bytes": 331021
+    },
+    {
+      "file": "img/wedo_dimetrodon_42.png",
+      "sha256": "1a8023fa4bf9d46f0e5c60af5b3dff40e1cf2d0cc9323a60e4c6820de037bb79",
+      "bytes": 595116
+    },
+    {
+      "file": "img/wedo_dimetrodon_43.png",
+      "sha256": "09eaff60306e43889bef01b959fb701d6f94dd24bfccfe43f9c9e6c04b25f814",
+      "bytes": 672069
+    },
+    {
+      "file": "img/wedo_dimetrodon_44.png",
+      "sha256": "5cdf83edd96e10b6f6bcb82b496b64c69fa6213b47ea1643597cd56a14a59f12",
+      "bytes": 854380
+    },
+    {
+      "file": "img/wedo_dimetrodon_45.png",
+      "sha256": "6af49e1b7bd4d12329f18911cf7c18841794fe2a286e927eebe3bcb86208b852",
+      "bytes": 370798
+    },
+    {
+      "file": "img/wedo_dimetrodon_46.png",
+      "sha256": "3828cb913162b2862d2e842fbacd8b70b0286bd63ea0ee428d7ecab00e1d9890",
+      "bytes": 200076
+    },
+    {
+      "file": "img/wedo_dimetrodon_47.png",
+      "sha256": "119b859223f00c172863b5935ff97bbbe72fc57b558bd298751e995f8f1e6c53",
+      "bytes": 376061
+    },
+    {
+      "file": "img/wedo_dimetrodon_48.png",
+      "sha256": "ea646cb0c54d49e2cb56ab63a65443be89ba5971de389482233141f1344532a7",
+      "bytes": 306886
+    },
+    {
+      "file": "img/wedo_dimetrodon_49.png",
+      "sha256": "393d17c03c238a15c84307982c314c4fd0f2a992c18165c3671776d7661c523c",
+      "bytes": 244284
+    },
+    {
+      "file": "img/wedo_dimetrodon_50.png",
+      "sha256": "36b6fdc9c53768973ff5ef87be6e07b6b5f7b9317a070cc6b3998565c4ce5c77",
+      "bytes": 200456
+    },
+    {
+      "file": "img/wedo_dimetrodon_51.png",
+      "sha256": "9f8f93731a795347cfd6404cf0935b7e83f7d67f483688832b73b4b56794205c",
+      "bytes": 766713
+    },
+    {
+      "file": "img/wedo_dimetrodon_52.png",
+      "sha256": "7e22784689a99209ed0d2d36b7faca71c0d42c7270b2f0e555880fec2fc5aade",
+      "bytes": 641539
+    },
+    {
+      "file": "img/wedo_dimetrodon_53.png",
+      "sha256": "1fb895581bb3b590349c4ce39b08b6848fde86dda6792b0ca037015456115830",
+      "bytes": 622546
+    },
+    {
+      "file": "img/wedo_dimetrodon_54.png",
+      "sha256": "606b399f18a67f559d1d1eda0d517240018866368bdc7af1250fc1714b38157a",
+      "bytes": 330414
+    },
+    {
+      "file": "img/wedo_dimetrodon_55.png",
+      "sha256": "f78984b05a39f396e1e41418ff23a10d482199d9226371c56840df6f2e5b740f",
+      "bytes": 723670
+    },
+    {
+      "file": "img/wedo_dimetrodon_56.png",
+      "sha256": "a2a006ebffa1343761789b958ee3e08b66caf70982df13781edd1118d580e676",
+      "bytes": 650360
+    },
+    {
+      "file": "img/wedo_dimetrodon_57.png",
+      "sha256": "8c509c3f45bf6d71222034e8a056aa1da02e6b77da2d4385a1cee99afa4b8848",
+      "bytes": 644119
+    },
+    {
+      "file": "img/wedo_dimetrodon_58.png",
+      "sha256": "c6b15417f5fe64baa9182691788c5f1aa888aae354ead104e2b4e0fae8c073cd",
+      "bytes": 676090
+    },
+    {
+      "file": "img/wedo_dimetrodon_59.png",
+      "sha256": "05b4ddf6a6783ef85bc8e7feb9a898b85bac3f672d682c34a7c6096e4b936f37",
+      "bytes": 654219
+    },
+    {
+      "file": "img/wedo_dimetrodon_60.png",
+      "sha256": "780ebfe208822789ae6c46cde1cc25edb26ea7d350a39772f0946cca57afdaa3",
+      "bytes": 260667
+    },
+    {
+      "file": "img/wedo_dimetrodon_61.png",
+      "sha256": "3c64f042ef516bcdab7ef7191840967975b35fb936d8525be72e66b0d7b67608",
+      "bytes": 119208
+    },
+    {
+      "file": "img/wedo_dimetrodon_62.png",
+      "sha256": "c8ba9cfcbe8ebb7716b6c070920fd43d2dd879e2bdcffacc6793648e99911234",
+      "bytes": 124192
+    },
+    {
+      "file": "img/wedo_dimetrodon_63.png",
+      "sha256": "73fe88518ae33e2d3c8cf88abb11ce3cfbe3a771be989d336364a559772e15ed",
+      "bytes": 140504
+    },
+    {
+      "file": "img/wedo_dimetrodon_64.png",
+      "sha256": "d5b1d5aef38c7cac1e6d3b50f651071c09880961815d553c69ac68ed458fbb36",
+      "bytes": 93555
+    },
+    {
+      "file": "img/wedo_dimetrodon_65.png",
+      "sha256": "b51844970a12ae6e2b173eb467da5dee4b144ecd5339a5f34a9f2a5c1fb3cfa7",
+      "bytes": 273015
+    },
+    {
+      "file": "img/wedo_dimetrodon_66.png",
+      "sha256": "632835912f5fc87f830cc3c6feed041847d7b24ef1b50cd371e63b6a3ced6408",
+      "bytes": 187358
+    },
+    {
+      "file": "img/wedo_dimetrodon_67.png",
+      "sha256": "62b8414ae8224f6339dbd9e576f857de4525a5bb92ca34da9d71004042278598",
+      "bytes": 152807
+    },
+    {
+      "file": "img/wedo_dimetrodon_68.png",
+      "sha256": "c3c60cf9a0115f6e4d281c6a08a6481d93492ad89e79217f3af21a7dd9f292b5",
+      "bytes": 171887
+    },
+    {
+      "file": "img/wedo_dimetrodon_69.png",
+      "sha256": "b66e863a6aeeb00352f6fcd088f3cddfa2328fef4db7ea51e057bbbe984b1e06",
+      "bytes": 177902
+    },
+    {
+      "file": "img/wedo_dimetrodon_70.png",
+      "sha256": "0154d55d6c91466a1f33ddfa8850701427c9149fe814de9151ffae3837509517",
+      "bytes": 138123
+    },
+    {
+      "file": "img/wedo_dimetrodon_71.png",
+      "sha256": "82f2f7e256903689f4606a46eaa8ddfbaeb034e8f56e5531127a3595f1ecb2ec",
+      "bytes": 330342
+    },
+    {
+      "file": "img/wedo_dimetrodon_72.png",
+      "sha256": "0e85fc7bcfd67f66c0228f02a5e506b62a99b9320a5fd88a9556d91843e26430",
+      "bytes": 156037
+    },
+    {
+      "file": "img/wedo_dimetrodon_73.png",
+      "sha256": "975dac399775e513bb6e92818d97d4cad2af4752b3f9c9ec2b3c9866d3816c86",
+      "bytes": 769007
+    },
+    {
+      "file": "img/wedo_dimetrodon_74.png",
+      "sha256": "aa3e6a08ca488d40110df883205fd9d8dced9ab3036a072426af0097068c6393",
+      "bytes": 703754
+    },
+    {
+      "file": "dimetrodon.mpd",
+      "sha256": "f9533d73b42b03157ebb63b8662bfd4c975c09a327c666648c999a2512247ff0",
+      "bytes": 635085
+    },
+    {
+      "file": "dimetrodon.parts.json",
+      "sha256": "9f19cb06a75ddc188a302b5fc681c202c6c90504a034801778454e3f7aca3356",
+      "bytes": 2864
+    },
+    {
+      "file": "lesson.json",
+      "sha256": "4ea6f4c7ce5ba0022d10d4fe15d17b7df1ef5b64b5298041586596b741f2f547",
+      "bytes": 25280
+    },
+    {
+      "file": "thumb.png",
+      "sha256": "284e3f667c0b53a4602816fd3f70d64abb739fc9a8d2a217afe7ea44e19a237c",
+      "bytes": 211020
+    }
+  ]
+}

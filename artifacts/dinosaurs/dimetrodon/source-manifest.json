@@ -1,0 +1,380 @@
+{
+  "lesson": "Dimetrodon",
+  "sourceCacheId": 468,
+  "sourceImageCount": 74,
+  "images": [
+    {
+      "source": "wedo_dimetrodon_01.jpg",
+      "png": "wedo_dimetrodon_01.png",
+      "sha256Source": "8a02aa31058e05a62e9818a89a93f2d7aa27fc0fdeaea52cdc336b0e16cb64b5"
+    },
+    {
+      "source": "wedo_dimetrodon_02.jpg",
+      "png": "wedo_dimetrodon_02.png",
+      "sha256Source": "f41e2d484b89fd920fb94f77c1d14c090190c7669945d4fac5741324174885f2"
+    },
+    {
+      "source": "wedo_dimetrodon_03.jpg",
+      "png": "wedo_dimetrodon_03.png",
+      "sha256Source": "f8a0250d13eb8d14de9dbc8008db9726a76fdb0e844b34d12017c190fd333c13"
+    },
+    {
+      "source": "wedo_dimetrodon_04.jpg",
+      "png": "wedo_dimetrodon_04.png",
+      "sha256Source": "3fa181f50212ba33e05fbac474ae206a9dca971a1fbbf1bd70212d7e302d2ba0"
+    },
+    {
+      "source": "wedo_dimetrodon_05.jpg",
+      "png": "wedo_dimetrodon_05.png",
+      "sha256Source": "c92848ea35c49ccbd95516e2851936dfb123f37e5be0b90dad25166bd8b45039"
+    },
+    {
+      "source": "wedo_dimetrodon_06.jpg",
+      "png": "wedo_dimetrodon_06.png",
+      "sha256Source": "0093f47f095d499b9e997944069f2b25f124558b923657988fe34b34f46a1fbf"
+    },
+    {
+      "source": "wedo_dimetrodon_07.jpg",
+      "png": "wedo_dimetrodon_07.png",
+      "sha256Source": "88975bcd25593a2d9dbc619dfefa2f49a53b6cfb9814090166bf0263fbf1190b"
+    },
+    {
+      "source": "wedo_dimetrodon_08.jpg",
+      "png": "wedo_dimetrodon_08.png",
+      "sha256Source": "15dac4a2ee4f599a5c17f14443abaa9c5cc59e5b8309fae2401eae01e41cf95b"
+    },
+    {
+      "source": "wedo_dimetrodon_09.jpg",
+      "png": "wedo_dimetrodon_09.png",
+      "sha256Source": "2b7ffda0f7e0dcafb11a9acbc42f6c47748f27244438335d9c9e1bc2d3409938"
+    },
+    {
+      "source": "wedo_dimetrodon_10.jpg",
+      "png": "wedo_dimetrodon_10.png",
+      "sha256Source": "711101c319dc21577aba8e1b85a27d771341eee509a2830b708ac431e10164ec"
+    },
+    {
+      "source": "wedo_dimetrodon_11.jpg",
+      "png": "wedo_dimetrodon_11.png",
+      "sha256Source": "2fd1dd1b6c3c6b231d8034678421aa114892c0671350618ea41849762c35dc3a"
+    },
+    {
+      "source": "wedo_dimetrodon_12.jpg",
+      "png": "wedo_dimetrodon_12.png",
+      "sha256Source": "1a3aa6d52cfbff6f5dd4dc0b0981b2edd44ac4db1e7088f6d7aab18c85baf809"
+    },
+    {
+      "source": "wedo_dimetrodon_13.jpg",
+      "png": "wedo_dimetrodon_13.png",
+      "sha256Source": "b51c7ee114d6597c9621f5087cd82268de7c0aa12f91a13f512930296fdbcd4f"
+    },
+    {
+      "source": "wedo_dimetrodon_14.jpg",
+      "png": "wedo_dimetrodon_14.png",
+      "sha256Source": "e3dccb6f44fed8d10fa65e07eacab09a5c151fcd504f18ce9ee3112ab5d7b964"
+    },
+    {
+      "source": "wedo_dimetrodon_15.jpg",
+      "png": "wedo_dimetrodon_15.png",
+      "sha256Source": "1d1b51c6d9bcbe8d0d90144e484b2809c7d34ef8a7260377e123a2d5325d46d1"
+    },
+    {
+      "source": "wedo_dimetrodon_16.jpg",
+      "png": "wedo_dimetrodon_16.png",
+      "sha256Source": "ac9e8958bb220d0f4ecb091f7ba80c1a399c0656a747d01b0714c1d0f5e0d068"
+    },
+    {
+      "source": "wedo_dimetrodon_17.jpg",
+      "png": "wedo_dimetrodon_17.png",
+      "sha256Source": "6af3298a4d53307217ade70eba8663a5c275f6fcde52b23781fae0637c6b1dbc"
+    },
+    {
+      "source": "wedo_dimetrodon_18.jpg",
+      "png": "wedo_dimetrodon_18.png",
+      "sha256Source": "1f4444786cb0e48abe01cdedde2371e6366f93fa603c8614d9a25fb50a3d0748"
+    },
+    {
+      "source": "wedo_dimetrodon_19.jpg",
+      "png": "wedo_dimetrodon_19.png",
+      "sha256Source": "356d894fe269d607fe244f0829a37681445ebefd5b7ec8a0aca06de4da05441a"
+    },
+    {
+      "source": "wedo_dimetrodon_20.jpg",
+      "png": "wedo_dimetrodon_20.png",
+      "sha256Source": "937d676247ecf0f3c8401119bc59cf31d5153f67cb3302bf76ff4dd9f4ff9884"
+    },
+    {
+      "source": "wedo_dimetrodon_21.jpg",
+      "png": "wedo_dimetrodon_21.png",
+      "sha256Source": "7b2605db0e5444f225b86e7e2b7957495eda3144710c4a29a56f6edfade132d0"
+    },
+    {
+      "source": "wedo_dimetrodon_22.jpg",
+      "png": "wedo_dimetrodon_22.png",
+      "sha256Source": "abd1754e5440210f63a92c9f00590e2b53e120324e99303e480b5b855aa3e630"
+    },
+    {
+      "source": "wedo_dimetrodon_23.jpg",
+      "png": "wedo_dimetrodon_23.png",
+      "sha256Source": "b93590877f1e9ec403c8d44e8d9847848dc6e505944b3f2b3d6d69f0c54ff9c0"
+    },
+    {
+      "source": "wedo_dimetrodon_24.jpg",
+      "png": "wedo_dimetrodon_24.png",
+      "sha256Source": "bf81cfe98b8ffa643b23f43b9bd357db7b7cab887599a7b17d30fcd8603b87e5"
+    },
+    {
+      "source": "wedo_dimetrodon_25.jpg",
+      "png": "wedo_dimetrodon_25.png",
+      "sha256Source": "5026caa9108d1fd0bf96a7f309d8effd2539d4b18164261122a9fed52ce01267"
+    },
+    {
+      "source": "wedo_dimetrodon_26.jpg",
+      "png": "wedo_dimetrodon_26.png",
+      "sha256Source": "d1f73b3c21e1cdaedecb2a1dd2a346f43002ad215b84a2130e88b53557665113"
+    },
+    {
+      "source": "wedo_dimetrodon_27.jpg",
+      "png": "wedo_dimetrodon_27.png",
+      "sha256Source": "ec7a79006b6059e47cf5484d58c834466c71c2d61339baa202d1d84d3ac7d114"
+    },
+    {
+      "source": "wedo_dimetrodon_28.jpg",
+      "png": "wedo_dimetrodon_28.png",
+      "sha256Source": "8c35be9d6a9d71d032067face58ad13b3d185a5470b7fef265660801144b1da7"
+    },
+    {
+      "source": "wedo_dimetrodon_29.jpg",
+      "png": "wedo_dimetrodon_29.png",
+      "sha256Source": "62d385eff977ac2b4e82398113fb682d19a4e0f65ef407b328f4d70d7b3fe1a1"
+    },
+    {
+      "source": "wedo_dimetrodon_30.jpg",
+      "png": "wedo_dimetrodon_30.png",
+      "sha256Source": "5401a7fd3506005f78ef6a38d91a796b357faa6651325cb62d27ff10aa9492a1"
+    },
+    {
+      "source": "wedo_dimetrodon_31.jpg",
+      "png": "wedo_dimetrodon_31.png",
+      "sha256Source": "0e55adc04fa5a7f3e891cac09d59caa16eedd31c930a3feeb19bd994219e4463"
+    },
+    {
+      "source": "wedo_dimetrodon_32.jpg",
+      "png": "wedo_dimetrodon_32.png",
+      "sha256Source": "dd2d1680b768505130f71667e5e5631b7c3d573051edea6204d3191847d937a5"
+    },
+    {
+      "source": "wedo_dimetrodon_33.jpg",
+      "png": "wedo_dimetrodon_33.png",
+      "sha256Source": "8839b277f30afe04c428859c943e6ef2d0dbe8a3434768b7386b327272f2b544"
+    },
+    {
+      "source": "wedo_dimetrodon_34.jpg",
+      "png": "wedo_dimetrodon_34.png",
+      "sha256Source": "40f628efd20b7bdd9c561863a41e62c2d75615d9e5611bd2842fef8eb798e8f5"
+    },
+    {
+      "source": "wedo_dimetrodon_35.jpg",
+      "png": "wedo_dimetrodon_35.png",
+      "sha256Source": "7417d4216fa1d0d00c3185960932c0d46cc7e5273ffc294d9762911c31f0688a"
+    },
+    {
+      "source": "wedo_dimetrodon_36.jpg",
+      "png": "wedo_dimetrodon_36.png",
+      "sha256Source": "08298b684965d730aa6e283de43ef4a4d0f47480dc66cd418f8b9c3423817189"
+    },
+    {
+      "source": "wedo_dimetrodon_37.jpg",
+      "png": "wedo_dimetrodon_37.png",
+      "sha256Source": "180744dab3b9dac5a416f46c712515aa03bc1b6cfe625525759f257da39aea53"
+    },
+    {
+      "source": "wedo_dimetrodon_38.jpg",
+      "png": "wedo_dimetrodon_38.png",
+      "sha256Source": "6da288f5628b39ae87d1ae1680dffa41a48597cb439cf35cec6460373703cc1c"
+    },
+    {
+      "source": "wedo_dimetrodon_39.jpg",
+      "png": "wedo_dimetrodon_39.png",
+      "sha256Source": "de8f557849b06c59eda149788d2a6b626e74a2c0566575e0b3bea64a0a6540b4"
+    },
+    {
+      "source": "wedo_dimetrodon_40.jpg",
+      "png": "wedo_dimetrodon_40.png",
+      "sha256Source": "72c32f23ef3b032e7374abca77db693c6d7a176dcf85458cb958cb3da385bd24"
+    },
+    {
+      "source": "wedo_dimetrodon_41.jpg",
+      "png": "wedo_dimetrodon_41.png",
+      "sha256Source": "022a596d94806128aba3b68208ba6c52c5b4f4dc709fccfbcbc9c89bcf095d7c"
+    },
+    {
+      "source": "wedo_dimetrodon_42.jpg",
+      "png": "wedo_dimetrodon_42.png",
+      "sha256Source": "9f5d084bb8c25ae09183002c84be0cd95e0b1b01fa4c0696a258535398ea1ff2"
+    },
+    {
+      "source": "wedo_dimetrodon_43.jpg",
+      "png": "wedo_dimetrodon_43.png",
+      "sha256Source": "d904d81c49e0f8af6bfdda086c9411faae19c03c8efe2cc1690187d5e8705f94"
+    },
+    {
+      "source": "wedo_dimetrodon_44.jpg",
+      "png": "wedo_dimetrodon_44.png",
+      "sha256Source": "dae00a4ed5e128c74dffb95c68b48a9be4bac4adde3ad69042bcd76662694b3a"
+    },
+    {
+      "source": "wedo_dimetrodon_45.jpg",
+      "png": "wedo_dimetrodon_45.png",
+      "sha256Source": "764dbbff39ae03ddfa08797741d5eef57e06477bd408b7418b7c6d58a6c6cae4"
+    },
+    {
+      "source": "wedo_dimetrodon_46.jpg",
+      "png": "wedo_dimetrodon_46.png",
+      "sha256Source": "d5d0fa8da0b33c02fff08d45e97678c84dae3e3e944cc35ae9d102944bf002ad"
+    },
+    {
+      "source": "wedo_dimetrodon_47.jpg",
+      "png": "wedo_dimetrodon_47.png",
+      "sha256Source": "98aa32265fe41550504e13235056fae492578c7faa3840122cd63106d04e091b"
+    },
+    {
+      "source": "wedo_dimetrodon_48.jpg",
+      "png": "wedo_dimetrodon_48.png",
+      "sha256Source": "2cfdc66cef1598aef478549de45482a98a776e03da85684cd946588b5836c02d"
+    },
+    {
+      "source": "wedo_dimetrodon_49.jpg",
+      "png": "wedo_dimetrodon_49.png",
+      "sha256Source": "4dc1f3df1c4f2dc03102ceda99b15d941226174ff633d4c6e1be492ef94aef99"
+    },
+    {
+      "source": "wedo_dimetrodon_50.jpg",
+      "png": "wedo_dimetrodon_50.png",
+      "sha256Source": "4572f77df38a51fd49349a296badad77f3dda3649b2b42ec8c3d1bd91e2f7463"
+    },
+    {
+      "source": "wedo_dimetrodon_51.jpg",
+      "png": "wedo_dimetrodon_51.png",
+      "sha256Source": "04220659b92df13a319a98a202eb3f084d63fd72b4c806055c4aa8cf3e51e5f1"
+    },
+    {
+      "source": "wedo_dimetrodon_52.jpg",
+      "png": "wedo_dimetrodon_52.png",
+      "sha256Source": "bfefbdc9f4cf325ee294b74aafe529aefee27394df0987b9bcac97a853867ef7"
+    },
+    {
+      "source": "wedo_dimetrodon_53.jpg",
+      "png": "wedo_dimetrodon_53.png",
+      "sha256Source": "eb675c09a7fd6fd1058741ea94e8f9303d832619a4be818e78da9143e164bc8a"
+    },
+    {
+      "source": "wedo_dimetrodon_54.jpg",
+      "png": "wedo_dimetrodon_54.png",
+      "sha256Source": "51e110c7c802dad5c85815366adfc14e41176d8314a2645549528107d8f6c41e"
+    },
+    {
+      "source": "wedo_dimetrodon_55.jpg",
+      "png": "wedo_dimetrodon_55.png",
+      "sha256Source": "a891c34541584159fa4d2e0e9c2ecbf6b6d256ac27e888d613574be212f16876"
+    },
+    {
+      "source": "wedo_dimetrodon_56.jpg",
+      "png": "wedo_dimetrodon_56.png",
+      "sha256Source": "8f7ab777e488fee5873ccfbb301830649da0dc23c477c4e38157fa071083bb49"
+    },
+    {
+      "source": "wedo_dimetrodon_57.jpg",
+      "png": "wedo_dimetrodon_57.png",
+      "sha256Source": "6a6d8ae726c972941dde15ab25e070d9cacb8310e959473b2aeff23176c677ed"
+    },
+    {
+      "source": "wedo_dimetrodon_58.jpg",
+      "png": "wedo_dimetrodon_58.png",
+      "sha256Source": "e1a56a11b83160af8e89b1d465fdd2848c5fb4bc2037378f1745c3a16bfb1e37"
+    },
+    {
+      "source": "wedo_dimetrodon_59.jpg",
+      "png": "wedo_dimetrodon_59.png",
+      "sha256Source": "08f17b36ae861a65ee225b16d6f25045d20e6fb03243f847c316e947ba5113af"
+    },
+    {
+      "source": "wedo_dimetrodon_60.jpg",
+      "png": "wedo_dimetrodon_60.png",
+      "sha256Source": "4886e241c17df921e2c844e3080f53ca94aa4c4040e1e5e5f7ad6478c6bc3d01"
+    },
+    {
+      "source": "wedo_dimetrodon_61.jpg",
+      "png": "wedo_dimetrodon_61.png",
+      "sha256Source": "6ae41cf52f52ecf47bff5087361f6433f9166f5ca560fde3146cf2cfc6e65494"
+    },
+    {
+      "source": "wedo_dimetrodon_62.jpg",
+      "png": "wedo_dimetrodon_62.png",
+      "sha256Source": "ea667c39686e221680e235ad3a24565b4ce24f1c17d1fcb1106d610b7a8deb2f"
+    },
+    {
+      "source": "wedo_dimetrodon_63.jpg",
+      "png": "wedo_dimetrodon_63.png",
+      "sha256Source": "58d50f7dfa3e1d727ef5b6d3ee58f2c0c60083ac434d09b0f06cf816606a598a"
+    },
+    {
+      "source": "wedo_dimetrodon_64.jpg",
+      "png": "wedo_dimetrodon_64.png",
+      "sha256Source": "1231f26fff4382226d0db2f5ef015159642fc3629d21e2f02820dd5ed0a0078b"
+    },
+    {
+      "source": "wedo_dimetrodon_65.jpg",
+      "png": "wedo_dimetrodon_65.png",
+      "sha256Source": "67fb9b4311b68c0279a05abb6049cfeea78ddbc6a5abce0ba2d5b2192c7999f0"
+    },
+    {
+      "source": "wedo_dimetrodon_66.jpg",
+      "png": "wedo_dimetrodon_66.png",
+      "sha256Source": "cf11865909d83aacc69855f62eceb381f9788f1389b4944f56841a1aa03f383c"
+    },
+    {
+      "source": "wedo_dimetrodon_67.jpg",
+      "png": "wedo_dimetrodon_67.png",
+      "sha256Source": "121b5be28f0bfc247eb8317520e50455ecbedaf07fd271927a1f4142655ca806"
+    },
+    {
+      "source": "wedo_dimetrodon_68.jpg",
+      "png": "wedo_dimetrodon_68.png",
+      "sha256Source": "ee70ece3d619c455448c4a5e4505027681b599b7c9334994c1c7c8ffad96a253"
+    },
+    {
+      "source": "wedo_dimetrodon_69.jpg",
+      "png": "wedo_dimetrodon_69.png",
+      "sha256Source": "d2304c2e53fcec10c19c08fbe183e876834eb2d9d413b8c6dfc22f84e25d2cd7"
+    },
+    {
+      "source": "wedo_dimetrodon_70.jpg",
+      "png": "wedo_dimetrodon_70.png",
+      "sha256Source": "e6493ae53cd135732609b26600afa2290912283edde5ff0d8ad555fd9f9bec76"
+    },
+    {
+      "source": "wedo_dimetrodon_71.jpg",
+      "png": "wedo_dimetrodon_71.png",
+      "sha256Source": "1c53a62ade9910e51fee3ed5f6f8ba3552f06b94c75491d86cc3feab5dbc4a46"
+    },
+    {
+      "source": "wedo_dimetrodon_72.jpg",
+      "png": "wedo_dimetrodon_72.png",
+      "sha256Source": "c14eccbf037e3d61099288e29dd7f2ad7a74510d6b302a8f42435780688a7a6b"
+    },
+    {
+      "source": "wedo_dimetrodon_73.jpg",
+      "png": "wedo_dimetrodon_73.png",
+      "sha256Source": "ebbe1e6a97210799ae61ef7565a359c7b672087ce1c038c5e4fdebaf16cfccf3"
+    },
+    {
+      "source": "wedo_dimetrodon_74.jpg",
+      "png": "wedo_dimetrodon_74.png",
+      "sha256Source": "eb21952d9ed2b30ef3170266c00a278634872ff432695977ded6c6da9b8de68a"
+    }
+  ],
+  "pngDirectory": "instructions",
+  "numberedConstructionSteps": 73,
+  "overviewSourcePage": 57
+}

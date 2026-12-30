@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#eef5fc" />
+    <title>CJ — кабинет родителя</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/index.html" aria-label="CJ, Champions Journey">
+        <span id="logo"></span>
+        <span class="brand-text">
+          <b>Champions Journey</b>
+          <i>Кабинет родителя</i>
+        </span>
+      </a>
+      <div class="spacer"></div>
+      <span id="theme-slot"></span>
+      <!-- Дверь обратно. Сюда забредает и ребёнок — с карты одной кнопкой, —
+           и ему нужен понятный выход: домик, а не слово. -->
+      <a class="btn" id="to-map" href="/index.html" title="На карту пути" aria-label="На карту пути"></a>
+    </header>
+
+    <main class="account" id="account"></main>
+
+    <script type="module" src="/src/account-main.ts"></script>
+  </body>
+</html>

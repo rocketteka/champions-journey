@@ -1,0 +1,737 @@
+[
+  {
+    "page": 2,
+    "id": "build-part-0004.ldr",
+    "visible": true,
+    "position": [
+      80,
+      -80,
+      -300
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 41,
+    "id": "build-part-0004.ldr",
+    "visible": false,
+    "position": [
+      80,
+      -80,
+      -300
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 2,
+    "id": "build-part-0009.ldr",
+    "visible": true,
+    "position": [
+      80,
+      -80,
+      300
+    ],
+    "rotation": [
+      0,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 41,
+    "id": "build-part-0009.ldr",
+    "visible": false,
+    "position": [
+      80,
+      -80,
+      300
+    ],
+    "rotation": [
+      0,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 18,
+    "id": "build-part-0036.ldr",
+    "visible": true,
+    "position": [
+      -80,
+      -80,
+      -280
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 41,
+    "id": "build-part-0036.ldr",
+    "visible": false,
+    "position": [
+      -80,
+      -80,
+      -280
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 23,
+    "id": "build-part-0042.ldr",
+    "visible": true,
+    "position": [
+      -80,
+      -80,
+      280
+    ],
+    "rotation": [
+      0,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 41,
+    "id": "build-part-0042.ldr",
+    "visible": false,
+    "position": [
+      -80,
+      -80,
+      280
+    ],
+    "rotation": [
+      0,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 16,
+    "id": "build-part-0031.ldr",
+    "visible": true,
+    "position": [
+      -80,
+      -104,
+      -140
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 42,
+    "id": "build-part-0031.ldr",
+    "visible": true,
+    "position": [
+      -220,
+      -104,
+      -140
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 45,
+    "id": "build-part-0031.ldr",
+    "visible": true,
+    "position": [
+      -80,
+      -104,
+      -140
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 16,
+    "id": "build-part-0032.ldr",
+    "visible": true,
+    "position": [
+      -60,
+      -104,
+      -60
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 42,
+    "id": "build-part-0032.ldr",
+    "visible": true,
+    "position": [
+      -200,
+      -104,
+      -60
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 45,
+    "id": "build-part-0032.ldr",
+    "visible": true,
+    "position": [
+      -60,
+      -104,
+      -60
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 16,
+    "id": "build-part-0033.ldr",
+    "visible": true,
+    "position": [
+      -70,
+      -112,
+      -80
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 42,
+    "id": "build-part-0033.ldr",
+    "visible": true,
+    "position": [
+      -210,
+      -112,
+      -80
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 45,
+    "id": "build-part-0033.ldr",
+    "visible": true,
+    "position": [
+      -70,
+      -112,
+      -80
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 16,
+    "id": "build-part-0034.ldr",
+    "visible": true,
+    "position": [
+      -100,
+      -94,
+      -20
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 42,
+    "id": "build-part-0034.ldr",
+    "visible": true,
+    "position": [
+      -240,
+      -94,
+      -20
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 45,
+    "id": "build-part-0034.ldr",
+    "visible": true,
+    "position": [
+      -100,
+      -94,
+      -20
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 17,
+    "id": "build-part-0035.ldr",
+    "visible": true,
+    "position": [
+      -70,
+      -80,
+      -80
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 42,
+    "id": "build-part-0035.ldr",
+    "visible": true,
+    "position": [
+      -210,
+      -80,
+      -80
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 45,
+    "id": "build-part-0035.ldr",
+    "visible": true,
+    "position": [
+      -70,
+      -80,
+      -80
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "page": 52,
+    "id": "build-part-0004.ldr",
+    "visible": true,
+    "position": [
+      -80,
+      -88,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 63,
+    "id": "build-part-0105.ldr",
+    "visible": true,
+    "position": [
+      -128,
+      -54,
+      0
+    ],
+    "rotation": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 96,
+    "id": "build-part-0105.ldr",
+    "visible": false,
+    "position": [
+      -128,
+      -54,
+      0
+    ],
+    "rotation": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 63,
+    "id": "build-part-0106.ldr",
+    "visible": true,
+    "position": [
+      -128,
+      -34,
+      0
+    ],
+    "rotation": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 96,
+    "id": "build-part-0106.ldr",
+    "visible": false,
+    "position": [
+      -128,
+      -34,
+      0
+    ],
+    "rotation": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 63,
+    "id": "build-part-0107.ldr",
+    "visible": true,
+    "position": [
+      -152,
+      -44,
+      -10
+    ],
+    "rotation": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 96,
+    "id": "build-part-0107.ldr",
+    "visible": false,
+    "position": [
+      -152,
+      -44,
+      -10
+    ],
+    "rotation": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 63,
+    "id": "build-part-0108.ldr",
+    "visible": true,
+    "position": [
+      -152,
+      -44,
+      10
+    ],
+    "rotation": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 96,
+    "id": "build-part-0108.ldr",
+    "visible": false,
+    "position": [
+      -152,
+      -44,
+      10
+    ],
+    "rotation": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 72,
+    "id": "build-part-0009.ldr",
+    "visible": true,
+    "position": [
+      80,
+      48,
+      0
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "page": 73,
+    "id": "build-part-0036.ldr",
+    "visible": true,
+    "position": [
+      20,
+      48,
+      0
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "page": 74,
+    "id": "build-part-0042.ldr",
+    "visible": true,
+    "position": [
+      -40,
+      48,
+      0
+    ],
+    "rotation": [
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1
+    ]
+  }
+]

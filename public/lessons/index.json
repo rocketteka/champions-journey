@@ -1,0 +1,77 @@
+{
+  "lessons": [
+    {
+      "id": "mine-railway",
+      "title": "Mine railway",
+      "summary": "Mines laid the foundation of many cities thriving nowadays. Assemble your own mine railway and learn what principles were used to operate this machinery. You’ll also code the model with blocks to make it move. To complete this project, you need LEGO® Education WeDo 2.0 (#45300) robotics kit and the dedicated programming app created by the producer.",
+      "thumb": "thumb.jpg",
+      "steps": 57
+    },
+    {
+      "id": "dimetrodon",
+      "title": "Диметродон",
+      "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+      "steps": 73
+    },
+    {
+      "id": "sauropod",
+      "title": "Зауропод",
+      "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+      "steps": 67
+    },
+    {
+      "id": "plesiosaurus",
+      "title": "Плезиозавр",
+      "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+      "steps": 74
+    },
+    {
+      "id": "stegosaurus",
+      "title": "Стегозавр",
+      "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+      "steps": 86
+    },
+    {
+      "id": "pteranodon",
+      "title": "Птеранодон",
+      "summary": "LEGO Education WeDo 2.0 · набор 45300-1 · дополнительно: 1 красная ось 2L",
+      "steps": 94
+    },
+    {
+      "id": "parasaurolophus",
+      "title": "Паразауролоф",
+      "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+      "steps": 96
+    },
+    {
+      "id": "meganeura",
+      "title": "Меганевра",
+      "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+      "steps": 96
+    },
+    {
+      "id": "triceratops",
+      "title": "Трицератопс",
+      "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+      "steps": 88
+    },
+    {
+      "id": "meiolania",
+      "title": "Мейолания",
+      "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+      "steps": 73
+    },
+    {
+      "id": "t-rex",
+      "title": "Тираннозавр",
+      "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+      "steps": 89
+    },
+    {
+      "id": "dino-x",
+      "title": "Дино-X",
+      "summary": "LEGO Education WeDo 2.0 · набор 45300-1",
+      "steps": 35
+    }
+  ]
+}

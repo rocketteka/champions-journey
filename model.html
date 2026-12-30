@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CJ — сборка из Studio</title>
+    <style>
+      :root {
+        --bg: #14161a;
+        --panel: #1c1f26;
+        --line: #2b303a;
+        --text: #e6e9ef;
+        --muted: #8b93a3;
+        --accent: #ffb020;
+        --ok: #3ddc84;
+        font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body { margin: 0; background: var(--bg); color: var(--text); display: flex; flex-direction: column; }
+      header {
+        display: flex; align-items: center; gap: 12px;
+        padding: 10px 16px; border-bottom: 1px solid var(--line); flex-wrap: wrap;
+      }
+      h1 { font-size: 17px; margin: 0; font-weight: 650; letter-spacing: -0.01em; }
+      h2 { font-size: 12px; margin: 0 0 8px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+      .tag { font-size: 12px; color: var(--muted); }
+      .spacer { flex: 1; }
+      a { color: var(--accent); text-decoration: none; font-size: 13px; }
+      a:hover { text-decoration: underline; }
+
+      button {
+        font: inherit; font-size: 13px; padding: 7px 13px; border-radius: 8px;
+        border: 1px solid var(--line); background: var(--panel); color: var(--text);
+        cursor: pointer; white-space: nowrap;
+      }
+      button:hover:not(:disabled) { border-color: var(--accent); }
+      button:disabled { opacity: 0.4; cursor: not-allowed; }
+      button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+      button.primary { background: var(--accent); color: #14161a; border-color: var(--accent); font-weight: 600; }
+
+      #layout { flex: 1; display: grid; grid-template-columns: 1fr 300px; min-height: 0; }
+      #stage { position: relative; min-width: 0; }
+      #view { position: absolute; inset: 0; }
+      #view canvas { display: block; }
+      #side { border-left: 1px solid var(--line); overflow-y: auto; padding: 12px; }
+
+      .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin-bottom: 12px; }
+      table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+      td { padding: 3px 0; }
+      td:first-child { color: var(--muted); }
+      td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+
+      .part { display: flex; gap: 9px; align-items: baseline; padding: 5px 0; font-size: 13px; line-height: 1.35; }
+      .part + .part { border-top: 1px solid var(--line); }
+      .part .qty { color: var(--accent); font-weight: 650; font-variant-numeric: tabular-nums; min-width: 26px; }
+      .empty { color: var(--muted); font-size: 12px; }
+
+      #stepbar {
+        position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%);
+        display: flex; align-items: center; gap: 10px;
+        background: rgba(20, 22, 26, 0.9); padding: 8px 12px;
+        border: 1px solid var(--line); border-radius: 12px;
+      }
+      #step { font-size: 14px; font-weight: 600; min-width: 62px; text-align: center; }
+      #hud {
+        position: absolute; left: 12px; bottom: 16px; font-size: 11.5px; color: var(--muted);
+        background: rgba(20, 22, 26, 0.78); padding: 6px 10px;
+        border: 1px solid var(--line); border-radius: 8px; pointer-events: none;
+      }
+      #spinner { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font-size: 13px; }
+      [hidden] { display: none !important; }
+
+      @media (max-width: 900px) {
+        #layout { grid-template-columns: 1fr; grid-template-rows: minmax(280px, 1fr) auto; }
+        #side { border-left: none; border-top: 1px solid var(--line); }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>CJ · сборка из Studio</h1>
+      <span class="tag" id="title">экспорт LDraw</span>
+      <div class="spacer"></div>
+      <button id="orbit" aria-pressed="false">Свободно вращать</button>
+      <button id="all">Показать целиком</button>
+      <button id="export-png">Сохранить PNG</button>
+      <a href="/index.html">← на карту</a>
+    </header>
+
+    <div id="layout">
+      <div id="stage">
+        <div id="view"></div>
+        <div id="spinner">читаю модель…</div>
+        <div id="hud" hidden>тянуть — повернуть · колесо — приблизить</div>
+        <div id="stepbar">
+          <button id="prev">←</button>
+          <span id="step">шаг 1</span>
+          <button id="next" class="primary">→</button>
+          <span class="tag" id="count">—</span>
+        </div>
+      </div>
+
+      <aside id="side">
+        <section class="panel">
+          <h2>Взять на этом шаге</h2>
+          <div id="parts"><div class="empty">загружаю…</div></div>
+        </section>
+        <section class="panel">
+          <h2>Модель</h2>
+          <div id="stats"><div class="empty">—</div></div>
+        </section>
+      </aside>
+    </div>
+
+    <script type="module" src="/src/model-main.ts"></script>
+  </body>
+</html>
